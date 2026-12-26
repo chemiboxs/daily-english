@@ -1,5 +1,14 @@
 // Finds sounds that do not belong to a word. The voice adds them mostly to short texts: "a speak", "oned", "haff".
+import { spawnSync } from 'node:child_process';
+
 export const RATE = 24000;
+export const readRecording = file => {
+  const options = ['-f', 'f32le', '-ac', '1', '-ar', String(RATE), '-'];
+  const { stdout, status } = spawnSync('ffmpeg', ['-loglevel', 'error', '-i', file, ...options], { maxBuffer: 1e9 });
+  if (status !== 0) throw new Error(`${file} cannot be played`);
+  return new Float32Array(stdout.buffer.slice(stdout.byteOffset, stdout.byteOffset + stdout.length));
+};
+
 /** Everything is measured in steps of 5 ms. */
 const STEP = RATE * 0.005;
 const MS = 5;
@@ -26,15 +35,22 @@ const measure = audio =>
 const max = values => values.reduce((most, value) => Math.max(most, value), -Infinity);
 const countMs = (values, isCounted) => values.filter(isCounted).length * MS;
 
+/** A sentence gets quieter at the end, so its last voice is compared only with this much before it. */
+const SENTENCE_END = 500 / MS;
+/** Low tones above this are still voice, in dB. */
+const FADING = -42;
+const isSentence = sounds => /\S\s+\S/.test(sounds);
+
 /** Loud voice in `low` (below 1.2 kHz), hiss and clicks in `high` (above 2.5 kHz). */
-const listen = audio => {
+const listen = (audio, sounds = '') => {
   const peak = max(audio.map(Math.abs));
   const loud = audio.map(value => (value * 0.85) / peak);
   const middle = keepLow(loud, 2500);
   const low = measure(keepLow(loud, 1200));
   const high = measure(loud.map((value, i) => value - middle[i]));
   const all = low.map((value, step) => Math.max(value, high[step]));
-  const lastVoice = low.findLastIndex(value => value > max(low) - 14);
+  const loudest = max(isSentence(sounds) ? low.slice(-SENTENCE_END) : low);
+  const lastVoice = low.findLastIndex(value => value > loudest - 14);
   const isHeard = value => value > max(all) - 34;
   return { low, high, all, lastVoice, start: all.findIndex(isHeard), end: all.findLastIndex(isHeard) };
 };
@@ -42,29 +58,6 @@ const listen = audio => {
 export const getLength = audio => {
   const { start, end } = listen(audio);
   return (end - start) * MS;
-};
-
-/**
- * Ends the recording in the pause before the extra word: the last pause that is followed by enough sound for that word.
- * Other pauses can be part of the text: "but-ton", "pick-ed".
- */
-export const cutExtraWord = (audio, extra) => {
-  const loudness = measure(audio);
-  const isQuiet = value => value < max(loudness) - 32;
-  const start = loudness.findIndex(value => !isQuiet(value));
-  const end = loudness.findLastIndex(value => !isQuiet(value));
-  const extraLength = 170 * [...extra].filter((sound, i) => VOWEL.test(sound) && !VOWEL.test(extra[i - 1] ?? '')).length;
-  let cut;
-  let quiet = 0;
-  for (let step = start; step < end && (end - step) * MS >= extraLength; step++) {
-    if (isQuiet(loudness[step])) {
-      quiet++;
-      continue;
-    }
-    if (quiet * MS >= 25) cut = step - quiet + Math.min(quiet - 2, 30);
-    quiet = 0;
-  }
-  return cut && audio.slice(0, cut * STEP);
 };
 
 /** With the mark under n and l that makes them a syllable: "button". */
@@ -140,13 +133,38 @@ const findRealStart = (heard, sounds) => {
   return undefined;
 };
 
-/** Cuts off the voice before the first consonant, or the creak before a vowel. */
-export const cleanStart = (audio, sounds) => {
-  const heard = listen(audio);
-  const from = findRealStart(heard, sounds);
-  if (from === undefined || from <= heard.start) return undefined;
-  const FADE = RATE * 0.008;
-  return audio.slice(from * STEP).map((value, i) => value * Math.min(1, i / FADE));
+/**
+ * True if the first consonant is probably cut: "Glasses" -> "asses". Recordings before December 2026 have no silence at the
+ * start, and the recognisers often guess the missing sound. A vowel may begin loudly.
+ */
+export const startsAtOnce = (audio, text) => {
+  const start = audio.subarray(0, RATE * 0.01);
+  const loudness = 10 * Math.log10(start.reduce((sum, value) => sum + value ** 2, 0) / start.length + 1e-10);
+  return loudness > -30 && /^[^\p{L}]*[bcdfgjklmnpqrstvwxyz]/iu.test(text);
+};
+
+/**
+ * True if a text that ends softly (n, m, l, r, w, y) ends with a hiss: "in" -> "ins". Before December 2026 the first sound of
+ * the next sentence was sometimes left in, and both recognisers ignore it.
+ */
+export const hissesAtEnd = (audio, text) => {
+  if (!/(?:[nmlrwy]e?|ng)[^\p{L}]*$/iu.test(text)) return false;
+  const step = RATE * 0.01;
+  const steps = [];
+  for (let at = 0; at + step <= audio.length; at += step) {
+    let sum = 0;
+    let change = 0;
+    for (let i = at + 1; i < at + step; i++) {
+      sum += audio[i] ** 2;
+      change += (audio[i] - audio[i - 1]) ** 2;
+    }
+    // A hiss changes much faster than a voice
+    steps.push({ loudness: 10 * Math.log10(sum / step + 1e-10), isHiss: change > 0.8 * sum });
+  }
+  const end = steps.findLastIndex(({ loudness }) => loudness >= -38) + 1;
+  const hiss = [];
+  for (let i = end - 1; i >= 0 && steps[i].isHiss && steps[i].loudness > -45; i--) hiss.push(steps[i].loudness);
+  return hiss.length >= 5 && Math.max(...hiss) >= -35;
 };
 
 /** The air after a final p, t or k as [first step, last step]: the last hiss, which comes after a silence. */
@@ -178,20 +196,83 @@ export const shortenAir = (audio, sounds) => {
   return audio.map((value, i) => (i <= from ? value : value * Math.max(0, 1 - (i - from) / FADE) ** 1.5));
 };
 
+/**
+ * Makes the last s, t, f or "dge" quieter by `quiet` dB, and shorter than `keep` ms. Everything after the last voice counts as
+ * this sound, also a buzz before a t.
+ */
+export const softenLast = (audio, { quiet = 0, keep = Infinity }) => {
+  const step = RATE * 0.01;
+  const steps = Array.from({ length: Math.floor(audio.length / step) }, (_, k) => {
+    let [sum, change] = [0, 0];
+    for (let i = k * step + 1; i < (k + 1) * step; i++) {
+      sum += audio[i] ** 2;
+      change += (audio[i] - audio[i - 1]) ** 2;
+    }
+    return { loudness: 10 * Math.log10(sum / step + 1e-10), isHiss: change > 0.6 * sum };
+  });
+  const top = steps.reduce((most, { loudness }) => Math.max(most, loudness), -100);
+  // A last n, as in "bent", is much quieter than the vowel
+  const from = (steps.findLastIndex(({ loudness, isHiss }) => !isHiss && loudness > top - 22) + 1) * step;
+  const [share, BLEND, FADE] = [10 ** (-quiet / 20), RATE * 0.008, RATE * 0.03];
+  return audio.map((value, i) => {
+    if (i < from) return value;
+    const softer = 1 - (1 - share) * Math.min(1, (i - from) / BLEND);
+    return value * softer * Math.min(1, Math.max(0, 1 - (i - from - (keep / 1000) * RATE) / FADE));
+  });
+};
+
+/** Turns down the burst at the start of a "d" that is as loud as in "t". */
+export const softenStart = audio => {
+  const peak = audio.reduce((most, value) => Math.max(most, Math.abs(value)), 0);
+  const first = audio.findIndex(value => Math.abs(value) > peak * 0.05);
+  const [BURST, RISE] = [RATE * 0.026, RATE * 0.012];
+  return audio.map((value, i) => value * Math.min(1, 0.4 + 0.6 * Math.max(0, (i - first - BURST) / RISE)));
+};
+
+/** "emᵊ" for the letter M: ends where the mouth begins to open again. Later it would be "Emma". */
+export const cutRelease = audio => {
+  const share = limit => 1 - Math.exp((-2 * Math.PI * limit) / RATE);
+  let [low, middle] = [0, 0];
+  const heard = audio.map(value => {
+    low += share(700) * (value - low);
+    middle += share(700) * (value - low - middle);
+    return value - low - middle;
+  });
+  const levels = Array.from({ length: Math.floor(heard.length / STEP) }, (_, i) =>
+    Math.sqrt(heard.subarray(i * STEP, (i + 1) * STEP).reduce((sum, value) => sum + value ** 2, 0) / STEP),
+  );
+  const top = max(levels);
+  const hum = levels.findIndex((value, i) => i > levels.indexOf(top) && value <= top * 0.35);
+  let quiet = hum;
+  const opens = levels.findIndex((value, i) => {
+    if (hum < 0 || i < hum) return false;
+    if (value < levels[quiet]) quiet = i;
+    return value > levels[quiet] * 1.5 && levels[i + 1] > levels[quiet] * 1.5;
+  });
+  if (opens < 0) return audio;
+  const [from, FADE] = [opens * STEP, RATE * 0.02];
+  return audio.slice(0, from + FADE).map((value, i) => value * Math.min(1, 1 - (i - from) / FADE));
+};
+
 /** Fades out a click, hiss or breath after a text that ends with a vowel, m, n, ng or v. */
 export const softenEnd = (audio, sounds) => {
   const [, last] = getEnds(sounds);
   if (!VOWEL.test(last) && !/[mnŋvðɹl]/.test(last)) return undefined;
-  const { high, lastVoice } = listen(audio);
+  const { low: voice, high, lastVoice } = listen(audio, sounds);
   const hum = high.slice(Math.max(0, lastVoice - 24), lastVoice - 8).sort((a, b) => a - b)[8] ?? -45;
   const noise = high.findIndex((value, step) => step > lastVoice - 8 && value > (VOWEL.test(last) || /[ɹl]/.test(last) ? -42 : hum + 4));
   const from = (noise < 0 || noise > lastVoice + 3 ? lastVoice + 1 : noise - 1) * STEP;
+  // The last word of a sentence can fade slowly or creak, and a creak has high tones like a breath
+  if (isSentence(sounds) && countMs(voice.slice(from / STEP + 6), value => value > FADING) > 50) return undefined;
   const low = keepLow(audio, 900);
   const [BLEND, FADE] = [RATE * 0.01, RATE * 0.06];
+  // A "v" is a quiet hiss together with the voice. Without it "five" ends too early, and all of it sounds like "fife"
+  const [HISS, HOLD] = last === 'v' ? [0.35, RATE * 0.07] : [0, 0];
   return audio.map((value, i) => {
     if (i <= from) return value;
     const share = Math.min(1, (i - from) / BLEND);
-    return (value * (1 - share) + low[i] * share) * Math.max(0, 1 - (i - from) / FADE);
+    const soft = low[i] + (value - low[i]) * HISS;
+    return (value * (1 - share) + soft * share) * Math.min(1, Math.max(0, 1 - (i - from - HOLD) / FADE));
   });
 };
 
@@ -219,7 +300,7 @@ const countVoiced = (low, first) => {
  */
 export const findFaults = (audio, sounds, usualLength, tolerance) => {
   const [first, last] = getEnds(sounds);
-  const heard = listen(audio);
+  const heard = listen(audio, sounds);
   const { low, high, all, lastVoice, start, end } = heard;
   const faults = {};
 
@@ -272,7 +353,8 @@ export const findFaults = (audio, sounds, usualLength, tolerance) => {
   if (/[vð]/.test(last)) faults.hiss = countMs(after, value => value > -32) / 40;
   if (/[zʒ]/.test(last)) faults.hiss = countMs(after, value => value > -32) / 120;
   // A breath after "now", "ors"
-  if (VOWEL.test(last) || /[ɹl]/.test(last)) faults.breath = countMs(after, value => value > -40) / 30;
+  const isVoice = step => isSentence(sounds) && low[lastVoice + 3 + step] > FADING;
+  if (VOWEL.test(last) || /[ɹl]/.test(last)) faults.breath = countMs(after, (value, step) => value > -40 && !isVoice(step)) / 30;
 
   const share = ((end - start) * MS) / usualLength;
   // The usual length can include a sound that does not belong there, so a shorter text is less suspicious

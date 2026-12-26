@@ -1,9 +1,7 @@
 import React from 'react';
 import { Backup } from '../progress/backup';
-import { Practice } from '../progress/usePractice';
 import { SENTENCE_MODES, Settings, THEMES } from '../settings';
 import { BackupSection } from './BackupSection';
-import { Button } from './Button';
 import { Modal } from './Modal';
 import { PanelHeader } from './PanelHeader';
 import { Segmented } from './Segmented';
@@ -17,20 +15,14 @@ const deployedAt = __DEPLOYED_AT__
 
 interface SettingsPanelProps {
   settings: Settings;
-  practice: Practice;
-  noun: string;
   onReset: () => void;
-  onOpenSummary: () => void;
   onOpenBackup: (backup: Backup) => void;
   onClose: () => void;
 }
 
 export const SettingsPanel: React.FC<SettingsPanelProps> = ({
   settings,
-  practice,
-  noun,
   onReset,
-  onOpenSummary,
   onOpenBackup,
   onClose,
 }) => (
@@ -53,20 +45,13 @@ export const SettingsPanel: React.FC<SettingsPanelProps> = ({
         <h3 className="text-[17px] font-bold">Colors</h3>
         <Segmented label="Colors" value={settings.theme} onChange={settings.setTheme} options={THEMES} />
       </section>
-      <Toggle
-        enabled={practice.repeatSkipped}
-        onChange={practice.setRepeatSkipped}
-        label={`Bring back skipped ${noun}`}
-        help="They come up again in this list."
-      />
       <VoiceSelector />
-      <section className="flex flex-col items-start gap-2">
-        <h3 className="text-[17px] font-bold">For parents</h3>
-        <p className="text-[15px] text-muted">Days of practice, new words and the ones that need help.</p>
-        <Button variant="outline" onClick={onOpenSummary}>
-          Weekly summary
-        </Button>
-      </section>
+      <Toggle
+        enabled={settings.sounds}
+        onChange={settings.setSounds}
+        label="Sounds"
+        help="Soft sounds while you practice. The voices stay on."
+      />
       <BackupSection onOpen={onOpenBackup} />
       <div className="mt-auto flex items-center justify-between border-t border-line pt-4">
         <button

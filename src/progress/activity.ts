@@ -1,7 +1,6 @@
 import { addTime } from './history';
-import { addListTime } from './listTime';
 
-/** Time of the daily review and of "Tricky words", which mix words of many lists. */
+/** Time that belongs to no list: reviews and the mix. */
 export const REVIEW = 'review';
 
 /** A pause up to this long is thinking or listening. A longer one is idle, and none of it is counted. */
@@ -19,10 +18,10 @@ export const saveTime = (): void => {
   unsaved = 0;
   if (!target || seconds <= 0) return;
   addTime(target, seconds);
-  if (target !== REVIEW) addListTime(target, seconds);
 };
 
-const handleAction = (): void => {
+/** Also called while a long text is read, when the learner has nothing to tap. */
+export const handleAction = (): void => {
   if (!target) return;
   const now = Date.now();
   const pause = lastAction === undefined ? 0 : now - lastAction;

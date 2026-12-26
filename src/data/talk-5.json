@@ -1,0 +1,234 @@
+[
+  {
+    "id": "6307",
+    "items": [
+      {
+        "english": "That's true",
+        "ukrainian": "це правда, твоя правда",
+        "meaning": "You are right.",
+        "wrongMeanings": [
+          "It is a real thing.",
+          "I never lie."
+        ],
+        "choice": {
+          "situation": "Your friend says that good shoes are expensive. You think the same.",
+          "line": "Good shoes are expensive, but they last for years.",
+          "reply": "That's true. Mine are ten years old.",
+          "wrongReplies": [
+            "I don't think so. Mine are ten years old.",
+            "I see what you mean, but shoes can't talk."
+          ]
+        },
+        "talks": [
+          {
+            "line": "We can't leave the dog alone all day.",
+            "reply": "That's true. Let's take him with us."
+          },
+          {
+            "line": "It's cheaper to cook at home.",
+            "reply": "That's true, but I'm too tired today.",
+            "ukrainian": "Це правда, але сьогодні я надто втомлена."
+          },
+          {
+            "line": "You always say that!",
+            "reply": "Yeah, that's true."
+          },
+          {
+            "line": "He's young, but he learns fast.",
+            "reply": "That's true."
+          }
+        ]
+      },
+      {
+        "english": "I don't think so",
+        "ukrainian": "не думаю",
+        "meaning": "My answer is probably no.",
+        "wrongMeanings": [
+          "I never think.",
+          "I have no idea who you are."
+        ],
+        "choice": {
+          "situation": "Your friend asks if the bank is open on Sunday. You are almost sure it's closed.",
+          "line": "Is the bank open on Sunday?",
+          "reply": "I don't think so. Check online.",
+          "wrongReplies": [
+            "That's true. Let's go on Sunday.",
+            "I see what you mean. It's a big bank."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Is it going to rain?",
+            "reply": "I don't think so."
+          },
+          {
+            "line": "Have we met before?",
+            "reply": "I don't think so. I'm Anna.",
+            "ukrainian": "Не думаю. Я Анна."
+          },
+          {
+            "line": "Is this your umbrella?",
+            "reply": "I don't think so. Mine is black."
+          },
+          {
+            "line": "Will Tom be angry?",
+            "reply": "No, I don't think so."
+          }
+        ]
+      },
+      {
+        "english": "I see what you mean",
+        "ukrainian": "розумію, про що ти",
+        "meaning": "I understand what you are trying to say.",
+        "wrongMeanings": [
+          "I can see you well.",
+          "You are very mean to me."
+        ],
+        "choice": {
+          "situation": "Your friend says that the sofa is too big for the room. You look and understand it.",
+          "line": "Look, there's no space to walk! The sofa is too big.",
+          "reply": "I see what you mean. Let's move it.",
+          "wrongReplies": [
+            "I don't think so. There's a lot of space.",
+            "I don't think so. We need a bigger one."
+          ]
+        },
+        "talks": [
+          {
+            "line": "The song is nice, but it's too long.",
+            "reply": "I see what you mean."
+          },
+          {
+            "line": "This chair looks good, but it hurts my back.",
+            "reply": "Ouch! I see what you mean.",
+            "ukrainian": "Ой! Розумію, про що ти."
+          },
+          {
+            "line": "He's funny, but sometimes he's too loud.",
+            "reply": "I see what you mean, but I still like him."
+          },
+          {
+            "line": "The color is a little too bright for a bedroom.",
+            "reply": "Yeah, I see what you mean."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6308",
+    "items": [
+      {
+        "english": "To be honest",
+        "ukrainian": "чесно кажучи",
+        "meaning": "I'm telling you what I really think.",
+        "wrongMeanings": [
+          "I never tell lies.",
+          "I want to be a better person."
+        ],
+        "choice": {
+          "situation": "Your friend asks about the movie. You didn't like it.",
+          "line": "Did you like the movie?",
+          "reply": "To be honest, I fell asleep.",
+          "wrongReplies": [
+            "If you ask me, you should ask me.",
+            "Let's agree to disagree about my name."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Do you want to go out tonight?",
+            "reply": "To be honest, I'd rather stay home."
+          },
+          {
+            "line": "How was the food?",
+            "reply": "To be honest, it wasn't great.",
+            "ukrainian": "Чесно кажучи, не дуже."
+          },
+          {
+            "line": "Are you ready for the test?",
+            "reply": "To be honest, no."
+          },
+          {
+            "line": "Do you like my new haircut?",
+            "reply": "To be honest, I liked the old one more."
+          }
+        ]
+      },
+      {
+        "english": "If you ask me",
+        "ukrainian": "як на мене",
+        "meaning": "This is my opinion.",
+        "wrongMeanings": [
+          "Please ask me a question.",
+          "Nobody asked me."
+        ],
+        "choice": {
+          "situation": "Your friends talk about two phones. You want to say which one you would choose.",
+          "line": "Which phone should Tom buy?",
+          "reply": "If you ask me, the cheaper one is better.",
+          "wrongReplies": [
+            "To be honest, I lost my phone number.",
+            "Let's agree to disagree. Hello, Tom!"
+          ]
+        },
+        "talks": [
+          {
+            "line": "What do you think of his plan?",
+            "reply": "If you ask me, it's too risky."
+          },
+          {
+            "line": "Is the new teacher good?",
+            "reply": "If you ask me, she's the best one here.",
+            "ukrainian": "Як на мене, вона тут найкраща."
+          },
+          {
+            "line": "Should they move to the city?",
+            "reply": "If you ask me, they should stay."
+          },
+          {
+            "line": "Why did they lose?",
+            "reply": "If you ask me, they were just tired."
+          }
+        ]
+      },
+      {
+        "english": "Let's agree to disagree",
+        "ukrainian": "нехай кожен залишиться при своїй думці",
+        "meaning": "We have different opinions, and that's OK.",
+        "wrongMeanings": [
+          "We both think the same.",
+          "Let's never talk again."
+        ],
+        "choice": {
+          "situation": "You and your friend argue about music for an hour. You want to stop.",
+          "line": "No, rock is better than jazz!",
+          "reply": "OK, let's agree to disagree.",
+          "wrongReplies": [
+            "To be honest, you're right. Rock is better.",
+            "If you ask me, we should argue for one more hour."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Cats are much smarter than dogs!",
+            "reply": "I don't think so. Let's agree to disagree."
+          },
+          {
+            "line": "You're wrong about this book.",
+            "reply": "Maybe. Let's agree to disagree.",
+            "ukrainian": "Можливо. Нехай кожен залишиться при своїй думці."
+          },
+          {
+            "line": "I will never like pineapple on pizza.",
+            "reply": "And I love it. Let's agree to disagree."
+          },
+          {
+            "line": "We've talked about this ten times.",
+            "reply": "You're right. Let's agree to disagree."
+          }
+        ]
+      }
+    ]
+  }
+]

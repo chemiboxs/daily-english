@@ -1,0 +1,1195 @@
+{
+  "id": "i-wish",
+  "title": "I wish I knew",
+  "group": "More",
+  "example": "I wish I had more time.",
+  "keywords": "wish if only regret want different hope",
+  "badge": [
+    "I wish"
+  ],
+  "explanation": {
+    "gist": "We want something to be different, but it isn't.",
+    "same": {
+      "ukrainian": "Шкода, що я не знаю. / Якби ж я знав!",
+      "english": "I [wish] I {knew}."
+    },
+    "path": [
+      {
+        "when": "It is about now",
+        "word": "knew, had, were",
+        "example": "I wish I knew the answer."
+      },
+      {
+        "when": "It is about the past",
+        "word": "had known",
+        "example": "I wish I had known earlier."
+      },
+      {
+        "when": "Somebody or something annoys us",
+        "word": "would",
+        "example": "I wish it would stop raining."
+      }
+    ],
+    "uses": [
+      {
+        "title": "We are not happy with something now",
+        "examples": [
+          "I wish I had a garden.",
+          "I wish I weren't so tired."
+        ]
+      },
+      {
+        "title": "We are sorry about the past",
+        "examples": [
+          "I wish I hadn't said that."
+        ]
+      },
+      {
+        "title": "We want a person or a thing to change",
+        "examples": [
+          "I wish you would listen to me."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "Were",
+        "text": "We can say “I wish I were” for every person. People also say “I wish I was”."
+      },
+      {
+        "title": "If only",
+        "text": "It means the same, but it is stronger: If only I knew!"
+      },
+      {
+        "title": "I hope",
+        "text": "If it is still possible, we say “I hope”: I hope you feel better soon."
+      },
+      {
+        "title": "We wish you",
+        "text": "With a person and a thing it is a good wish: I wish you a happy birthday."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I wish I know the answer.",
+        "right": "I wish I knew the answer.",
+        "why": "It is about now, but after “wish” the verb is in the past."
+      },
+      {
+        "wrong": "I wish I didn't say that yesterday.",
+        "right": "I wish I hadn't said that yesterday.",
+        "why": "It is about the past, so “had” and the third form."
+      },
+      {
+        "wrong": "I wish you will come tomorrow.",
+        "right": "I hope you will come tomorrow.",
+        "why": "It is still possible, so “hope”."
+      }
+    ],
+    "compare": {
+      "names": [
+        "I wish",
+        "I hope"
+      ],
+      "pairs": [
+        {
+          "own": "I wish I could come.",
+          "ownWhy": "I can't come.",
+          "other": "I hope I can come.",
+          "otherWhy": "Maybe I can."
+        }
+      ]
+    },
+    "links": [
+      {
+        "topic": "if-had",
+        "text": "If I had time, I would help"
+      },
+      {
+        "topic": "if-had-known",
+        "text": "If I had known"
+      }
+    ]
+  },
+  "rules": {
+    "now": "It is about now, so after “wish” the verb is in the past.",
+    "past": "It is about the past, so “had” and the third form.",
+    "would": "We want somebody or something to change, so “would”. We do not say it about ourselves.",
+    "could": "“Can” becomes “could” after “wish”.",
+    "were": "After “wish” we can say “were” for every person.",
+    "hope": "It is still possible, so we say “hope”, not “wish”."
+  },
+  "sort": [
+    {
+      "title": "True or only a wish?",
+      "baskets": [
+        "True",
+        "Only a wish"
+      ],
+      "hints": [
+        "It is a fact.",
+        "After “I wish” we hear about something that is not true."
+      ],
+      "items": [
+        {
+          "text": "I have a car.",
+          "basket": 0
+        },
+        {
+          "text": "I live by the sea.",
+          "basket": 0
+        },
+        {
+          "text": "I know her name.",
+          "basket": 0
+        },
+        {
+          "text": "I am tall.",
+          "basket": 0
+        },
+        {
+          "text": "I wish I had a car.",
+          "basket": 1
+        },
+        {
+          "text": "I wish I lived by the sea.",
+          "basket": 1
+        },
+        {
+          "text": "I wish I knew her name.",
+          "basket": 1
+        },
+        {
+          "text": "I wish I were tall.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Now or the past?",
+      "baskets": [
+        "Now",
+        "The past"
+      ],
+      "hints": [
+        "The verb is in the simple past: it is about now.",
+        "“Had” and the third form: it is about the past."
+      ],
+      "items": [
+        {
+          "text": "I wish I knew.",
+          "basket": 0
+        },
+        {
+          "text": "I wish we had a dog.",
+          "basket": 0
+        },
+        {
+          "text": "I wish it were summer.",
+          "basket": 0
+        },
+        {
+          "text": "I wish I spoke Spanish.",
+          "basket": 0
+        },
+        {
+          "text": "I wish I had known.",
+          "basket": 1
+        },
+        {
+          "text": "I wish we had taken the dog.",
+          "basket": 1
+        },
+        {
+          "text": "I wish it had been summer.",
+          "basket": 1
+        },
+        {
+          "text": "I wish I had spoken to him.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Wish or hope?",
+      "baskets": [
+        "wish",
+        "hope"
+      ],
+      "hints": [
+        "It isn't true or it is too late.",
+        "It is still possible."
+      ],
+      "items": [
+        {
+          "text": "I _ I were taller.",
+          "basket": 0
+        },
+        {
+          "text": "I _ I had never met him.",
+          "basket": 0
+        },
+        {
+          "text": "I _ you didn't live so far away.",
+          "basket": 0
+        },
+        {
+          "text": "I _ I could fly.",
+          "basket": 0
+        },
+        {
+          "text": "I _ you like the present.",
+          "basket": 1
+        },
+        {
+          "text": "I _ the bus comes soon.",
+          "basket": 1
+        },
+        {
+          "text": "I _ you feel better tomorrow.",
+          "basket": 1
+        },
+        {
+          "text": "I _ it doesn't rain on Sunday.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "I wish I _ more time.",
+        "answer": "had",
+        "rule": "now",
+        "wrong": [
+          {
+            "text": "have",
+            "rule": "now"
+          },
+          {
+            "text": "will have",
+            "rule": "now"
+          },
+          {
+            "text": "having",
+            "rule": "now"
+          }
+        ]
+      },
+      {
+        "text": "I wish I _ the answer.",
+        "answer": "knew",
+        "rule": "now",
+        "wrong": [
+          {
+            "text": "know",
+            "rule": "now"
+          },
+          {
+            "text": "will know",
+            "rule": "now"
+          },
+          {
+            "text": "knowing",
+            "rule": "now"
+          }
+        ]
+      },
+      {
+        "text": "I wish it _ warm today.",
+        "answer": "were",
+        "rule": "were",
+        "wrong": [
+          {
+            "text": "is",
+            "rule": "were"
+          },
+          {
+            "text": "will be",
+            "rule": "were"
+          },
+          {
+            "text": "be",
+            "rule": "were"
+          }
+        ]
+      },
+      {
+        "text": "I wish I _ swim.",
+        "answer": "could",
+        "rule": "could",
+        "wrong": [
+          {
+            "text": "can",
+            "rule": "could"
+          },
+          {
+            "text": "will",
+            "rule": "could"
+          },
+          {
+            "text": "must",
+            "rule": "could"
+          }
+        ]
+      },
+      {
+        "text": "She wishes she _ a sister.",
+        "answer": "had",
+        "rule": "now",
+        "wrong": [
+          {
+            "text": "has",
+            "rule": "now"
+          },
+          {
+            "text": "have",
+            "rule": "now"
+          },
+          {
+            "text": "having",
+            "rule": "now"
+          }
+        ]
+      },
+      {
+        "text": "I wish we _ so far away.",
+        "answer": "didn't live",
+        "rule": "now",
+        "wrong": [
+          {
+            "text": "don't live",
+            "rule": "now"
+          },
+          {
+            "text": "won't live",
+            "rule": "now"
+          },
+          {
+            "text": "not live",
+            "rule": "now"
+          }
+        ]
+      },
+      {
+        "text": "I _ you have a great trip!",
+        "answer": "hope",
+        "rule": "hope",
+        "wrong": [
+          {
+            "text": "wish",
+            "rule": "hope"
+          },
+          {
+            "text": "wishes",
+            "rule": "hope"
+          },
+          {
+            "text": "want",
+            "rule": "hope"
+          }
+        ]
+      },
+      {
+        "text": "I wish my room _ bigger.",
+        "answer": "were",
+        "rule": "were",
+        "wrong": [
+          {
+            "text": "is",
+            "rule": "were"
+          },
+          {
+            "text": "will be",
+            "rule": "were"
+          },
+          {
+            "text": "be",
+            "rule": "were"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "I wish I _ that yesterday.",
+        "answer": "hadn't said",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "didn't say",
+            "rule": "past"
+          },
+          {
+            "text": "don't say",
+            "rule": "past"
+          },
+          {
+            "text": "wouldn't say",
+            "rule": "past"
+          }
+        ]
+      },
+      {
+        "text": "I wish I _ harder for the last test.",
+        "answer": "had studied",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "studied",
+            "rule": "past"
+          },
+          {
+            "text": "study",
+            "rule": "past"
+          },
+          {
+            "text": "would study",
+            "rule": "past"
+          }
+        ]
+      },
+      {
+        "text": "I wish it _ stop raining.",
+        "answer": "would",
+        "rule": "would",
+        "wrong": [
+          {
+            "text": "will",
+            "rule": "would"
+          },
+          {
+            "text": "does",
+            "rule": "would"
+          },
+          {
+            "text": "is",
+            "rule": "would"
+          }
+        ]
+      },
+      {
+        "text": "I wish you _ smaller handwriting. I can't read this!",
+        "answer": "didn't have",
+        "rule": "now",
+        "wrong": [
+          {
+            "text": "don't have",
+            "rule": "now"
+          },
+          {
+            "text": "won't have",
+            "rule": "now"
+          },
+          {
+            "text": "hadn't had",
+            "rule": "now"
+          }
+        ]
+      },
+      {
+        "text": "I wish I _ stay longer, but I have to go.",
+        "answer": "could",
+        "rule": "could",
+        "wrong": [
+          {
+            "text": "can",
+            "rule": "could"
+          },
+          {
+            "text": "would",
+            "rule": "would"
+          },
+          {
+            "text": "will",
+            "rule": "could"
+          }
+        ]
+      },
+      {
+        "text": "I wish you _ me about the party last week.",
+        "answer": "had told",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "told",
+            "rule": "past"
+          },
+          {
+            "text": "tell",
+            "rule": "past"
+          },
+          {
+            "text": "would tell",
+            "rule": "past"
+          }
+        ]
+      },
+      {
+        "text": "I _ I pass the exam tomorrow.",
+        "answer": "hope",
+        "rule": "hope",
+        "wrong": [
+          {
+            "text": "wish",
+            "rule": "hope"
+          },
+          {
+            "text": "want",
+            "rule": "hope"
+          },
+          {
+            "text": "hoping",
+            "rule": "hope"
+          }
+        ]
+      },
+      {
+        "text": "I wish he _ always interrupt me.",
+        "answer": "wouldn't",
+        "rule": "would",
+        "wrong": [
+          {
+            "text": "won't",
+            "rule": "would"
+          },
+          {
+            "text": "isn't",
+            "rule": "would"
+          },
+          {
+            "text": "hasn't",
+            "rule": "would"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "If only I _ my phone at home this morning!",
+        "answer": "hadn't left",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "didn't leave",
+            "rule": "past"
+          },
+          {
+            "text": "wouldn't leave",
+            "rule": "past"
+          },
+          {
+            "text": "don't leave",
+            "rule": "past"
+          }
+        ]
+      },
+      {
+        "text": "I wish I _ so shy. I never talk to anyone.",
+        "answer": "weren't",
+        "rule": "were",
+        "wrong": [
+          {
+            "text": "am not",
+            "rule": "were"
+          },
+          {
+            "text": "won't be",
+            "rule": "were"
+          },
+          {
+            "text": "wouldn't be",
+            "rule": "would"
+          }
+        ]
+      },
+      {
+        "text": "I wish the neighbors _ their music down. They never do.",
+        "answer": "would turn",
+        "rule": "would",
+        "wrong": [
+          {
+            "text": "will turn",
+            "rule": "would"
+          },
+          {
+            "text": "turn",
+            "rule": "would"
+          },
+          {
+            "text": "had to turned",
+            "rule": "would"
+          }
+        ]
+      },
+      {
+        "text": "He wishes he _ to London ten years ago.",
+        "answer": "had moved",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "moved",
+            "rule": "past"
+          },
+          {
+            "text": "would move",
+            "rule": "past"
+          },
+          {
+            "text": "moves",
+            "rule": "past"
+          }
+        ]
+      },
+      {
+        "text": "I wish I _ a better cook, but I burn everything.",
+        "answer": "were",
+        "rule": "were",
+        "wrong": [
+          {
+            "text": "am",
+            "rule": "were"
+          },
+          {
+            "text": "would be",
+            "rule": "would"
+          },
+          {
+            "text": "had been",
+            "rule": "were"
+          }
+        ]
+      },
+      {
+        "text": "I wish we _ go back in time.",
+        "answer": "could",
+        "rule": "could",
+        "wrong": [
+          {
+            "text": "can",
+            "rule": "could"
+          },
+          {
+            "text": "would",
+            "rule": "would"
+          },
+          {
+            "text": "will",
+            "rule": "could"
+          }
+        ]
+      },
+      {
+        "text": "I _ your flight isn't late tonight.",
+        "answer": "hope",
+        "rule": "hope",
+        "wrong": [
+          {
+            "text": "wish",
+            "rule": "hope"
+          },
+          {
+            "text": "would wish",
+            "rule": "hope"
+          },
+          {
+            "text": "hoped",
+            "rule": "hope"
+          }
+        ]
+      },
+      {
+        "text": "Do you ever wish you _ another job when you were young?",
+        "answer": "had chosen",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "choose",
+            "rule": "past"
+          },
+          {
+            "text": "would choose",
+            "rule": "past"
+          },
+          {
+            "text": "have chosen",
+            "rule": "past"
+          }
+        ]
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "I wish I have a dog.",
+        "wrong": "have",
+        "right": [
+          "had"
+        ],
+        "rule": "now"
+      },
+      {
+        "text": "I wish I can sing.",
+        "wrong": "can",
+        "right": [
+          "could"
+        ],
+        "rule": "could"
+      },
+      {
+        "text": "I wish I knew her name.",
+        "rule": "now"
+      },
+      {
+        "text": "I wish you have a good day.",
+        "wrong": "wish",
+        "right": [
+          "hope"
+        ],
+        "rule": "hope"
+      },
+      {
+        "text": "I wish it is Friday.",
+        "wrong": "is",
+        "right": [
+          "were",
+          "was"
+        ],
+        "rule": "were"
+      },
+      {
+        "text": "I wish I were on the beach.",
+        "rule": "were"
+      }
+    ],
+    [
+      {
+        "text": "I wish I didn't eat so much last night.",
+        "wrong": "didn't eat",
+        "right": [
+          "hadn't eaten",
+          "had not eaten"
+        ],
+        "rule": "past"
+      },
+      {
+        "text": "I wish it will stop snowing.",
+        "wrong": "will",
+        "right": [
+          "would"
+        ],
+        "rule": "would"
+      },
+      {
+        "text": "I wish I had listened to you.",
+        "rule": "past"
+      },
+      {
+        "text": "I wish you feel better soon.",
+        "wrong": "wish",
+        "right": [
+          "hope"
+        ],
+        "rule": "hope"
+      },
+      {
+        "text": "I wish we live closer to the school.",
+        "wrong": "live",
+        "right": [
+          "lived"
+        ],
+        "rule": "now"
+      },
+      {
+        "text": "I wish you would call me more often.",
+        "rule": "would"
+      }
+    ],
+    [
+      {
+        "text": "I wish I would be taller.",
+        "wrong": "would be",
+        "right": [
+          "were",
+          "was"
+        ],
+        "rule": "would"
+      },
+      {
+        "text": "If only I had known about it earlier!",
+        "rule": "past"
+      },
+      {
+        "text": "She wishes she bought the other dress yesterday.",
+        "wrong": "bought",
+        "right": [
+          "had bought"
+        ],
+        "rule": "past"
+      },
+      {
+        "text": "I wish I don't have to work tomorrow.",
+        "wrong": "don't",
+        "right": [
+          "didn't",
+          "did not"
+        ],
+        "rule": "now"
+      },
+      {
+        "text": "I wish I could have stayed longer.",
+        "rule": "could"
+      },
+      {
+        "text": "I wish they win the game tonight.",
+        "wrong": "wish",
+        "right": [
+          "hope"
+        ],
+        "rule": "hope"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "Monday morning",
+        "lines": [
+          {
+            "text": "— I wish it _ Sunday.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "were",
+                  "was"
+                ],
+                "rule": "were"
+              }
+            ]
+          },
+          {
+            "text": "— Me too. I wish I _ in bed.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "were",
+                  "was"
+                ],
+                "rule": "were"
+              }
+            ]
+          },
+          {
+            "text": "— I wish we _ a longer weekend.",
+            "gaps": [
+              {
+                "verb": "have",
+                "answers": [
+                  "had"
+                ],
+                "rule": "now"
+              }
+            ]
+          },
+          {
+            "text": "— And I wish this coffee machine _!",
+            "gaps": [
+              {
+                "verb": "work",
+                "answers": [
+                  "worked"
+                ],
+                "rule": "now"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "My little apartment",
+        "lines": [
+          {
+            "text": "— It's nice! — Yes, but I wish it _ a balcony.",
+            "gaps": [
+              {
+                "verb": "have",
+                "answers": [
+                  "had"
+                ],
+                "rule": "now"
+              }
+            ]
+          },
+          {
+            "text": "— Is it quiet? — No. I wish I _ my neighbor singing.",
+            "gaps": [
+              {
+                "verb": "not / hear",
+                "answers": [
+                  "didn't hear",
+                  "couldn't hear",
+                  "did not hear",
+                  "could not hear"
+                ],
+                "rule": "now"
+              }
+            ]
+          },
+          {
+            "text": "— Can you have a dog here? — No. I wish I _.",
+            "gaps": [
+              {
+                "verb": "can",
+                "answers": [
+                  "could"
+                ],
+                "rule": "could"
+              }
+            ]
+          },
+          {
+            "text": "— At least it's near the park. — True. I wish you _ here too!",
+            "gaps": [
+              {
+                "verb": "live",
+                "answers": [
+                  "lived"
+                ],
+                "rule": "now"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "The haircut",
+        "lines": [
+          {
+            "text": "— What happened to your hair? — I wish I _ it myself.",
+            "gaps": [
+              {
+                "verb": "not / cut",
+                "answers": [
+                  "hadn't cut",
+                  "had not cut"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "— I wish you _ me first!",
+            "gaps": [
+              {
+                "verb": "ask",
+                "answers": [
+                  "had asked"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "— I wish you _ laughing.",
+            "gaps": [
+              {
+                "verb": "stop",
+                "answers": [
+                  "would stop",
+                  "stopped"
+                ],
+                "rule": "would"
+              }
+            ]
+          },
+          {
+            "text": "— Sorry. I _ it grows back before the wedding.",
+            "gaps": [
+              {
+                "verb": "wish / hope",
+                "answers": [
+                  "hope"
+                ],
+                "rule": "hope"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Too many notifications",
+        "lines": [
+          {
+            "text": "— I wish my phone _ making that noise.",
+            "gaps": [
+              {
+                "verb": "stop",
+                "answers": [
+                  "would stop",
+                  "stopped"
+                ],
+                "rule": "would"
+              }
+            ]
+          },
+          {
+            "text": "— I wish I _ how to turn it off.",
+            "gaps": [
+              {
+                "verb": "know",
+                "answers": [
+                  "knew"
+                ],
+                "rule": "now"
+              }
+            ]
+          },
+          {
+            "text": "— I wish we _ our phones at home today.",
+            "gaps": [
+              {
+                "verb": "leave",
+                "answers": [
+                  "had left"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "— Then we would be lost. I wish I _ a map!",
+            "gaps": [
+              {
+                "verb": "can / read",
+                "answers": [
+                  "could read"
+                ],
+                "rule": "could"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Looking back",
+        "lines": [
+          {
+            "text": "— Do you have any regrets, Grandpa? — I wish I _ more when I was young.",
+            "gaps": [
+              {
+                "verb": "travel",
+                "answers": [
+                  "had traveled"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "— I wish I _ as brave as you.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "were",
+                  "was"
+                ],
+                "rule": "were"
+              }
+            ]
+          },
+          {
+            "text": "— You are! I only wish you _ me more often.",
+            "gaps": [
+              {
+                "verb": "visit",
+                "answers": [
+                  "would visit",
+                  "visited"
+                ],
+                "rule": "would"
+              }
+            ]
+          },
+          {
+            "text": "— I wish we _ so far away.",
+            "gaps": [
+              {
+                "verb": "not / live",
+                "answers": [
+                  "didn't live",
+                  "did not live"
+                ],
+                "rule": "now"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "After the argument",
+        "lines": [
+          {
+            "text": "— I wish I _ those things last night.",
+            "gaps": [
+              {
+                "verb": "not / say",
+                "answers": [
+                  "hadn't said",
+                  "had not said"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "— And I wish I _ the door.",
+            "gaps": [
+              {
+                "verb": "not / slam",
+                "answers": [
+                  "hadn't slammed",
+                  "had not slammed"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "— I wish you _ me finish my sentences sometimes.",
+            "gaps": [
+              {
+                "verb": "let",
+                "answers": [
+                  "would let",
+                  "let"
+                ],
+                "rule": "would"
+              }
+            ]
+          },
+          {
+            "text": "— Fair enough. I _ we can laugh about it one day.",
+            "gaps": [
+              {
+                "verb": "wish / hope",
+                "answers": [
+                  "hope"
+                ],
+                "rule": "hope"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

@@ -1,0 +1,163 @@
+[
+  {
+    "id": "5411",
+    "tip": "Under — під чимось. Between — між двома предметами чи людьми.",
+    "words": [
+      {
+        "english": "under",
+        "ukrainian": "під",
+        "phrases": [
+          "There's a sock under the bed.",
+          "The river goes under the bridge.",
+          "We sat under a big umbrella.",
+          "I held my breath under the water.",
+          "Write the date under your name."
+        ]
+      },
+      {
+        "english": "between",
+        "ukrainian": "між",
+        "phrases": [
+          "It's between the bank and the cinema.",
+          "This is a secret between you and me.",
+          "I was sitting between two big men on the plane.",
+          "Come between two and three o'clock."
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "Tuesday is between Monday and Wednesday.",
+        "isTrue": true
+      },
+      {
+        "text": "Your nose is under your mouth.",
+        "isTrue": false,
+        "right": "Your mouth is under your nose."
+      },
+      {
+        "text": "Boats can go under a bridge.",
+        "isTrue": true
+      }
+    ]
+  },
+  {
+    "id": "5412",
+    "tip": "In front of — перед. Behind — позаду, за.",
+    "words": [
+      {
+        "english": "in front of",
+        "ukrainian": "перед",
+        "phrases": [
+          "We had dinner in front of the TV.",
+          "She practiced her speech in front of a mirror.",
+          "She was too shy to sing in front of the class.",
+          "Dad falls asleep in front of the TV.",
+          "I'm too embarrassed to sing in front of people."
+        ]
+      },
+      {
+        "english": "behind",
+        "ukrainian": "позаду, за",
+        "phrases": [
+          "Look behind you!",
+          "The sun went behind a cloud.",
+          "He's hiding behind the door.",
+          "Turn around, he's behind you!",
+          "The cat is hiding behind the curtain."
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "When you read, the book is in front of you.",
+        "isTrue": true
+      },
+      {
+        "text": "Your eyes are behind your ears.",
+        "isTrue": false,
+        "right": "Your eyes are in front of your ears."
+      }
+    ]
+  },
+  {
+    "id": "5413",
+    "tip": "Above — вище за щось. Below — нижче за щось.",
+    "words": [
+      {
+        "english": "above",
+        "ukrainian": "над, вище",
+        "phrases": [
+          "There's a clock above the door.",
+          "Raise your arms above your head.",
+          "Your eyebrows are above your eyes.",
+          "Planes fly high above the clouds.",
+          "Lift both arms above your head."
+        ]
+      },
+      {
+        "english": "below",
+        "ukrainian": "під, нижче",
+        "phrases": [
+          "From the plane, we saw the sea below us.",
+          "Your chin is below your mouth.",
+          "Water turns to ice below zero.",
+          "Your knees are below your head."
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "Your nose is above your mouth.",
+        "isTrue": true
+      },
+      {
+        "text": "Your feet are above your knees.",
+        "isTrue": false,
+        "right": "Your feet are below your knees."
+      },
+      {
+        "text": "Birds can fly above the trees.",
+        "isTrue": true
+      }
+    ]
+  },
+  {
+    "id": "5414",
+    "tip": "Near — близько. Far from — далеко від.",
+    "words": [
+      {
+        "english": "near",
+        "ukrainian": "біля, недалеко від",
+        "phrases": [
+          "Is there a bathroom near here?",
+          "Don't go near that dog. It bites.",
+          "Come and stand near me.",
+          "Don't play near the road!",
+          "Don't go near the goose. It's angry."
+        ]
+      },
+      {
+        "english": "far from",
+        "ukrainian": "далеко від",
+        "phrases": [
+          "The moon is far from the Earth.",
+          "She lives far from us, so we call her every day.",
+          "The school is far from my house, so I take the bus.",
+          "We live far from the city, so it's very quiet."
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "Penguins live near the South Pole.",
+        "isTrue": true
+      },
+      {
+        "text": "The sun is near the Earth.",
+        "isTrue": false,
+        "right": "The sun is far from the Earth."
+      }
+    ]
+  }
+]

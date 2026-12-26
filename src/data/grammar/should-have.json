@@ -1,0 +1,1212 @@
+{
+  "id": "should-have",
+  "title": "Should have, must have, might have",
+  "group": "More",
+  "example": "You should have called me.",
+  "keywords": "could have might have can't have regret guess past modals should've must've",
+  "badge": [
+    "should have"
+  ],
+  "explanation": {
+    "gist": "We look back: it was a mistake, or we guess what happened.",
+    "same": {
+      "ukrainian": "Тобі треба було мені подзвонити.",
+      "english": "You [should have] {called} me."
+    },
+    "path": [
+      {
+        "when": "It was a mistake",
+        "word": "should have",
+        "example": "I should have taken an umbrella."
+      },
+      {
+        "when": "I am almost sure that it happened",
+        "word": "must have",
+        "example": "She isn't answering. She must have fallen asleep."
+      },
+      {
+        "when": "I am almost sure that it didn't happen",
+        "word": "can't have",
+        "example": "He can't have eaten it all!"
+      },
+      {
+        "when": "Maybe it happened",
+        "word": "might have, could have",
+        "example": "They might have missed the bus."
+      }
+    ],
+    "uses": [
+      {
+        "title": "We are sorry about something",
+        "examples": [
+          "I should have listened to you.",
+          "I shouldn't have eaten so much."
+        ]
+      },
+      {
+        "title": "We guess",
+        "examples": [
+          "You must have been tired.",
+          "I might have left it at home."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "How it sounds",
+        "text": "People say “should've”, “must've”, “might've”. In fast speech: “shoulda”, “coulda”."
+      },
+      {
+        "title": "Always “have”",
+        "text": "It is “have” for every person: she should have, he must have. We never write “should of”."
+      },
+      {
+        "title": "Had to",
+        "text": "“Must have” is only a guess. If something was necessary, we say “had to”: I had to work."
+      },
+      {
+        "title": "Couldn't have",
+        "text": "In the US people often say it and not “can't have”: He couldn't have done it."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "You should have call me.",
+        "right": "You should have called me.",
+        "why": "After “have” stands the third form."
+      },
+      {
+        "wrong": "She must has forgotten.",
+        "right": "She must have forgotten.",
+        "why": "After “must” it is always “have”."
+      },
+      {
+        "wrong": "I must have worked yesterday, so I didn't come.",
+        "right": "I had to work yesterday, so I didn't come.",
+        "why": "It was necessary. “Must have” is a guess."
+      }
+    ],
+    "links": [
+      {
+        "topic": "must-be",
+        "text": "It must be Tom"
+      },
+      {
+        "topic": "modals",
+        "text": "should, must, can"
+      },
+      {
+        "section": "verbs",
+        "text": "take, took, taken"
+      }
+    ]
+  },
+  "rules": {
+    "should": "It was a good idea, but nobody did it: “should have”.",
+    "must": "We are almost sure that it happened: “must have”.",
+    "cant": "We are almost sure that it did not happen: “can't have” or “couldn't have”.",
+    "might": "Maybe it happened, maybe not: “might have” or “could have”. “Could have” also means that it was possible, but it did not happen.",
+    "third": "After “should”, “must” and “might” stand “have” and the third form.",
+    "neg": "It was a bad idea, but somebody did it: “shouldn't have”."
+  },
+  "sort": [
+    {
+      "title": "A mistake or a guess?",
+      "baskets": [
+        "A mistake",
+        "A guess"
+      ],
+      "hints": [
+        "“Should have” is about something that was a mistake.",
+        "“Must have” and “might have” are guesses."
+      ],
+      "items": [
+        {
+          "text": "I should have waited.",
+          "basket": 0
+        },
+        {
+          "text": "You should have asked.",
+          "basket": 0
+        },
+        {
+          "text": "He should have slept more.",
+          "basket": 0
+        },
+        {
+          "text": "We shouldn't have come.",
+          "basket": 0
+        },
+        {
+          "text": "She must have left.",
+          "basket": 1
+        },
+        {
+          "text": "They might have forgotten.",
+          "basket": 1
+        },
+        {
+          "text": "It must have rained.",
+          "basket": 1
+        },
+        {
+          "text": "He might have called.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Did they do it?",
+      "baskets": [
+        "Yes",
+        "No"
+      ],
+      "hints": [
+        "“Shouldn't have”: they did it, and it was a bad idea.",
+        "“Should have”: they didn't do it, but it was a good idea."
+      ],
+      "items": [
+        {
+          "text": "You shouldn't have told him.",
+          "basket": 0
+        },
+        {
+          "text": "I shouldn't have eaten that.",
+          "basket": 0
+        },
+        {
+          "text": "She shouldn't have paid for it.",
+          "basket": 0
+        },
+        {
+          "text": "He shouldn't have laughed.",
+          "basket": 0
+        },
+        {
+          "text": "You should have told me.",
+          "basket": 1
+        },
+        {
+          "text": "I should have eaten earlier.",
+          "basket": 1
+        },
+        {
+          "text": "She should have paid by card.",
+          "basket": 1
+        },
+        {
+          "text": "He should have said sorry.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Sure or not sure?",
+      "baskets": [
+        "Almost sure",
+        "Not sure"
+      ],
+      "hints": [
+        "“Must have” and “can't have” are for things we are almost sure about.",
+        "“Might have” and “could have” mean “maybe”."
+      ],
+      "items": [
+        {
+          "text": "You must have met her.",
+          "basket": 0
+        },
+        {
+          "text": "He can't have finished already.",
+          "basket": 0
+        },
+        {
+          "text": "I must have made a mistake.",
+          "basket": 0
+        },
+        {
+          "text": "She can't have known.",
+          "basket": 0
+        },
+        {
+          "text": "You might have met her.",
+          "basket": 1
+        },
+        {
+          "text": "He could have finished already.",
+          "basket": 1
+        },
+        {
+          "text": "I might have made a mistake.",
+          "basket": 1
+        },
+        {
+          "text": "She could have known.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "I failed the test. I _ studied.",
+        "answer": "should have",
+        "rule": "should",
+        "wrong": [
+          {
+            "text": "should",
+            "rule": "third"
+          },
+          {
+            "text": "must have",
+            "rule": "must"
+          },
+          {
+            "text": "should has",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "You should have _ me!",
+        "answer": "called",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "call",
+            "rule": "third"
+          },
+          {
+            "text": "calling",
+            "rule": "third"
+          },
+          {
+            "text": "calls",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "The street is wet. It _ rained.",
+        "answer": "must have",
+        "rule": "must",
+        "wrong": [
+          {
+            "text": "should have",
+            "rule": "should"
+          },
+          {
+            "text": "must has",
+            "rule": "third"
+          },
+          {
+            "text": "can't have",
+            "rule": "cant"
+          }
+        ]
+      },
+      {
+        "text": "She should _ taken an umbrella.",
+        "answer": "have",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "has",
+            "rule": "third"
+          },
+          {
+            "text": "of",
+            "rule": "third"
+          },
+          {
+            "text": "had",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "I feel sick. I _ eaten so much cake.",
+        "answer": "shouldn't have",
+        "rule": "neg",
+        "wrong": [
+          {
+            "text": "should have",
+            "rule": "should"
+          },
+          {
+            "text": "shouldn't",
+            "rule": "third"
+          },
+          {
+            "text": "can't have",
+            "rule": "cant"
+          }
+        ]
+      },
+      {
+        "text": "I'm not sure where Tom is. He _ gone home.",
+        "answer": "might have",
+        "rule": "might",
+        "wrong": [
+          {
+            "text": "can't have",
+            "rule": "cant"
+          },
+          {
+            "text": "should have",
+            "rule": "should"
+          },
+          {
+            "text": "might has",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "He must have _ asleep.",
+        "answer": "fallen",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "fell",
+            "rule": "third"
+          },
+          {
+            "text": "fall",
+            "rule": "third"
+          },
+          {
+            "text": "falling",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "It's so cold! We _ brought warm clothes.",
+        "answer": "should have",
+        "rule": "should",
+        "wrong": [
+          {
+            "text": "must have",
+            "rule": "must"
+          },
+          {
+            "text": "might have",
+            "rule": "might"
+          },
+          {
+            "text": "should",
+            "rule": "third"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "Emma knows all about it. Somebody _ told her.",
+        "answer": "must have",
+        "rule": "must",
+        "wrong": [
+          {
+            "text": "can't have",
+            "rule": "cant"
+          },
+          {
+            "text": "should have",
+            "rule": "should"
+          },
+          {
+            "text": "must",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "He left five minutes ago. He _ gotten home yet.",
+        "answer": "can't have",
+        "rule": "cant",
+        "wrong": [
+          {
+            "text": "must have",
+            "rule": "must"
+          },
+          {
+            "text": "should have",
+            "rule": "should"
+          },
+          {
+            "text": "can't has",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "You _ told him! It was a secret.",
+        "answer": "shouldn't have",
+        "rule": "neg",
+        "wrong": [
+          {
+            "text": "should have",
+            "rule": "should"
+          },
+          {
+            "text": "can't have",
+            "rule": "cant"
+          },
+          {
+            "text": "shouldn't",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "My keys aren't here. Maybe I _ left them at work.",
+        "answer": "might have",
+        "rule": "might",
+        "wrong": [
+          {
+            "text": "should have",
+            "rule": "should"
+          },
+          {
+            "text": "can't have",
+            "rule": "cant"
+          },
+          {
+            "text": "might",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "The soup is too salty. I _ added less salt.",
+        "answer": "should have",
+        "rule": "should",
+        "wrong": [
+          {
+            "text": "must have",
+            "rule": "must"
+          },
+          {
+            "text": "might have",
+            "rule": "might"
+          },
+          {
+            "text": "should",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "They aren't here yet. They _ missed the train, I don't know.",
+        "answer": "could have",
+        "rule": "might",
+        "wrong": [
+          {
+            "text": "can't have",
+            "rule": "cant"
+          },
+          {
+            "text": "should have",
+            "rule": "should"
+          },
+          {
+            "text": "could",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "You worked for twelve hours? You must have _ tired!",
+        "answer": "been",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "be",
+            "rule": "third"
+          },
+          {
+            "text": "was",
+            "rule": "third"
+          },
+          {
+            "text": "being",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "I _ bought these shoes. They hurt!",
+        "answer": "shouldn't have",
+        "rule": "neg",
+        "wrong": [
+          {
+            "text": "should have",
+            "rule": "should"
+          },
+          {
+            "text": "might not have",
+            "rule": "might"
+          },
+          {
+            "text": "shouldn't had",
+            "rule": "third"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "All the lights are off. They _ gone to bed.",
+        "answer": "must have",
+        "rule": "must",
+        "wrong": [
+          {
+            "text": "can't have",
+            "rule": "cant"
+          },
+          {
+            "text": "shouldn't have",
+            "rule": "neg"
+          },
+          {
+            "text": "must had",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "She was with me all day, so she _ called you.",
+        "answer": "can't have",
+        "rule": "cant",
+        "wrong": [
+          {
+            "text": "must have",
+            "rule": "must"
+          },
+          {
+            "text": "should have",
+            "rule": "should"
+          },
+          {
+            "text": "might have",
+            "rule": "might"
+          }
+        ]
+      },
+      {
+        "text": "Why didn't you say something? I _ helped you.",
+        "answer": "could have",
+        "rule": "might",
+        "wrong": [
+          {
+            "text": "can't have",
+            "rule": "cant"
+          },
+          {
+            "text": "must have",
+            "rule": "must"
+          },
+          {
+            "text": "could had",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "Oh, flowers! You _ done that. Thank you!",
+        "answer": "shouldn't have",
+        "rule": "neg",
+        "wrong": [
+          {
+            "text": "can't have",
+            "rule": "cant"
+          },
+          {
+            "text": "mustn't have",
+            "rule": "neg"
+          },
+          {
+            "text": "shouldn't",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "The cake is gone, and the dog looks guilty. He must have _ it.",
+        "answer": "eaten",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "ate",
+            "rule": "third"
+          },
+          {
+            "text": "eat",
+            "rule": "third"
+          },
+          {
+            "text": "been eaten",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "We _ booked earlier. Now there are no rooms left.",
+        "answer": "should have",
+        "rule": "should",
+        "wrong": [
+          {
+            "text": "must have",
+            "rule": "must"
+          },
+          {
+            "text": "can't have",
+            "rule": "cant"
+          },
+          {
+            "text": "should had",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "I'm not sure, but we _ met before.",
+        "answer": "might have",
+        "rule": "might",
+        "wrong": [
+          {
+            "text": "should have",
+            "rule": "should"
+          },
+          {
+            "text": "can't have",
+            "rule": "cant"
+          },
+          {
+            "text": "might had",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "That _ been easy for you. I'm so sorry.",
+        "answer": "can't have",
+        "rule": "cant",
+        "wrong": [
+          {
+            "text": "must have",
+            "rule": "must"
+          },
+          {
+            "text": "should have",
+            "rule": "should"
+          },
+          {
+            "text": "can't",
+            "rule": "third"
+          }
+        ]
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "You should have tell me.",
+        "wrong": "tell",
+        "right": [
+          "told"
+        ],
+        "rule": "third"
+      },
+      {
+        "text": "I should of waited.",
+        "wrong": "should of",
+        "right": [
+          "should have",
+          "should've"
+        ],
+        "rule": "third"
+      },
+      {
+        "text": "She must have left early.",
+        "rule": "must"
+      },
+      {
+        "text": "He must has forgotten.",
+        "wrong": "must has",
+        "right": [
+          "must have",
+          "must've"
+        ],
+        "rule": "third"
+      },
+      {
+        "text": "We should have took a taxi.",
+        "wrong": "took",
+        "right": [
+          "taken"
+        ],
+        "rule": "third"
+      },
+      {
+        "text": "You shouldn't have said that.",
+        "rule": "neg"
+      }
+    ],
+    [
+      {
+        "text": "It's all wet outside. It should have rained.",
+        "wrong": "should have",
+        "right": [
+          "must have",
+          "must've"
+        ],
+        "rule": "must"
+      },
+      {
+        "text": "I'm not sure, but I might have seen him.",
+        "rule": "might"
+      },
+      {
+        "text": "I ate too much. I should have eaten that pizza.",
+        "wrong": "should have",
+        "right": [
+          "shouldn't have",
+          "should not have"
+        ],
+        "rule": "neg"
+      },
+      {
+        "text": "I'm tired. I must have gone to bed earlier.",
+        "wrong": "must have",
+        "right": [
+          "should have",
+          "should've"
+        ],
+        "rule": "should"
+      },
+      {
+        "text": "He can't has finished already!",
+        "wrong": "can't has",
+        "right": [
+          "can't have",
+          "couldn't have",
+          "could not have"
+        ],
+        "rule": "cant"
+      },
+      {
+        "text": "They could have taken the wrong bus.",
+        "rule": "might"
+      }
+    ],
+    [
+      {
+        "text": "She was in Rome that day, so she must have done it.",
+        "wrong": "must have",
+        "right": [
+          "can't have",
+          "couldn't have",
+          "could not have"
+        ],
+        "rule": "cant"
+      },
+      {
+        "text": "You must have been so proud!",
+        "rule": "must"
+      },
+      {
+        "text": "I'm not sure where it is. I can't have left it on the bus.",
+        "wrong": "can't have",
+        "right": [
+          "might have",
+          "could have",
+          "may have",
+          "might've",
+          "could've"
+        ],
+        "rule": "might"
+      },
+      {
+        "text": "I should have knew better.",
+        "wrong": "knew",
+        "right": [
+          "known"
+        ],
+        "rule": "third"
+      },
+      {
+        "text": "You didn't have to pay. You shouldn't have paid.",
+        "rule": "neg"
+      },
+      {
+        "text": "Nobody told me! Somebody must have told me.",
+        "wrong": "must have",
+        "right": [
+          "should have",
+          "should've"
+        ],
+        "rule": "should"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "Where is my phone?",
+        "lines": [
+          {
+            "text": "— I can't find my phone. — You _ it at home.",
+            "gaps": [
+              {
+                "verb": "must / leave",
+                "answers": [
+                  "must have left",
+                  "must've left"
+                ],
+                "rule": "must"
+              }
+            ]
+          },
+          {
+            "text": "— No, I had it on the bus. — Then you _ it on the bus.",
+            "gaps": [
+              {
+                "verb": "might / leave",
+                "answers": [
+                  "might have left",
+                  "might've left"
+                ],
+                "rule": "might"
+              }
+            ]
+          },
+          {
+            "text": "— Oh no! I _ more careful.",
+            "gaps": [
+              {
+                "verb": "should / be",
+                "answers": [
+                  "should have been",
+                  "should've been"
+                ],
+                "rule": "should"
+              }
+            ]
+          },
+          {
+            "text": "— Wait, I'll call it. … It's in your hand! — You _ me!",
+            "gaps": [
+              {
+                "verb": "should / tell",
+                "answers": [
+                  "should have told",
+                  "should've told"
+                ],
+                "rule": "should"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The burnt dinner",
+        "lines": [
+          {
+            "text": "— What's that smell? — Dinner. I _ on the phone for so long.",
+            "gaps": [
+              {
+                "verb": "should / not / be",
+                "answers": [
+                  "shouldn't have been",
+                  "should not have been"
+                ],
+                "rule": "neg"
+              }
+            ]
+          },
+          {
+            "text": "— You _ the oven off.",
+            "gaps": [
+              {
+                "verb": "should / turn",
+                "answers": [
+                  "should have turned",
+                  "should've turned"
+                ],
+                "rule": "should"
+              }
+            ]
+          },
+          {
+            "text": "— I know! The cat _ it, she isn't even hungry.",
+            "gaps": [
+              {
+                "verb": "must / smell",
+                "answers": [
+                  "must have smelled",
+                  "must have smelt",
+                  "must've smelled",
+                  "must've smelt"
+                ],
+                "rule": "must"
+              }
+            ]
+          },
+          {
+            "text": "— Pizza, then? — Yes. We _ pizza an hour ago.",
+            "gaps": [
+              {
+                "verb": "should / order",
+                "answers": [
+                  "should have ordered",
+                  "should've ordered"
+                ],
+                "rule": "should"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Nobody at the party",
+        "lines": [
+          {
+            "text": "— It's nine o'clock, and nobody is here. — They _ the address.",
+            "gaps": [
+              {
+                "verb": "might / forget",
+                "answers": [
+                  "might have forgotten",
+                  "might've forgotten"
+                ],
+                "rule": "might"
+              }
+            ]
+          },
+          {
+            "text": "— I sent it twice! They _ it.",
+            "gaps": [
+              {
+                "verb": "can / not / forget",
+                "answers": [
+                  "can't have forgotten",
+                  "cannot have forgotten",
+                  "couldn't have forgotten",
+                  "could not have forgotten"
+                ],
+                "rule": "cant"
+              }
+            ]
+          },
+          {
+            "text": "— Let me see the message. Oh, you _ the wrong date.",
+            "gaps": [
+              {
+                "verb": "must / write",
+                "answers": [
+                  "must have written",
+                  "must've written"
+                ],
+                "rule": "must"
+              }
+            ]
+          },
+          {
+            "text": "— Oh no. I _ it before I sent it!",
+            "gaps": [
+              {
+                "verb": "should / check",
+                "answers": [
+                  "should have checked",
+                  "should've checked"
+                ],
+                "rule": "should"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A surprise present",
+        "lines": [
+          {
+            "text": "— Flowers? Oh, you _ any money!",
+            "gaps": [
+              {
+                "verb": "should / not / spend",
+                "answers": [
+                  "shouldn't have spent",
+                  "should not have spent"
+                ],
+                "rule": "neg"
+              }
+            ]
+          },
+          {
+            "text": "— They aren't from me. — Then who _ them?",
+            "gaps": [
+              {
+                "verb": "could / send",
+                "answers": [
+                  "could have sent",
+                  "could've sent"
+                ],
+                "rule": "might"
+              }
+            ]
+          },
+          {
+            "text": "— It _ your sister. She loves flowers.",
+            "gaps": [
+              {
+                "verb": "must / be",
+                "answers": [
+                  "must have been",
+                  "must've been"
+                ],
+                "rule": "must"
+              }
+            ]
+          },
+          {
+            "text": "— There's no card. They _ a card!",
+            "gaps": [
+              {
+                "verb": "should / write",
+                "answers": [
+                  "should have written",
+                  "should've written"
+                ],
+                "rule": "should"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "The missing cookies",
+        "lines": [
+          {
+            "text": "— There were ten cookies here. Tom _ them, he's still at school.",
+            "gaps": [
+              {
+                "verb": "can / not / eat",
+                "answers": [
+                  "can't have eaten",
+                  "cannot have eaten",
+                  "couldn't have eaten",
+                  "could not have eaten"
+                ],
+                "rule": "cant"
+              }
+            ]
+          },
+          {
+            "text": "— Then it _ the dog.",
+            "gaps": [
+              {
+                "verb": "must / be",
+                "answers": [
+                  "must have been",
+                  "must've been"
+                ],
+                "rule": "must"
+              }
+            ]
+          },
+          {
+            "text": "— The dog _ the box, could he?",
+            "gaps": [
+              {
+                "verb": "could / not / open",
+                "answers": [
+                  "couldn't have opened",
+                  "could not have opened",
+                  "can't have opened"
+                ],
+                "rule": "cant"
+              }
+            ]
+          },
+          {
+            "text": "— OK, it was me. I _ just one. They were too good.",
+            "gaps": [
+              {
+                "verb": "should / eat",
+                "answers": [
+                  "should have eaten",
+                  "should've eaten"
+                ],
+                "rule": "should"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The neighbor's car",
+        "lines": [
+          {
+            "text": "— Did you hear that noise last night? — It _ the wind.",
+            "gaps": [
+              {
+                "verb": "might / be",
+                "answers": [
+                  "might have been",
+                  "might've been"
+                ],
+                "rule": "might"
+              }
+            ]
+          },
+          {
+            "text": "— No, look at my car! Somebody _ into it.",
+            "gaps": [
+              {
+                "verb": "must / drive",
+                "answers": [
+                  "must have driven",
+                  "must've driven"
+                ],
+                "rule": "must"
+              }
+            ]
+          },
+          {
+            "text": "— You _ on the street.",
+            "gaps": [
+              {
+                "verb": "should / not / park",
+                "answers": [
+                  "shouldn't have parked",
+                  "should not have parked"
+                ],
+                "rule": "neg"
+              }
+            ]
+          },
+          {
+            "text": "— And you _ me about the noise!",
+            "gaps": [
+              {
+                "verb": "should / tell",
+                "answers": [
+                  "should have told",
+                  "should've told"
+                ],
+                "rule": "should"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

@@ -1,6 +1,6 @@
 import { Dictionary } from '../dictionaries';
 import { readStorage, writeStorage } from '../utils/storage';
-import { loadProgress, markLearned, markSkipped, saveProgress } from './progress';
+import { loadProgress, markLearned, saveProgress } from './progress';
 
 /**
  * Before December 2026 progress was stored under a key made of all word ids, so every added word started a new,
@@ -10,8 +10,8 @@ import { loadProgress, markLearned, markSkipped, saveProgress } from './progress
 const MIGRATED_KEY = 'legacyMigrated';
 
 const FORMATS = [
-  { irregular: false, data: 'vocabulary_data_', prefs: 'vocabulary_ui_prefs_', learned: 'learnedWords', skipped: 'skippedWords', repeat: 'useSkippedWordsMode' },
-  { irregular: true, data: 'irrverb_data_', prefs: 'irrverb_ui_', learned: 'learnedVerbs', skipped: 'skippedVerbs', repeat: 'useSkippedVerbsMode' },
+  { irregular: false, data: 'vocabulary_data_', learned: 'learnedWords' },
+  { irregular: true, data: 'irrverb_data_', learned: 'learnedVerbs' },
 ];
 
 const readJson = (key: string): Record<string, unknown> => {
@@ -36,7 +36,7 @@ export const migrateLegacyStorage = (dictionaries: Dictionary[]): void => {
   // Ids were reused over time, so an old entry counts only if its English or Ukrainian text also still matches
   const owners = new Map<string, string>();
   for (const dictionary of dictionaries) {
-    if (dictionary.mode === 'mixups') continue; // did not exist then
+    if (dictionary.mode === 'mixups' || dictionary.mode === 'talk' || dictionary.mode === 'prepositions' || dictionary.mode === 'letters' || dictionary.mode === 'shadowing') continue; // did not exist then
     const kind = dictionary.mode === 'irregular';
     for (const item of dictionary.items) {
       const english = 'base' in item ? item.base : item.english;
@@ -47,33 +47,16 @@ export const migrateLegacyStorage = (dictionaries: Dictionary[]): void => {
 
   for (const format of FORMATS) {
     const dataKeys = legacyKeys.filter(key => key.startsWith(format.data));
-    // Skipped first: a word that was learned in any record ends up learned
-    for (const [field, mark] of [[format.skipped, markSkipped], [format.learned, markLearned]] as const) {
-      for (const key of dataKeys) {
-        const entries = readJson(key)[field];
-        if (!Array.isArray(entries)) continue;
-        for (const entry of entries) {
-          const english = entry?.english ?? entry?.base;
-          const owner =
-            owners.get(`${format.irregular}|${entry?.id}|en|${english}`) ??
-            owners.get(`${format.irregular}|${entry?.id}|uk|${entry?.ukrainian}`);
-          if (owner) saveProgress(owner, mark(loadProgress(owner), entry.id));
-        }
+    for (const key of dataKeys) {
+      const entries = readJson(key)[format.learned];
+      if (!Array.isArray(entries)) continue;
+      for (const entry of entries) {
+        const english = entry?.english ?? entry?.base;
+        const owner =
+          owners.get(`${format.irregular}|${entry?.id}|en|${english}`) ??
+          owners.get(`${format.irregular}|${entry?.id}|uk|${entry?.ukrainian}`);
+        if (owner) saveProgress(owner, markLearned(loadProgress(owner), entry.id));
       }
-    }
-
-    for (const dictionary of dictionaries) {
-      if ((dictionary.mode === 'irregular') !== format.irregular) continue;
-      const idSet = [...dictionary.ids].sort().join('|');
-      const key = legacyKeys.find(
-        k => k.startsWith(format.prefs) && [...new Set(k.slice(format.prefs.length).split('|'))].join('|') === idSet
-      );
-      if (!key) continue;
-      const prefs = readJson(key);
-      saveProgress(dictionary.name, {
-        ...loadProgress(dictionary.name),
-        repeatSkipped: prefs[format.repeat] === true,
-      });
     }
   }
 
@@ -83,7 +66,6 @@ export const migrateLegacyStorage = (dictionaries: Dictionary[]): void => {
     'selectedDictionary_phrases',
     'selectedDictionary_irregular',
     'speech.selectedVoiceURI',
-    'speech.seriousOnly',
   ];
   for (const key of settings) {
     const value = legacyKeys.includes(key) ? localStorage.getItem(key) : null;

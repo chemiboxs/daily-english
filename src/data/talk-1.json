@@ -1,0 +1,700 @@
+[
+  {
+    "id": "5301",
+    "items": [
+      {
+        "english": "I'm crazy about it",
+        "ukrainian": "я це обожнюю",
+        "meaning": "I love it.",
+        "wrongMeanings": [
+          "It makes me angry.",
+          "I don't understand it."
+        ],
+        "choice": {
+          "situation": "You have a new game, and you love it.",
+          "line": "How's your new game?",
+          "reply": "It's great! I'm crazy about it.",
+          "wrongReplies": [
+            "It's OK, but it's not my thing.",
+            "The sound is awful. It bugs me."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Do you like sushi?",
+            "reply": "Yes! I'm crazy about it."
+          },
+          {
+            "line": "What do you think of this song?",
+            "reply": "Honestly, I'm crazy about it!",
+            "ukrainian": "Чесно кажучи, я її обожнюю!"
+          },
+          {
+            "line": "You play chess every day!",
+            "reply": "I know. I'm crazy about it."
+          },
+          {
+            "line": "Is that book any good?",
+            "reply": "It's amazing. I'm crazy about it."
+          }
+        ]
+      },
+      {
+        "english": "It's not my thing",
+        "ukrainian": "це не моє",
+        "meaning": "I don't really like it.",
+        "wrongMeanings": [
+          "It doesn't belong to me.",
+          "I can't find it."
+        ],
+        "choice": {
+          "situation": "Your friend invites you to a dance class, but you don't enjoy dancing.",
+          "line": "Come to dance class with me!",
+          "reply": "Thanks, but it's not my thing.",
+          "wrongReplies": [
+            "Great! I'm crazy about it.",
+            "Sure, I'll bring my shoes."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Do you want to go fishing with us?",
+            "reply": "No, thanks. It's not my thing."
+          },
+          {
+            "line": "Do you want to try yoga?",
+            "reply": "It looks fun, but it's not my thing.",
+            "ukrainian": "Виглядає весело, але це не моє."
+          },
+          {
+            "line": "Did you like the opera?",
+            "reply": "Not really. It's not my thing."
+          },
+          {
+            "line": "You never watch soccer.",
+            "reply": "Yeah, it's not my thing."
+          }
+        ]
+      },
+      {
+        "english": "It bugs me",
+        "ukrainian": "мене це дратує",
+        "meaning": "It annoys me.",
+        "wrongMeanings": [
+          "It scares me.",
+          "It has insects in it."
+        ],
+        "choice": {
+          "situation": "Your brother never turns off the lights. You don't like it.",
+          "line": "Why do you look so annoyed?",
+          "reply": "You never turn off the lights. It bugs me.",
+          "wrongReplies": [
+            "I love it here. I'm crazy about it.",
+            "Dancing? No, it's not my thing."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Why did you close the window?",
+            "reply": "That noise. It bugs me."
+          },
+          {
+            "line": "What's the matter?",
+            "reply": "It bugs me when people are late.",
+            "ukrainian": "Мене дратує, коли люди запізнюються."
+          },
+          {
+            "line": "Is the clock too loud?",
+            "reply": "Yes, it bugs me at night."
+          },
+          {
+            "line": "Should I stop whistling?",
+            "reply": "Yes, please. It bugs me."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5302",
+    "items": [
+      {
+        "english": "Fair enough",
+        "ukrainian": "гаразд, розумію; справедливо",
+        "meaning": "OK, I understand your reason.",
+        "wrongMeanings": [
+          "That isn't fair.",
+          "You did enough work."
+        ],
+        "choice": {
+          "situation": "Your friend can't come, and the reason is good.",
+          "line": "I can't come tonight. I have a test tomorrow.",
+          "reply": "Fair enough. Good luck with it!",
+          "wrongReplies": [
+            "Same here! See you tonight.",
+            "What a relief! You're coming."
+          ]
+        },
+        "talks": [
+          {
+            "line": "I don't want to swim. The water is too cold.",
+            "reply": "Fair enough. Let's just sit in the sun."
+          },
+          {
+            "line": "You cooked, so I'll do the dishes.",
+            "reply": "Fair enough. You wash and I'll dry.",
+            "ukrainian": "Справедливо. Ти миєш, а я витираю."
+          },
+          {
+            "line": "I can't lend you my bike. It's broken.",
+            "reply": "Oh, fair enough."
+          },
+          {
+            "line": "I'd rather stay home. I'm really tired.",
+            "reply": "Fair enough. Get some rest."
+          }
+        ]
+      },
+      {
+        "english": "Same here",
+        "ukrainian": "я теж; у мене так само",
+        "meaning": "Me too.",
+        "wrongMeanings": [
+          "I'm in the same place.",
+          "Nothing has changed."
+        ],
+        "choice": {
+          "situation": "Your friend is hungry, and so are you.",
+          "line": "I'm so hungry!",
+          "reply": "Same here. Let's get pizza.",
+          "wrongReplies": [
+            "Fair enough. I just had lunch.",
+            "What a relief! It's over."
+          ]
+        },
+        "talks": [
+          {
+            "line": "I can't wait for summer.",
+            "reply": "Same here!"
+          },
+          {
+            "line": "I didn't sleep well last night.",
+            "reply": "Same here. It was too hot.",
+            "ukrainian": "У мене так само. Було надто спекотно."
+          },
+          {
+            "line": "I'm really nervous about the test.",
+            "reply": "Same here. Let's study together."
+          },
+          {
+            "line": "I love rainy days.",
+            "reply": "Same here. I always read a book."
+          }
+        ]
+      },
+      {
+        "english": "What a relief",
+        "ukrainian": "яке полегшення",
+        "meaning": "I'm glad I don't have to worry now.",
+        "wrongMeanings": [
+          "I'm very tired.",
+          "What a big surprise!"
+        ],
+        "choice": {
+          "situation": "You lost your phone, and your dad has just found it.",
+          "line": "I found your phone! It was in the car.",
+          "reply": "What a relief! I looked everywhere.",
+          "wrongReplies": [
+            "Same here! I found it too.",
+            "Fair enough. Keep looking."
+          ]
+        },
+        "talks": [
+          {
+            "line": "The doctor says it's only a cold.",
+            "reply": "What a relief!"
+          },
+          {
+            "line": "Your cat came back home!",
+            "reply": "What a relief! I was so worried.",
+            "ukrainian": "Яке полегшення! Мені було так тривожно."
+          },
+          {
+            "line": "The test is next week, not today.",
+            "reply": "What a relief! I'm not ready."
+          },
+          {
+            "line": "Don't worry, we didn't miss the train.",
+            "reply": "Oh, what a relief!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5303",
+    "items": [
+      {
+        "english": "Sounds good",
+        "ukrainian": "чудово, згода",
+        "meaning": "Yes, I like the idea.",
+        "wrongMeanings": [
+          "It has a nice sound.",
+          "I can hear you well."
+        ],
+        "choice": {
+          "situation": "Your friend has a plan, and you like it.",
+          "line": "Let's meet at the park at five.",
+          "reply": "Sounds good. See you there!",
+          "wrongReplies": [
+            "I doubt it. He's always late.",
+            "No, thanks. I'm busy."
+          ]
+        },
+        "talks": [
+          {
+            "line": "How about tacos for dinner?",
+            "reply": "Sounds good!"
+          },
+          {
+            "line": "I'll come to your house at six.",
+            "reply": "Sounds good. I'll wait outside.",
+            "ukrainian": "Чудово. Я чекатиму надворі."
+          },
+          {
+            "line": "Let's finish this and then take a break.",
+            "reply": "Sounds good to me."
+          },
+          {
+            "line": "We can watch the movie at my place.",
+            "reply": "Sounds good. I'll bring popcorn."
+          }
+        ]
+      },
+      {
+        "english": "Count me in",
+        "ukrainian": "я з вами, я в ділі",
+        "meaning": "I want to join you.",
+        "wrongMeanings": [
+          "Count the people here.",
+          "I'm good at math."
+        ],
+        "choice": {
+          "situation": "Your friends are going bowling, and you want to go too.",
+          "line": "We're going bowling on Saturday.",
+          "reply": "Count me in! What time?",
+          "wrongReplies": [
+            "I doubt it. It's closed.",
+            "Have fun without me!"
+          ]
+        },
+        "talks": [
+          {
+            "line": "Who wants to play soccer after school?",
+            "reply": "Count me in!"
+          },
+          {
+            "line": "We're making a cake for Mom.",
+            "reply": "Count me in. I love baking cakes.",
+            "ukrainian": "Я з вами. Обожнюю пекти торти."
+          },
+          {
+            "line": "Do you want to join our team?",
+            "reply": "Sure, count me in!"
+          },
+          {
+            "line": "We're going camping next weekend.",
+            "reply": "That sounds fun. Count me in!"
+          }
+        ]
+      },
+      {
+        "english": "I doubt it",
+        "ukrainian": "сумніваюся",
+        "meaning": "I don't think so.",
+        "wrongMeanings": [
+          "I'm sure about it.",
+          "I did it twice."
+        ],
+        "choice": {
+          "situation": "It's the middle of summer. You don't think it will snow.",
+          "line": "Do you think it will snow tomorrow?",
+          "reply": "I doubt it. It's July!",
+          "wrongReplies": [
+            "Count me in! I love snow.",
+            "Sounds good. Let's go."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Will the store still be open at midnight?",
+            "reply": "I doubt it."
+          },
+          {
+            "line": "Is he going to say sorry?",
+            "reply": "I doubt it. He's still very angry.",
+            "ukrainian": "Сумніваюся. Він досі дуже злий."
+          },
+          {
+            "line": "Do you think we'll win?",
+            "reply": "I doubt it, but let's try."
+          },
+          {
+            "line": "Can you finish all that pizza?",
+            "reply": "I doubt it. It's huge!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5304",
+    "items": [
+      {
+        "english": "Guess what",
+        "ukrainian": "знаєш що? вгадай що",
+        "meaning": "I have some news for you.",
+        "wrongMeanings": [
+          "Answer my question.",
+          "I don't know."
+        ],
+        "choice": {
+          "situation": "You have great news, and you want to tell your friend.",
+          "line": "Hi! How was your day?",
+          "reply": "Guess what! I got a puppy!",
+          "wrongReplies": [
+            "How come you got a puppy?",
+            "That reminds me of your day."
+          ]
+        },
+        "talks": [
+          {
+            "line": "You look happy!",
+            "reply": "Guess what! We're going to the beach!"
+          },
+          {
+            "line": "Is there any news?",
+            "reply": "Guess what! Our team won the game!",
+            "ukrainian": "Знаєш що? Наша команда виграла гру!"
+          },
+          {
+            "line": "Why are you smiling?",
+            "reply": "Guess what! I passed the test!"
+          },
+          {
+            "line": "Hi, what's new?",
+            "reply": "Guess what! My aunt is coming to visit."
+          }
+        ]
+      },
+      {
+        "english": "How come",
+        "ukrainian": "чому? як так?",
+        "tip": "Те саме, що Why?, але в невимушеній розмові.",
+        "meaning": "Why?",
+        "wrongMeanings": [
+          "How did you get here?",
+          "When are you coming?"
+        ],
+        "choice": {
+          "situation": "Your friend isn't going to the party, and you want to know why.",
+          "line": "I'm not going to the party.",
+          "reply": "How come? Are you sick?",
+          "wrongReplies": [
+            "Guess what! It's a party.",
+            "Great! See you there."
+          ]
+        },
+        "talks": [
+          {
+            "line": "I don't eat chocolate anymore.",
+            "reply": "Really? How come?"
+          },
+          {
+            "line": "We don't have school tomorrow.",
+            "reply": "How come? Is it a holiday?",
+            "ukrainian": "Чому? Це свято?"
+          },
+          {
+            "line": "I have to go home early today.",
+            "reply": "How come? It's only five."
+          },
+          {
+            "line": "Tom isn't talking to me.",
+            "reply": "How come? Did you have a fight?"
+          }
+        ]
+      },
+      {
+        "english": "That reminds me",
+        "ukrainian": "до речі, це мені нагадало",
+        "meaning": "Now I remember something.",
+        "wrongMeanings": [
+          "I forgot it again.",
+          "You look like me."
+        ],
+        "choice": {
+          "situation": "Your friend talks about books, and you remember that you have one of theirs.",
+          "line": "I went to the library today.",
+          "reply": "That reminds me, I still have your book.",
+          "wrongReplies": [
+            "How come I have your book?",
+            "Guess what a library is!"
+          ]
+        },
+        "talks": [
+          {
+            "line": "I need to buy some milk.",
+            "reply": "That reminds me, we're out of eggs too."
+          },
+          {
+            "line": "My mom's birthday was yesterday.",
+            "reply": "That reminds me, I should call Grandma.",
+            "ukrainian": "До речі, це мені нагадало: треба подзвонити бабусі."
+          },
+          {
+            "line": "Look, that dog is just like Max!",
+            "reply": "That reminds me, I have to feed him."
+          },
+          {
+            "line": "It's already June!",
+            "reply": "That reminds me, when is your birthday?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5305",
+    "items": [
+      {
+        "english": "No worries",
+        "ukrainian": "нічого страшного; без проблем",
+        "meaning": "It's OK. Everything is fine.",
+        "wrongMeanings": [
+          "I'm not afraid of anything.",
+          "There's no time."
+        ],
+        "choice": {
+          "situation": "Your friend is late and says sorry. You're not angry.",
+          "line": "Sorry I'm late!",
+          "reply": "No worries. We haven't started yet.",
+          "wrongReplies": [
+            "My bad. I'm late again.",
+            "That's terrible. Go home!"
+          ]
+        },
+        "talks": [
+          {
+            "line": "Sorry, I left your book at home.",
+            "reply": "No worries. Bring it tomorrow."
+          },
+          {
+            "line": "Thanks for carrying my bags!",
+            "reply": "No worries. They weren't very heavy.",
+            "ukrainian": "Без проблем. Вони були не дуже важкі."
+          },
+          {
+            "line": "I'm sorry, I can't come today.",
+            "reply": "No worries. Maybe next time."
+          },
+          {
+            "line": "Sorry for calling so late.",
+            "reply": "No worries, I wasn't asleep."
+          }
+        ]
+      },
+      {
+        "english": "My bad",
+        "ukrainian": "моя провина, вибач",
+        "tip": "Лише між друзями й про дрібниці. Про щось серйозне кажуть I'm really sorry.",
+        "meaning": "It was my mistake. Sorry.",
+        "wrongMeanings": [
+          "I feel sick.",
+          "I had a bad day."
+        ],
+        "choice": {
+          "situation": "You took your friend's pen by mistake.",
+          "line": "Hey, that's my pen!",
+          "reply": "Oh, my bad. Here you go.",
+          "wrongReplies": [
+            "No worries. It's my pen now.",
+            "It happens. Buy a new one."
+          ]
+        },
+        "talks": [
+          {
+            "line": "You're sitting in my seat.",
+            "reply": "Oh, my bad!"
+          },
+          {
+            "line": "This is the wrong room.",
+            "reply": "My bad. Let's try the next one.",
+            "ukrainian": "Моя помилка. Спробуймо наступну."
+          },
+          {
+            "line": "You forgot to lock the door.",
+            "reply": "My bad. I'll do it now."
+          },
+          {
+            "line": "Wait, the game starts at six, not seven.",
+            "reply": "My bad! Let's hurry."
+          }
+        ]
+      },
+      {
+        "english": "It happens",
+        "ukrainian": "буває, з ким не буває",
+        "meaning": "Don't feel bad. It's normal.",
+        "wrongMeanings": [
+          "It's starting right now.",
+          "It never works."
+        ],
+        "choice": {
+          "situation": "Your friend broke a cup and feels bad. You want to be kind.",
+          "line": "Oh no, I broke your cup!",
+          "reply": "Don't feel bad. It happens.",
+          "wrongReplies": [
+            "My bad. I broke it.",
+            "You always break things!"
+          ]
+        },
+        "talks": [
+          {
+            "line": "I can't believe I forgot her name!",
+            "reply": "Don't worry, it happens."
+          },
+          {
+            "line": "I sent the message to the wrong person.",
+            "reply": "It happens. Just say you're sorry.",
+            "ukrainian": "Буває. Просто вибачся."
+          },
+          {
+            "line": "I burned the toast again.",
+            "reply": "It happens. Let's make some more."
+          },
+          {
+            "line": "I got lost on the way here.",
+            "reply": "It happens. This city is huge."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5306",
+    "items": [
+      {
+        "english": "Go ahead",
+        "ukrainian": "прошу, можна",
+        "meaning": "Yes, you can do it.",
+        "wrongMeanings": [
+          "Please wait for me.",
+          "You did very well."
+        ],
+        "choice": {
+          "situation": "Someone asks to use your charger. It's OK with you.",
+          "line": "Can I use your charger?",
+          "reply": "Of course, go ahead!",
+          "wrongReplies": [
+            "Let me know when you have one.",
+            "Sorry, I need it."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Can I open the window?",
+            "reply": "Sure, go ahead."
+          },
+          {
+            "line": "Can I ask you something?",
+            "reply": "Go ahead. What do you want to know?",
+            "ukrainian": "Прошу. Що ти хочеш знати?"
+          },
+          {
+            "line": "Is it OK if I sit here?",
+            "reply": "Yes, go ahead."
+          },
+          {
+            "line": "Can I try your new skateboard?",
+            "reply": "Go ahead, but be careful!"
+          }
+        ]
+      },
+      {
+        "english": "Let me know",
+        "ukrainian": "дай знати, повідом",
+        "meaning": "Tell me when you have an answer.",
+        "wrongMeanings": [
+          "I know it already.",
+          "Let me think about it."
+        ],
+        "choice": {
+          "situation": "Your friend isn't sure about Friday. You need an answer later.",
+          "line": "I'm not sure if I can come on Friday.",
+          "reply": "OK. Let me know tomorrow.",
+          "wrongReplies": [
+            "OK. Help yourself to some cake.",
+            "OK. Go ahead and sit down."
+          ]
+        },
+        "talks": [
+          {
+            "line": "I'll ask my parents about the trip.",
+            "reply": "OK, let me know what they say."
+          },
+          {
+            "line": "I'll try to do it by myself.",
+            "reply": "Let me know if you need help.",
+            "ukrainian": "Дай знати, якщо потрібна допомога."
+          },
+          {
+            "line": "I'm almost ready.",
+            "reply": "Let me know when you're done."
+          },
+          {
+            "line": "The package should come today.",
+            "reply": "Great. Let me know when it's here."
+          }
+        ]
+      },
+      {
+        "english": "Help yourself",
+        "ukrainian": "пригощайся",
+        "meaning": "Take some. You don't have to ask.",
+        "wrongMeanings": [
+          "Do it without my help.",
+          "Call someone for help."
+        ],
+        "choice": {
+          "situation": "A guest is looking at the cookies on your table.",
+          "line": "Those cookies smell great!",
+          "reply": "Help yourself! I made a lot.",
+          "wrongReplies": [
+            "Let me know who made them.",
+            "Don't touch them!"
+          ]
+        },
+        "talks": [
+          {
+            "line": "Can I have some juice?",
+            "reply": "Of course, help yourself."
+          },
+          {
+            "line": "These strawberries look so good!",
+            "reply": "Help yourself. We have plenty more.",
+            "ukrainian": "Пригощайся. У нас ще багато."
+          },
+          {
+            "line": "Is there anything to eat?",
+            "reply": "Help yourself to some soup."
+          },
+          {
+            "line": "Wow, you have so much candy!",
+            "reply": "Help yourself, but leave some for me."
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,235 @@
+[
+  {
+    "id": "6311",
+    "items": [
+      {
+        "english": "You're kidding",
+        "ukrainian": "та ти жартуєш!",
+        "meaning": "I can't believe it. Is it true?",
+        "wrongMeanings": [
+          "You have children.",
+          "You are not funny."
+        ],
+        "choice": {
+          "situation": "Your friend says that he won a car. You are very surprised.",
+          "line": "I won a car!",
+          "reply": "You're kidding! That's great!",
+          "wrongReplies": [
+            "That sucks. I'm so sorry.",
+            "Good for you, but I'm not surprised."
+          ]
+        },
+        "talks": [
+          {
+            "line": "They closed our favorite café.",
+            "reply": "You're kidding! We were there last week."
+          },
+          {
+            "line": "I ran into my teacher in Paris.",
+            "reply": "You're kidding! What did he say?",
+            "ukrainian": "Та ти жартуєш! Що він сказав?"
+          },
+          {
+            "line": "She is only sixteen.",
+            "reply": "You're kidding! She looks older."
+          },
+          {
+            "line": "The tickets cost three hundred dollars.",
+            "reply": "You're kidding!"
+          }
+        ]
+      },
+      {
+        "english": "That sucks",
+        "ukrainian": "от халепа, прикро",
+        "tip": "Дуже неформально: лише з друзями. Ввічливіше: “That's too bad”.",
+        "meaning": "That's bad, and I'm sorry for you.",
+        "wrongMeanings": [
+          "It cleans the floor.",
+          "It's very tasty."
+        ],
+        "choice": {
+          "situation": "Your friend's phone fell into the water and doesn't work.",
+          "line": "My new phone is dead.",
+          "reply": "Oh no. That sucks.",
+          "wrongReplies": [
+            "Good for you! A new phone!",
+            "You're kidding! That's great news!"
+          ]
+        },
+        "talks": [
+          {
+            "line": "I have to work this weekend.",
+            "reply": "That sucks. I'm sorry."
+          },
+          {
+            "line": "They canceled the concert.",
+            "reply": "That sucks! We had such good seats.",
+            "ukrainian": "От халепа! У нас були такі гарні місця."
+          },
+          {
+            "line": "I got sick on my birthday.",
+            "reply": "Oh, that sucks."
+          },
+          {
+            "line": "The bus was late, and I missed my flight.",
+            "reply": "Wow, that sucks. What did you do?"
+          }
+        ]
+      },
+      {
+        "english": "Good for you",
+        "ukrainian": "молодець, радий за тебе",
+        "meaning": "You did well, and I'm happy for you.",
+        "wrongMeanings": [
+          "It is healthy food.",
+          "It is only yours."
+        ],
+        "choice": {
+          "situation": "Your friend stopped eating so much sugar and feels great.",
+          "line": "I haven't eaten any candy for a month.",
+          "reply": "Good for you! That's not easy.",
+          "wrongReplies": [
+            "That sucks. Did you lose it?",
+            "You're kidding! Candy is too expensive."
+          ]
+        },
+        "talks": [
+          {
+            "line": "I passed my driving test!",
+            "reply": "Good for you!"
+          },
+          {
+            "line": "I finally asked my boss for more money.",
+            "reply": "Good for you! What did she say?",
+            "ukrainian": "Молодець! Що вона сказала?"
+          },
+          {
+            "line": "I run every morning now.",
+            "reply": "Good for you. I can't get up that early."
+          },
+          {
+            "line": "I finished the whole book!",
+            "reply": "Good for you! It's a long one."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6312",
+    "items": [
+      {
+        "english": "Lucky you",
+        "ukrainian": "щастить тобі!",
+        "meaning": "Something good happened to you, and I'd like it too.",
+        "wrongMeanings": [
+          "You have a lucky number.",
+          "You are a funny person."
+        ],
+        "choice": {
+          "situation": "Your friend has a whole month of vacation. You have only one week.",
+          "line": "I'm on vacation for the whole month!",
+          "reply": "Lucky you! I only have a week.",
+          "wrongReplies": [
+            "Poor thing! That's terrible.",
+            "I can't wait to go back to work."
+          ]
+        },
+        "talks": [
+          {
+            "line": "We live right next to the beach.",
+            "reply": "Lucky you!"
+          },
+          {
+            "line": "My boss gave me the day off.",
+            "reply": "Lucky you! I have to work until eight.",
+            "ukrainian": "Щастить тобі! Мені працювати до восьмої."
+          },
+          {
+            "line": "I won two tickets to the game.",
+            "reply": "Lucky you! Who are you taking?"
+          },
+          {
+            "line": "I can eat anything and never gain weight.",
+            "reply": "Lucky you!"
+          }
+        ]
+      },
+      {
+        "english": "Poor thing",
+        "ukrainian": "бідолаха, бідненький",
+        "meaning": "I feel sorry for this person or animal.",
+        "wrongMeanings": [
+          "It is cheap.",
+          "It has no money."
+        ],
+        "choice": {
+          "situation": "Your friend's little son fell off his bike and is crying.",
+          "line": "He fell off his bike and hurt his knee.",
+          "reply": "Poor thing! Is he OK?",
+          "wrongReplies": [
+            "Lucky you! Which bike?",
+            "I can't wait to see it."
+          ]
+        },
+        "talks": [
+          {
+            "line": "The cat was outside in the rain all night.",
+            "reply": "Poor thing! Give her some milk."
+          },
+          {
+            "line": "Emma has had a cold for two weeks.",
+            "reply": "Poor thing. Does she need anything?",
+            "ukrainian": "Бідолаха. Їй щось потрібно?"
+          },
+          {
+            "line": "I was so nervous that I couldn't eat.",
+            "reply": "Oh, you poor thing!"
+          },
+          {
+            "line": "The dog is afraid of the storm.",
+            "reply": "Poor thing. Let him in."
+          }
+        ]
+      },
+      {
+        "english": "I can't wait",
+        "ukrainian": "не можу дочекатися",
+        "meaning": "I'm very excited about it.",
+        "wrongMeanings": [
+          "I have no time for this.",
+          "I don't want to go."
+        ],
+        "choice": {
+          "situation": "You are going to the sea tomorrow. You are very happy.",
+          "line": "Are you ready for our trip?",
+          "reply": "Yes! I can't wait!",
+          "wrongReplies": [
+            "Yes. Poor thing, the sea.",
+            "Lucky you, but I'm not going."
+          ]
+        },
+        "talks": [
+          {
+            "line": "The new season starts on Friday.",
+            "reply": "I can't wait!"
+          },
+          {
+            "line": "We're coming to see you next week.",
+            "reply": "I can't wait to see you!",
+            "ukrainian": "Не можу дочекатися нашої зустрічі!"
+          },
+          {
+            "line": "Grandma is making her famous pie.",
+            "reply": "Mmm, I can't wait."
+          },
+          {
+            "line": "Only three days until the party.",
+            "reply": "I know, I can't wait!"
+          }
+        ]
+      }
+    ]
+  }
+]

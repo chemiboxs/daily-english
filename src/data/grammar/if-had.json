@@ -1,0 +1,1601 @@
+{
+  "id": "if-had",
+  "title": "If I had – I would fly",
+  "group": "More",
+  "example": "If I had wings, I would fly.",
+  "keywords": "if I were you would could second conditional unreal dream",
+  "badge": [
+    "if I had"
+  ],
+  "explanation": {
+    "gist": "We imagine something that is not real now. The verb after “if” is in the past, but we talk about now.",
+    "same": {
+      "ukrainian": "Якби я мав крила, я б літав.",
+      "english": "If I [had] wings, I [would] {fly}."
+    },
+    "path": [
+      {
+        "when": "It is not real",
+        "word": "had, would",
+        "example": "If I had a car, I would drive to work."
+      },
+      {
+        "when": "It can really happen",
+        "word": "have, will",
+        "example": "If I have time, I will call you."
+      }
+    ],
+    "uses": [
+      {
+        "title": "Dreams",
+        "examples": [
+          "If I had a million, I would travel."
+        ]
+      },
+      {
+        "title": "Advice",
+        "examples": [
+          "If I were you, I would say sorry."
+        ]
+      },
+      {
+        "title": "What is not possible now",
+        "examples": [
+          "If it were warm, we would swim."
+        ]
+      },
+      {
+        "title": "Questions about dreams",
+        "examples": [
+          "What would you do if you were rich?"
+        ]
+      }
+    ],
+    "forms": [
+      {
+        "subjects": [
+          "I",
+          "You",
+          "He",
+          "She",
+          "It",
+          "We",
+          "They"
+        ],
+        "positive": "_ [would] {help} if I asked.",
+        "negative": "_ [wouldn't] {help} if I asked.",
+        "question": "[Would] _ {help} if I asked?",
+        "answer": "Yes, _ would. / No, _ wouldn't."
+      }
+    ],
+    "notes": [
+      {
+        "title": "Were",
+        "text": "After “if” we can say “were” for every person: if I were, if she were. People also say “if I was”."
+      },
+      {
+        "title": "Could",
+        "text": "It means “would be able to”: If I had wings, I could fly."
+      },
+      {
+        "title": "Short forms",
+        "text": "I'd fly. She'd help us."
+      },
+      {
+        "title": "The comma",
+        "text": "It stands there only if the sentence begins with “if”."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "If I would have a dog, I would be happy.",
+        "right": "If I had a dog, I would be happy.",
+        "why": "After “if” there is no “would”."
+      },
+      {
+        "wrong": "If I had a car, I will drive to work.",
+        "right": "If I had a car, I would drive to work.",
+        "why": "It is not real, so “would”."
+      },
+      {
+        "wrong": "If I am you, I would wait.",
+        "right": "If I were you, I would wait.",
+        "why": "I am not you. It is not real, so “were”."
+      }
+    ],
+    "compare": {
+      "names": [
+        "If I had",
+        "If I have"
+      ],
+      "pairs": [
+        {
+          "own": "If I had time, I would help you.",
+          "ownWhy": "I have no time. I can't help you.",
+          "other": "If I have time, I will help you.",
+          "otherWhy": "Maybe I will have time."
+        },
+        {
+          "own": "If it snowed in July, I would be surprised.",
+          "ownWhy": "It does not snow in July here.",
+          "other": "If it snows tomorrow, we will stay home.",
+          "otherWhy": "It is winter, and snow is possible."
+        }
+      ]
+    },
+    "links": [
+      {
+        "topic": "if-when",
+        "text": "If it rains, we will stay home"
+      },
+      {
+        "section": "verbs",
+        "text": "know, knew, known"
+      }
+    ]
+  },
+  "rules": {
+    "past": "It is not real now, so the verb after “if” is in the past.",
+    "would": "It is not real, so the other half has “would” and a verb without an ending.",
+    "nowould": "There is no “would” and no “will” after “if”.",
+    "were": "I am not you, so “if I were you”. This is how we give advice.",
+    "real": "It can really happen, so the present after “if” and “will” in the other half.",
+    "could": "It is not real, so “can” becomes “could”.",
+    "neg": "It is not real, so “didn't” after “if” and “wouldn't” in the other half.",
+    "q": "In a question about a dream “would” stands before the person.",
+    "base": "After “didn't” and “would” the verb has no ending and is not in the past."
+  },
+  "sort": [
+    {
+      "title": "Can it happen?",
+      "baskets": [
+        "It can happen",
+        "Only a dream"
+      ],
+      "hints": [
+        "The verb after “if” is in the present, so it is possible.",
+        "The verb after “if” is in the past, so it is not real."
+      ],
+      "items": [
+        {
+          "text": "If it rains, we will stay home.",
+          "basket": 0
+        },
+        {
+          "text": "If I see Tom, I will tell him.",
+          "basket": 0
+        },
+        {
+          "text": "If we hurry, we will catch the bus.",
+          "basket": 0
+        },
+        {
+          "text": "If she calls, I will tell her.",
+          "basket": 0
+        },
+        {
+          "text": "If I were a bird, I would fly.",
+          "basket": 1
+        },
+        {
+          "text": "If I had a million, I would travel.",
+          "basket": 1
+        },
+        {
+          "text": "If cats could talk, they would say a lot.",
+          "basket": 1
+        },
+        {
+          "text": "If we lived on the moon, we would jump high.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Had or would have?",
+      "baskets": [
+        "had",
+        "would have"
+      ],
+      "hints": [
+        "It stands after “if”.",
+        "It stands in the other half."
+      ],
+      "items": [
+        {
+          "text": "If I _ a dog, I would walk a lot.",
+          "basket": 0
+        },
+        {
+          "text": "If he _ a key, he could come in.",
+          "basket": 0
+        },
+        {
+          "text": "If we _ more time, we would stay.",
+          "basket": 0
+        },
+        {
+          "text": "If she _ a map, she would find us.",
+          "basket": 0
+        },
+        {
+          "text": "If I lived by the sea, I _ a boat.",
+          "basket": 1
+        },
+        {
+          "text": "If we lived in a village, we _ a dog.",
+          "basket": 1
+        },
+        {
+          "text": "If he were rich, he _ five cars.",
+          "basket": 1
+        },
+        {
+          "text": "If you got up early, you _ more time.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Will or would?",
+      "baskets": [
+        "will",
+        "would"
+      ],
+      "hints": [
+        "The verb after “if” is in the present.",
+        "The verb after “if” is in the past."
+      ],
+      "items": [
+        {
+          "text": "If it snows, we _ make a snowman.",
+          "basket": 0
+        },
+        {
+          "text": "If she calls, I _ tell her.",
+          "basket": 0
+        },
+        {
+          "text": "If you help me, we _ finish soon.",
+          "basket": 0
+        },
+        {
+          "text": "If I have time, I _ cook.",
+          "basket": 0
+        },
+        {
+          "text": "If it snowed in July, we _ be surprised.",
+          "basket": 1
+        },
+        {
+          "text": "If she were here, I _ tell her.",
+          "basket": 1
+        },
+        {
+          "text": "If I were you, I _ wait.",
+          "basket": 1
+        },
+        {
+          "text": "If I had time, I _ cook.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "If I _ a car, I would drive to the sea.",
+        "answer": "had",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "have",
+            "rule": "past"
+          },
+          {
+            "text": "would have",
+            "rule": "nowould"
+          },
+          {
+            "text": "has",
+            "rule": "past"
+          }
+        ]
+      },
+      {
+        "text": "If I were you, I _ to bed.",
+        "answer": "would go",
+        "rule": "would",
+        "wrong": [
+          {
+            "text": "will go",
+            "rule": "would"
+          },
+          {
+            "text": "went",
+            "rule": "would"
+          },
+          {
+            "text": "would went",
+            "rule": "base"
+          }
+        ]
+      },
+      {
+        "text": "If she lived here, we _ every day.",
+        "answer": "would meet",
+        "rule": "would",
+        "wrong": [
+          {
+            "text": "will meet",
+            "rule": "would"
+          },
+          {
+            "text": "met",
+            "rule": "would"
+          },
+          {
+            "text": "would met",
+            "rule": "base"
+          }
+        ]
+      },
+      {
+        "text": "If I _ you, I would say sorry.",
+        "answer": "were",
+        "rule": "were",
+        "wrong": [
+          {
+            "text": "am",
+            "rule": "were"
+          },
+          {
+            "text": "be",
+            "rule": "were"
+          },
+          {
+            "text": "will be",
+            "rule": "nowould"
+          }
+        ]
+      },
+      {
+        "text": "I would buy this house if I _ rich.",
+        "answer": "were",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "am",
+            "rule": "past"
+          },
+          {
+            "text": "would be",
+            "rule": "nowould"
+          },
+          {
+            "text": "will be",
+            "rule": "nowould"
+          }
+        ]
+      },
+      {
+        "text": "If he _ the answer, he would tell us.",
+        "answer": "knew",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "knows",
+            "rule": "past"
+          },
+          {
+            "text": "would know",
+            "rule": "nowould"
+          },
+          {
+            "text": "know",
+            "rule": "past"
+          }
+        ]
+      },
+      {
+        "text": "If we had a garden, we _ flowers.",
+        "answer": "would grow",
+        "rule": "would",
+        "wrong": [
+          {
+            "text": "will grow",
+            "rule": "would"
+          },
+          {
+            "text": "grew",
+            "rule": "would"
+          },
+          {
+            "text": "would grew",
+            "rule": "base"
+          }
+        ]
+      },
+      {
+        "text": "If it _ warm now, we would swim.",
+        "answer": "were",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "is",
+            "rule": "past"
+          },
+          {
+            "text": "would be",
+            "rule": "nowould"
+          },
+          {
+            "text": "be",
+            "rule": "past"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "What _ you do if you won a million?",
+        "answer": "would",
+        "rule": "q",
+        "wrong": [
+          {
+            "text": "will",
+            "rule": "q"
+          },
+          {
+            "text": "did",
+            "rule": "q"
+          },
+          {
+            "text": "do",
+            "rule": "q"
+          }
+        ]
+      },
+      {
+        "text": "If I _ so tired, I would help you.",
+        "answer": "weren't",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "am not",
+            "rule": "past"
+          },
+          {
+            "text": "wouldn't be",
+            "rule": "nowould"
+          },
+          {
+            "text": "won't be",
+            "rule": "nowould"
+          }
+        ]
+      },
+      {
+        "text": "She would come if she _ to work today.",
+        "answer": "didn't have",
+        "rule": "neg",
+        "wrong": [
+          {
+            "text": "doesn't have",
+            "rule": "neg"
+          },
+          {
+            "text": "wouldn't have",
+            "rule": "nowould"
+          },
+          {
+            "text": "didn't had",
+            "rule": "base"
+          }
+        ]
+      },
+      {
+        "text": "If it _ tomorrow, we will stay home.",
+        "answer": "rains",
+        "rule": "real",
+        "wrong": [
+          {
+            "text": "rained",
+            "rule": "real"
+          },
+          {
+            "text": "would rain",
+            "rule": "nowould"
+          },
+          {
+            "text": "will rain",
+            "rule": "nowould"
+          }
+        ]
+      },
+      {
+        "text": "If I had wings, I _ fly.",
+        "answer": "could",
+        "rule": "could",
+        "wrong": [
+          {
+            "text": "can",
+            "rule": "could"
+          },
+          {
+            "text": "will",
+            "rule": "would"
+          },
+          {
+            "text": "did",
+            "rule": "would"
+          }
+        ]
+      },
+      {
+        "text": "I _ do that if I were you.",
+        "answer": "wouldn't",
+        "rule": "neg",
+        "wrong": [
+          {
+            "text": "won't",
+            "rule": "neg"
+          },
+          {
+            "text": "didn't",
+            "rule": "neg"
+          },
+          {
+            "text": "don't",
+            "rule": "neg"
+          }
+        ]
+      },
+      {
+        "text": "If people _ less, the city would be cleaner.",
+        "answer": "drove",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "drive",
+            "rule": "past"
+          },
+          {
+            "text": "would drive",
+            "rule": "nowould"
+          },
+          {
+            "text": "driven",
+            "rule": "past"
+          }
+        ]
+      },
+      {
+        "text": "Where would you live if you _ choose?",
+        "answer": "could",
+        "rule": "could",
+        "wrong": [
+          {
+            "text": "can",
+            "rule": "could"
+          },
+          {
+            "text": "would",
+            "rule": "nowould"
+          },
+          {
+            "text": "will",
+            "rule": "nowould"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "If I find your keys, I _ you.",
+        "answer": "will call",
+        "rule": "real",
+        "wrong": [
+          {
+            "text": "would call",
+            "rule": "real"
+          },
+          {
+            "text": "called",
+            "rule": "real"
+          },
+          {
+            "text": "calling",
+            "rule": "real"
+          }
+        ]
+      },
+      {
+        "text": "If I spoke Spanish, I _ this song.",
+        "answer": "would understand",
+        "rule": "would",
+        "wrong": [
+          {
+            "text": "will understand",
+            "rule": "would"
+          },
+          {
+            "text": "understood",
+            "rule": "would"
+          },
+          {
+            "text": "would understood",
+            "rule": "base"
+          }
+        ]
+      },
+      {
+        "text": "_ you be angry if I told you the truth?",
+        "answer": "Would",
+        "rule": "q",
+        "wrong": [
+          {
+            "text": "Will",
+            "rule": "q"
+          },
+          {
+            "text": "Did",
+            "rule": "q"
+          },
+          {
+            "text": "Are",
+            "rule": "q"
+          }
+        ]
+      },
+      {
+        "text": "If you _ on the moon, you could jump very high.",
+        "answer": "were",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "are",
+            "rule": "past"
+          },
+          {
+            "text": "would be",
+            "rule": "nowould"
+          },
+          {
+            "text": "be",
+            "rule": "past"
+          }
+        ]
+      },
+      {
+        "text": "He would pass the test if he _ harder.",
+        "answer": "worked",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "works",
+            "rule": "past"
+          },
+          {
+            "text": "would work",
+            "rule": "nowould"
+          },
+          {
+            "text": "work",
+            "rule": "past"
+          }
+        ]
+      },
+      {
+        "text": "What would happen if the sun _?",
+        "answer": "didn't shine",
+        "rule": "neg",
+        "wrong": [
+          {
+            "text": "doesn't shine",
+            "rule": "neg"
+          },
+          {
+            "text": "wouldn't shine",
+            "rule": "nowould"
+          },
+          {
+            "text": "didn't shone",
+            "rule": "base"
+          }
+        ]
+      },
+      {
+        "text": "If I _ time tomorrow, I will help you.",
+        "answer": "have",
+        "rule": "real",
+        "wrong": [
+          {
+            "text": "had",
+            "rule": "real"
+          },
+          {
+            "text": "would have",
+            "rule": "nowould"
+          },
+          {
+            "text": "will have",
+            "rule": "nowould"
+          }
+        ]
+      },
+      {
+        "text": "This room would look nicer if the walls _ white.",
+        "answer": "were",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "are",
+            "rule": "past"
+          },
+          {
+            "text": "would be",
+            "rule": "nowould"
+          },
+          {
+            "text": "be",
+            "rule": "past"
+          }
+        ]
+      }
+    ]
+  ],
+  "change": [
+    [
+      {
+        "task": "imagine",
+        "from": "I don't have a dog, so I don't walk a lot.",
+        "to": [
+          "If I had a dog, I would walk a lot."
+        ],
+        "extra": [
+          "have",
+          "will"
+        ],
+        "rule": "past"
+      },
+      {
+        "task": "imagine",
+        "from": "She isn't here, so she can't help us.",
+        "to": [
+          "If she were here, she could help us."
+        ],
+        "extra": [
+          "is",
+          "can"
+        ],
+        "rule": "could"
+      },
+      {
+        "task": "imagine",
+        "from": "We don't live by the sea, so we don't swim every day.",
+        "to": [
+          "If we lived by the sea, we would swim every day."
+        ],
+        "extra": [
+          "live",
+          "will"
+        ],
+        "rule": "past"
+      },
+      {
+        "task": "imagine",
+        "from": "He doesn't know the answer, so he doesn't tell us.",
+        "to": [
+          "If he knew the answer, he would tell us."
+        ],
+        "extra": [
+          "knows",
+          "will"
+        ],
+        "rule": "past"
+      },
+      {
+        "task": "imagine",
+        "from": "It isn't warm, so we don't eat outside.",
+        "to": [
+          "If it were warm, we would eat outside."
+        ],
+        "extra": [
+          "is",
+          "will"
+        ],
+        "rule": "past"
+      },
+      {
+        "task": "imagine",
+        "from": "I am tired, so I don't help you.",
+        "to": [
+          "If I weren't tired, I would help you."
+        ],
+        "extra": [
+          "am",
+          "will"
+        ],
+        "rule": "would"
+      }
+    ],
+    [
+      {
+        "task": "question",
+        "from": "You would help me if I asked.",
+        "to": [
+          "Would you help me if I asked?"
+        ],
+        "extra": [
+          "Will",
+          "ask"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "ask",
+        "from": "She would live in Paris if she could.",
+        "about": "in Paris",
+        "to": [
+          "Where would she live if she could?"
+        ],
+        "extra": [
+          "will",
+          "can"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "negative",
+        "from": "I would do that if I were you.",
+        "to": [
+          "I wouldn't do that if I were you."
+        ],
+        "extra": [
+          "won't",
+          "am"
+        ],
+        "rule": "neg"
+      },
+      {
+        "task": "ask",
+        "from": "He would buy a boat if he were rich.",
+        "about": "a boat",
+        "to": [
+          "What would he buy if he were rich?"
+        ],
+        "extra": [
+          "will",
+          "is"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "question",
+        "from": "They would come if we called.",
+        "to": [
+          "Would they come if we called?"
+        ],
+        "extra": [
+          "Will",
+          "call"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "imagine",
+        "from": "I don't have wings, so I can't fly.",
+        "to": [
+          "If I had wings, I could fly."
+        ],
+        "extra": [
+          "have",
+          "can"
+        ],
+        "rule": "could"
+      }
+    ],
+    [
+      {
+        "task": "imagine",
+        "from": "I don't have time, so I don't read more.",
+        "to": [
+          "If I had time, I would read more.",
+          "I would read more if I had time."
+        ],
+        "rule": "past"
+      },
+      {
+        "task": "imagine",
+        "from": "He doesn't live near us, so we don't meet often.",
+        "to": [
+          "If he lived near us, we would meet often.",
+          "We would meet often if he lived near us."
+        ],
+        "rule": "past"
+      },
+      {
+        "task": "imagine",
+        "from": "I don't speak Spanish, so I can't talk to her.",
+        "to": [
+          "If I spoke Spanish, I could talk to her.",
+          "I could talk to her if I spoke Spanish.",
+          "If I spoke Spanish, I would talk to her.",
+          "I would talk to her if I spoke Spanish.",
+          "If I could speak Spanish, I could talk to her.",
+          "I could talk to her if I could speak Spanish."
+        ],
+        "rule": "could"
+      },
+      {
+        "task": "imagine",
+        "from": "It is raining, so we don't go for a walk.",
+        "to": [
+          "If it weren't raining, we would go for a walk.",
+          "We would go for a walk if it weren't raining.",
+          "If it wasn't raining, we would go for a walk.",
+          "We would go for a walk if it wasn't raining.",
+          "If it didn't rain, we would go for a walk.",
+          "We would go for a walk if it didn't rain."
+        ],
+        "rule": "would"
+      },
+      {
+        "task": "imagine",
+        "from": "She isn't well, so she doesn't come to school.",
+        "to": [
+          "If she were well, she would come to school.",
+          "She would come to school if she were well.",
+          "If she was well, she would come to school.",
+          "She would come to school if she was well."
+        ],
+        "rule": "past"
+      },
+      {
+        "task": "imagine",
+        "from": "They don't have a car, so they don't visit us.",
+        "to": [
+          "If they had a car, they would visit us.",
+          "They would visit us if they had a car."
+        ],
+        "rule": "would"
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "If I would have a dog, I would be happy.",
+        "wrong": "would have",
+        "right": [
+          "had"
+        ],
+        "rule": "nowould"
+      },
+      {
+        "text": "If I had a car, I will drive to work.",
+        "wrong": "will",
+        "right": [
+          "would"
+        ],
+        "rule": "would"
+      },
+      {
+        "text": "If I am you, I would wait.",
+        "wrong": "am",
+        "right": [
+          "were",
+          "was"
+        ],
+        "rule": "were"
+      },
+      {
+        "text": "If we lived by the sea, we would swim a lot.",
+        "rule": "past"
+      },
+      {
+        "text": "If she had his number, she would called him.",
+        "wrong": "called",
+        "right": [
+          "call"
+        ],
+        "rule": "base"
+      },
+      {
+        "text": "If I know the answer, I would tell you.",
+        "wrong": "know",
+        "right": [
+          "knew"
+        ],
+        "rule": "past"
+      }
+    ],
+    [
+      {
+        "text": "What will you do if you were rich?",
+        "wrong": "will",
+        "right": [
+          "would"
+        ],
+        "rule": "q"
+      },
+      {
+        "text": "If he didn't had a cold, he would play.",
+        "wrong": "had",
+        "right": [
+          "have"
+        ],
+        "rule": "base"
+      },
+      {
+        "text": "If I had wings, I can fly.",
+        "wrong": "can",
+        "right": [
+          "could",
+          "would"
+        ],
+        "rule": "could"
+      },
+      {
+        "text": "If it rains, we will stay home.",
+        "rule": "real"
+      },
+      {
+        "text": "She would be happy if you would come.",
+        "wrong": "would come",
+        "right": [
+          "came"
+        ],
+        "rule": "nowould"
+      },
+      {
+        "text": "If I don't have homework, I would go out.",
+        "wrong": "don't",
+        "right": [
+          "didn't"
+        ],
+        "rule": "neg"
+      }
+    ],
+    [
+      {
+        "text": "If I were you, I won't buy it.",
+        "wrong": "won't",
+        "right": [
+          "wouldn't"
+        ],
+        "rule": "neg"
+      },
+      {
+        "text": "Where you would live if you could choose?",
+        "wrong": "you would",
+        "right": [
+          "would you"
+        ],
+        "rule": "q"
+      },
+      {
+        "text": "What would you do if you saw a lion?",
+        "rule": "past"
+      },
+      {
+        "text": "If it would be warmer, we could eat outside.",
+        "wrong": "would be",
+        "right": [
+          "were",
+          "was"
+        ],
+        "rule": "nowould"
+      },
+      {
+        "text": "If I will have time tomorrow, I will call you.",
+        "wrong": "will have",
+        "right": [
+          "have"
+        ],
+        "rule": "real"
+      },
+      {
+        "text": "If he worked harder, he would passed the test.",
+        "wrong": "passed",
+        "right": [
+          "pass"
+        ],
+        "rule": "base"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "My dream",
+        "lines": [
+          {
+            "text": "If I _ a lot of money, I would buy a boat.",
+            "gaps": [
+              {
+                "verb": "have",
+                "answers": [
+                  "had"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "I _ around the world in it.",
+            "gaps": [
+              {
+                "verb": "travel",
+                "answers": [
+                  "would travel"
+                ],
+                "rule": "would"
+              }
+            ]
+          },
+          {
+            "text": "If I _ a nice island, I would stay there.",
+            "gaps": [
+              {
+                "verb": "find",
+                "answers": [
+                  "found"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "I _ fish every day!",
+            "gaps": [
+              {
+                "verb": "eat",
+                "answers": [
+                  "would eat"
+                ],
+                "rule": "would"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "If I were a cat",
+        "lines": [
+          {
+            "text": "If I _ a cat, I would sleep all day.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "were",
+                  "was"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "I _ milk in the morning.",
+            "gaps": [
+              {
+                "verb": "drink",
+                "answers": [
+                  "would drink"
+                ],
+                "rule": "would"
+              }
+            ]
+          },
+          {
+            "text": "If somebody _ me, I would run away.",
+            "gaps": [
+              {
+                "verb": "call",
+                "answers": [
+                  "called"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "And I _ to school!",
+            "gaps": [
+              {
+                "verb": "not / go",
+                "answers": [
+                  "wouldn't go"
+                ],
+                "rule": "neg"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A job offer",
+        "lines": [
+          {
+            "text": "— They offered me the job, but it is in London. What _ if you were me?",
+            "gaps": [
+              {
+                "verb": "you / do",
+                "answers": [
+                  "would you do"
+                ],
+                "rule": "q"
+              }
+            ]
+          },
+          {
+            "text": "— If I _ you, I would take it.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "were",
+                  "was"
+                ],
+                "rule": "were"
+              }
+            ]
+          },
+          {
+            "text": "— But I _ all my friends.",
+            "gaps": [
+              {
+                "verb": "miss",
+                "answers": [
+                  "would miss"
+                ],
+                "rule": "would"
+              }
+            ]
+          },
+          {
+            "text": "— If you _ there, I would visit you every month!",
+            "gaps": [
+              {
+                "verb": "live",
+                "answers": [
+                  "lived"
+                ],
+                "rule": "past"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A million",
+        "lines": [
+          {
+            "text": "— What _ if you won a million?",
+            "gaps": [
+              {
+                "verb": "you / do",
+                "answers": [
+                  "would you do"
+                ],
+                "rule": "q"
+              }
+            ]
+          },
+          {
+            "text": "— If I _ a million, I would help my parents.",
+            "gaps": [
+              {
+                "verb": "win",
+                "answers": [
+                  "won"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "— Then I _ a house with a big garden.",
+            "gaps": [
+              {
+                "verb": "buy",
+                "answers": [
+                  "would buy"
+                ],
+                "rule": "would"
+              }
+            ]
+          },
+          {
+            "text": "— If you _ that, I would visit you every day!",
+            "gaps": [
+              {
+                "verb": "do",
+                "answers": [
+                  "did"
+                ],
+                "rule": "past"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Grandma lives far away",
+        "lines": [
+          {
+            "text": "If Grandma _ near us, we would see her often.",
+            "gaps": [
+              {
+                "verb": "live",
+                "answers": [
+                  "lived"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "She _ us how to make pies.",
+            "gaps": [
+              {
+                "verb": "teach",
+                "answers": [
+                  "would teach",
+                  "could teach"
+                ],
+                "rule": "would"
+              }
+            ]
+          },
+          {
+            "text": "If we _ a car, we could go there on Sundays.",
+            "gaps": [
+              {
+                "verb": "have",
+                "answers": [
+                  "had"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "If the tickets _ so expensive, we would take the train.",
+            "gaps": [
+              {
+                "verb": "not / be",
+                "answers": [
+                  "weren't"
+                ],
+                "rule": "past"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Too busy",
+        "lines": [
+          {
+            "text": "— Do you want to go to the gym? — I _ if I had time.",
+            "gaps": [
+              {
+                "verb": "go",
+                "answers": [
+                  "would go"
+                ],
+                "rule": "would"
+              }
+            ]
+          },
+          {
+            "text": "— You would have time if you _ on your phone all day.",
+            "gaps": [
+              {
+                "verb": "not / be",
+                "answers": [
+                  "weren't",
+                  "wasn't"
+                ],
+                "rule": "neg"
+              }
+            ]
+          },
+          {
+            "text": "— Ouch! OK, if I _ my phone at home, would you be happy?",
+            "gaps": [
+              {
+                "verb": "leave",
+                "answers": [
+                  "left"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "— Yes. And you _ better at night, too.",
+            "gaps": [
+              {
+                "verb": "sleep",
+                "answers": [
+                  "would sleep"
+                ],
+                "rule": "would"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Advice",
+        "lines": [
+          {
+            "text": "— Anna is angry with me. — If I _ you, I would call her.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "were",
+                  "was"
+                ],
+                "rule": "were"
+              }
+            ]
+          },
+          {
+            "text": "— What _ if she didn't answer?",
+            "gaps": [
+              {
+                "verb": "you / do",
+                "answers": [
+                  "would you do"
+                ],
+                "rule": "q"
+              }
+            ]
+          },
+          {
+            "text": "— I _ to her house with a cake.",
+            "gaps": [
+              {
+                "verb": "go",
+                "answers": [
+                  "would go"
+                ],
+                "rule": "would"
+              }
+            ]
+          },
+          {
+            "text": "— If you _ me a cake, I would be your friend too!",
+            "gaps": [
+              {
+                "verb": "bring",
+                "answers": [
+                  "brought"
+                ],
+                "rule": "past"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Plans and dreams",
+        "lines": [
+          {
+            "text": "If it _ tomorrow, we will go to a museum.",
+            "gaps": [
+              {
+                "verb": "rain",
+                "answers": [
+                  "rains"
+                ],
+                "rule": "real"
+              }
+            ]
+          },
+          {
+            "text": "If we _ a boat, we would go on the lake, but we don't.",
+            "gaps": [
+              {
+                "verb": "have",
+                "answers": [
+                  "had"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "If the museum is closed, we _ a movie at home.",
+            "gaps": [
+              {
+                "verb": "watch",
+                "answers": [
+                  "will watch"
+                ],
+                "rule": "real"
+              }
+            ]
+          },
+          {
+            "text": "And if I _ the king of the weather, it would always be sunny!",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "were",
+                  "was"
+                ],
+                "rule": "past"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The noisy neighbor",
+        "lines": [
+          {
+            "text": "— He is playing the drums again. If I _ his number, I would call him.",
+            "gaps": [
+              {
+                "verb": "know",
+                "answers": [
+                  "knew"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "— If he _ next door to me, I would talk to him.",
+            "gaps": [
+              {
+                "verb": "live",
+                "answers": [
+                  "lived"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "— What _ to him?",
+            "gaps": [
+              {
+                "verb": "you / say",
+                "answers": [
+                  "would you say"
+                ],
+                "rule": "q"
+              }
+            ]
+          },
+          {
+            "text": "— I'd say, “It _ great if you stopped at ten.”",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "would be"
+                ],
+                "rule": "would"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

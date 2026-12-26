@@ -1,0 +1,573 @@
+[
+  {
+    "id": "6099",
+    "ukrainian": "запис на прийом (до лікаря); домовлена зустріч",
+    "english": "appointment",
+    "phrases": [
+      "I have an appointment at three.",
+      "I'd like to make an appointment.",
+      "She missed her appointment.",
+      "My appointment is with Dr. Brown.",
+      "Can I change my appointment?",
+      "The appointment only took ten minutes."
+    ]
+  },
+  {
+    "id": "6100",
+    "ukrainian": "рецепт (від лікаря)",
+    "english": "prescription",
+    "phrases": [
+      "The doctor gave me a prescription.",
+      "You need a prescription for this medicine.",
+      "I lost my prescription.",
+      "Take this prescription to the pharmacy.",
+      "Can I get it without a prescription?",
+      "The prescription is for ten days."
+    ]
+  },
+  {
+    "id": "6101",
+    "ukrainian": "симптом",
+    "english": "symptom",
+    "phrases": [
+      "What are your symptoms?",
+      "A cough is a common symptom.",
+      "The symptoms started two days ago.",
+      "She has all the symptoms of a cold.",
+      "Tell the doctor about every symptom.",
+      "The symptoms went away after a week."
+    ]
+  },
+  {
+    "id": "6102",
+    "ukrainian": "таблетка",
+    "english": "pill",
+    "phrases": [
+      "Take one pill after lunch.",
+      "These pills are too big.",
+      "I forgot to take my pill.",
+      "The pill helped my headache.",
+      "The dog doesn't want to eat his pill.",
+      "How many pills are left?"
+    ]
+  },
+  {
+    "id": "6103",
+    "ukrainian": "лікування",
+    "english": "treatment",
+    "phrases": [
+      "The treatment lasts two weeks.",
+      "He needs treatment at the hospital.",
+      "The new treatment works well.",
+      "After the treatment she felt better.",
+      "Is the treatment painful?",
+      "The treatment is free for children."
+    ]
+  },
+  {
+    "id": "6104",
+    "ukrainian": "операція",
+    "english": "operation",
+    "phrases": [
+      "She had an operation on her knee.",
+      "The operation went well.",
+      "He needs an operation.",
+      "The operation took three hours.",
+      "I was scared before the operation.",
+      "After the operation he stayed in bed."
+    ]
+  },
+  {
+    "id": "6105",
+    "ukrainian": "надзвичайна ситуація; невідкладний випадок",
+    "english": "emergency",
+    "phrases": [
+      "Call me in an emergency.",
+      "This is an emergency!",
+      "The plane made an emergency landing.",
+      "The emergency exit is over there.",
+      "What number do you call in an emergency?",
+      "We keep some water for emergencies."
+    ]
+  },
+  {
+    "id": "6106",
+    "ukrainian": "швидка допомога (машина)",
+    "english": "ambulance",
+    "phrases": [
+      "Call an ambulance!",
+      "The ambulance came in five minutes.",
+      "They took him away in an ambulance.",
+      "We heard an ambulance.",
+      "Cars must stop for an ambulance.",
+      "She drives an ambulance."
+    ]
+  },
+  {
+    "id": "6107",
+    "ukrainian": "травма",
+    "english": "injury",
+    "phrases": [
+      "He has a knee injury.",
+      "The injury is not serious.",
+      "She can't play because of an injury.",
+      "Luckily, there were no injuries.",
+      "His injury took months to heal.",
+      "A helmet protects you from head injuries."
+    ]
+  },
+  {
+    "id": "6108",
+    "ukrainian": "інфекція",
+    "english": "infection",
+    "phrases": [
+      "She has an ear infection.",
+      "Wash your hands to stop infections.",
+      "The wound was clean, so there was no infection.",
+      "This medicine is for an infection.",
+      "The infection is almost gone.",
+      "He got an infection after the trip."
+    ]
+  },
+  {
+    "id": "6109",
+    "ukrainian": "алергія",
+    "english": "allergy",
+    "phrases": [
+      "I have an allergy to nuts.",
+      "Her allergy is worse in spring.",
+      "Do you have any allergies?",
+      "He found out about his allergy last year.",
+      "My allergy makes me sneeze.",
+      "Tell the cook about your allergy."
+    ]
+  },
+  {
+    "id": "6110",
+    "ukrainian": "грип",
+    "english": "flu",
+    "phrases": [
+      "He has the flu.",
+      "I had the flu last winter.",
+      "She stayed home with the flu.",
+      "The flu makes you very tired.",
+      "Half the class has the flu.",
+      "Is it a cold or the flu?"
+    ]
+  },
+  {
+    "id": "6111",
+    "ukrainian": "кашель; кашляти",
+    "english": "cough",
+    "phrases": [
+      "I have a bad cough.",
+      "He coughed all night.",
+      "This tea is good for a cough.",
+      "Why are you coughing?",
+      "Her cough sounds terrible.",
+      "The smoke made us cough."
+    ]
+  },
+  {
+    "id": "6112",
+    "ukrainian": "чхати",
+    "english": "sneeze",
+    "phrases": [
+      "Pepper makes me sneeze.",
+      "She sneezed three times.",
+      "I can't stop sneezing!",
+      "The cat sneezed and ran away.",
+      "Cover your nose when you sneeze.",
+      "He always sneezes in spring."
+    ]
+  },
+  {
+    "id": "6113",
+    "ukrainian": "біль у животі",
+    "english": "stomachache",
+    "british": [
+      "stomach ache"
+    ],
+    "phrases": [
+      "I have a stomachache.",
+      "He ate too much candy and got a stomachache.",
+      "My stomachache is gone.",
+      "She went home with a stomachache.",
+      "Green apples can give you a stomachache.",
+      "This tea helps with a stomachache."
+    ]
+  },
+  {
+    "id": "6114",
+    "ukrainian": "болісний, болючий",
+    "english": "painful",
+    "phrases": [
+      "My back is really painful.",
+      "Was it painful?",
+      "The bee sting was very painful.",
+      "It's painful to walk.",
+      "That was a painful lesson.",
+      "The treatment is short but painful."
+    ]
+  },
+  {
+    "id": "6115",
+    "ukrainian": "знеболювальне",
+    "english": "painkiller",
+    "phrases": [
+      "I took a painkiller for my headache.",
+      "The painkiller works fast.",
+      "Do you have any painkillers?",
+      "After the operation he needed painkillers.",
+      "One painkiller is enough.",
+      "Keep the painkillers away from children."
+    ]
+  },
+  {
+    "id": "6116",
+    "ukrainian": "бинт, пов'язка",
+    "english": "bandage",
+    "phrases": [
+      "The nurse put a bandage on my knee.",
+      "Change the bandage every day.",
+      "He has a bandage on his hand.",
+      "We need a clean bandage.",
+      "The bandage is too tight.",
+      "She took off the bandage."
+    ]
+  },
+  {
+    "id": "6117",
+    "ukrainian": "аптека",
+    "english": "pharmacy",
+    "alternatives": [
+      "drugstore"
+    ],
+    "british": [
+      "chemist's"
+    ],
+    "phrases": [
+      "Is there a pharmacy near here?",
+      "The pharmacy closes at eight.",
+      "I bought cough syrup at the pharmacy.",
+      "The pharmacy is next to the bank.",
+      "She works at a pharmacy.",
+      "Take this to the pharmacy."
+    ]
+  },
+  {
+    "id": "6118",
+    "ukrainian": "дієта; харчування",
+    "english": "diet",
+    "phrases": [
+      "She is on a diet.",
+      "A healthy diet includes a lot of vegetables.",
+      "Fish is an important part of their diet.",
+      "The cat needs a special diet.",
+      "I'm not on a diet. Give me some cake!",
+      "His diet is mostly pasta."
+    ]
+  },
+  {
+    "id": "6119",
+    "ukrainian": "страхування, страховка",
+    "english": "insurance",
+    "phrases": [
+      "Do you have insurance?",
+      "The insurance paid for the new window.",
+      "You need car insurance.",
+      "Our insurance covers the hospital.",
+      "Travel insurance is a good idea.",
+      "The insurance costs fifty dollars a month."
+    ]
+  },
+  {
+    "id": "6120",
+    "ukrainian": "дихати",
+    "english": "breathe",
+    "phrases": [
+      "Breathe slowly.",
+      "I can't breathe!",
+      "Fish breathe under water.",
+      "She breathed in the fresh air.",
+      "It's hard to breathe up here.",
+      "He was breathing fast after the race."
+    ]
+  },
+  {
+    "id": "6121",
+    "ukrainian": "кровоточити",
+    "english": "bleed",
+    "phrases": [
+      "My finger is bleeding.",
+      "The cut bled a lot.",
+      "Is your nose bleeding?",
+      "It stopped bleeding after a minute.",
+      "His knee bled, but he kept running.",
+      "Small cuts don't bleed for long."
+    ]
+  },
+  {
+    "id": "6122",
+    "ukrainian": "синець",
+    "english": "bruise",
+    "phrases": [
+      "I have a big bruise on my leg.",
+      "The bruise is blue and yellow.",
+      "How did you get that bruise?",
+      "He fell off his bike and got some bruises.",
+      "The bruise doesn't hurt any more.",
+      "She has a bruise under her eye."
+    ]
+  },
+  {
+    "id": "6123",
+    "ukrainian": "запалений, що болить",
+    "english": "sore",
+    "phrases": [
+      "I have a sore throat.",
+      "My feet are sore after the walk.",
+      "His arms were sore the next day.",
+      "Honey is good for a sore throat.",
+      "My back is still sore.",
+      "Your eyes look red and sore."
+    ]
+  },
+  {
+    "id": "6124",
+    "ukrainian": "опухлий",
+    "english": "swollen",
+    "phrases": [
+      "My ankle is swollen.",
+      "Her eyes were swollen from crying.",
+      "The finger is red and swollen.",
+      "Is it still swollen?",
+      "His face was swollen after the bee sting.",
+      "Put some ice on your swollen knee."
+    ]
+  },
+  {
+    "id": "6125",
+    "ukrainian": "який відчуває запаморочення",
+    "english": "dizzy",
+    "phrases": [
+      "I feel dizzy.",
+      "The ride made me dizzy.",
+      "She got dizzy and sat down.",
+      "Are you dizzy? Drink some water.",
+      "I get dizzy when I look down.",
+      "He was dizzy after the operation."
+    ]
+  },
+  {
+    "id": "6126",
+    "ukrainian": "у стресі",
+    "english": "stressed",
+    "phrases": [
+      "I'm really stressed about the test.",
+      "You look stressed. What happened?",
+      "He gets stressed before a trip.",
+      "Don't be stressed. We have time.",
+      "My mom is stressed at work.",
+      "When I'm stressed, I eat chocolate."
+    ]
+  },
+  {
+    "id": "6127",
+    "ukrainian": "інвалідний візок",
+    "english": "wheelchair",
+    "phrases": [
+      "He uses a wheelchair.",
+      "The bus has a place for a wheelchair.",
+      "She plays basketball in a wheelchair.",
+      "Can we get in with a wheelchair?",
+      "The wheelchair is by the door.",
+      "The museum has free wheelchairs."
+    ]
+  },
+  {
+    "id": "6128",
+    "ukrainian": "виснажений, дуже втомлений",
+    "english": "exhausted",
+    "phrases": [
+      "I'm exhausted after the race.",
+      "She looked exhausted.",
+      "We were exhausted, but happy.",
+      "He came home exhausted and went to bed.",
+      "The exhausted dog fell asleep.",
+      "You must be exhausted!"
+    ]
+  },
+  {
+    "id": "6129",
+    "ukrainian": "вітамін",
+    "english": "vitamin",
+    "phrases": [
+      "Oranges are full of vitamins.",
+      "I take vitamins in winter.",
+      "Which vitamin is good for your eyes?",
+      "Do I need more vitamins?",
+      "The doctor told me to take vitamins.",
+      "This vitamin is good for your skin."
+    ]
+  },
+  {
+    "id": "6130",
+    "ukrainian": "м'яз",
+    "english": "muscle",
+    "phrases": [
+      "My muscles hurt after the gym.",
+      "The heart is a muscle.",
+      "He has big muscles.",
+      "You use a lot of muscles when you swim.",
+      "Warm up your muscles before you run.",
+      "I pulled a muscle in my leg."
+    ]
+  },
+  {
+    "id": "6131",
+    "ukrainian": "вакцина, щеплення",
+    "english": "vaccine",
+    "phrases": [
+      "The vaccine protects you from the flu.",
+      "The baby got her first vaccine.",
+      "The vaccine is free.",
+      "Does the vaccine hurt?",
+      "Scientists are working on a new vaccine.",
+      "Our dog needs a vaccine."
+    ]
+  },
+  {
+    "id": "6132",
+    "ukrainian": "хвороба (серйозна)",
+    "english": "disease",
+    "phrases": [
+      "It's a rare disease.",
+      "Doctors are looking for a cure for the disease.",
+      "The disease killed many trees.",
+      "She has a heart disease.",
+      "Dirty water can cause diseases.",
+      "Is the disease dangerous?"
+    ]
+  },
+  {
+    "id": "6133",
+    "ukrainian": "мікроб",
+    "english": "germ",
+    "phrases": [
+      "Wash your hands to kill germs.",
+      "There are germs on your phone.",
+      "Germs are too small to see.",
+      "Don't share your cup, or you will share your germs!",
+      "Hot water kills most germs.",
+      "The kitchen sponge is full of germs."
+    ]
+  },
+  {
+    "id": "6134",
+    "ukrainian": "перша допомога",
+    "english": "first aid",
+    "phrases": [
+      "Do you know first aid?",
+      "The first aid box is in the car.",
+      "We learned first aid at school.",
+      "She gave him first aid.",
+      "Everyone should take a first aid course.",
+      "First aid can save a life."
+    ]
+  },
+  {
+    "id": "6135",
+    "ukrainian": "нежить",
+    "english": "runny nose",
+    "phrases": [
+      "I have a runny nose.",
+      "The baby has a runny nose.",
+      "My runny nose won't stop!",
+      "It's just a runny nose, nothing serious.",
+      "She gets a runny nose every spring.",
+      "Do you have a tissue? I've got a runny nose."
+    ]
+  },
+  {
+    "id": "6136",
+    "ukrainian": "блювати",
+    "english": "throw up",
+    "phrases": [
+      "I think I'm going to throw up.",
+      "The cat threw up on the carpet.",
+      "He threw up twice last night.",
+      "She felt sick, but she didn't throw up.",
+      "Boats make me throw up.",
+      "The dog ate grass and threw up."
+    ]
+  },
+  {
+    "id": "6137",
+    "ukrainian": "висип (на шкірі)",
+    "english": "rash",
+    "phrases": [
+      "I have a rash on my arm.",
+      "The rash is very itchy.",
+      "This soap gave me a rash.",
+      "When did the rash start?",
+      "The rash is almost gone.",
+      "She gets a rash when she eats strawberries."
+    ]
+  },
+  {
+    "id": "6138",
+    "ukrainian": "медичний огляд",
+    "english": "checkup",
+    "british": [
+      "check-up"
+    ],
+    "phrases": [
+      "I have a checkup tomorrow.",
+      "When was your last checkup?",
+      "The dentist said to come for a checkup.",
+      "The checkup took ten minutes.",
+      "The dog needs a checkup.",
+      "Everything was fine at my checkup."
+    ]
+  },
+  {
+    "id": "6139",
+    "ukrainian": "побічна дія",
+    "english": "side effect",
+    "phrases": [
+      "Does this medicine have any side effects?",
+      "The pills have one side effect: they make you sleepy.",
+      "I had no side effects.",
+      "A headache is a common side effect.",
+      "The side effects went away in a day.",
+      "Ask your doctor about side effects."
+    ]
+  },
+  {
+    "id": "6140",
+    "ukrainian": "психічне здоров'я",
+    "english": "mental health",
+    "phrases": [
+      "Sleep is important for your mental health.",
+      "I took a week off for my mental health.",
+      "Walking is good for my mental health.",
+      "We talked about mental health at school.",
+      "Too much bad news hurts your mental health.",
+      "Take care of your mental health."
+    ]
+  },
+  {
+    "id": "6141",
+    "ukrainian": "який не дає собі ради; перевантажений",
+    "english": "overwhelmed",
+    "phrases": [
+      "I feel overwhelmed.",
+      "She was overwhelmed with work.",
+      "Don't get overwhelmed. Do one thing at a time.",
+      "New parents often feel overwhelmed.",
+      "I had so many emails that I felt overwhelmed.",
+      "When I'm overwhelmed, I go for a walk."
+    ]
+  }
+]

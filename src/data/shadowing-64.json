@@ -1,0 +1,32 @@
+[
+  {
+    "id": "64",
+    "ukrainian": "Хіба це робота?",
+    "english": "Is this work?",
+    "source": "Mark Twain, “The Adventures of Tom Sawyer” (1876)",
+    "easy": [
+      "Tom took his brush and began to paint again.",
+      "Soon his friend Ben came along the street with a big apple.",
+      "“Hello, Tom! You have to work today, right?” said Ben.",
+      "Tom looked at him and asked, “What do you call work?”",
+      "“Isn’t that work?” said Ben.",
+      "“Maybe it is, and maybe it isn’t,” said Tom. “But I like it.”",
+      "“You like it? Really?”",
+      "“Why not? Can a boy paint a fence every day?”",
+      "Tom painted slowly and carefully, like an artist.",
+      "Ben stopped eating his apple.",
+      "He watched Tom, and the fence became more and more interesting."
+    ],
+    "original": [
+      "He took up his brush and went tranquilly to work.",
+      "“Hello, old chap, you got to work, hey?”",
+      "Tom contemplated the boy a bit, and said: “What do you call work?”",
+      "“Why, ain’t that work?”",
+      "Tom resumed his whitewashing, and answered carelessly: “Well, maybe it is, and maybe it ain’t. All I know, is, it suits Tom Sawyer.”",
+      "“Oh come, now, you don’t mean to let on that you like it?”",
+      "“Like it? Well, I don’t see why I oughtn’t to like it. Does a boy get a chance to whitewash a fence every day?”",
+      "That put the thing in a new light.",
+      "Ben stopped nibbling his apple."
+    ]
+  }
+]

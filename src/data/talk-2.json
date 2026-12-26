@@ -1,0 +1,234 @@
+[
+  {
+    "id": "6301",
+    "items": [
+      {
+        "english": "I don't feel well",
+        "ukrainian": "я погано почуваюся",
+        "meaning": "I am a little sick.",
+        "wrongMeanings": [
+          "I can't touch things.",
+          "I am in a bad mood with you."
+        ],
+        "choice": {
+          "situation": "You are at school. Your head hurts, and you want to go home.",
+          "line": "Is everything OK?",
+          "reply": "No. I don't feel well. Can I go home?",
+          "wrongReplies": [
+            "It hurts when I laugh at your jokes.",
+            "I've had it for years. It's my favorite bag."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Why aren't you eating?",
+            "reply": "I don't feel well today."
+          },
+          {
+            "line": "Are you coming to the party?",
+            "reply": "Sorry, I don't feel well. I'll stay home.",
+            "ukrainian": "Вибач, я погано почуваюся. Я залишуся вдома."
+          },
+          {
+            "line": "You look pale.",
+            "reply": "I don't feel well. I think it's the flu."
+          },
+          {
+            "line": "Do you want to go for a run?",
+            "reply": "Not today. I don't feel well."
+          }
+        ]
+      },
+      {
+        "english": "It hurts when",
+        "ukrainian": "болить, коли",
+        "meaning": "I feel pain if I do this.",
+        "wrongMeanings": [
+          "It is painful to wait.",
+          "I am sad about the time."
+        ],
+        "choice": {
+          "situation": "The doctor looks at your knee. Walking is painful.",
+          "line": "What's the problem with your knee?",
+          "reply": "It hurts when I walk.",
+          "wrongReplies": [
+            "I don't feel well at parties.",
+            "I've had it for lunch."
+          ]
+        },
+        "talks": [
+          {
+            "line": "What's wrong with your arm?",
+            "reply": "It hurts when I move it."
+          },
+          {
+            "line": "Where is the pain?",
+            "reply": "Here, in my back. It hurts when I sit.",
+            "ukrainian": "Тут, у спині. Болить, коли я сиджу."
+          },
+          {
+            "line": "Is your throat still sore?",
+            "reply": "Yes. It hurts when I swallow."
+          },
+          {
+            "line": "Can you bend your finger?",
+            "reply": "I can, but it hurts when I do it."
+          }
+        ]
+      },
+      {
+        "english": "I've had it for",
+        "ukrainian": "у мене це вже (стільки часу)",
+        "meaning": "It started some time ago, and it isn't over.",
+        "wrongMeanings": [
+          "I ate it.",
+          "I bought it for someone."
+        ],
+        "choice": {
+          "situation": "You have a cough. It started a week ago.",
+          "line": "When did your cough start?",
+          "reply": "I've had it for a week.",
+          "wrongReplies": [
+            "It hurts when the week starts.",
+            "I don't feel well on Mondays only."
+          ]
+        },
+        "talks": [
+          {
+            "line": "How long have you had this headache?",
+            "reply": "I've had it for two days."
+          },
+          {
+            "line": "Is this pain new?",
+            "reply": "No, I've had it for about a month.",
+            "ukrainian": "Ні, він у мене вже близько місяця."
+          },
+          {
+            "line": "When did you get this rash?",
+            "reply": "I've had it for three days."
+          },
+          {
+            "line": "Is that an old allergy?",
+            "reply": "Yes, I've had it for years."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6302",
+    "items": [
+      {
+        "english": "How often should I",
+        "ukrainian": "як часто мені треба",
+        "meaning": "I want to know how many times to do it.",
+        "wrongMeanings": [
+          "I do it very often.",
+          "I don't want to do it."
+        ],
+        "choice": {
+          "situation": "The doctor gives you some pills. You don't know when to take them.",
+          "line": "Here are your pills.",
+          "reply": "Thank you. How often should I take them?",
+          "wrongReplies": [
+            "Is it serious? I love these pills.",
+            "I'm allergic to doctors."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Use this cream for your skin.",
+            "reply": "OK. How often should I use it?"
+          },
+          {
+            "line": "You need to do this exercise.",
+            "reply": "How often should I do it?",
+            "ukrainian": "Як часто мені треба її робити?"
+          },
+          {
+            "line": "Change the bandage at home.",
+            "reply": "How often should I change it?"
+          },
+          {
+            "line": "Come back for another check.",
+            "reply": "Sure. How often should I come?"
+          }
+        ]
+      },
+      {
+        "english": "Is it serious",
+        "ukrainian": "це серйозно?",
+        "meaning": "Is it a big problem?",
+        "wrongMeanings": [
+          "Is it not a joke?",
+          "Is the doctor angry?"
+        ],
+        "choice": {
+          "situation": "The doctor looks at your X-ray and says nothing. You are worried.",
+          "line": "I can see a small problem here.",
+          "reply": "Oh no. Is it serious?",
+          "wrongReplies": [
+            "Great! How often should I see it?",
+            "I'm allergic to small problems."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Your dad is at the hospital.",
+            "reply": "What happened? Is it serious?"
+          },
+          {
+            "line": "I hurt my foot yesterday.",
+            "reply": "Is it serious? Can you walk?",
+            "ukrainian": "Це серйозно? Ти можеш ходити?"
+          },
+          {
+            "line": "The doctor wants to see you again.",
+            "reply": "Why? Is it serious?"
+          },
+          {
+            "line": "There's something wrong with the car.",
+            "reply": "Oh. Is it serious?"
+          }
+        ]
+      },
+      {
+        "english": "I'm allergic to",
+        "ukrainian": "у мене алергія на",
+        "meaning": "It makes me sick if I eat it or touch it.",
+        "wrongMeanings": [
+          "I am afraid of it.",
+          "I need it every day."
+        ],
+        "choice": {
+          "situation": "A friend offers you a cookie with nuts. Nuts make you sick.",
+          "line": "Try this cookie! It has nuts in it.",
+          "reply": "No, thanks. I'm allergic to nuts.",
+          "wrongReplies": [
+            "Yes, please. How often should I eat nuts?",
+            "Is it serious? Give me two!"
+          ]
+        },
+        "talks": [
+          {
+            "line": "Do you want some milk?",
+            "reply": "I can't. I'm allergic to milk."
+          },
+          {
+            "line": "Why don't you have a cat?",
+            "reply": "I'm allergic to cats, but I love them.",
+            "ukrainian": "У мене алергія на котів, але я їх люблю."
+          },
+          {
+            "line": "Are there any medicines you can't take?",
+            "reply": "Yes, I'm allergic to this one."
+          },
+          {
+            "line": "Why are you sneezing?",
+            "reply": "I'm allergic to these flowers."
+          }
+        ]
+      }
+    ]
+  }
+]

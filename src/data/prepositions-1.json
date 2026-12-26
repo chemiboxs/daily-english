@@ -1,0 +1,178 @@
+[
+  {
+    "id": "5401",
+    "tip": "At — точний час. On — день або дата. In — місяць, пора року, рік.",
+    "words": [
+      {
+        "english": "at",
+        "ukrainian": "о, об (точний час)",
+        "phrases": [
+          "My piano lesson is at four.",
+          "The race starts at ten.",
+          "Mom comes home at six.",
+          "I go to bed at eight o'clock.",
+          "The sign says it opens at ten."
+        ],
+        "short": [
+          "_ three o'clock",
+          "_ six",
+          "_ half past two"
+        ]
+      },
+      {
+        "english": "on",
+        "ukrainian": "у, в (день, дата)",
+        "phrases": [
+          "I'm going to the dentist on Friday.",
+          "Are you free on Saturday?",
+          "I'm having a party on Saturday.",
+          "The race will take place on Sunday.",
+          "We have a big match on Saturday."
+        ],
+        "short": [
+          "_ Friday",
+          "_ Monday",
+          "_ May 5"
+        ]
+      },
+      {
+        "english": "in",
+        "ukrainian": "у, в (місяць, пора року, рік)",
+        "phrases": [
+          "We go on vacation in July.",
+          "It gets warmer in April.",
+          "Bears wake up in spring.",
+          "Ukraine became independent in 1991.",
+          "Time flies so fast in summer."
+        ],
+        "short": [
+          "_ July",
+          "_ winter",
+          "_ 2020"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "New Year's Day is in January.",
+        "isTrue": true
+      },
+      {
+        "text": "Christmas is in July.",
+        "isTrue": false,
+        "right": "Christmas is in December."
+      },
+      {
+        "text": "In Ukraine, the school year starts in September.",
+        "isTrue": true
+      }
+    ]
+  },
+  {
+    "id": "5402",
+    "tip": "In the morning, in the afternoon, in the evening. Але: at night, at noon, at midnight.",
+    "words": [
+      {
+        "english": "in",
+        "ukrainian": "вранці, вдень, увечері",
+        "phrases": [
+          "I'm always hungry in the morning.",
+          "She likes to read books in the evening.",
+          "I usually have a snack in the afternoon.",
+          "The traffic is always slow in the morning.",
+          "The sun goes down in the evening."
+        ],
+        "short": [
+          "_ the morning",
+          "_ the afternoon",
+          "_ the evening"
+        ]
+      },
+      {
+        "english": "at",
+        "ukrainian": "вночі, опівдні, опівночі",
+        "phrases": [
+          "Owls hunt at night.",
+          "The stars come out at night.",
+          "He had a snack at midnight.",
+          "The plane landed at noon.",
+          "It's hot here even at night."
+        ],
+        "short": [
+          "_ night",
+          "_ noon",
+          "_ midnight"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "You can see the stars at night.",
+        "isTrue": true
+      },
+      {
+        "text": "The sun goes down in the morning.",
+        "isTrue": false,
+        "right": "The sun goes down in the evening."
+      },
+      {
+        "text": "Owls sleep at night.",
+        "isTrue": false,
+        "right": "Owls hunt at night."
+      }
+    ]
+  },
+  {
+    "id": "5403",
+    "tip": "On — один день: on Monday, on my birthday. In — довший час: in spring, in 2018.",
+    "words": [
+      {
+        "english": "on",
+        "ukrainian": "у, в, на (день, свято)",
+        "phrases": [
+          "We ate out on my birthday.",
+          "We have history on Mondays.",
+          "The bank is closed on Sundays.",
+          "She goes to dance class on Tuesdays.",
+          "We stayed up until midnight on New Year's Eve."
+        ],
+        "short": [
+          "_ my birthday",
+          "_ Sundays",
+          "_ New Year's Eve"
+        ]
+      },
+      {
+        "english": "in",
+        "ukrainian": "у, в (місяць, пора року, рік)",
+        "phrases": [
+          "I like hot chocolate in winter.",
+          "France won the World Cup in 2018.",
+          "The trees are bare in winter.",
+          "We don't go to school in July.",
+          "Many birds come back in spring."
+        ],
+        "short": [
+          "_ spring",
+          "_ 2018",
+          "_ August"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "The first people walked on the moon in 1969.",
+        "isTrue": true
+      },
+      {
+        "text": "It's hot in Ukraine in winter.",
+        "isTrue": false,
+        "right": "It's cold in Ukraine in winter."
+      },
+      {
+        "text": "Many people stay up late on New Year's Eve.",
+        "isTrue": true
+      }
+    ]
+  }
+]

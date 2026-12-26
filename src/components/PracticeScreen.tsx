@@ -1,19 +1,58 @@
 import React from 'react';
 import { Dictionary } from '../dictionaries';
+import { ExerciseWords } from '../progress/exercises';
+import { AGAIN_LIMIT } from '../progress/review';
+import { countOf, getSection } from '../sections';
 import { Practice } from '../progress/usePractice';
+import { Exercise, ExerciseOption } from '../settings';
+import { Mode } from '../types/vocabulary';
 import { Button } from './Button';
 import { PracticeFrame } from './PracticeFrame';
+import { ProgressLine } from './ProgressLine';
+import { Segmented } from './Segmented';
+import { WithPrevious } from './WithPrevious';
 
 interface PracticeScreenProps {
   dictionary: Dictionary;
   practice: Practice;
-  /** Plural name of the items: "words", "phrases" or "verbs". */
+  /** One entry: "word", "idiom" or "verb". */
   noun: string;
   /** The dictionary after this one, offered when this one is finished. */
   next?: Dictionary;
   onOpenNext: () => void;
+  /** "Next: …", or "Go on to A2: …". */
+  nextLabel?: string;
+  /** The home screen, to choose another section. */
+  onOpenHome: () => void;
+  /** Back to the lists of the section, when no list is left. */
+  back: { label: string; onClick: () => void };
+  /** Asks learned entries again without changing the progress. */
+  onPracticeAgain: () => void;
+  /** The button of the next exercise that has something to ask. */
+  nextStep?: React.ReactNode;
+  /** How many were chosen in "New". Missing if the list has none: then the whole list is asked. */
+  met?: number;
+  /** Set while the example sentences show the answer: nothing is marked as learned then. */
+  onHideAnswers?: () => void;
+  exercise: Exercise;
+  onExercise: (exercise: Exercise) => void;
+  /** Missing if there is only one way to practice the list. */
+  exercises?: readonly (ExerciseOption & { progress: { done: number; total: number } })[];
+  /** The words of an exercise with an order of its own: a sentence to build, or a form to choose. */
+  words?: ExerciseWords;
+  /** One more round of a finished exercise. What was done stays done. */
+  onRepeat: () => void;
+  isRepeating: boolean;
+  /** 1 while a right answer waits for "Next": it counts already. */
+  answered: number;
+  /** Pairs or baskets. They need no word that is still to learn, so they are there for a finished list too. */
+  game?: React.ReactNode;
+  /** Shown when only new entries are left: they are met first. */
+  meetFirst?: React.ReactNode;
   children: React.ReactNode;
 }
+
+const TYPED: Mode[] = ['words', 'phrases', 'irregular'];
 
 /** Frame shared by all practice modes: the counters, and what to do next when a dictionary is finished. */
 export const PracticeScreen: React.FC<PracticeScreenProps> = ({
@@ -22,48 +61,112 @@ export const PracticeScreen: React.FC<PracticeScreenProps> = ({
   noun,
   next,
   onOpenNext,
+  nextLabel,
+  onOpenHome,
+  back,
+  onPracticeAgain,
+  nextStep,
+  met,
+  onHideAnswers,
+  exercise,
+  onExercise,
+  exercises,
+  words,
+  onRepeat,
+  isRepeating,
+  answered,
+  game,
+  meetFirst,
   children,
 }) => {
   const total = dictionary.ids.length;
   const learned = practice.learnedIds.length;
-  const skipped = practice.skippedIds.length;
+  const known = practice.knownIds.length;
+  // The next list is of another level only if nothing of this one is left
+  const isLevelDone = !next || next.level !== dictionary.level;
+  const left = total - learned - known;
+  const counts = [`${learned} learned`, known > 0 && `${known} known`, `${countOf(left, noun)} left`].filter(Boolean).join(' · ');
 
   return (
     <PracticeFrame isWide={dictionary.mode === 'irregular'}>
-      {practice.isCompleted ? (
+      {exercises && (
+        <div className="mb-4 typing:hidden">
+          <Segmented label="Exercise" value={exercise} onChange={onExercise} options={exercises} isRaised />
+        </div>
+      )}
+      {meetFirst ?? game ?? (words ? (
+        words.isCompleted ? (
+          <>
+            <h2 className="text-[34px] font-bold leading-[1.15] md:text-[44px]">
+              {countOf(words.total, noun)} done
+            </h2>
+            <p className="mb-7 mt-3.5 text-[19px] text-muted">{counts}</p>
+            <div className="flex flex-wrap gap-2.5">
+              {nextStep}
+              <Button variant="outline" onClick={onRepeat}>
+                Again
+              </Button>
+            </div>
+          </>
+        ) : (
+          <>
+            <WithPrevious
+              key={`${dictionary.name} ${exercise}`}
+              dictionary={dictionary}
+              currentId={words.currentId}
+              count={`${isRepeating ? 'Again: ' : ''}${words.done + answered} of ${words.total} done`}
+            >
+              {children}
+            </WithPrevious>
+          </>
+        )
+      ) : practice.isCompleted ? (
         <>
-          <h1 className="text-[34px] font-bold leading-[1.15] md:text-[44px]">
-            {skipped > 0 ? `${learned} of ${total} ${noun} learned` : `All ${total} ${noun} learned`}
-          </h1>
+          <h2 className="text-[34px] font-bold leading-[1.15] md:text-[44px]">
+            {isLevelDone && dictionary.mode !== 'shadowing' ? `${dictionary.level} ${getSection(dictionary).title.toLowerCase()} done` : 'List finished'}
+          </h2>
           <p className="mb-7 mt-3.5 text-[19px] text-muted">
-            {skipped > 0
-              ? `You skipped ${skipped}. Practice them now, or come back to them later.`
-              : `“${dictionary.title}” is finished.`}
-            {next && ` Next is “${next.title}”.`}
+            {learned} learned{known > 0 && ` · ${known} known`}.
           </p>
           <div className="flex flex-wrap gap-2.5">
-            {skipped > 0 && <Button onClick={() => practice.setRepeatSkipped(true)}>Practice skipped {noun}</Button>}
-            {next && (
-              <Button onClick={onOpenNext} variant={skipped > 0 ? 'outline' : 'primary'}>
-                Start “{next.title}”
+            <Button takesEnter onClick={next ? onOpenNext : back.onClick}>{next ? nextLabel : `Back to ${back.label}`}</Button>
+            {learned > 0 && (
+              <Button onClick={onPracticeAgain} variant="outline">
+                Practice {learned > AGAIN_LIMIT && `${AGAIN_LIMIT} `}again
               </Button>
             )}
-            <Button onClick={practice.reset} variant={skipped > 0 || next ? 'outline' : 'primary'}>
-              Start this one again
-            </Button>
+            {isLevelDone && (
+              <Button onClick={onOpenHome} variant="outline">
+                Other sections
+              </Button>
+            )}
           </div>
         </>
       ) : (
-        <>
-          <div className="flex justify-between gap-3 text-[15px] font-semibold text-muted">
-            <span>
-              {learned} of {total} learned
-            </span>
-            {skipped > 0 && <span>{skipped} skipped</span>}
-          </div>
+        <WithPrevious
+          key={`${dictionary.name} ${exercise}`}
+          dictionary={dictionary}
+          currentId={practice.currentId}
+          count={met === undefined ? counts : `${learned + answered} of ${met} done`}
+          note={
+            TYPED.includes(dictionary.mode) && !onHideAnswers
+              ? `Type ${/^[aeiou]/.test(noun) ? 'an' : 'a'} ${noun} correctly and it counts as learned.`
+              : undefined
+          }
+        >
+          {/* The tabs have bars of their own */}
+          {!exercises && <ProgressLine done={learned + known} total={total} className="mt-1.5" />}
+          {TYPED.includes(dictionary.mode) && onHideAnswers && (
+            <p className="text-[15px] font-medium text-muted">
+              The sentences show the answer, so nothing is marked as learned here.
+              <button type="button" onClick={onHideAnswers} className="text-button">
+                Hide the answers
+              </button>
+            </p>
+          )}
           {children}
-        </>
-      )}
+        </WithPrevious>
+      ))}
     </PracticeFrame>
   );
 };

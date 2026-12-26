@@ -1,0 +1,186 @@
+[
+  {
+    "id": "5419",
+    "tip": "Listen to, talk to, belong to. Wait for, ask for, thank for. Look at, laugh at, smile at.",
+    "words": [
+      {
+        "english": "to",
+        "ukrainian": "listen to — слухати; belong to — належати",
+        "phrases": [
+          "I listen to music every day.",
+          "You never listen to me.",
+          "It doesn't belong to me.",
+          "Please listen to the teacher.",
+          "Who does this belong to?"
+        ],
+        "short": [
+          "listen _ music",
+          "talk _ a friend",
+          "belong _ me"
+        ]
+      },
+      {
+        "english": "for",
+        "ukrainian": "wait for — чекати на; ask for — просити",
+        "phrases": [
+          "Wait for me!",
+          "It's okay to ask for help.",
+          "Thank you for your help.",
+          "Can I ask for your advice?",
+          "Wait for the page to load."
+        ],
+        "short": [
+          "wait _ the bus",
+          "ask _ help",
+          "pay _ the tickets"
+        ]
+      },
+      {
+        "english": "at",
+        "ukrainian": "look at — дивитися на; laugh at — сміятися з",
+        "phrases": [
+          "She looked at me and smiled.",
+          "Nobody laughed at my joke.",
+          "Don't look at the sun!",
+          "Don't look at me like that.",
+          "That goat keeps looking at me."
+        ],
+        "short": [
+          "look _ this picture",
+          "laugh _ a joke",
+          "smile _ the baby"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "We wait for a bus at a bus stop.",
+        "isTrue": true
+      },
+      {
+        "text": "We look at pictures with our ears.",
+        "isTrue": false,
+        "right": "We look at pictures with our eyes."
+      },
+      {
+        "text": "Many people listen to music on their phones.",
+        "isTrue": true
+      }
+    ]
+  },
+  {
+    "id": "5420",
+    "tip": "Worry about, talk about, think about. Depend on, spend money on. Believe in.",
+    "words": [
+      {
+        "english": "about",
+        "ukrainian": "worry about — хвилюватися через; talk about — говорити про",
+        "phrases": [
+          "Don't worry about it.",
+          "What are you talking about?",
+          "We need to talk about your room.",
+          "Did you forget about my birthday?",
+          "I had a bad dream about a monster."
+        ],
+        "short": [
+          "worry _ a test",
+          "talk _ school",
+          "think _ a trip"
+        ]
+      },
+      {
+        "english": "on",
+        "ukrainian": "depend on — залежати від; spend on — витрачати на",
+        "phrases": [
+          "It depends on the weather.",
+          "I spent my money on comics.",
+          "The price depends on the size.",
+          "I spent all my money on candy.",
+          "You can always depend on your friends."
+        ],
+        "short": [
+          "depend _ the weather",
+          "spend money _ candy",
+          "depend _ the price"
+        ]
+      },
+      {
+        "english": "in",
+        "ukrainian": "believe in — вірити в",
+        "phrases": [
+          "Do you believe in magic?",
+          "Do you believe in ghosts?",
+          "Believe in yourself!",
+          "Do you believe in sea monsters?"
+        ],
+        "short": [
+          "believe _ magic",
+          "believe _ yourself",
+          "take part _ a race"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "Small children often believe in magic.",
+        "isTrue": true
+      },
+      {
+        "text": "Our plans never depend on the weather.",
+        "isTrue": false,
+        "right": "Our plans often depend on the weather."
+      },
+      {
+        "text": "Many people like to talk about the weather.",
+        "isTrue": true
+      }
+    ]
+  },
+  {
+    "id": "5421",
+    "tip": "Say hello to, explain to, show to. Agree with, help with, share with.",
+    "words": [
+      {
+        "english": "to",
+        "ukrainian": "explain to — пояснювати комусь; show to — показувати комусь",
+        "phrases": [
+          "Say hello to your parents.",
+          "Can you explain this to me?",
+          "Show your picture to the class.",
+          "I sent a letter to my grandma."
+        ],
+        "short": [
+          "say hello _ Mom",
+          "explain it _ me",
+          "send a letter _ Grandma"
+        ]
+      },
+      {
+        "english": "with",
+        "ukrainian": "agree with — погоджуватися з; help with — допомагати з",
+        "phrases": [
+          "I agree with you.",
+          "Can you help me with my homework?",
+          "I share a room with my sister.",
+          "Dad helped me with my project."
+        ],
+        "short": [
+          "agree _ you",
+          "help _ homework",
+          "share a room _ my sister"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "Good friends share with each other.",
+        "isTrue": true
+      },
+      {
+        "text": "We say good night to people in the morning.",
+        "isTrue": false,
+        "right": "We say good night to people in the evening."
+      }
+    ]
+  }
+]

@@ -1,5 +1,7 @@
 import { useState } from 'react';
-import { readStorage, writeStorage } from './utils/storage';
+import { Mode } from './types/vocabulary';
+import { loadSounds, saveSounds } from './utils/sounds';
+import { readStorage, removeStorage, writeStorage } from './utils/storage';
 
 /** The first theme is the default. Colors are in src/index.css; index.html applies the saved theme before drawing. */
 export const THEMES = [
@@ -11,7 +13,7 @@ export type Theme = (typeof THEMES)[number]['value'];
 
 export const SENTENCE_MODES = [
   { value: 'gap', label: 'With a gap', help: 'The answer is left out until you type it.' },
-  { value: 'full', label: 'Full', help: 'The whole sentence is shown, with the answer in it.' },
+  { value: 'full', label: 'Full', help: 'The answer is in the sentence, so typing it marks nothing as learned. “Choose”, groups, reviews and Daily mix keep the gap.' },
   { value: 'listen', label: 'Listen only', help: 'Only the sound, until you answer.' },
 ] as const;
 export type SentenceMode = (typeof SENTENCE_MODES)[number]['value'];
@@ -29,14 +31,85 @@ export const applyTheme = (theme: Theme): void => {
   document.querySelector('meta[name="theme-color"]')?.setAttribute('content', page);
 };
 
+/** How many new words, phrases or verbs are chosen before they are practiced. */
+export const MEET_SIZE = 5;
+/** One pair is no game. */
+export const MIN_PAIRS = 2;
+
+/** How the words of a list are practiced. The first one of a list is the default. Typing the answer marks them as learned. */
+const TYPE = { value: 'type', label: 'Write' } as const;
+const MEET = { value: 'meet', label: 'New' } as const;
+/** Only for verbs: the form that fits. */
+const CHOOSE = { value: 'choose', label: 'Choose' } as const;
+const LISTEN = { value: 'listen', label: 'Listen' } as const;
+const BUILD = { value: 'build', label: 'Make a sentence' } as const;
+const PAIRS = { value: 'pairs', label: 'Pairs' } as const;
+const STEPS = { value: 'steps', label: 'Learn' } as const;
+const BASKETS = { value: 'baskets', label: 'Baskets' } as const;
+/** The three rounds of a text, with numbers because they follow each other. */
+const ROUNDS = [
+  { value: 'listen', label: '1. Listen' },
+  { value: 'follow', label: '2. Follow' },
+  { value: 'read', label: '3. Read' },
+] as const;
+export type Exercise = 'follow' | 'read' | 'meet' | 'type' | 'choose' | 'build' | 'listen' | 'pairs' | 'steps' | 'baskets';
+
+export interface ExerciseOption {
+  value: Exercise;
+  label: string;
+}
+
+export const EXERCISES: Partial<Record<Mode, readonly ExerciseOption[]>> = {
+  // From easy to hard
+  words: [MEET, PAIRS, LISTEN, BUILD, TYPE],
+  phrases: [MEET, PAIRS, LISTEN, BUILD, TYPE],
+  irregular: [MEET, CHOOSE, TYPE],
+  letters: [MEET, LISTEN],
+  shadowing: ROUNDS,
+  prepositions: [STEPS, BASKETS],
+};
+
+/** Lists that begin with an introduction. In the other sections the steps begin with it. */
+export const hasMeet = (mode: Mode): boolean => EXERCISES[mode]?.some(({ value }) => value === 'meet') ?? false;
+
+/** Only what was met is asked. Many learners know most letters, so these may be tried at once. */
+export const asksOnlyMet = (mode: Mode): boolean => hasMeet(mode) && mode !== 'letters';
+
+/** The words chosen last: every exercise asks them before older ones. */
+export const getNewest = (mode: Mode | null, metIds: string[]): string[] => (mode && asksOnlyMet(mode) ? metIds.slice(-MEET_SIZE) : []);
+
+const listKey = (list: string) => `exerciseOf:${list}`;
+
+/** The exercise used last in this list. Undefined if none was used yet. */
+export const loadListExercise = (list: string, mode: Mode): Exercise | undefined => {
+  const saved = readStorage(listKey(list));
+  return (EXERCISES[mode] ?? []).find(({ value }) => value === saved)?.value;
+};
+export const saveListExercise = (list: string, exercise: Exercise): void => writeStorage(listKey(list), exercise);
+export const clearListExercise = (list: string): void => removeStorage(listKey(list));
+
+/** Each kind of list remembers its own exercise. */
+export const useExercise = (mode: Mode) => {
+  const [chosen, setChosen] = useState<Partial<Record<Mode, Exercise>>>({});
+  return {
+    exercise: chosen[mode] ?? load<Exercise>(`exercise:${mode}`, EXERCISES[mode] ?? [TYPE]),
+    setExercise: (value: Exercise, target: Mode = mode) => {
+      setChosen(current => ({ ...current, [target]: value }));
+      writeStorage(`exercise:${target}`, value);
+    },
+  };
+};
+
 /** Settings that are the same for every dictionary. */
 export const useSettings = () => {
   const [theme, setTheme] = useState(loadTheme);
   const [sentenceMode, setSentenceMode] = useState(() => load<SentenceMode>('sentences', SENTENCE_MODES));
+  const [sounds, setSounds] = useState(loadSounds);
 
   return {
     theme,
     sentenceMode,
+    sounds,
     setTheme: (value: Theme) => {
       setTheme(value);
       applyTheme(value);
@@ -45,6 +118,10 @@ export const useSettings = () => {
     setSentenceMode: (value: SentenceMode) => {
       setSentenceMode(value);
       writeStorage('sentences', value);
+    },
+    setSounds: (on: boolean) => {
+      setSounds(on);
+      saveSounds(on);
     },
   };
 };

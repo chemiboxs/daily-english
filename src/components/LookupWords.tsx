@@ -9,12 +9,14 @@ interface LookupWordsProps {
   /** Where `text` begins in the sentence. */
   offset?: number;
   canShow?: (start: number, end: number) => boolean;
+  /** Where the words begin that the search found. */
+  marked?: number[];
 }
 
 const showAll = () => true;
 
 /** Text in which every word can be tapped to see its meaning. */
-export const LookupWords: React.FC<LookupWordsProps> = ({ text, sentence = text, offset = 0, canShow = showAll }) => {
+export const LookupWords: React.FC<LookupWordsProps> = ({ text, sentence = text, offset = 0, canShow = showAll, marked }) => {
   const { target, toggle } = useLookup();
 
   return (
@@ -32,7 +34,7 @@ export const LookupWords: React.FC<LookupWordsProps> = ({ text, sentence = text,
               toggle({ sentence, start, word: piece.text, place: e.currentTarget.getBoundingClientRect(), canShow })
             }
             className={`cursor-pointer rounded decoration-accent decoration-dotted decoration-2 underline-offset-4 hover:underline ${
-              isOpen ? 'bg-accent/20' : ''
+              isOpen ? 'bg-accent/20' : marked?.includes(start) ? 'bg-accent/15 font-bold text-ink' : ''
             }`}
           >
             {piece.text}
@@ -48,7 +50,7 @@ export const LookupHint: React.FC = () => {
   const { isHintShown, hideHint } = useLookup();
   if (!isHintShown) return null;
   return (
-    <p className="mt-4 flex items-center justify-between gap-2 text-[16px] leading-snug text-muted short:hidden">
+    <p className="mt-4 flex items-center justify-between gap-2 text-[16px] leading-snug text-muted typing:hidden">
       <span>Tap any word in a sentence to see what it means.</span>
       <button type="button" onMouseDown={e => e.preventDefault()} onClick={hideHint} className="text-button">
         OK

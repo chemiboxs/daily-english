@@ -1,0 +1,1342 @@
+{
+  "id": "modals",
+  "title": "Modal verbs – can, must, should",
+  "group": "More",
+  "example": "You should sleep more.",
+  "keywords": "modal verbs have to",
+  "badge": [
+    "must"
+  ],
+  "explanation": {
+    "gist": "These verbs stand before another verb and never change.",
+    "path": [
+      {
+        "when": "It is possible, or someone knows how",
+        "word": "can",
+        "example": "She can swim."
+      },
+      {
+        "when": "It is a good idea",
+        "word": "should",
+        "example": "You should sleep more."
+      },
+      {
+        "when": "There is no choice",
+        "word": "must",
+        "example": "You must stop at a red light."
+      }
+    ],
+    "uses": [
+      {
+        "title": "Can: ask for something",
+        "examples": [
+          "Can I have some water?"
+        ]
+      },
+      {
+        "title": "Can't: not possible or not allowed",
+        "examples": [
+          "You can't park here."
+        ]
+      },
+      {
+        "title": "Shouldn't: a bad idea",
+        "examples": [
+          "You shouldn't eat so fast."
+        ]
+      },
+      {
+        "title": "Mustn't: never do it",
+        "examples": [
+          "You mustn't feed the bears."
+        ]
+      }
+    ],
+    "forms": [
+      {
+        "subjects": [
+          "I",
+          "You",
+          "He",
+          "She",
+          "We",
+          "They"
+        ],
+        "positive": "_ [can] {swim}.",
+        "negative": "_ [can't] {swim}.",
+        "question": "[Can] _ {swim}?",
+        "answer": "Yes, _ can. / No, _ can't."
+      }
+    ],
+    "notes": [
+      {
+        "title": "Have to",
+        "text": "In everyday talk “have to” is more common than “must”: I have to go."
+      },
+      {
+        "title": "In the past",
+        "text": "“Can” becomes “could”, and “must” becomes “had to”."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "She cans swim.",
+        "right": "She can swim.",
+        "why": "These verbs never take -s."
+      },
+      {
+        "wrong": "You must to go.",
+        "right": "You must go.",
+        "why": "There is no “to” after can, must or should."
+      },
+      {
+        "wrong": "Do you can help me?",
+        "right": "Can you help me?",
+        "why": "“Can” comes first, without “do”."
+      },
+      {
+        "wrong": "He doesn't can drive.",
+        "right": "He can't drive.",
+        "why": "“Can” becomes “can't”, without “do”."
+      }
+    ],
+    "compare": {
+      "names": [
+        "Mustn't",
+        "Don't have to"
+      ],
+      "pairs": [
+        {
+          "own": "You mustn't open this door.",
+          "ownWhy": "It is not allowed.",
+          "other": "You don't have to open the door.",
+          "otherWhy": "You can, but it is not needed."
+        },
+        {
+          "own": "We mustn't be late.",
+          "ownWhy": "It would be bad.",
+          "other": "We don't have to hurry.",
+          "otherWhy": "There is enough time."
+        }
+      ]
+    },
+    "links": [
+      {
+        "topic": "present-simple",
+        "text": "don't, doesn't"
+      }
+    ]
+  },
+  "rules": {
+    "able": "Someone knows how, or it is possible, so “can”.",
+    "ask": "We ask for something with “can”.",
+    "advice": "It is a good idea, so “should”.",
+    "bad": "It is a bad idea, so “shouldn't”.",
+    "law": "There is no choice, so “must”.",
+    "ban": "It is not allowed, so “mustn't”.",
+    "cant": "It is not possible, so “can't”.",
+    "s": "Can, must and should never take -s.",
+    "noto": "There is no “to” after can, must or should.",
+    "nodo": "Can, must and should need no “do”.",
+    "plain": "After can, must or should the verb has no ending.",
+    "q": "In a question “can” or “should” comes first.",
+    "wh": "First the question word, then “can” or “should”.",
+    "free": "It is not needed, so “don't have to”."
+  },
+  "sort": [
+    {
+      "title": "Can or can't?",
+      "baskets": [
+        "can",
+        "can't"
+      ],
+      "hints": [
+        "It is possible.",
+        "It is not possible."
+      ],
+      "items": [
+        {
+          "text": "Birds _ fly.",
+          "basket": 0
+        },
+        {
+          "text": "Fish _ swim.",
+          "basket": 0
+        },
+        {
+          "text": "Parrots _ talk.",
+          "basket": 0
+        },
+        {
+          "text": "Cats _ climb trees.",
+          "basket": 0
+        },
+        {
+          "text": "Dogs _ read.",
+          "basket": 1
+        },
+        {
+          "text": "A baby _ drive.",
+          "basket": 1
+        },
+        {
+          "text": "Pigs _ fly.",
+          "basket": 1
+        },
+        {
+          "text": "Fish _ walk.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Should or shouldn't?",
+      "baskets": [
+        "should",
+        "shouldn't"
+      ],
+      "hints": [
+        "It is a good idea.",
+        "It is a bad idea."
+      ],
+      "items": [
+        {
+          "text": "You _ drink water.",
+          "basket": 0
+        },
+        {
+          "text": "You _ brush your teeth.",
+          "basket": 0
+        },
+        {
+          "text": "You _ say thank you.",
+          "basket": 0
+        },
+        {
+          "text": "You _ sleep enough.",
+          "basket": 0
+        },
+        {
+          "text": "You _ eat so fast.",
+          "basket": 1
+        },
+        {
+          "text": "You _ go to bed so late.",
+          "basket": 1
+        },
+        {
+          "text": "You _ be rude.",
+          "basket": 1
+        },
+        {
+          "text": "You _ drive when you are tired.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Advice or a strict rule?",
+      "baskets": [
+        "should",
+        "must"
+      ],
+      "hints": [
+        "It is only advice.",
+        "It is a law or a strict rule."
+      ],
+      "items": [
+        {
+          "text": "You look tired. I think you _ rest.",
+          "basket": 0
+        },
+        {
+          "text": "You _ eat more fruit.",
+          "basket": 0
+        },
+        {
+          "text": "It is cold. You _ take a hat.",
+          "basket": 0
+        },
+        {
+          "text": "I think you _ call your grandma.",
+          "basket": 0
+        },
+        {
+          "text": "Drivers _ stop at a red light.",
+          "basket": 1
+        },
+        {
+          "text": "All passengers _ have a ticket.",
+          "basket": 1
+        },
+        {
+          "text": "In a car you _ wear a seat belt.",
+          "basket": 1
+        },
+        {
+          "text": "Pilots _ have a license.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "She _ swim very well.",
+        "answer": "can",
+        "rule": "able",
+        "wrong": [
+          {
+            "text": "cans",
+            "rule": "s"
+          },
+          {
+            "text": "can to",
+            "rule": "noto"
+          }
+        ]
+      },
+      {
+        "text": "You _ stop at a red light.",
+        "answer": "must",
+        "rule": "law",
+        "wrong": [
+          {
+            "text": "must to",
+            "rule": "noto"
+          },
+          {
+            "text": "musts",
+            "rule": "s"
+          }
+        ]
+      },
+      {
+        "text": "He _ drive. He is only ten.",
+        "answer": "can't",
+        "rule": "cant",
+        "wrong": [
+          {
+            "text": "doesn't can",
+            "rule": "nodo"
+          },
+          {
+            "text": "can't to",
+            "rule": "noto"
+          }
+        ]
+      },
+      {
+        "text": "_ you help me, please?",
+        "answer": "Can",
+        "rule": "ask",
+        "wrong": [
+          {
+            "text": "Do",
+            "rule": "nodo"
+          },
+          {
+            "text": "Are",
+            "rule": "q"
+          }
+        ]
+      },
+      {
+        "text": "You look sick. You _ see a doctor.",
+        "answer": "should",
+        "rule": "advice",
+        "wrong": [
+          {
+            "text": "shoulds",
+            "rule": "s"
+          },
+          {
+            "text": "should to",
+            "rule": "noto"
+          }
+        ]
+      },
+      {
+        "text": "My brother can _ three languages.",
+        "answer": "speak",
+        "rule": "plain",
+        "wrong": [
+          {
+            "text": "speaks",
+            "rule": "plain"
+          },
+          {
+            "text": "to speak",
+            "rule": "noto"
+          }
+        ]
+      },
+      {
+        "text": "We must _ now.",
+        "answer": "go",
+        "rule": "noto",
+        "wrong": [
+          {
+            "text": "to go",
+            "rule": "noto"
+          },
+          {
+            "text": "going",
+            "rule": "plain"
+          }
+        ]
+      },
+      {
+        "text": "You _ eat so much candy.",
+        "answer": "shouldn't",
+        "rule": "bad",
+        "wrong": [
+          {
+            "text": "don't should",
+            "rule": "nodo"
+          },
+          {
+            "text": "shouldn't to",
+            "rule": "noto"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "I _ hear you. It is too loud here.",
+        "answer": "can't",
+        "rule": "cant",
+        "wrong": [
+          {
+            "text": "mustn't",
+            "rule": "cant"
+          },
+          {
+            "text": "shouldn't",
+            "rule": "cant"
+          }
+        ]
+      },
+      {
+        "text": "It is raining. You _ take an umbrella.",
+        "answer": "should",
+        "rule": "advice",
+        "wrong": [
+          {
+            "text": "can't",
+            "rule": "advice"
+          },
+          {
+            "text": "mustn't",
+            "rule": "advice"
+          }
+        ]
+      },
+      {
+        "text": "You _ feed the animals. It is not allowed.",
+        "answer": "mustn't",
+        "rule": "ban",
+        "wrong": [
+          {
+            "text": "must",
+            "rule": "ban"
+          },
+          {
+            "text": "don't have to",
+            "rule": "ban"
+          }
+        ]
+      },
+      {
+        "text": "_ I open the window? It is hot.",
+        "answer": "Can",
+        "rule": "ask",
+        "wrong": [
+          {
+            "text": "Must",
+            "rule": "ask"
+          },
+          {
+            "text": "Do",
+            "rule": "nodo"
+          }
+        ]
+      },
+      {
+        "text": "Passengers _ have a ticket. It is the rule.",
+        "answer": "must",
+        "rule": "law",
+        "wrong": [
+          {
+            "text": "mustn't",
+            "rule": "law"
+          },
+          {
+            "text": "shouldn't",
+            "rule": "law"
+          }
+        ]
+      },
+      {
+        "text": "He is a good cook. He _ make great pizza.",
+        "answer": "can",
+        "rule": "able",
+        "wrong": [
+          {
+            "text": "shouldn't",
+            "rule": "able"
+          },
+          {
+            "text": "can't",
+            "rule": "able"
+          }
+        ]
+      },
+      {
+        "text": "Tomorrow is Sunday. I _ get up early.",
+        "answer": "don't have to",
+        "rule": "free",
+        "wrong": [
+          {
+            "text": "mustn't",
+            "rule": "free"
+          },
+          {
+            "text": "must",
+            "rule": "free"
+          }
+        ]
+      },
+      {
+        "text": "You are sick. You _ go to work today.",
+        "answer": "shouldn't",
+        "rule": "bad",
+        "wrong": [
+          {
+            "text": "should",
+            "rule": "bad"
+          },
+          {
+            "text": "must",
+            "rule": "bad"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "Where _ I park my car?",
+        "answer": "can",
+        "rule": "wh",
+        "wrong": [
+          {
+            "text": "do can",
+            "rule": "nodo"
+          },
+          {
+            "text": "am",
+            "rule": "wh"
+          }
+        ]
+      },
+      {
+        "text": "What _ do?",
+        "answer": "should I",
+        "rule": "wh",
+        "wrong": [
+          {
+            "text": "I should",
+            "rule": "wh"
+          },
+          {
+            "text": "do I should",
+            "rule": "nodo"
+          }
+        ]
+      },
+      {
+        "text": "It's free. You _ pay.",
+        "answer": "don't have to",
+        "rule": "free",
+        "wrong": [
+          {
+            "text": "mustn't",
+            "rule": "free"
+          },
+          {
+            "text": "don't must",
+            "rule": "nodo"
+          }
+        ]
+      },
+      {
+        "text": "Can your sister _ the piano?",
+        "answer": "play",
+        "rule": "plain",
+        "wrong": [
+          {
+            "text": "plays",
+            "rule": "plain"
+          },
+          {
+            "text": "to play",
+            "rule": "noto"
+          }
+        ]
+      },
+      {
+        "text": "Shh! You _ talk during the test.",
+        "answer": "mustn't",
+        "rule": "ban",
+        "wrong": [
+          {
+            "text": "don't have to",
+            "rule": "ban"
+          },
+          {
+            "text": "must",
+            "rule": "ban"
+          }
+        ]
+      },
+      {
+        "text": "She _ today. She has to work.",
+        "answer": "can't come",
+        "rule": "cant",
+        "wrong": [
+          {
+            "text": "can't comes",
+            "rule": "plain"
+          },
+          {
+            "text": "doesn't can come",
+            "rule": "nodo"
+          }
+        ]
+      },
+      {
+        "text": "You _ this book. It is great!",
+        "answer": "should read",
+        "rule": "advice",
+        "wrong": [
+          {
+            "text": "should to read",
+            "rule": "noto"
+          },
+          {
+            "text": "should reading",
+            "rule": "plain"
+          }
+        ]
+      },
+      {
+        "text": "Why _ we wait?",
+        "answer": "should",
+        "rule": "wh",
+        "wrong": [
+          {
+            "text": "do should",
+            "rule": "nodo"
+          },
+          {
+            "text": "are",
+            "rule": "wh"
+          }
+        ]
+      }
+    ]
+  ],
+  "change": [
+    [
+      {
+        "task": "negative",
+        "from": "I can swim.",
+        "to": [
+          "I can't swim."
+        ],
+        "extra": [
+          "don't",
+          "not"
+        ],
+        "rule": "nodo"
+      },
+      {
+        "task": "negative",
+        "from": "You should wait.",
+        "to": [
+          "You shouldn't wait."
+        ],
+        "extra": [
+          "don't",
+          "to"
+        ],
+        "rule": "nodo"
+      },
+      {
+        "task": "negative",
+        "from": "He can drive.",
+        "to": [
+          "He can't drive."
+        ],
+        "extra": [
+          "doesn't",
+          "drives"
+        ],
+        "rule": "nodo"
+      },
+      {
+        "task": "question",
+        "from": "She can sing.",
+        "to": [
+          "Can she sing?"
+        ],
+        "extra": [
+          "Does",
+          "sings"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "question",
+        "from": "We should go.",
+        "to": [
+          "Should we go?"
+        ],
+        "extra": [
+          "Do",
+          "to"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "question",
+        "from": "They can hear us.",
+        "to": [
+          "Can they hear us?"
+        ],
+        "extra": [
+          "Do",
+          "to"
+        ],
+        "rule": "q"
+      }
+    ],
+    [
+      {
+        "task": "negative",
+        "from": "They can stay here.",
+        "to": [
+          "They can't stay here."
+        ],
+        "extra": [
+          "don't",
+          "to"
+        ],
+        "rule": "nodo"
+      },
+      {
+        "task": "question",
+        "from": "Your dog can swim.",
+        "to": [
+          "Can your dog swim?"
+        ],
+        "extra": [
+          "Does",
+          "swims"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "ask",
+        "from": "We can meet at six.",
+        "about": "at six",
+        "to": [
+          "When can we meet?",
+          "What time can we meet?"
+        ],
+        "extra": [
+          "do",
+          "are"
+        ],
+        "rule": "wh"
+      },
+      {
+        "task": "ask",
+        "from": "They should put it on the table.",
+        "about": "on the table",
+        "to": [
+          "Where should they put it?"
+        ],
+        "extra": [
+          "do",
+          "are"
+        ],
+        "rule": "wh"
+      },
+      {
+        "task": "positive",
+        "from": "Can he fix it?",
+        "to": [
+          "He can fix it."
+        ],
+        "extra": [
+          "fixes",
+          "does"
+        ],
+        "rule": "plain"
+      },
+      {
+        "task": "negative",
+        "from": "You should tell her.",
+        "to": [
+          "You shouldn't tell her."
+        ],
+        "extra": [
+          "don't",
+          "tells"
+        ],
+        "rule": "nodo"
+      }
+    ],
+    [
+      {
+        "task": "negative",
+        "from": "We can see the sea from here.",
+        "to": [
+          "We can't see the sea from here."
+        ],
+        "rule": "nodo"
+      },
+      {
+        "task": "question",
+        "from": "I should call her.",
+        "to": [
+          "Should I call her?"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "ask",
+        "from": "She can play the guitar.",
+        "about": "the guitar",
+        "to": [
+          "What can she play?"
+        ],
+        "rule": "wh"
+      },
+      {
+        "task": "ask",
+        "from": "We should leave at noon.",
+        "about": "at noon",
+        "to": [
+          "When should we leave?",
+          "What time should we leave?"
+        ],
+        "rule": "wh"
+      },
+      {
+        "task": "positive",
+        "from": "Should we help them?",
+        "to": [
+          "We should help them."
+        ],
+        "rule": "plain"
+      },
+      {
+        "task": "negative",
+        "from": "Children should watch this movie.",
+        "to": [
+          "Children shouldn't watch this movie."
+        ],
+        "rule": "nodo"
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "She cans swim.",
+        "wrong": "cans",
+        "right": [
+          "can"
+        ],
+        "rule": "s"
+      },
+      {
+        "text": "You must to go.",
+        "wrong": "must to",
+        "right": [
+          "must",
+          "have to"
+        ],
+        "rule": "noto"
+      },
+      {
+        "text": "He can drives.",
+        "wrong": "drives",
+        "right": [
+          "drive"
+        ],
+        "rule": "plain"
+      },
+      {
+        "text": "You should sleep more.",
+        "rule": "advice"
+      },
+      {
+        "text": "I can to help you.",
+        "wrong": "can to",
+        "right": [
+          "can"
+        ],
+        "rule": "noto"
+      },
+      {
+        "text": "He shoulds rest.",
+        "wrong": "shoulds",
+        "right": [
+          "should"
+        ],
+        "rule": "s"
+      }
+    ],
+    [
+      {
+        "text": "I don't can hear you.",
+        "wrong": "don't can",
+        "right": [
+          "can't"
+        ],
+        "rule": "nodo"
+      },
+      {
+        "text": "Do you can swim?",
+        "wrong": "Do you can",
+        "right": [
+          "Can you"
+        ],
+        "rule": "nodo"
+      },
+      {
+        "text": "You mustn't touch it.",
+        "rule": "ban"
+      },
+      {
+        "text": "She doesn't should drive so fast.",
+        "wrong": "doesn't should",
+        "right": [
+          "shouldn't"
+        ],
+        "rule": "nodo"
+      },
+      {
+        "text": "We must going home.",
+        "wrong": "going",
+        "right": [
+          "go"
+        ],
+        "rule": "plain"
+      },
+      {
+        "text": "Can you to open the door?",
+        "wrong": "to open",
+        "right": [
+          "open"
+        ],
+        "rule": "noto"
+      }
+    ],
+    [
+      {
+        "text": "What I can do for you?",
+        "wrong": "I can",
+        "right": [
+          "can I"
+        ],
+        "rule": "wh"
+      },
+      {
+        "text": "Where we should wait?",
+        "wrong": "we should",
+        "right": [
+          "should we"
+        ],
+        "rule": "wh"
+      },
+      {
+        "text": "It's Sunday, so you don't have to get up early.",
+        "rule": "free"
+      },
+      {
+        "text": "Does your brother can drive?",
+        "wrong": "Does your brother can",
+        "right": [
+          "Can your brother"
+        ],
+        "rule": "nodo"
+      },
+      {
+        "text": "My son can speaks two languages.",
+        "wrong": "speaks",
+        "right": [
+          "speak"
+        ],
+        "rule": "plain"
+      },
+      {
+        "text": "Everybody musts wear a helmet.",
+        "wrong": "musts",
+        "right": [
+          "must"
+        ],
+        "rule": "s"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "My pets",
+        "options": [
+          "can",
+          "can't"
+        ],
+        "lines": [
+          {
+            "text": "My dog _ swim, and he loves the sea.",
+            "gaps": [
+              {
+                "answers": [
+                  "can"
+                ],
+                "rule": "able"
+              }
+            ]
+          },
+          {
+            "text": "My cat _ swim. She hates water.",
+            "gaps": [
+              {
+                "answers": [
+                  "can't"
+                ],
+                "rule": "cant"
+              }
+            ]
+          },
+          {
+            "text": "My parrot _ say my name.",
+            "gaps": [
+              {
+                "answers": [
+                  "can"
+                ],
+                "rule": "able"
+              }
+            ]
+          },
+          {
+            "text": "I _ sleep, because he never stops!",
+            "gaps": [
+              {
+                "answers": [
+                  "can't"
+                ],
+                "rule": "cant"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "At a café",
+        "options": [
+          "can",
+          "can't",
+          "should"
+        ],
+        "lines": [
+          {
+            "text": "— Hello! _ I have some tea, please?",
+            "gaps": [
+              {
+                "answers": [
+                  "Can"
+                ],
+                "rule": "ask"
+              }
+            ]
+          },
+          {
+            "text": "— Of course. You _ try our cake too. It is very good.",
+            "gaps": [
+              {
+                "answers": [
+                  "should",
+                  "can"
+                ],
+                "rule": "advice"
+              }
+            ]
+          },
+          {
+            "text": "— Sorry, I _ eat nuts. They make me sick.",
+            "gaps": [
+              {
+                "answers": [
+                  "can't"
+                ],
+                "rule": "cant"
+              }
+            ]
+          },
+          {
+            "text": "— Then you _ take the lemon cake.",
+            "gaps": [
+              {
+                "answers": [
+                  "should",
+                  "can"
+                ],
+                "rule": "advice"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A bad cold",
+        "options": [
+          "can",
+          "can't",
+          "should",
+          "shouldn't"
+        ],
+        "lines": [
+          {
+            "text": "I _ smell anything today.",
+            "gaps": [
+              {
+                "answers": [
+                  "can't"
+                ],
+                "rule": "cant"
+              }
+            ]
+          },
+          {
+            "text": "Mom says I _ stay in bed.",
+            "gaps": [
+              {
+                "answers": [
+                  "should",
+                  "can"
+                ],
+                "rule": "advice"
+              }
+            ]
+          },
+          {
+            "text": "I _ go out, because it is cold.",
+            "gaps": [
+              {
+                "answers": [
+                  "shouldn't",
+                  "can't"
+                ],
+                "rule": "bad"
+              }
+            ]
+          },
+          {
+            "text": "But I _ read, so I am happy.",
+            "gaps": [
+              {
+                "answers": [
+                  "can"
+                ],
+                "rule": "able"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A new city",
+        "options": [
+          "can",
+          "can't",
+          "should",
+          "shouldn't"
+        ],
+        "lines": [
+          {
+            "text": "— Where _ I buy a ticket?",
+            "gaps": [
+              {
+                "answers": [
+                  "can",
+                  "should"
+                ],
+                "rule": "wh"
+              }
+            ]
+          },
+          {
+            "text": "— You _ buy one at the station.",
+            "gaps": [
+              {
+                "answers": [
+                  "can",
+                  "should"
+                ],
+                "rule": "able"
+              }
+            ]
+          },
+          {
+            "text": "— _ I walk to the museum?",
+            "gaps": [
+              {
+                "answers": [
+                  "Can",
+                  "Should"
+                ],
+                "rule": "q"
+              }
+            ]
+          },
+          {
+            "text": "— Yes, but you _ go today. It is always full on Sundays.",
+            "gaps": [
+              {
+                "answers": [
+                  "shouldn't",
+                  "can't"
+                ],
+                "rule": "bad"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "At the pool",
+        "options": [
+          "must",
+          "mustn't",
+          "don't have to",
+          "can"
+        ],
+        "lines": [
+          {
+            "text": "You _ take a shower first. It is the rule.",
+            "gaps": [
+              {
+                "answers": [
+                  "must"
+                ],
+                "rule": "law"
+              }
+            ]
+          },
+          {
+            "text": "You _ run. The floor is wet.",
+            "gaps": [
+              {
+                "answers": [
+                  "mustn't"
+                ],
+                "rule": "ban"
+              }
+            ]
+          },
+          {
+            "text": "You _ bring a towel. We have towels here.",
+            "gaps": [
+              {
+                "answers": [
+                  "don't have to"
+                ],
+                "rule": "free"
+              }
+            ]
+          },
+          {
+            "text": "Small children _ swim here, but only with an adult.",
+            "gaps": [
+              {
+                "answers": [
+                  "can"
+                ],
+                "rule": "able"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "On the plane",
+        "options": [
+          "must",
+          "mustn't",
+          "don't have to",
+          "can"
+        ],
+        "lines": [
+          {
+            "text": "Everybody _ wear a seat belt.",
+            "gaps": [
+              {
+                "answers": [
+                  "must"
+                ],
+                "rule": "law"
+              }
+            ]
+          },
+          {
+            "text": "You _ stand up now. It is dangerous.",
+            "gaps": [
+              {
+                "answers": [
+                  "mustn't"
+                ],
+                "rule": "ban"
+              }
+            ]
+          },
+          {
+            "text": "You _ pay for water. It is free.",
+            "gaps": [
+              {
+                "answers": [
+                  "don't have to"
+                ],
+                "rule": "free"
+              }
+            ]
+          },
+          {
+            "text": "And you _ look out of the window!",
+            "gaps": [
+              {
+                "answers": [
+                  "can",
+                  "must"
+                ],
+                "rule": "able"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

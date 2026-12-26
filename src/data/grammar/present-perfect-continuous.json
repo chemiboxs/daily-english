@@ -1,0 +1,1352 @@
+{
+  "id": "present-perfect-continuous",
+  "title": "Present Perfect Continuous",
+  "group": "Tenses",
+  "part": "Present",
+  "example": "I have been waiting for an hour.",
+  "keywords": "tenses verbs have has been for since how long",
+  "explanation": {
+    "gist": "It began before now and is still going on, or it has just stopped.",
+    "line": {
+      "span": [
+        25,
+        76
+      ]
+    },
+    "uses": [
+      {
+        "title": "It is still going on",
+        "examples": [
+          "I have been waiting for an hour."
+        ]
+      },
+      {
+        "title": "How long?",
+        "examples": [
+          "How long have you been learning English?"
+        ]
+      },
+      {
+        "title": "It has just stopped, and we see it",
+        "examples": [
+          "Your hair is wet. Have you been swimming?"
+        ]
+      },
+      {
+        "title": "Many times lately",
+        "examples": [
+          "I have been sleeping badly this week."
+        ]
+      }
+    ],
+    "forms": [
+      {
+        "subjects": [
+          "I",
+          "You",
+          "We",
+          "They"
+        ],
+        "positive": "_ [have been] {working} all day.",
+        "negative": "_ [haven't been] {working} all day.",
+        "question": "[Have] _ [been] {working} all day?",
+        "answer": "Yes, _ have. / No, _ haven't."
+      },
+      {
+        "subjects": [
+          "He",
+          "She",
+          "It"
+        ],
+        "positive": "_ [has been] {working} all day.",
+        "negative": "_ [hasn't been] {working} all day.",
+        "question": "[Has] _ [been] {working} all day?",
+        "answer": "Yes, _ has. / No, _ hasn't."
+      }
+    ],
+    "notes": [
+      {
+        "title": "For and since",
+        "text": "“For” says how long: for two hours. “Since” says when it began: since Monday."
+      },
+      {
+        "title": "Verbs without -ing",
+        "text": "Know, like, be and have (a car) are not actions. They take Present Perfect: I have known her for years."
+      },
+      {
+        "title": "Short forms",
+        "text": "I've been waiting. She's been working."
+      }
+    ],
+    "signals": [
+      "for an hour",
+      "since Monday",
+      "how long",
+      "all day",
+      "lately"
+    ],
+    "mistakes": [
+      {
+        "wrong": "I am waiting for an hour.",
+        "right": "I have been waiting for an hour.",
+        "why": "It began before now, so “am” is not enough."
+      },
+      {
+        "wrong": "She has been work all day.",
+        "right": "She has been working all day.",
+        "why": "After “been” the verb takes -ing."
+      },
+      {
+        "wrong": "I have been waiting since two hours.",
+        "right": "I have been waiting for two hours.",
+        "why": "“For” says how long."
+      },
+      {
+        "wrong": "I have been knowing him for years.",
+        "right": "I have known him for years.",
+        "why": "“Know” is not an action."
+      }
+    ],
+    "compare": {
+      "with": "present-perfect",
+      "pairs": [
+        {
+          "own": "I have been reading this book.",
+          "ownWhy": "Maybe I have not finished it.",
+          "other": "I have read this book.",
+          "otherWhy": "I have finished it."
+        },
+        {
+          "own": "She has been baking all morning.",
+          "ownWhy": "We say how long.",
+          "other": "She has baked two cakes.",
+          "otherWhy": "We say how many."
+        }
+      ]
+    },
+    "links": [
+      {
+        "section": "mixups",
+        "text": "for and since"
+      }
+    ]
+  },
+  "rules": {
+    "has": "He, she and it take “has”. The others take “have”.",
+    "been": "Before the verb with -ing stands “have been” or “has been”.",
+    "ing": "After “been” the verb takes -ing.",
+    "still": "It began before now and is still going on, so “have been” or “has been” fits.",
+    "for": "“For” says how long: for two hours.",
+    "since": "“Since” says when it began: since Monday.",
+    "not": "“Not” stands after “have” or “has”.",
+    "q": "In a question “have” or “has” stands before the person.",
+    "wh": "First the question word, then “have” or “has”, then the person.",
+    "nodo": "No “do” or “did” here. “Have” or “has” is enough.",
+    "state": "It is not an action, so it takes no -ing.",
+    "many": "It says how many or how often, so Present Perfect fits.",
+    "now": "It is only about this moment, so Present Continuous fits."
+  },
+  "sort": [
+    {
+      "title": "For or since?",
+      "baskets": [
+        "for",
+        "since"
+      ],
+      "hints": [
+        "It says how long.",
+        "It says when it began."
+      ],
+      "items": [
+        {
+          "text": "two hours",
+          "basket": 0
+        },
+        {
+          "text": "a long time",
+          "basket": 0
+        },
+        {
+          "text": "ten minutes",
+          "basket": 0
+        },
+        {
+          "text": "three years",
+          "basket": 0
+        },
+        {
+          "text": "Monday",
+          "basket": 1
+        },
+        {
+          "text": "six o'clock",
+          "basket": 1
+        },
+        {
+          "text": "last summer",
+          "basket": 1
+        },
+        {
+          "text": "yesterday",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Only now, or for some time?",
+      "baskets": [
+        "I am",
+        "I have been"
+      ],
+      "hints": [
+        "It is only about this moment.",
+        "It began before now."
+      ],
+      "items": [
+        {
+          "text": "_ cooking right now.",
+          "basket": 0
+        },
+        {
+          "text": "_ reading at the moment.",
+          "basket": 0
+        },
+        {
+          "text": "_ leaving now. Goodbye!",
+          "basket": 0
+        },
+        {
+          "text": "_ writing to you right now.",
+          "basket": 0
+        },
+        {
+          "text": "_ waiting for an hour.",
+          "basket": 1
+        },
+        {
+          "text": "_ working since eight.",
+          "basket": 1
+        },
+        {
+          "text": "_ learning English for two years.",
+          "basket": 1
+        },
+        {
+          "text": "_ feeling bad since yesterday.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "How long, or how many?",
+      "baskets": [
+        "How long",
+        "How many"
+      ],
+      "hints": [
+        "It goes on for some time: “been” and -ing.",
+        "It is a result that we can count."
+      ],
+      "items": [
+        {
+          "text": "I have been writing all day",
+          "basket": 0
+        },
+        {
+          "text": "it has been raining for hours",
+          "basket": 0
+        },
+        {
+          "text": "they have been traveling for a month",
+          "basket": 0
+        },
+        {
+          "text": "she has been singing since noon",
+          "basket": 0
+        },
+        {
+          "text": "I have written three letters",
+          "basket": 1
+        },
+        {
+          "text": "she has called me twice",
+          "basket": 1
+        },
+        {
+          "text": "they have visited five cities",
+          "basket": 1
+        },
+        {
+          "text": "he has read two books",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "I _ for an hour.",
+        "answer": "have been waiting",
+        "rule": "been",
+        "wrong": [
+          {
+            "text": "have waiting",
+            "rule": "been"
+          },
+          {
+            "text": "have been wait",
+            "rule": "ing"
+          }
+        ]
+      },
+      {
+        "text": "She _ since eight.",
+        "answer": "has been working",
+        "rule": "has",
+        "wrong": [
+          {
+            "text": "have been working",
+            "rule": "has"
+          },
+          {
+            "text": "has working",
+            "rule": "been"
+          }
+        ]
+      },
+      {
+        "text": "It _ all day.",
+        "answer": "has been raining",
+        "rule": "ing",
+        "wrong": [
+          {
+            "text": "has been rain",
+            "rule": "ing"
+          },
+          {
+            "text": "have been raining",
+            "rule": "has"
+          }
+        ]
+      },
+      {
+        "text": "We _ English for two years.",
+        "answer": "have been learning",
+        "rule": "been",
+        "wrong": [
+          {
+            "text": "have learning",
+            "rule": "been"
+          },
+          {
+            "text": "has been learning",
+            "rule": "has"
+          }
+        ]
+      },
+      {
+        "text": "They _ all morning.",
+        "answer": "have been talking",
+        "rule": "ing",
+        "wrong": [
+          {
+            "text": "have been talk",
+            "rule": "ing"
+          },
+          {
+            "text": "has been talking",
+            "rule": "has"
+          }
+        ]
+      },
+      {
+        "text": "The baby _ for ten minutes.",
+        "answer": "has been crying",
+        "rule": "has",
+        "wrong": [
+          {
+            "text": "have been crying",
+            "rule": "has"
+          },
+          {
+            "text": "has crying",
+            "rule": "been"
+          }
+        ]
+      },
+      {
+        "text": "You _ too much lately.",
+        "answer": "have been working",
+        "rule": "has",
+        "wrong": [
+          {
+            "text": "has been working",
+            "rule": "has"
+          },
+          {
+            "text": "have been work",
+            "rule": "ing"
+          }
+        ]
+      },
+      {
+        "text": "He _ on the sofa all evening.",
+        "answer": "has been lying",
+        "rule": "been",
+        "wrong": [
+          {
+            "text": "has lying",
+            "rule": "been"
+          },
+          {
+            "text": "has been lie",
+            "rule": "ing"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "How long _ here?",
+        "answer": "have you been standing",
+        "rule": "wh",
+        "wrong": [
+          {
+            "text": "you have been standing",
+            "rule": "wh"
+          },
+          {
+            "text": "do you been standing",
+            "rule": "nodo"
+          }
+        ]
+      },
+      {
+        "text": "I have been waiting _ two hours.",
+        "answer": "for",
+        "rule": "for",
+        "wrong": [
+          {
+            "text": "since",
+            "rule": "for"
+          },
+          {
+            "text": "from",
+            "rule": "for"
+          }
+        ]
+      },
+      {
+        "text": "She has been sleeping _ noon.",
+        "answer": "since",
+        "rule": "since",
+        "wrong": [
+          {
+            "text": "for",
+            "rule": "since"
+          },
+          {
+            "text": "from",
+            "rule": "since"
+          }
+        ]
+      },
+      {
+        "text": "I _ well this week.",
+        "answer": "haven't been sleeping",
+        "rule": "not",
+        "wrong": [
+          {
+            "text": "haven't sleeping",
+            "rule": "been"
+          },
+          {
+            "text": "don't been sleeping",
+            "rule": "nodo"
+          }
+        ]
+      },
+      {
+        "text": "_ he been working all night?",
+        "answer": "Has",
+        "rule": "q",
+        "wrong": [
+          {
+            "text": "Have",
+            "rule": "has"
+          },
+          {
+            "text": "Did",
+            "rule": "nodo"
+          }
+        ]
+      },
+      {
+        "text": "Why _?",
+        "answer": "have they been shouting",
+        "rule": "wh",
+        "wrong": [
+          {
+            "text": "they have been shouting",
+            "rule": "wh"
+          },
+          {
+            "text": "did they been shouting",
+            "rule": "nodo"
+          }
+        ]
+      },
+      {
+        "text": "He _ to me. He is playing with his phone.",
+        "answer": "hasn't been listening",
+        "rule": "not",
+        "wrong": [
+          {
+            "text": "haven't been listening",
+            "rule": "has"
+          },
+          {
+            "text": "hasn't listening",
+            "rule": "been"
+          }
+        ]
+      },
+      {
+        "text": "We have been living here _ 2019.",
+        "answer": "since",
+        "rule": "since",
+        "wrong": [
+          {
+            "text": "for",
+            "rule": "since"
+          },
+          {
+            "text": "in",
+            "rule": "since"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "I _ him for ten years.",
+        "answer": "have known",
+        "rule": "state",
+        "wrong": [
+          {
+            "text": "have been knowing",
+            "rule": "state"
+          },
+          {
+            "text": "am knowing",
+            "rule": "state"
+          }
+        ]
+      },
+      {
+        "text": "Your eyes are red. _?",
+        "answer": "Have you been crying",
+        "rule": "q",
+        "wrong": [
+          {
+            "text": "Did you been crying",
+            "rule": "nodo"
+          },
+          {
+            "text": "You have been crying",
+            "rule": "q"
+          }
+        ]
+      },
+      {
+        "text": "She _ three cakes this morning.",
+        "answer": "has baked",
+        "rule": "many",
+        "wrong": [
+          {
+            "text": "has been baking",
+            "rule": "many"
+          },
+          {
+            "text": "have baked",
+            "rule": "has"
+          }
+        ]
+      },
+      {
+        "text": "I _ this car since 2020.",
+        "answer": "have had",
+        "rule": "state",
+        "wrong": [
+          {
+            "text": "have been having",
+            "rule": "state"
+          },
+          {
+            "text": "am having",
+            "rule": "state"
+          }
+        ]
+      },
+      {
+        "text": "We _ for this bus since eight! Where is it?",
+        "answer": "have been waiting",
+        "rule": "still",
+        "wrong": [
+          {
+            "text": "are waiting",
+            "rule": "still"
+          },
+          {
+            "text": "waiting",
+            "rule": "been"
+          }
+        ]
+      },
+      {
+        "text": "Be quiet, please. The baby _ now.",
+        "answer": "is sleeping",
+        "rule": "now",
+        "wrong": [
+          {
+            "text": "has been sleeping",
+            "rule": "now"
+          },
+          {
+            "text": "has sleeping",
+            "rule": "been"
+          }
+        ]
+      },
+      {
+        "text": "He _ me twice today.",
+        "answer": "has called",
+        "rule": "many",
+        "wrong": [
+          {
+            "text": "has been calling",
+            "rule": "many"
+          },
+          {
+            "text": "have called",
+            "rule": "has"
+          }
+        ]
+      },
+      {
+        "text": "It _ since Monday, and the river is very high.",
+        "answer": "has been raining",
+        "rule": "still",
+        "wrong": [
+          {
+            "text": "is raining",
+            "rule": "still"
+          },
+          {
+            "text": "rains",
+            "rule": "still"
+          }
+        ]
+      }
+    ]
+  ],
+  "change": [
+    [
+      {
+        "task": "negative",
+        "from": "I have been sleeping well.",
+        "to": [
+          "I haven't been sleeping well."
+        ],
+        "extra": [
+          "don't",
+          "sleep"
+        ],
+        "rule": "not"
+      },
+      {
+        "task": "negative",
+        "from": "She has been working today.",
+        "to": [
+          "She hasn't been working today."
+        ],
+        "extra": [
+          "doesn't",
+          "work"
+        ],
+        "rule": "not"
+      },
+      {
+        "task": "negative",
+        "from": "They have been listening.",
+        "to": [
+          "They haven't been listening."
+        ],
+        "extra": [
+          "don't",
+          "listen"
+        ],
+        "rule": "nodo"
+      },
+      {
+        "task": "negative",
+        "from": "It has been raining all day.",
+        "to": [
+          "It hasn't been raining all day."
+        ],
+        "extra": [
+          "isn't",
+          "rain"
+        ],
+        "rule": "not"
+      },
+      {
+        "task": "negative",
+        "from": "We have been talking about you.",
+        "to": [
+          "We haven't been talking about you."
+        ],
+        "extra": [
+          "didn't",
+          "talk"
+        ],
+        "rule": "nodo"
+      },
+      {
+        "task": "negative",
+        "from": "He has been eating well.",
+        "to": [
+          "He hasn't been eating well."
+        ],
+        "extra": [
+          "haven't",
+          "eat"
+        ],
+        "rule": "has"
+      }
+    ],
+    [
+      {
+        "task": "question",
+        "from": "You have been crying.",
+        "to": [
+          "Have you been crying?"
+        ],
+        "extra": [
+          "Are",
+          "cry"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "question",
+        "from": "She has been running.",
+        "to": [
+          "Has she been running?"
+        ],
+        "extra": [
+          "Is",
+          "run"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "question",
+        "from": "They have been fighting.",
+        "to": [
+          "Have they been fighting?"
+        ],
+        "extra": [
+          "Did",
+          "fight"
+        ],
+        "rule": "nodo"
+      },
+      {
+        "task": "question",
+        "from": "It has been snowing.",
+        "to": [
+          "Has it been snowing?"
+        ],
+        "extra": [
+          "Is",
+          "snow"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "question",
+        "from": "Tom has been using my phone.",
+        "to": [
+          "Has Tom been using my phone?"
+        ],
+        "extra": [
+          "Did",
+          "use"
+        ],
+        "rule": "nodo"
+      },
+      {
+        "task": "question",
+        "from": "The kids have been watching TV all day.",
+        "to": [
+          "Have the kids been watching TV all day?"
+        ],
+        "extra": [
+          "Has",
+          "watch"
+        ],
+        "rule": "has"
+      }
+    ],
+    [
+      {
+        "task": "ask",
+        "from": "She has been waiting for two hours.",
+        "about": "for two hours",
+        "to": [
+          "How long has she been waiting?"
+        ],
+        "rule": "wh"
+      },
+      {
+        "task": "ask",
+        "from": "They have been living in Paris.",
+        "about": "in Paris",
+        "to": [
+          "Where have they been living?"
+        ],
+        "rule": "wh"
+      },
+      {
+        "task": "ask",
+        "from": "He has been reading an old letter.",
+        "about": "an old letter",
+        "to": [
+          "What has he been reading?"
+        ],
+        "rule": "wh"
+      },
+      {
+        "task": "positive",
+        "from": "Has it been snowing since Monday?",
+        "to": [
+          "It has been snowing since Monday."
+        ],
+        "rule": "been"
+      },
+      {
+        "task": "negative",
+        "from": "I have been feeling well.",
+        "to": [
+          "I haven't been feeling well."
+        ],
+        "rule": "not"
+      },
+      {
+        "task": "question",
+        "from": "You have been working all night.",
+        "to": [
+          "Have you been working all night?"
+        ],
+        "rule": "q"
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "I have waiting for an hour.",
+        "wrong": "waiting",
+        "right": [
+          "been waiting",
+          "waited"
+        ],
+        "rule": "been"
+      },
+      {
+        "text": "She have been working all day.",
+        "wrong": "have",
+        "right": [
+          "has"
+        ],
+        "rule": "has"
+      },
+      {
+        "text": "It has been rain since Monday.",
+        "wrong": "rain",
+        "right": [
+          "raining"
+        ],
+        "rule": "ing"
+      },
+      {
+        "text": "They has been talking for hours.",
+        "wrong": "has",
+        "right": [
+          "have"
+        ],
+        "rule": "has"
+      },
+      {
+        "text": "We have been live here for a year.",
+        "wrong": "live",
+        "right": [
+          "living"
+        ],
+        "rule": "ing"
+      },
+      {
+        "text": "He has sleeping all morning.",
+        "wrong": "sleeping",
+        "right": [
+          "been sleeping",
+          "slept"
+        ],
+        "rule": "been"
+      }
+    ],
+    [
+      {
+        "text": "I have been waiting since two hours.",
+        "wrong": "since",
+        "right": [
+          "for"
+        ],
+        "rule": "for"
+      },
+      {
+        "text": "She has been sleeping for noon.",
+        "wrong": "for",
+        "right": [
+          "since"
+        ],
+        "rule": "since"
+      },
+      {
+        "text": "How long do you been learning English?",
+        "wrong": "do",
+        "right": [
+          "have"
+        ],
+        "rule": "nodo"
+      },
+      {
+        "text": "He hasn't been feeling well lately.",
+        "rule": "not"
+      },
+      {
+        "text": "Did you been crying?",
+        "wrong": "Did",
+        "right": [
+          "Have"
+        ],
+        "rule": "nodo"
+      },
+      {
+        "text": "Where you have been hiding?",
+        "wrong": "you have",
+        "right": [
+          "have you"
+        ],
+        "rule": "wh"
+      }
+    ],
+    [
+      {
+        "text": "I am waiting for this bus since eight.",
+        "wrong": "am",
+        "right": [
+          "have been"
+        ],
+        "rule": "still"
+      },
+      {
+        "text": "I have been knowing Anna for years.",
+        "wrong": "been knowing",
+        "right": [
+          "known"
+        ],
+        "rule": "state"
+      },
+      {
+        "text": "She has been writing five letters today.",
+        "wrong": "been writing",
+        "right": [
+          "written"
+        ],
+        "rule": "many"
+      },
+      {
+        "text": "We have been having this dog since May.",
+        "wrong": "been having",
+        "right": [
+          "had"
+        ],
+        "rule": "state"
+      },
+      {
+        "text": "It is raining for three days.",
+        "wrong": "is",
+        "right": [
+          "has been"
+        ],
+        "rule": "still"
+      },
+      {
+        "text": "They have been looking for you all day.",
+        "rule": "still"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "Still waiting",
+        "lines": [
+          {
+            "text": "We are at the station. I _ here for an hour.",
+            "gaps": [
+              {
+                "verb": "stand",
+                "answers": [
+                  "have been standing",
+                  "have stood"
+                ],
+                "rule": "been"
+              }
+            ]
+          },
+          {
+            "text": "My brother _ games on his phone all this time.",
+            "gaps": [
+              {
+                "verb": "play",
+                "answers": [
+                  "has been playing",
+                  "has played"
+                ],
+                "rule": "has"
+              }
+            ]
+          },
+          {
+            "text": "A baby _ for twenty minutes.",
+            "gaps": [
+              {
+                "verb": "cry",
+                "answers": [
+                  "has been crying",
+                  "has cried"
+                ],
+                "rule": "has"
+              }
+            ]
+          },
+          {
+            "text": "My parents _ about the train since noon.",
+            "gaps": [
+              {
+                "verb": "talk",
+                "answers": [
+                  "have been talking",
+                  "have talked"
+                ],
+                "rule": "ing"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A rainy week",
+        "lines": [
+          {
+            "text": "It _ since Monday.",
+            "gaps": [
+              {
+                "verb": "rain",
+                "answers": [
+                  "has been raining",
+                  "has rained"
+                ],
+                "rule": "has"
+              }
+            ]
+          },
+          {
+            "text": "We _ board games all week.",
+            "gaps": [
+              {
+                "verb": "play",
+                "answers": [
+                  "have been playing",
+                  "have played"
+                ],
+                "rule": "been"
+              }
+            ]
+          },
+          {
+            "text": "Dad _ soup every day.",
+            "gaps": [
+              {
+                "verb": "cook",
+                "answers": [
+                  "has been cooking",
+                  "has cooked"
+                ],
+                "rule": "has"
+              }
+            ]
+          },
+          {
+            "text": "And I _ too much!",
+            "gaps": [
+              {
+                "verb": "eat",
+                "answers": [
+                  "have been eating",
+                  "have eaten"
+                ],
+                "rule": "ing"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Where were you?",
+        "lines": [
+          {
+            "text": "— Finally! We _ for you since six.",
+            "gaps": [
+              {
+                "verb": "wait",
+                "answers": [
+                  "have been waiting",
+                  "have waited"
+                ],
+                "rule": "been"
+              }
+            ]
+          },
+          {
+            "text": "— Sorry! I _ for a taxi all this time.",
+            "gaps": [
+              {
+                "verb": "look",
+                "answers": [
+                  "have been looking",
+                  "have looked"
+                ],
+                "rule": "been"
+              }
+            ]
+          },
+          {
+            "text": "— How long _?",
+            "gaps": [
+              {
+                "verb": "you / look",
+                "answers": [
+                  "have you been looking",
+                  "have you looked"
+                ],
+                "rule": "wh"
+              }
+            ]
+          },
+          {
+            "text": "— For an hour! And my phone _ since yesterday.",
+            "gaps": [
+              {
+                "verb": "not / work",
+                "answers": [
+                  "hasn't been working",
+                  "hasn't worked"
+                ],
+                "rule": "not"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Tired eyes",
+        "lines": [
+          {
+            "text": "— You look tired. _ well lately?",
+            "gaps": [
+              {
+                "verb": "you / sleep",
+                "answers": [
+                  "Have you been sleeping",
+                  "Have you slept",
+                  "Are you sleeping"
+                ],
+                "rule": "q"
+              }
+            ]
+          },
+          {
+            "text": "— No, I _ well lately.",
+            "gaps": [
+              {
+                "verb": "not / sleep",
+                "answers": [
+                  "haven't been sleeping",
+                  "haven't slept",
+                  "am not sleeping"
+                ],
+                "rule": "not"
+              }
+            ]
+          },
+          {
+            "text": "— What _ at night?",
+            "gaps": [
+              {
+                "verb": "you / do",
+                "answers": [
+                  "have you been doing",
+                  "are you doing",
+                  "do you do"
+                ],
+                "rule": "wh"
+              }
+            ]
+          },
+          {
+            "text": "— I _ a very long book.",
+            "gaps": [
+              {
+                "verb": "read",
+                "answers": [
+                  "have been reading",
+                  "am reading"
+                ],
+                "rule": "been"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "In the kitchen",
+        "lines": [
+          {
+            "text": "Mom _ in the kitchen since morning.",
+            "gaps": [
+              {
+                "verb": "work",
+                "answers": [
+                  "has been working",
+                  "has worked"
+                ],
+                "rule": "still"
+              }
+            ]
+          },
+          {
+            "text": "She _ two cakes and a pie so far.",
+            "gaps": [
+              {
+                "verb": "bake",
+                "answers": [
+                  "has baked"
+                ],
+                "rule": "many"
+              }
+            ]
+          },
+          {
+            "text": "My brother _ at them for an hour.",
+            "gaps": [
+              {
+                "verb": "look",
+                "answers": [
+                  "has been looking",
+                  "has looked"
+                ],
+                "rule": "still"
+              }
+            ]
+          },
+          {
+            "text": "Look, he _ a piece right now!",
+            "gaps": [
+              {
+                "verb": "take",
+                "answers": [
+                  "is taking"
+                ],
+                "rule": "now"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "An old friend",
+        "lines": [
+          {
+            "text": "I _ Emma for ten years.",
+            "gaps": [
+              {
+                "verb": "know",
+                "answers": [
+                  "have known"
+                ],
+                "rule": "state"
+              }
+            ]
+          },
+          {
+            "text": "We _ tennis together since school.",
+            "gaps": [
+              {
+                "verb": "play",
+                "answers": [
+                  "have been playing",
+                  "have played"
+                ],
+                "rule": "still"
+              }
+            ]
+          },
+          {
+            "text": "She _ three prizes so far.",
+            "gaps": [
+              {
+                "verb": "win",
+                "answers": [
+                  "has won"
+                ],
+                "rule": "many"
+              }
+            ]
+          },
+          {
+            "text": "It _ since Monday, so we are playing cards this week.",
+            "gaps": [
+              {
+                "verb": "rain",
+                "answers": [
+                  "has been raining",
+                  "has rained"
+                ],
+                "rule": "still"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

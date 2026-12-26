@@ -1,0 +1,667 @@
+[
+  {
+    "id": "6049",
+    "ukrainian": "бронювання (столика, номера)",
+    "english": "reservation",
+    "phrases": [
+      "Do you have a reservation?",
+      "I have a reservation for seven o'clock.",
+      "We made a reservation at the new restaurant.",
+      "You don't need a reservation on Mondays.",
+      "The reservation is in my name.",
+      "I called to cancel our reservation."
+    ]
+  },
+  {
+    "id": "6050",
+    "ukrainian": "багаж",
+    "english": "luggage",
+    "phrases": [
+      "My luggage is very heavy.",
+      "Where can I leave my luggage?",
+      "The airline lost our luggage.",
+      "He helped me with my luggage.",
+      "Is this all your luggage?",
+      "We are waiting for our luggage."
+    ]
+  },
+  {
+    "id": "6051",
+    "ukrainian": "затримка; затримувати",
+    "english": "delay",
+    "phrases": [
+      "There is a delay of two hours.",
+      "Our flight was delayed.",
+      "Sorry for the delay.",
+      "The snow delayed the train.",
+      "We left without any delay.",
+      "What is the reason for the delay?"
+    ]
+  },
+  {
+    "id": "6052",
+    "ukrainian": "відправлення, виліт",
+    "english": "departure",
+    "phrases": [
+      "Our departure is at noon.",
+      "Be here an hour before departure.",
+      "The departure was delayed because of the storm.",
+      "Check the departure time.",
+      "After her departure the house was quiet.",
+      "The departures are on this screen."
+    ]
+  },
+  {
+    "id": "6053",
+    "ukrainian": "прибуття, приїзд",
+    "english": "arrival",
+    "phrases": [
+      "We are waiting for their arrival.",
+      "What is the arrival time?",
+      "On arrival you will get a key.",
+      "The whole town knew about her arrival.",
+      "The arrival of spring makes me happy.",
+      "Call me after your arrival."
+    ]
+  },
+  {
+    "id": "6054",
+    "ukrainian": "митниця",
+    "english": "customs",
+    "phrases": [
+      "We went through customs.",
+      "The customs officer opened my bag.",
+      "It took an hour to get through customs.",
+      "Customs is on the left.",
+      "They stopped him at customs.",
+      "You can't take meat through customs."
+    ]
+  },
+  {
+    "id": "6055",
+    "ukrainian": "кордон",
+    "english": "border",
+    "phrases": [
+      "We crossed the border at night.",
+      "The river is the border between the two countries.",
+      "They checked our passports at the border.",
+      "Her village is near the border.",
+      "There was a long line at the border.",
+      "The border is open all day."
+    ]
+  },
+  {
+    "id": "6056",
+    "ukrainian": "віза",
+    "english": "visa",
+    "phrases": [
+      "Do I need a visa?",
+      "My visa ends in June.",
+      "She got her visa in a week.",
+      "You can't go there without a visa.",
+      "He applied for a student visa.",
+      "The visa is in my passport."
+    ]
+  },
+  {
+    "id": "6057",
+    "ukrainian": "платформа, перон",
+    "english": "platform",
+    "phrases": [
+      "The train leaves from platform three.",
+      "We ran to the wrong platform.",
+      "Wait for me on the platform.",
+      "The platform was full of people.",
+      "Which platform is it?",
+      "She stood on the platform and waved."
+    ]
+  },
+  {
+    "id": "6058",
+    "ukrainian": "місце призначення",
+    "english": "destination",
+    "phrases": [
+      "We have reached our destination.",
+      "Paris is a popular destination.",
+      "What is your destination?",
+      "It took ten hours to get to our destination.",
+      "The island is a perfect destination for families.",
+      "Write your destination here."
+    ]
+  },
+  {
+    "id": "6059",
+    "ukrainian": "хостел",
+    "english": "hostel",
+    "phrases": [
+      "We stayed at a hostel.",
+      "The hostel has a big kitchen.",
+      "A hostel is cheaper than a hotel.",
+      "I met Jack at a hostel in Rome.",
+      "There were six beds in our hostel room.",
+      "The hostel is five minutes from the station."
+    ]
+  },
+  {
+    "id": "6060",
+    "ukrainian": "гід; путівник",
+    "english": "guide",
+    "phrases": [
+      "Our guide knew everything about the castle.",
+      "Follow the guide, please.",
+      "I bought a guide to London.",
+      "The guide spoke very fast.",
+      "She works as a mountain guide.",
+      "This guide has good maps."
+    ]
+  },
+  {
+    "id": "6061",
+    "ukrainian": "огляд визначних місць",
+    "english": "sightseeing",
+    "phrases": [
+      "We went sightseeing in the morning.",
+      "I love sightseeing.",
+      "After a day of sightseeing my feet hurt.",
+      "The bus is great for sightseeing.",
+      "We had no time for sightseeing.",
+      "Let's do some sightseeing tomorrow."
+    ]
+  },
+  {
+    "id": "6062",
+    "ukrainian": "сувенір",
+    "english": "souvenir",
+    "phrases": [
+      "I bought a souvenir for my mom.",
+      "The souvenirs here are expensive.",
+      "This cup is a souvenir from Rome.",
+      "Do you want a souvenir?",
+      "We went to a souvenir shop.",
+      "He brings me a souvenir from every trip."
+    ]
+  },
+  {
+    "id": "6063",
+    "ukrainian": "валюта",
+    "english": "currency",
+    "phrases": [
+      "What currency do they use here?",
+      "The euro is the currency of many countries.",
+      "You can change your currency at the bank.",
+      "I don't have any local currency.",
+      "Every country in the game has its own currency.",
+      "The app shows prices in any currency."
+    ]
+  },
+  {
+    "id": "6064",
+    "ukrainian": "за кордоном, за кордон",
+    "english": "abroad",
+    "phrases": [
+      "She lives abroad.",
+      "I have never been abroad.",
+      "We go abroad every summer.",
+      "He wants to study abroad.",
+      "My brother works abroad.",
+      "It was my first trip abroad."
+    ]
+  },
+  {
+    "id": "6065",
+    "ukrainian": "прямий (без пересадок)",
+    "english": "direct",
+    "phrases": [
+      "Is there a direct flight to Rome?",
+      "This is the most direct way.",
+      "We took a direct train.",
+      "The direct bus is faster.",
+      "I like her direct answers.",
+      "There are no direct flights on Sundays."
+    ]
+  },
+  {
+    "id": "6066",
+    "ukrainian": "плата за проїзд",
+    "english": "fare",
+    "phrases": [
+      "The bus fare is two dollars.",
+      "How much is the fare?",
+      "Children pay half fare.",
+      "The taxi fare was very high.",
+      "Fares went up in January.",
+      "I don't have enough money for the fare."
+    ]
+  },
+  {
+    "id": "6067",
+    "ukrainian": "прохід (між рядами)",
+    "english": "aisle",
+    "phrases": [
+      "I'd like an aisle seat.",
+      "Don't leave your bag in the aisle.",
+      "The milk is in the next aisle.",
+      "He walked down the aisle.",
+      "A child was running in the aisle.",
+      "The bread is in aisle five."
+    ]
+  },
+  {
+    "id": "6068",
+    "ukrainian": "краєвид, вид",
+    "english": "view",
+    "phrases": [
+      "The view from the top is amazing.",
+      "Our room has a sea view.",
+      "What a beautiful view!",
+      "The tree blocks the view.",
+      "We stopped to enjoy the view.",
+      "I'd like a room with a view."
+    ]
+  },
+  {
+    "id": "6069",
+    "ukrainian": "маршрут",
+    "english": "route",
+    "phrases": [
+      "This is the shortest route.",
+      "Which route did you take?",
+      "The app shows the best route.",
+      "We changed our route because of the snow.",
+      "The bus route goes past my house.",
+      "He runs the same route every day."
+    ]
+  },
+  {
+    "id": "6070",
+    "ukrainian": "рух машин; затори",
+    "english": "traffic",
+    "phrases": [
+      "The traffic is terrible today.",
+      "Sorry I'm late. There was a lot of traffic.",
+      "There is no traffic at night.",
+      "We were stuck in traffic for an hour.",
+      "The traffic on this road is slow.",
+      "Look out for traffic when you cross."
+    ]
+  },
+  {
+    "id": "6071",
+    "ukrainian": "шосе, автомагістраль",
+    "english": "highway",
+    "phrases": [
+      "We drove on the highway for two hours.",
+      "The highway is closed.",
+      "There was an accident on the highway.",
+      "You can't ride a bike on the highway.",
+      "The new highway goes to the sea.",
+      "The house is too close to the highway."
+    ]
+  },
+  {
+    "id": "6072",
+    "ukrainian": "орендувати, брати напрокат; орендна плата",
+    "english": "rent",
+    "phrases": [
+      "We rented a car for the weekend.",
+      "The rent is too high.",
+      "I want to rent a small apartment.",
+      "You can rent bikes here.",
+      "She pays the rent on the first of the month.",
+      "They rented a house by the lake."
+    ]
+  },
+  {
+    "id": "6073",
+    "ukrainian": "автозаправка",
+    "english": "gas station",
+    "british": [
+      "petrol station"
+    ],
+    "phrases": [
+      "Let's stop at the gas station.",
+      "The gas station is open all night.",
+      "I bought a sandwich at the gas station.",
+      "Where is the nearest gas station?",
+      "He works at a gas station.",
+      "There is no gas station for fifty miles."
+    ]
+  },
+  {
+    "id": "6074",
+    "ukrainian": "двигун",
+    "english": "engine",
+    "phrases": [
+      "The engine makes a strange noise.",
+      "Turn off the engine.",
+      "The engine won't start.",
+      "This boat has a powerful engine.",
+      "He knows how to fix an engine.",
+      "The engine is too hot."
+    ]
+  },
+  {
+    "id": "6075",
+    "ukrainian": "шина (колеса)",
+    "english": "tire",
+    "british": [
+      "tyre"
+    ],
+    "phrases": [
+      "We have a flat tire.",
+      "He changed the tire in the rain.",
+      "The tires are old.",
+      "My bike needs a new tire.",
+      "The tire is flat again!",
+      "You need winter tires in the mountains."
+    ]
+  },
+  {
+    "id": "6076",
+    "ukrainian": "чек, квитанція",
+    "english": "receipt",
+    "phrases": [
+      "Can I have a receipt, please?",
+      "Keep the receipt.",
+      "I can't find the receipt.",
+      "The receipt is in the bag.",
+      "You need a receipt to return the shoes.",
+      "He threw away the receipt."
+    ]
+  },
+  {
+    "id": "6077",
+    "ukrainian": "повернення грошей",
+    "english": "refund",
+    "phrases": [
+      "I'd like a refund, please.",
+      "They gave me a full refund.",
+      "You can't get a refund without a receipt.",
+      "I got my refund in three days.",
+      "She asked for a refund.",
+      "We don't give refunds on tickets."
+    ]
+  },
+  {
+    "id": "6078",
+    "ukrainian": "обмінювати",
+    "english": "exchange",
+    "phrases": [
+      "Can I exchange this shirt for a bigger one?",
+      "I exchanged some money at the airport.",
+      "We exchanged phone numbers.",
+      "You can exchange it within two weeks.",
+      "They exchange presents every year.",
+      "I want to exchange these shoes."
+    ]
+  },
+  {
+    "id": "6079",
+    "ukrainian": "обслуговування; послуга",
+    "english": "service",
+    "phrases": [
+      "The service here is excellent.",
+      "The service was slow, but the food was good.",
+      "Is service included?",
+      "The hotel offers a free taxi service.",
+      "We complained about the service.",
+      "There is no bus service on Sundays."
+    ]
+  },
+  {
+    "id": "6080",
+    "ukrainian": "власник житла (який його здає)",
+    "english": "landlord",
+    "phrases": [
+      "My landlord lives upstairs.",
+      "The landlord fixed the door.",
+      "Call the landlord if the heating breaks.",
+      "Our landlord doesn't allow pets.",
+      "I pay the landlord every month.",
+      "She has a very kind landlord."
+    ]
+  },
+  {
+    "id": "6081",
+    "ukrainian": "застава; завдаток",
+    "english": "deposit",
+    "phrases": [
+      "You have to pay a deposit.",
+      "We got our deposit back.",
+      "The deposit is two hundred dollars.",
+      "I lost my deposit because I broke the window.",
+      "Is there a deposit for the bikes?",
+      "He paid the deposit in cash."
+    ]
+  },
+  {
+    "id": "6082",
+    "ukrainian": "рахунок (до сплати)",
+    "english": "bill",
+    "phrases": [
+      "Can we have the bill, please?",
+      "The phone bill was very high.",
+      "Who paid the bill?",
+      "I forgot to pay the electricity bill.",
+      "We split the bill.",
+      "There is a mistake in the bill."
+    ]
+  },
+  {
+    "id": "6083",
+    "ukrainian": "район, околиця",
+    "english": "neighborhood",
+    "british": [
+      "neighbourhood"
+    ],
+    "phrases": [
+      "We live in a quiet neighborhood.",
+      "There are two parks in my neighborhood.",
+      "Everybody in the neighborhood knows her.",
+      "Is it a safe neighborhood?",
+      "A new café opened in our neighborhood.",
+      "We walked around the neighborhood."
+    ]
+  },
+  {
+    "id": "6084",
+    "ukrainian": "електрика",
+    "english": "electricity",
+    "phrases": [
+      "We had no electricity for two days.",
+      "The electricity went out during the storm.",
+      "This lamp uses very little electricity.",
+      "The house has no electricity.",
+      "Turn off the lights to save electricity.",
+      "When will the electricity come back?"
+    ]
+  },
+  {
+    "id": "6085",
+    "ukrainian": "опалення",
+    "english": "heating",
+    "phrases": [
+      "The heating is broken.",
+      "Turn on the heating, please.",
+      "We have no heating in the bathroom.",
+      "The heating starts in October.",
+      "It's cold because the heating is off.",
+      "The new heating is very quiet."
+    ]
+  },
+  {
+    "id": "6086",
+    "ukrainian": "меблі",
+    "english": "furniture",
+    "phrases": [
+      "We bought new furniture.",
+      "The furniture is made of wood.",
+      "There was no furniture in the room.",
+      "He makes furniture.",
+      "The cat ruined our furniture.",
+      "We moved the furniture to dance."
+    ]
+  },
+  {
+    "id": "6087",
+    "ukrainian": "знижка",
+    "english": "discount",
+    "phrases": [
+      "Is there a discount for students?",
+      "I got a big discount.",
+      "The shop gives a ten percent discount.",
+      "We bought it at a discount.",
+      "The discount ends today.",
+      "Can you give me a discount?"
+    ]
+  },
+  {
+    "id": "6088",
+    "ukrainian": "доставка",
+    "english": "delivery",
+    "phrases": [
+      "Delivery is free.",
+      "The delivery took three days.",
+      "I am waiting for a delivery.",
+      "The pizza delivery was very quick.",
+      "You can pay on delivery.",
+      "There are no deliveries on Sunday."
+    ]
+  },
+  {
+    "id": "6089",
+    "ukrainian": "якість",
+    "english": "quality",
+    "phrases": [
+      "The quality is very good.",
+      "These shoes are of high quality.",
+      "I care about quality, not the price.",
+      "The sound quality is terrible.",
+      "The quality of the food was poor.",
+      "Good quality costs more."
+    ]
+  },
+  {
+    "id": "6090",
+    "ukrainian": "бренд, марка",
+    "english": "brand",
+    "phrases": [
+      "What brand is your phone?",
+      "This is a famous brand.",
+      "I always buy the same brand.",
+      "The brand is popular with teenagers.",
+      "I don't care about brands.",
+      "It's a new brand of juice."
+    ]
+  },
+  {
+    "id": "6091",
+    "ukrainian": "посадковий талон",
+    "english": "boarding pass",
+    "phrases": [
+      "Show me your boarding pass, please.",
+      "I have my boarding pass on my phone.",
+      "Where is my boarding pass?",
+      "The gate number is on your boarding pass.",
+      "She printed two boarding passes.",
+      "You can't get on the plane without a boarding pass."
+    ]
+  },
+  {
+    "id": "6092",
+    "ukrainian": "сусід по кімнаті (квартирі)",
+    "english": "roommate",
+    "british": [
+      "flatmate"
+    ],
+    "phrases": [
+      "My roommate is very messy.",
+      "I'm looking for a roommate.",
+      "Her roommate cooks every night.",
+      "My roommate and I share the bills.",
+      "We were roommates in college.",
+      "My roommate never washes the dishes!"
+    ]
+  },
+  {
+    "id": "6093",
+    "ukrainian": "втома після перельоту (через різницю в часі)",
+    "english": "jet lag",
+    "phrases": [
+      "I have terrible jet lag.",
+      "The jet lag lasted three days.",
+      "I woke up at four because of jet lag.",
+      "How do you deal with jet lag?",
+      "Sleep on the plane, and you won't get jet lag.",
+      "I never get jet lag."
+    ]
+  },
+  {
+    "id": "6094",
+    "ukrainian": "ручна поклажа",
+    "english": "carry-on",
+    "phrases": [
+      "I only have a carry-on.",
+      "Is this too big for a carry-on?",
+      "Put your laptop in your carry-on.",
+      "You can take one carry-on for free.",
+      "My carry-on is under the seat.",
+      "She travels with just a carry-on."
+    ]
+  },
+  {
+    "id": "6095",
+    "ukrainian": "поїздка туди й назад",
+    "english": "round trip",
+    "british": [
+      "return trip"
+    ],
+    "phrases": [
+      "The round trip costs forty dollars.",
+      "The round trip takes two hours.",
+      "Is it cheaper to buy a round trip?",
+      "We made the round trip in one day.",
+      "I'd like a round trip to London, please.",
+      "Do I need a round trip ticket?"
+    ]
+  },
+  {
+    "id": "6096",
+    "ukrainian": "розпроданий",
+    "english": "sold out",
+    "phrases": [
+      "The tickets are sold out.",
+      "Sorry, we're sold out.",
+      "The concert sold out in an hour.",
+      "That game is sold out everywhere.",
+      "The bread was already sold out.",
+      "The show is sold out until May."
+    ]
+  },
+  {
+    "id": "6097",
+    "ukrainian": "переповнений людьми",
+    "english": "crowded",
+    "phrases": [
+      "The bus was so crowded!",
+      "The beach is crowded in July.",
+      "I don't like crowded places.",
+      "It gets crowded after five.",
+      "The store was crowded because of the sale.",
+      "Let's go somewhere less crowded."
+    ]
+  },
+  {
+    "id": "6098",
+    "ukrainian": "прання; білизна для прання",
+    "english": "laundry",
+    "phrases": [
+      "I need to do the laundry.",
+      "Is there a place to do laundry here?",
+      "My laundry is still wet.",
+      "He hates doing laundry.",
+      "There's a pile of laundry on the floor.",
+      "Whose turn is it to do the laundry?"
+    ]
+  }
+]

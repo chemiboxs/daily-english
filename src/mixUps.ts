@@ -1,6 +1,7 @@
 import { findGap } from './sentences';
 import { MixUp, MixUpWord } from './types/vocabulary';
 import { SentencePart } from './utils/gap';
+import { shuffle } from './utils/shuffle';
 
 export type QuestionStep = 'choose' | 'listen' | 'write';
 
@@ -14,19 +15,13 @@ export interface Question {
 /** With one question per word the last answer would be clear without reading, so there is at least one more. */
 const MIN_TAPS = 3;
 
-const shuffle = <T>(items: T[]): T[] =>
-  items
-    .map(item => ({ item, order: Math.random() }))
-    .sort((a, b) => a.order - b.order)
-    .map(({ item }) => item);
-
 /** Gives the sentences of a group one by one, so that they repeat as late as possible. */
 export const createQuestions = (group: MixUp) => {
   const unused = new Map<MixUpWord, string[]>();
 
   const create = (step: QuestionStep, word: MixUpWord): Question => {
     const [phrase, ...rest] = unused.get(word) ?? [];
-    // The first sentence is already known from the "Meet" step
+    // The first sentence is already known from the "Look" step
     if (!phrase) unused.set(word, shuffle(word.phrases.slice(1)));
     if (!phrase) return create(step, word);
     unused.set(word, rest);

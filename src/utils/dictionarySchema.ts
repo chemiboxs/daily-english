@@ -1,18 +1,36 @@
-import type { IrregularVerb, MixUp, Mode, Word } from '../types/vocabulary';
+import type { IrregularVerb, Letter, MixUp, Mode, PrepositionGroup, ShadowText, TalkSet, Word } from '../types/vocabulary';
 
 /** Used by the app when it loads the JSON files and by vite.config.ts, where any problem fails the build. */
 export type ParsedDictionary =
   | { mode: 'words' | 'phrases'; items: Word[]; problems: string[] }
+  | { mode: 'letters'; items: Letter[]; problems: string[] }
+  | { mode: 'shadowing'; items: ShadowText[]; problems: string[] }
   | { mode: 'irregular'; items: IrregularVerb[]; problems: string[] }
-  | { mode: 'mixups'; items: MixUp[]; problems: string[] };
+  | { mode: 'mixups'; items: MixUp[]; problems: string[] }
+  | { mode: 'talk'; items: TalkSet[]; problems: string[] }
+  | { mode: 'prepositions'; items: PrepositionGroup[]; problems: string[] };
+
+/**
+ * "prepositions-1.json" -> "prepositions 1", "phrasal-verbs-2.phrases.json" -> "phrasal verbs 2.phrases".
+ * Progress in the browser is saved under these names, so they must never change.
+ */
+export const getDictionaryName = (file: string): string =>
+  file.replace(/\.json$/, '').replace(/-(?=\d)/, ' ').replace(/^phrasal-verbs/, 'phrasal verbs');
 
 export const getDictionaryMode = (name: string): Mode | null => {
   if (name.includes('.irreg')) return 'irregular';
   if (name.includes('.phrases')) return 'phrases';
   if (name.includes('vocabulary')) return 'words';
   if (name.includes('mix-ups')) return 'mixups';
+  if (name.startsWith('talk ')) return 'talk';
+  if (name.startsWith('prepositions ')) return 'prepositions';
+  if (name.startsWith('alphabet ')) return 'letters';
+  if (name.startsWith('shadowing ')) return 'shadowing';
   return null;
 };
+
+/** What the voice says for a letter. A change needs new recordings. */
+const getLetterSpeech = (letter: string): string => letter;
 
 type Fields = Record<string, unknown>;
 
@@ -29,10 +47,14 @@ const isWord = (item: unknown): item is Word =>
   isText(item.id) &&
   isText(item.ukrainian) &&
   isText(item.english) &&
-  isOptionalText(item.emoji) &&
   isOptionalTextList(item.alternatives) &&
   isOptionalTextList(item.british) &&
-  isOptionalTextList(item.phrases);
+  isOptionalTextList(item.phrases) &&
+  isOptionalText(item.meaning) &&
+  isOptionalTextList(item.wrongMeanings);
+
+const isLetter = (item: unknown): item is Omit<Letter, 'speech'> =>
+  isFields(item) && isOptionalText(item.tip) && isWord(item) && /^[A-Z]$/.test(item.english);
 
 const isVerb = (item: unknown): item is IrregularVerb =>
   isFields(item) &&
@@ -62,6 +84,75 @@ const isMixUp = (item: unknown): item is MixUp =>
       word.phrases.length > 1 &&
       word.phrases.every(isText)
   );
+
+const isTextList = (value: unknown, atLeast: number): value is string[] =>
+  Array.isArray(value) && value.length >= atLeast && value.every(isText);
+
+const isShadowText = (item: unknown): item is ShadowText =>
+  isFields(item) &&
+  isText(item.id) &&
+  isText(item.english) &&
+  isText(item.ukrainian) &&
+  isText(item.source) &&
+  isTextList(item.easy, 2) &&
+  isTextList(item.original, 2);
+
+/** The reply must contain the expression exactly once, or there is no gap to fill. */
+const isTalkLine = (value: unknown, english: string): boolean =>
+  isFields(value) &&
+  isText(value.line) &&
+  isText(value.reply) &&
+  isOptionalText(value.ukrainian) &&
+  value.reply.toLowerCase().split(english.toLowerCase()).length === 2;
+
+const isTalk = (item: unknown): boolean => {
+  if (!isFields(item) || !isText(item.english)) return false;
+  const { english, choice, talks } = item;
+  return (
+    isText(item.ukrainian) &&
+    isOptionalText(item.tip) &&
+    isText(item.meaning) &&
+    isTextList(item.wrongMeanings, 2) &&
+    isTalkLine(choice, english) &&
+    isFields(choice) &&
+    isText(choice.situation) &&
+    isTextList(choice.wrongReplies, 2) &&
+    Array.isArray(talks) &&
+    talks.length > 2 &&
+    talks.every(talk => isTalkLine(talk, english)) &&
+    isText(talks[1].ukrainian)
+  );
+};
+
+const isTalkSet = (item: unknown): item is TalkSet =>
+  isFields(item) && isText(item.id) && Array.isArray(item.items) && item.items.length > 1 && item.items.every(isTalk);
+
+const countPlaces = (phrase: string, word: string): number =>
+  ` ${phrase.toLowerCase().replace(/[^\p{L}\d'’-]+/gu, ' ')} `.split(` ${word} `).length - 1;
+
+/** Every sentence has the preposition exactly once. The first is for "Meet", the others for the three exercises. */
+const isPrepositionWord = (word: unknown): boolean =>
+  isFields(word) &&
+  isText(word.english) &&
+  isText(word.ukrainian) &&
+  isTextList(word.phrases, 4) &&
+  word.phrases.every(phrase => countPlaces(phrase, word.english as string) === 1) &&
+  (word.short === undefined || (isTextList(word.short, 3) && word.short.every(text => text.split('_').length === 2)));
+
+const isFact = (fact: unknown): boolean =>
+  isFields(fact) && isText(fact.text) && typeof fact.isTrue === 'boolean' && (fact.isTrue || isText(fact.right));
+
+const isPrepositionGroup = (item: unknown): item is PrepositionGroup =>
+  isFields(item) &&
+  isText(item.id) &&
+  isText(item.tip) &&
+  Array.isArray(item.words) &&
+  item.words.length > 1 &&
+  item.words.every(isPrepositionWord) &&
+  new Set(item.words.map(word => word.short === undefined)).size === 1 &&
+  Array.isArray(item.facts) &&
+  item.facts.length > 1 &&
+  item.facts.every(isFact);
 
 /** Keeps valid items with unique ids and describes everything it had to drop. */
 const keepValid = <T extends { id: string }>(
@@ -110,8 +201,15 @@ export const parseDictionary = (name: string, data: unknown): ParsedDictionary |
   const mode = getDictionaryMode(name);
   if (!mode) return null;
   const problems: string[] = [];
+  if (mode === 'letters') {
+    const letters = keepValid(data, isLetter, problems);
+    return { mode, items: letters.map(item => ({ ...item, speech: getLetterSpeech(item.english) })), problems };
+  }
+  if (mode === 'shadowing') return { mode, items: keepValid(data, isShadowText, problems), problems };
   if (mode === 'irregular') return { mode, items: keepValid(data, isVerb, problems), problems };
   if (mode === 'mixups') return { mode, items: keepValid(data, isMixUp, problems), problems };
+  if (mode === 'prepositions') return { mode, items: keepValid(data, isPrepositionGroup, problems), problems };
+  if (mode === 'talk') return { mode, items: keepValid(data, isTalkSet, problems), problems };
   const items = keepValid(data, isWord, problems);
   findAmbiguousPrompts(items, problems);
   return { mode, items, problems };

@@ -1,16 +1,17 @@
-import React, { useMemo } from 'react';
+import React from 'react';
 import { useFitText } from '../hooks/useFitText';
-import { pickVerbSentence } from '../sentences';
+import { canFocusField, useQuietFocus } from '../hooks/useQuietFocus';
+import { VERB_FORMS, VerbSentence } from '../sentences';
 import { SentenceMode } from '../settings';
 import { IrregularVerb, VerbForm } from '../types/vocabulary';
 import { SentenceText } from './SentenceText';
 import { SpeakButton } from './SpeakButton';
 
-const LABELS: Record<VerbForm, string> = { base: 'Base form', past: 'Past', participle: 'Past participle' };
-
 interface VerbFormFieldProps {
   verb: IrregularVerb;
   form: VerbForm;
+  /** With a gap for this form. */
+  sentence?: VerbSentence;
   value: string;
   onChange: (value: string) => void;
   state: 'neutral' | 'wrong' | 'correct' | 'shown';
@@ -25,21 +26,22 @@ const STATES = {
 };
 
 /** One form of the verb: its sentence with a gap and the input for it. */
-export const VerbFormField: React.FC<VerbFormFieldProps> = ({ verb, form, value, onChange, state, sentenceMode }) => {
-  const sentence = useMemo(() => pickVerbSentence(verb, form), [verb, form]);
+export const VerbFormField: React.FC<VerbFormFieldProps> = ({ verb, form, sentence, value, onChange, state, sentenceMode }) => {
   const answer = state === 'correct' || state === 'shown' ? state : 'hidden';
   const boxRef = useFitText<HTMLParagraphElement>(`${verb.id} ${sentenceMode} ${answer}`);
+  const inputRef = useQuietFocus<HTMLInputElement>(form === 'base' && canFocusField());
   const id = `verb-${form}`;
+  const label = VERB_FORMS.find(item => item.form === form)?.label;
 
   return (
     <div>
       <div className="flex items-center justify-between">
         <label htmlFor={id} className="font-bold">
-          {LABELS[form]}
+          {label}
           {state === 'shown' && <span className="text-accent">: {verb[form]}</span>}
         </label>
         {sentence && (
-          <SpeakButton text={sentence.speech} label={`Listen to the sentence: ${LABELS[form]}`} className="-my-2.5 -mr-2.5" />
+          <SpeakButton text={sentence.speech} label={`Listen to the sentence: ${label}`} className="-my-2.5 -mr-1.5" />
         )}
       </div>
       <p
@@ -49,11 +51,11 @@ export const VerbFormField: React.FC<VerbFormFieldProps> = ({ verb, form, value,
         {sentence && <SentenceText parts={sentence.parts} mode={sentenceMode} answer={answer} />}
       </p>
       <input
+        ref={inputRef}
         id={id}
         type="text"
         value={value}
         onChange={e => onChange(e.target.value)}
-        autoFocus={form === 'base' && window.innerWidth >= 768}
         aria-invalid={state === 'wrong'}
         autoComplete="off"
         autoCorrect="off"

@@ -1,120 +1,155 @@
 import { useEffect, useState } from 'react';
+import { getNewest } from '../settings';
 import { getDictionaryMode } from '../utils/dictionarySchema';
-import { onStorageChange } from '../utils/storage';
-import { saveTime } from './activity';
-import { markHelped, markKnown } from './difficult';
-import { recordLearned, recordSkipped } from './history';
-import { finishList } from './listTime';
-import {
-  Progress,
-  clearProgress,
-  getPool,
-  loadProgress,
-  markLearned,
-  markSkipped,
-  pickNext,
-  progressKey,
-  saveProgress,
-} from './progress';
+import { playSound } from '../utils/sounds';
+import { onStorageChange, readStorage, writeStorage } from '../utils/storage';
+import { markHelped, markKnown, removeDifficult } from './difficult';
+import { clearExercises } from './exercises';
+import { recordAnswered, recordLearned } from './history';
+import { setKnown } from './known';
+import { EMPTY, Progress, getPool, loadProgress, markLearned, pickInTurn, progressKey, saveProgress } from './progress';
+import { clearRounds } from './savedRound';
 
 interface PracticeState {
   dictionary: string;
   progress: Progress;
   currentId: string | null;
+  /** Put off with "Later". They wait until the others were asked. */
+  later: string[];
+  /** How many entries could be asked. When it grows, new ones were chosen. */
+  met: number;
 }
+
+/** The word on the screen, so that a list goes on where it was left. */
+const currentKey = (dictionary: string) => `current:${dictionary}`;
+
+const pick = (dictionary: string, metIds: string[], pool: string[], currentId: string | null, later: string[]) =>
+  pickInTurn(pool, currentId, later, [getNewest(getDictionaryMode(dictionary), metIds)]);
 
 const start = (dictionary: string, ids: string[]): PracticeState => {
   const progress = loadProgress(dictionary);
-  return { dictionary, progress, currentId: pickNext(getPool(ids, progress), null) };
+  const pool = getPool(ids, progress);
+  const last = readStorage(currentKey(dictionary));
+  return { dictionary, progress, met: ids.length, ...(last !== null && pool.includes(last) ? { currentId: last, later: [] } : pick(dictionary, ids, pool, null, [])) };
 };
 
-/** Practice flow shared by words, phrases and irregular verbs. */
-export const usePractice = (dictionary: string, ids: string[]) => {
-  const [stored, setState] = useState(() => start(dictionary, ids));
+/** Practice flow shared by words, phrases and irregular verbs. Only the entries in `metIds` are asked. */
+export const usePractice = (dictionary: string, ids: string[], metIds: string[]) => {
+  const [stored, setState] = useState(() => start(dictionary, metIds));
 
   let state = stored;
   if (stored.dictionary !== dictionary) {
-    state = start(dictionary, ids);
+    state = start(dictionary, metIds);
     setState(state);
   }
-  const { progress, currentId } = state;
+  const pool = getPool(metIds, state.progress);
+  const newest = getNewest(getDictionaryMode(dictionary), metIds);
+  // New ones were chosen, and an older one is on the screen
+  const isOld =
+    metIds.length > state.met && state.currentId !== null && !newest.includes(state.currentId) && newest.some(id => pool.includes(id));
+  if (pool.length > 0 && (state.currentId === null || !pool.includes(state.currentId) || isOld)) {
+    state = { ...state, met: metIds.length, ...pick(dictionary, metIds, pool, null, state.later) };
+    setState(state);
+  } else if (metIds.length !== state.met) {
+    state = { ...state, met: metIds.length };
+    setState(state);
+  }
+  const { progress, currentId, later } = state;
+
+  useEffect(() => {
+    if (dictionary && currentId !== null) writeStorage(currentKey(dictionary), currentId);
+  }, [dictionary, currentId]);
+
+  /** Shows the saved progress, which another tab may have changed too. */
+  const show = (moveOn: boolean, waiting = later) => {
+    const latest = loadProgress(dictionary);
+    const left = getPool(metIds, latest);
+    const keepCurrent = !moveOn && currentId !== null && left.includes(currentId);
+    setState({ dictionary, progress: latest, met: metIds.length, ...(keepCurrent ? { currentId, later: waiting } : pick(dictionary, metIds, left, currentId, waiting)) });
+  };
 
   // Another tab changed this dictionary: take over its progress, keep the current word if it is still valid
-  useEffect(
-    () =>
-      onStorageChange(progressKey(dictionary), () => {
-        const latest = loadProgress(dictionary);
-        const pool = getPool(ids, latest);
-        setState(prev => ({
-          dictionary,
-          progress: latest,
-          currentId: prev.currentId && pool.includes(prev.currentId) ? prev.currentId : pickNext(pool, null),
-        }));
-      }),
-    [dictionary, ids]
-  );
-
-  /** Applies a change to the latest saved progress, so that two open tabs do not overwrite each other. */
-  const update = (change: (latest: Progress) => Progress, moveOn: boolean) => {
-    const next = change(loadProgress(dictionary));
-    saveProgress(dictionary, next);
-    const pool = getPool(ids, next);
-    const keepCurrent = !moveOn && currentId !== null && pool.includes(currentId);
-    setState({ dictionary, progress: next, currentId: keepCurrent ? currentId : pickNext(pool, currentId) });
-  };
+  useEffect(() => onStorageChange(progressKey(dictionary), () => show(false)));
 
   const mode = getDictionaryMode(dictionary);
   const learned = new Set(progress.learned);
-  const skipped = new Set(progress.skipped);
-  const pool = getPool(ids, progress);
+  const known = new Set(progress.known);
+  const playIfFinished = () => {
+    if (getPool(ids, loadProgress(dictionary)).length === 0) playSound('finished');
+  };
+
+  const learn = (id: string) => {
+    const latest = loadProgress(dictionary);
+    const isNew = !latest.learned.includes(id);
+    if (mode) {
+      (isNew ? recordLearned : recordAnswered)(mode, id);
+      markKnown(mode, id);
+    }
+    if (!isNew) return;
+    saveProgress(dictionary, markLearned(latest, id));
+    show(id === currentId);
+    playIfFinished();
+  };
+
+  /** "I know it": it is not asked any more. */
+  const know = (id: string) => {
+    setKnown(dictionary, id, true);
+    show(id === currentId);
+    playSound('next');
+    playIfFinished();
+  };
 
   return {
     currentId,
     learnedIds: ids.filter(id => learned.has(id)),
-    skippedIds: ids.filter(id => skipped.has(id)),
+    knownIds: ids.filter(id => known.has(id)),
     isCompleted: pool.length === 0,
-    /** False when the only item left was already skipped: skipping it again would change nothing. */
-    canSkip: pool.length > 1 || (currentId !== null && !skipped.has(currentId)),
-    repeatSkipped: progress.repeatSkipped,
+    /** False for the last one: there is nothing to show before it. */
+    canPutOff: pool.length > 1,
     learnCurrent: () => {
-      if (!currentId) return;
-      if (mode) {
-        recordLearned(mode, currentId);
-        markKnown(mode, currentId);
-      }
-      update(latest => markLearned(latest, currentId), true);
-      const nowLearned = new Set(loadProgress(dictionary).learned);
-      if (ids.every(id => nowLearned.has(id))) {
-        saveTime();
-        finishList(dictionary);
-      }
+      if (currentId) learn(currentId);
     },
-    skipCurrent: () => {
+    /** Any word of the list that was typed. The other exercises have an order of their own. */
+    learn,
+    know,
+    knowCurrent: () => {
+      if (currentId) know(currentId);
+    },
+    /** "Later": it comes after all the others. */
+    putOffCurrent: () => {
       if (!currentId) return;
-      if (mode) recordSkipped(`${mode}:${currentId}`);
-      update(latest => markSkipped(latest, currentId), true);
+      playSound('skipped');
+      show(true, [...later.filter(id => id !== currentId), currentId]);
+    },
+    /** The answer was in the sentence: it is practice, but the word is not learned. It comes after all the others. */
+    copyCurrent: () => {
+      if (!currentId) return;
+      if (mode) recordAnswered(mode, currentId);
+      show(true, [...later.filter(id => id !== currentId), currentId]);
     },
     /** Shows another item and leaves this one for later, without a mark. Used after "Show answer". */
-    postponeCurrent: () => {
-      if (mode && currentId) markHelped(mode, currentId);
-      update(latest => latest, true);
+    postponeCurrent: (isShown = true) => {
+      if (mode && currentId) markHelped(mode, currentId, isShown);
+      show(true);
     },
-    setRepeatSkipped: (repeatSkipped: boolean) => update(latest => ({ ...latest, repeatSkipped }), false),
-    reset: () => update(clearProgress, true),
     /** Shows progress that was changed outside, for example restored from a file. */
-    refresh: () => update(latest => latest, false),
+    refresh: () => show(false),
     /** Clears several dictionaries; the current one is updated on the screen too. */
-    resetMany: (dictionaries: string[]) => {
-      for (const name of dictionaries) {
-        if (name !== dictionary) saveProgress(name, clearProgress(loadProgress(name)));
+    resetMany: (dictionaries: { name: string; ids: string[] }[]) => {
+      for (const { name, ids: own } of dictionaries) {
+        clearRounds(name);
+        clearExercises(name);
+        saveProgress(name, EMPTY);
+        const kind = getDictionaryMode(name);
+        if (kind) removeDifficult(own.map(id => `${kind}:${id}` as const));
       }
-      if (dictionaries.includes(dictionary)) update(clearProgress, true);
+      if (dictionaries.some(({ name }) => name === dictionary)) show(true, []);
     },
   };
 };
 
 export type Practice = ReturnType<typeof usePractice>;
 
-/** What a word or verb screen needs. A review has no "Skip for now". */
+/** What a word or verb screen needs. A review has neither "Later" nor "I know it", and never shows the answer. */
 export type PracticeActions = Pick<Practice, 'learnCurrent' | 'postponeCurrent'> &
-  Partial<Pick<Practice, 'canSkip' | 'skipCurrent'>>;
+  Partial<Pick<Practice, 'canPutOff' | 'putOffCurrent' | 'knowCurrent' | 'copyCurrent'>> & { missCurrent?: () => void };

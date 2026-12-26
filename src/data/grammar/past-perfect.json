@@ -1,0 +1,1331 @@
+{
+  "id": "past-perfect",
+  "title": "Past Perfect",
+  "group": "Tenses",
+  "part": "Past",
+  "example": "The train had left before we came.",
+  "keywords": "tenses had before already verbs",
+  "explanation": {
+    "gist": "It happened before another moment in the past.",
+    "line": {
+      "dots": [
+        18,
+        44
+      ]
+    },
+    "uses": [
+      {
+        "title": "Before another action",
+        "examples": [
+          "The train had left before we came."
+        ]
+      },
+      {
+        "title": "The reason",
+        "examples": [
+          "I was tired because I had worked all night."
+        ]
+      },
+      {
+        "title": "With already and just",
+        "examples": [
+          "When I called, she had already gone to bed."
+        ]
+      },
+      {
+        "title": "The first time",
+        "examples": [
+          "I had never seen the sea before that summer."
+        ]
+      }
+    ],
+    "forms": [
+      {
+        "subjects": [
+          "I",
+          "You",
+          "He",
+          "She",
+          "It",
+          "We",
+          "They"
+        ],
+        "positive": "_ [had] {left} before six.",
+        "negative": "_ [hadn't] {left} before six.",
+        "question": "[Had] _ {left} before six?",
+        "answer": "Yes, _ had. / No, _ hadn't."
+      }
+    ],
+    "notes": [
+      {
+        "title": "The third form",
+        "text": "Most verbs take -ed: worked. Others change: go, went, gone."
+      },
+      {
+        "title": "Short forms",
+        "text": "I'd seen it. They'd left."
+      },
+      {
+        "title": "Not always",
+        "text": "If the order is clear, Past Simple is enough: I got up and had breakfast."
+      }
+    ],
+    "signals": [
+      "before",
+      "already",
+      "just",
+      "never",
+      "by then",
+      "because"
+    ],
+    "mistakes": [
+      {
+        "wrong": "When we came, the train already left.",
+        "right": "When we came, the train had already left.",
+        "why": "It left before we came."
+      },
+      {
+        "wrong": "She had went home.",
+        "right": "She had gone home.",
+        "why": "After “had” comes the third form."
+      },
+      {
+        "wrong": "I didn't had seen it.",
+        "right": "I hadn't seen it.",
+        "why": "No “did” here."
+      },
+      {
+        "wrong": "I had seen him yesterday.",
+        "right": "I saw him yesterday.",
+        "why": "There is only one moment, so Past Simple."
+      }
+    ],
+    "compare": {
+      "with": "past-simple",
+      "pairs": [
+        {
+          "own": "When I came, they had left.",
+          "ownWhy": "They left first. I did not see them.",
+          "other": "When I came, they left.",
+          "otherWhy": "I came first. Then they left."
+        },
+        {
+          "own": "The movie had started when we sat down.",
+          "ownWhy": "We missed the beginning.",
+          "other": "The movie started when we sat down.",
+          "otherWhy": "We saw it from the beginning."
+        }
+      ]
+    },
+    "links": [
+      {
+        "section": "verbs",
+        "text": "go, went, gone"
+      }
+    ]
+  },
+  "rules": {
+    "had": "The third form needs “had” before it.",
+    "third": "After “had” comes the third form: gone, seen, eaten.",
+    "first": "It happened before the other moment, so Past Perfect fits.",
+    "not": "“Not” stands after “had”.",
+    "nodid": "No “did” here. “Had” is enough.",
+    "q": "In a question “had” stands before the person.",
+    "wh": "First the question word, then “had”, then the person.",
+    "one": "There is only one moment in the past, so Past Simple fits.",
+    "row": "One action comes after another, so Past Simple fits.",
+    "past": "The story is in the past, so a past form is needed."
+  },
+  "sort": [
+    {
+      "title": "Which form goes after “had”?",
+      "baskets": [
+        "I …",
+        "I had …"
+      ],
+      "hints": [
+        "It is the second form. It stands alone.",
+        "It is the third form. It needs “had”."
+      ],
+      "items": [
+        {
+          "text": "went",
+          "basket": 0
+        },
+        {
+          "text": "saw",
+          "basket": 0
+        },
+        {
+          "text": "ate",
+          "basket": 0
+        },
+        {
+          "text": "wrote",
+          "basket": 0
+        },
+        {
+          "text": "gone",
+          "basket": 1
+        },
+        {
+          "text": "seen",
+          "basket": 1
+        },
+        {
+          "text": "eaten",
+          "basket": 1
+        },
+        {
+          "text": "written",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "What happened first?",
+      "baskets": [
+        "First",
+        "After that"
+      ],
+      "hints": [
+        "There is “had” and the third form.",
+        "It is in Past Simple, so it happened later."
+      ],
+      "items": [
+        {
+          "text": "the train had left",
+          "basket": 0
+        },
+        {
+          "text": "she had already eaten",
+          "basket": 0
+        },
+        {
+          "text": "I had lost my keys",
+          "basket": 0
+        },
+        {
+          "text": "they had gone home",
+          "basket": 0
+        },
+        {
+          "text": "we came to the station",
+          "basket": 1
+        },
+        {
+          "text": "I offered her some soup",
+          "basket": 1
+        },
+        {
+          "text": "I couldn't open the door",
+          "basket": 1
+        },
+        {
+          "text": "nobody answered the phone",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Which one fits?",
+      "baskets": [
+        "I lost",
+        "I had lost"
+      ],
+      "hints": [
+        "There is only one moment, or one action comes after another.",
+        "It happened before the other moment."
+      ],
+      "items": [
+        {
+          "text": "_ my phone yesterday.",
+          "basket": 0
+        },
+        {
+          "text": "_ my way, and then I asked a policeman.",
+          "basket": 0
+        },
+        {
+          "text": "_ a glove last week.",
+          "basket": 0
+        },
+        {
+          "text": "_ my keys twice last year.",
+          "basket": 0
+        },
+        {
+          "text": "When I got home, I saw that _ my keys.",
+          "basket": 1
+        },
+        {
+          "text": "I looked in my bag and saw that _ my phone.",
+          "basket": 1
+        },
+        {
+          "text": "I told her that _ her book the week before.",
+          "basket": 1
+        },
+        {
+          "text": "By then _ all my money.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "The train _ before we came.",
+        "answer": "had left",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "had leave",
+            "rule": "third"
+          },
+          {
+            "text": "have left",
+            "rule": "past"
+          }
+        ]
+      },
+      {
+        "text": "She _ to bed when I called.",
+        "answer": "had gone",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "had went",
+            "rule": "third"
+          },
+          {
+            "text": "gone",
+            "rule": "had"
+          }
+        ]
+      },
+      {
+        "text": "They _ dinner before I got home.",
+        "answer": "had eaten",
+        "rule": "had",
+        "wrong": [
+          {
+            "text": "eaten",
+            "rule": "had"
+          },
+          {
+            "text": "had ate",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "I _ the book before I saw the movie.",
+        "answer": "had read",
+        "rule": "first",
+        "wrong": [
+          {
+            "text": "have read",
+            "rule": "past"
+          },
+          {
+            "text": "had reading",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "He was sad because his team _.",
+        "answer": "had lost",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "had lose",
+            "rule": "third"
+          },
+          {
+            "text": "has lost",
+            "rule": "past"
+          }
+        ]
+      },
+      {
+        "text": "We _ the house before it got dark.",
+        "answer": "had found",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "had find",
+            "rule": "third"
+          },
+          {
+            "text": "have found",
+            "rule": "past"
+          }
+        ]
+      },
+      {
+        "text": "It _ before we woke up.",
+        "answer": "had snowed",
+        "rule": "first",
+        "wrong": [
+          {
+            "text": "has snowed",
+            "rule": "past"
+          },
+          {
+            "text": "had snow",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "When Mom came home, I _ the dishes.",
+        "answer": "had washed",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "had wash",
+            "rule": "third"
+          },
+          {
+            "text": "have washed",
+            "rule": "past"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "I was hungry because I _ breakfast.",
+        "answer": "hadn't eaten",
+        "rule": "not",
+        "wrong": [
+          {
+            "text": "didn't eaten",
+            "rule": "nodid"
+          },
+          {
+            "text": "hadn't ate",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "_ the movie started when you came?",
+        "answer": "Had",
+        "rule": "q",
+        "wrong": [
+          {
+            "text": "Did",
+            "rule": "nodid"
+          },
+          {
+            "text": "Has",
+            "rule": "past"
+          }
+        ]
+      },
+      {
+        "text": "He _ the sea before that trip.",
+        "answer": "had never seen",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "had never saw",
+            "rule": "third"
+          },
+          {
+            "text": "has never seen",
+            "rule": "past"
+          }
+        ]
+      },
+      {
+        "text": "Where _ before you came here?",
+        "answer": "had you lived",
+        "rule": "wh",
+        "wrong": [
+          {
+            "text": "you had lived",
+            "rule": "wh"
+          },
+          {
+            "text": "did you lived",
+            "rule": "nodid"
+          }
+        ]
+      },
+      {
+        "text": "They _ the door, so the cat ran out.",
+        "answer": "hadn't closed",
+        "rule": "not",
+        "wrong": [
+          {
+            "text": "hadn't close",
+            "rule": "third"
+          },
+          {
+            "text": "haven't closed",
+            "rule": "past"
+          }
+        ]
+      },
+      {
+        "text": "When I called, she _.",
+        "answer": "had already left",
+        "rule": "first",
+        "wrong": [
+          {
+            "text": "has already left",
+            "rule": "past"
+          },
+          {
+            "text": "had already leave",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "_ they met before the party?",
+        "answer": "Had",
+        "rule": "q",
+        "wrong": [
+          {
+            "text": "Did",
+            "rule": "nodid"
+          },
+          {
+            "text": "Have",
+            "rule": "past"
+          }
+        ]
+      },
+      {
+        "text": "What _ before the police came?",
+        "answer": "had he done",
+        "rule": "wh",
+        "wrong": [
+          {
+            "text": "he had done",
+            "rule": "wh"
+          },
+          {
+            "text": "did he done",
+            "rule": "nodid"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "When we got to the station, the train _. We had to wait for the next one.",
+        "answer": "had left",
+        "rule": "first",
+        "wrong": [
+          {
+            "text": "leaves",
+            "rule": "past"
+          },
+          {
+            "text": "has left",
+            "rule": "past"
+          }
+        ]
+      },
+      {
+        "text": "I _ my wallet yesterday.",
+        "answer": "lost",
+        "rule": "one",
+        "wrong": [
+          {
+            "text": "had lost",
+            "rule": "one"
+          },
+          {
+            "text": "have lost",
+            "rule": "one"
+          }
+        ]
+      },
+      {
+        "text": "She got up, _ coffee and went to work.",
+        "answer": "made",
+        "rule": "row",
+        "wrong": [
+          {
+            "text": "had made",
+            "rule": "row"
+          },
+          {
+            "text": "makes",
+            "rule": "past"
+          }
+        ]
+      },
+      {
+        "text": "I didn't want to see the movie because I _ it.",
+        "answer": "had already seen",
+        "rule": "first",
+        "wrong": [
+          {
+            "text": "have already seen",
+            "rule": "past"
+          },
+          {
+            "text": "had already saw",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "When I opened my bag, I saw that I _ my keys at home.",
+        "answer": "had left",
+        "rule": "first",
+        "wrong": [
+          {
+            "text": "have left",
+            "rule": "past"
+          },
+          {
+            "text": "leave",
+            "rule": "past"
+          }
+        ]
+      },
+      {
+        "text": "He _ at nine and called us at once.",
+        "answer": "arrived",
+        "rule": "row",
+        "wrong": [
+          {
+            "text": "had arrived",
+            "rule": "row"
+          },
+          {
+            "text": "arrives",
+            "rule": "past"
+          }
+        ]
+      },
+      {
+        "text": "By the time we came, they _ all the cake.",
+        "answer": "had eaten",
+        "rule": "first",
+        "wrong": [
+          {
+            "text": "ate",
+            "rule": "first"
+          },
+          {
+            "text": "have eaten",
+            "rule": "past"
+          }
+        ]
+      },
+      {
+        "text": "It was my first trip by plane. I _ before.",
+        "answer": "had never flown",
+        "rule": "first",
+        "wrong": [
+          {
+            "text": "have never flown",
+            "rule": "past"
+          },
+          {
+            "text": "had never flew",
+            "rule": "third"
+          }
+        ]
+      }
+    ]
+  ],
+  "change": [
+    [
+      {
+        "task": "negative",
+        "from": "She had seen the movie.",
+        "to": [
+          "She hadn't seen the movie."
+        ],
+        "extra": [
+          "didn't",
+          "see"
+        ],
+        "rule": "not"
+      },
+      {
+        "task": "negative",
+        "from": "They had finished.",
+        "to": [
+          "They hadn't finished."
+        ],
+        "extra": [
+          "didn't",
+          "finish"
+        ],
+        "rule": "nodid"
+      },
+      {
+        "task": "negative",
+        "from": "I had locked the door.",
+        "to": [
+          "I hadn't locked the door."
+        ],
+        "extra": [
+          "didn't",
+          "lock"
+        ],
+        "rule": "not"
+      },
+      {
+        "task": "negative",
+        "from": "We had met before.",
+        "to": [
+          "We hadn't met before."
+        ],
+        "extra": [
+          "didn't",
+          "meet"
+        ],
+        "rule": "nodid"
+      },
+      {
+        "task": "negative",
+        "from": "He had paid for the tickets.",
+        "to": [
+          "He hadn't paid for the tickets."
+        ],
+        "extra": [
+          "didn't",
+          "pay"
+        ],
+        "rule": "not"
+      },
+      {
+        "task": "negative",
+        "from": "The rain had stopped.",
+        "to": [
+          "The rain hadn't stopped."
+        ],
+        "extra": [
+          "didn't",
+          "stop"
+        ],
+        "rule": "nodid"
+      }
+    ],
+    [
+      {
+        "task": "question",
+        "from": "You had been there before.",
+        "to": [
+          "Had you been there before?"
+        ],
+        "extra": [
+          "Did",
+          "were"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "question",
+        "from": "She had read the letter.",
+        "to": [
+          "Had she read the letter?"
+        ],
+        "extra": [
+          "Did",
+          "has"
+        ],
+        "rule": "nodid"
+      },
+      {
+        "task": "question",
+        "from": "They had left.",
+        "to": [
+          "Had they left?"
+        ],
+        "extra": [
+          "Did",
+          "leave"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "question",
+        "from": "The shop had closed.",
+        "to": [
+          "Had the shop closed?"
+        ],
+        "extra": [
+          "Did",
+          "close"
+        ],
+        "rule": "nodid"
+      },
+      {
+        "task": "question",
+        "from": "He had forgotten her name.",
+        "to": [
+          "Had he forgotten her name?"
+        ],
+        "extra": [
+          "Did",
+          "forgot"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "question",
+        "from": "It had snowed at night.",
+        "to": [
+          "Had it snowed at night?"
+        ],
+        "extra": [
+          "Did",
+          "snow"
+        ],
+        "rule": "nodid"
+      }
+    ],
+    [
+      {
+        "task": "ask",
+        "from": "They had gone to the beach.",
+        "about": "to the beach",
+        "to": [
+          "Where had they gone?"
+        ],
+        "rule": "wh"
+      },
+      {
+        "task": "ask",
+        "from": "He had bought a ring.",
+        "about": "a ring",
+        "to": [
+          "What had he bought?"
+        ],
+        "rule": "wh"
+      },
+      {
+        "task": "ask",
+        "from": "She had left because it was late.",
+        "about": "because it was late",
+        "to": [
+          "Why had she left?"
+        ],
+        "rule": "wh"
+      },
+      {
+        "task": "positive",
+        "from": "Had Anna cooked dinner?",
+        "to": [
+          "Anna had cooked dinner."
+        ],
+        "rule": "had"
+      },
+      {
+        "task": "negative",
+        "from": "I had heard about it.",
+        "to": [
+          "I hadn't heard about it."
+        ],
+        "rule": "not"
+      },
+      {
+        "task": "question",
+        "from": "The children had eaten all the cookies.",
+        "to": [
+          "Had the children eaten all the cookies?"
+        ],
+        "rule": "q"
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "She had went home.",
+        "wrong": "went",
+        "right": [
+          "gone"
+        ],
+        "rule": "third"
+      },
+      {
+        "text": "We had saw the movie before.",
+        "wrong": "saw",
+        "right": [
+          "seen"
+        ],
+        "rule": "third"
+      },
+      {
+        "text": "They had took my coat.",
+        "wrong": "took",
+        "right": [
+          "taken"
+        ],
+        "rule": "third"
+      },
+      {
+        "text": "I had forget her name.",
+        "wrong": "forget",
+        "right": [
+          "forgotten"
+        ],
+        "rule": "third"
+      },
+      {
+        "text": "He had wrote two letters.",
+        "wrong": "wrote",
+        "right": [
+          "written"
+        ],
+        "rule": "third"
+      },
+      {
+        "text": "The bus had leave before we came.",
+        "wrong": "leave",
+        "right": [
+          "left"
+        ],
+        "rule": "third"
+      }
+    ],
+    [
+      {
+        "text": "I didn't had seen him before.",
+        "wrong": "didn't had",
+        "right": [
+          "hadn't"
+        ],
+        "rule": "nodid"
+      },
+      {
+        "text": "Did she gone home when you called?",
+        "wrong": "Did she gone",
+        "right": [
+          "Had she gone",
+          "Did she go",
+          "Had"
+        ],
+        "rule": "nodid"
+      },
+      {
+        "text": "He was tired because he has worked all night.",
+        "wrong": "has",
+        "right": [
+          "had"
+        ],
+        "rule": "past"
+      },
+      {
+        "text": "We hadn't met before that day.",
+        "rule": "not"
+      },
+      {
+        "text": "Where you had put my keys?",
+        "wrong": "you had put",
+        "right": [
+          "had you put",
+          "did you put",
+          "had you"
+        ],
+        "rule": "wh"
+      },
+      {
+        "text": "The movie has started when we came in.",
+        "wrong": "has",
+        "right": [
+          "had"
+        ],
+        "rule": "past"
+      }
+    ],
+    [
+      {
+        "text": "By the time we came, the movie ended.",
+        "wrong": "ended",
+        "right": [
+          "had ended"
+        ],
+        "rule": "first"
+      },
+      {
+        "text": "I had seen him yesterday.",
+        "wrong": "had seen",
+        "right": [
+          "saw"
+        ],
+        "rule": "one"
+      },
+      {
+        "text": "She opened the door, had come in and sat down.",
+        "wrong": "had come",
+        "right": [
+          "came"
+        ],
+        "rule": "row"
+      },
+      {
+        "text": "I knew the story because I had read the book.",
+        "rule": "first"
+      },
+      {
+        "text": "He had bought this car in 2019.",
+        "wrong": "had bought",
+        "right": [
+          "bought"
+        ],
+        "rule": "one"
+      },
+      {
+        "text": "When she saw the picture, she knew that she has seen it before.",
+        "wrong": "has",
+        "right": [
+          "had"
+        ],
+        "rule": "past"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "The empty house",
+        "lines": [
+          {
+            "text": "When I came home, everybody _.",
+            "gaps": [
+              {
+                "verb": "leave",
+                "answers": [
+                  "had left"
+                ],
+                "rule": "first"
+              }
+            ]
+          },
+          {
+            "text": "Mom _ a note on the table.",
+            "gaps": [
+              {
+                "verb": "put",
+                "answers": [
+                  "had put",
+                  "put"
+                ],
+                "rule": "third"
+              }
+            ]
+          },
+          {
+            "text": "Somebody _ all the soup.",
+            "gaps": [
+              {
+                "verb": "eat",
+                "answers": [
+                  "had eaten",
+                  "ate"
+                ],
+                "rule": "third"
+              }
+            ]
+          },
+          {
+            "text": "The cat _ my fish!",
+            "gaps": [
+              {
+                "verb": "take",
+                "answers": [
+                  "had taken",
+                  "took"
+                ],
+                "rule": "third"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Too late",
+        "lines": [
+          {
+            "text": "When we got to the party, it _.",
+            "gaps": [
+              {
+                "verb": "end",
+                "answers": [
+                  "had ended"
+                ],
+                "rule": "first"
+              }
+            ]
+          },
+          {
+            "text": "Our friends _ home.",
+            "gaps": [
+              {
+                "verb": "go",
+                "answers": [
+                  "had gone"
+                ],
+                "rule": "third"
+              }
+            ]
+          },
+          {
+            "text": "Somebody _ the music off.",
+            "gaps": [
+              {
+                "verb": "turn",
+                "answers": [
+                  "had turned",
+                  "turned"
+                ],
+                "rule": "had"
+              }
+            ]
+          },
+          {
+            "text": "But Emma _ some cake for us.",
+            "gaps": [
+              {
+                "verb": "keep",
+                "answers": [
+                  "had kept",
+                  "kept"
+                ],
+                "rule": "third"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "The ticket",
+        "lines": [
+          {
+            "text": "— Why were you so late? _ your ticket?",
+            "gaps": [
+              {
+                "verb": "you / lose",
+                "answers": [
+                  "Had you lost",
+                  "Did you lose"
+                ],
+                "rule": "q"
+              }
+            ]
+          },
+          {
+            "text": "— No, but at the station I saw that I _ it at home.",
+            "gaps": [
+              {
+                "verb": "leave",
+                "answers": [
+                  "had left"
+                ],
+                "rule": "third"
+              }
+            ]
+          },
+          {
+            "text": "— _ to that station before that day?",
+            "gaps": [
+              {
+                "verb": "you / be",
+                "answers": [
+                  "Had you been"
+                ],
+                "rule": "q"
+              }
+            ]
+          },
+          {
+            "text": "— No, I _ there before that day.",
+            "gaps": [
+              {
+                "verb": "not / be",
+                "answers": [
+                  "hadn't been"
+                ],
+                "rule": "not"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A new neighbor",
+        "lines": [
+          {
+            "text": "— _ him before that day?",
+            "gaps": [
+              {
+                "verb": "you / meet",
+                "answers": [
+                  "Had you met",
+                  "Did you meet"
+                ],
+                "rule": "q"
+              }
+            ]
+          },
+          {
+            "text": "— No, I _ him before.",
+            "gaps": [
+              {
+                "verb": "not / see",
+                "answers": [
+                  "hadn't seen"
+                ],
+                "rule": "not"
+              }
+            ]
+          },
+          {
+            "text": "— What _ about him before he came?",
+            "gaps": [
+              {
+                "verb": "you / hear",
+                "answers": [
+                  "had you heard",
+                  "did you hear"
+                ],
+                "rule": "wh"
+              }
+            ]
+          },
+          {
+            "text": "— Anna _ me that he was a singer.",
+            "gaps": [
+              {
+                "verb": "tell",
+                "answers": [
+                  "had told",
+                  "told"
+                ],
+                "rule": "third"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "The broken window",
+        "lines": [
+          {
+            "text": "When we got home, we _ glass on the floor.",
+            "gaps": [
+              {
+                "verb": "see",
+                "answers": [
+                  "saw"
+                ],
+                "rule": "row"
+              }
+            ]
+          },
+          {
+            "text": "Somebody _ the kitchen window.",
+            "gaps": [
+              {
+                "verb": "break",
+                "answers": [
+                  "had broken"
+                ],
+                "rule": "first"
+              }
+            ]
+          },
+          {
+            "text": "We _ the police, and they came at once.",
+            "gaps": [
+              {
+                "verb": "call",
+                "answers": [
+                  "called"
+                ],
+                "rule": "row"
+              }
+            ]
+          },
+          {
+            "text": "They looked under the table and laughed. Our own ball _ through the window!",
+            "gaps": [
+              {
+                "verb": "fly",
+                "answers": [
+                  "had flown"
+                ],
+                "rule": "first"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A long day",
+        "lines": [
+          {
+            "text": "I was tired because I _ well.",
+            "gaps": [
+              {
+                "verb": "not / sleep",
+                "answers": [
+                  "hadn't slept",
+                  "didn't sleep"
+                ],
+                "rule": "first"
+              }
+            ]
+          },
+          {
+            "text": "I got up, _ some coffee and went to work.",
+            "gaps": [
+              {
+                "verb": "make",
+                "answers": [
+                  "made"
+                ],
+                "rule": "row"
+              }
+            ]
+          },
+          {
+            "text": "There I saw that I _ my bag on the bus.",
+            "gaps": [
+              {
+                "verb": "leave",
+                "answers": [
+                  "had left"
+                ],
+                "rule": "first"
+              }
+            ]
+          },
+          {
+            "text": "Luckily, the driver found it and _ me.",
+            "gaps": [
+              {
+                "verb": "call",
+                "answers": [
+                  "called"
+                ],
+                "rule": "row"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

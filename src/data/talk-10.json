@@ -1,0 +1,234 @@
+[
+  {
+    "id": "6317",
+    "items": [
+      {
+        "english": "Just following up on",
+        "ukrainian": "пишу, щоб нагадати про",
+        "meaning": "I'm writing again because I'm still waiting for an answer.",
+        "wrongMeanings": [
+          "I'm walking behind you.",
+          "I'm climbing the stairs."
+        ],
+        "choice": {
+          "situation": "You sent your manager a question last week. There is no answer.",
+          "line": "Hi! Did you want something?",
+          "reply": "Hi! Just following up on my question from last week.",
+          "wrongReplies": [
+            "Hi! Thanks for the heads up, I'm the question.",
+            "I'll keep you posted about your answer."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Hello, this is Anna from sales.",
+            "reply": "Hi, Anna. Just following up on my email."
+          },
+          {
+            "line": "Sorry, I've been so busy.",
+            "reply": "No problem. Just following up on the contract.",
+            "ukrainian": "Нічого страшного. Пишу, щоб нагадати про договір."
+          },
+          {
+            "line": "Good morning, Tom.",
+            "reply": "Morning! Just following up on our meeting."
+          },
+          {
+            "line": "What is this message about?",
+            "reply": "Just following up on the plan we discussed."
+          }
+        ]
+      },
+      {
+        "english": "I'll keep you posted",
+        "ukrainian": "триматиму тебе в курсі",
+        "meaning": "I'll tell you when there is news.",
+        "wrongMeanings": [
+          "I'll send you by mail.",
+          "I'll put you on the wall."
+        ],
+        "choice": {
+          "situation": "Your boss wants to know when the project will be ready. You don't know yet.",
+          "line": "When will it be ready?",
+          "reply": "I'm not sure yet. I'll keep you posted.",
+          "wrongReplies": [
+            "Thanks for the heads up. It's ready.",
+            "Just following up on your boss."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Did they accept our offer?",
+            "reply": "Not yet. I'll keep you posted."
+          },
+          {
+            "line": "How is your dad doing?",
+            "reply": "A little better. I'll keep you posted.",
+            "ukrainian": "Трохи краще. Триматиму тебе в курсі."
+          },
+          {
+            "line": "Let me know what the client says.",
+            "reply": "Sure, I'll keep you posted."
+          },
+          {
+            "line": "Is the meeting still at three?",
+            "reply": "I think so. I'll keep you posted."
+          }
+        ]
+      },
+      {
+        "english": "Thanks for the heads up",
+        "ukrainian": "дякую, що попередив",
+        "meaning": "It's good that you told me before it happened.",
+        "wrongMeanings": [
+          "Thank you for the hat.",
+          "Thank you for looking up."
+        ],
+        "choice": {
+          "situation": "A colleague tells you that the boss is in a bad mood today.",
+          "line": "Be careful, the boss is angry today.",
+          "reply": "Thanks for the heads up. I'll talk to her tomorrow.",
+          "wrongReplies": [
+            "I'll keep you posted about my own boss.",
+            "Just following up on your bad mood."
+          ]
+        },
+        "talks": [
+          {
+            "line": "The elevator is broken again.",
+            "reply": "Thanks for the heads up. I'll take the stairs."
+          },
+          {
+            "line": "They moved the meeting to nine.",
+            "reply": "Oh! Thanks for the heads up.",
+            "ukrainian": "О! Дякую, що попередив."
+          },
+          {
+            "line": "There's a lot of traffic on your way.",
+            "reply": "Thanks for the heads up. I'll leave now."
+          },
+          {
+            "line": "The client doesn't like long emails.",
+            "reply": "Good to know. Thanks for the heads up."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6318",
+    "items": [
+      {
+        "english": "I'll get back to you",
+        "ukrainian": "я відповім пізніше",
+        "meaning": "I'll give you an answer later.",
+        "wrongMeanings": [
+          "I'll come home to you.",
+          "I'll give you your things."
+        ],
+        "choice": {
+          "situation": "A client asks about the price. You have to check it first.",
+          "line": "How much will it cost?",
+          "reply": "Let me check, and I'll get back to you.",
+          "wrongReplies": [
+            "Does that work for you? I don't know the price.",
+            "I'm running late with your price."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Can you come on Friday?",
+            "reply": "I'm not sure. I'll get back to you."
+          },
+          {
+            "line": "Do you have this in stock?",
+            "reply": "Let me ask. I'll get back to you in an hour.",
+            "ukrainian": "Зараз запитаю. Я відповім за годину."
+          },
+          {
+            "line": "We need your decision.",
+            "reply": "I'll get back to you tomorrow."
+          },
+          {
+            "line": "Could you send me the numbers?",
+            "reply": "Sure. I'll get back to you by noon."
+          }
+        ]
+      },
+      {
+        "english": "Does that work for you",
+        "ukrainian": "тобі так підходить?",
+        "meaning": "Is this plan or time OK for you?",
+        "wrongMeanings": [
+          "Is that person in your team?",
+          "Is your computer broken?"
+        ],
+        "choice": {
+          "situation": "You want to meet a colleague at three, but you don't know if she is free.",
+          "line": "When can we meet?",
+          "reply": "How about three? Does that work for you?",
+          "wrongReplies": [
+            "I'll get back to you. It's three now.",
+            "I'm running late, so let's never meet."
+          ]
+        },
+        "talks": [
+          {
+            "line": "I can't come on Monday.",
+            "reply": "Let's meet on Tuesday, then. Does that work for you?"
+          },
+          {
+            "line": "When will you send the report?",
+            "reply": "By Friday. Does that work for you?",
+            "ukrainian": "До п'ятниці. Тобі так підходить?"
+          },
+          {
+            "line": "I only have twenty minutes.",
+            "reply": "We can do it by phone. Does that work for you?"
+          },
+          {
+            "line": "Where should we have lunch?",
+            "reply": "The place downstairs. Does that work for you?"
+          }
+        ]
+      },
+      {
+        "english": "I'm running late",
+        "ukrainian": "я запізнююся",
+        "meaning": "I won't be there on time.",
+        "wrongMeanings": [
+          "I'm running a long race.",
+          "I run in the evening."
+        ],
+        "choice": {
+          "situation": "You are stuck in traffic. Your meeting starts in five minutes.",
+          "line": "Hi, where are you? We're starting.",
+          "reply": "Sorry, I'm running late. I'll be there in ten minutes.",
+          "wrongReplies": [
+            "Does that work for you? I'm here.",
+            "I'll get back to you after I arrive on time."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Are you on your way?",
+            "reply": "Yes, but I'm running late."
+          },
+          {
+            "line": "The movie starts at eight!",
+            "reply": "I know, I'm running late. Go in without me.",
+            "ukrainian": "Знаю, я запізнююся. Заходьте без мене."
+          },
+          {
+            "line": "Should we order without you?",
+            "reply": "Yes, please. I'm running late."
+          },
+          {
+            "line": "Is everything OK?",
+            "reply": "Yes, I'm running late, that's all."
+          }
+        ]
+      }
+    ]
+  }
+]

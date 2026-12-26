@@ -1,0 +1,186 @@
+[
+  {
+    "id": "5408",
+    "tip": "In — усередині. On — на поверхні. At — у місці, де щось відбувається: at home, at work, at the party.",
+    "words": [
+      {
+        "english": "in",
+        "ukrainian": "у, в (усередині)",
+        "phrases": [
+          "The fridge is in the kitchen.",
+          "There's an apple in my bag.",
+          "There's a hole in my pocket.",
+          "Whales live in the sea.",
+          "We got lost in the forest."
+        ],
+        "short": [
+          "_ my pocket",
+          "_ the forest",
+          "_ the kitchen"
+        ]
+      },
+      {
+        "english": "on",
+        "ukrainian": "на (поверхні)",
+        "phrases": [
+          "A black cat sat on the roof.",
+          "I slipped on the ice.",
+          "Don't walk on the grass.",
+          "Put it on the table.",
+          "I hit my head on the shelf."
+        ],
+        "short": [
+          "_ the roof",
+          "_ the ice",
+          "_ the floor"
+        ]
+      },
+      {
+        "english": "at",
+        "ukrainian": "у, в, на (місце, подія)",
+        "phrases": [
+          "Have fun at the party!",
+          "Dad is still at work.",
+          "I left it at home.",
+          "Is she at home now?",
+          "He is not at home today."
+        ],
+        "short": [
+          "_ home",
+          "_ work",
+          "_ the party"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "Whales live in the sea.",
+        "isTrue": true
+      },
+      {
+        "text": "Fish live on the roof.",
+        "isTrue": false,
+        "right": "Fish live in the water."
+      },
+      {
+        "text": "Many people have dinner at home.",
+        "isTrue": true
+      }
+    ]
+  },
+  {
+    "id": "5409",
+    "tip": "In — у машині й таксі. On — в автобусі, поїзді, літаку: там можна встати й ходити.",
+    "words": [
+      {
+        "english": "on",
+        "ukrainian": "в автобусі, поїзді, літаку",
+        "phrases": [
+          "He fell asleep on the bus.",
+          "I read a book on the train.",
+          "I left my lunch on the bus.",
+          "I left my hat on the train.",
+          "I left my scarf on the bus."
+        ],
+        "short": [
+          "_ the bus",
+          "_ the train",
+          "_ the plane"
+        ]
+      },
+      {
+        "english": "in",
+        "ukrainian": "у машині, у таксі",
+        "phrases": [
+          "We played a game in the car.",
+          "Everybody get in the car!",
+          "I left my phone in the taxi.",
+          "The dog fell asleep in the car."
+        ],
+        "short": [
+          "_ the car",
+          "_ a taxi",
+          "_ my dad's car"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "You can walk around on a plane.",
+        "isTrue": true
+      },
+      {
+        "text": "Fifty people can sit in a car.",
+        "isTrue": false,
+        "right": "Fifty people can sit on a bus."
+      }
+    ]
+  },
+  {
+    "id": "5410",
+    "tip": "At — точка: at the door, at the end. On — on TV, on the left, on the wall. In — in the picture, in the sky, in bed.",
+    "words": [
+      {
+        "english": "at",
+        "ukrainian": "біля, на, у (точка)",
+        "phrases": [
+          "There's a shop at the end of the street.",
+          "Write your name at the top of the page.",
+          "Someone is waiting at the bus stop.",
+          "Stop at the red light."
+        ],
+        "short": [
+          "_ the bus stop",
+          "_ the end of the street",
+          "_ the top of the page"
+        ]
+      },
+      {
+        "english": "on",
+        "ukrainian": "на (стіні, екрані, боці)",
+        "phrases": [
+          "There's a big map on the wall.",
+          "There's nothing good on TV.",
+          "Is there anything good on TV?",
+          "We watched a car race on TV.",
+          "We always watch football on TV."
+        ],
+        "short": [
+          "_ TV",
+          "_ the left",
+          "_ the wall"
+        ]
+      },
+      {
+        "english": "in",
+        "ukrainian": "у, в, на (картині, небі)",
+        "phrases": [
+          "Who's that in the picture?",
+          "My brother is still in bed.",
+          "There are no clouds in the sky.",
+          "What do you see in this photo?"
+        ],
+        "short": [
+          "_ the picture",
+          "_ bed",
+          "_ the sky"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "You can see clouds in the sky.",
+        "isTrue": true
+      },
+      {
+        "text": "In Ukraine, cars drive on the left.",
+        "isTrue": false,
+        "right": "In Ukraine, cars drive on the right."
+      },
+      {
+        "text": "Drivers must stop at a red light.",
+        "isTrue": true
+      }
+    ]
+  }
+]

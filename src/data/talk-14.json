@@ -1,0 +1,234 @@
+[
+  {
+    "id": "6807",
+    "items": [
+      {
+        "english": "You've got this",
+        "ukrainian": "у тебе все вийде!",
+        "meaning": "I believe that you can do it.",
+        "wrongMeanings": [
+          "You have this thing in your bag.",
+          "You understand the joke."
+        ],
+        "choice": {
+          "situation": "Your friend is nervous before an exam. You know that she's ready.",
+          "line": "I'm so nervous. What if I fail?",
+          "reply": "You've got this! You studied for weeks.",
+          "wrongReplies": [
+            "Don't beat yourself up. You haven't failed yet, but you will.",
+            "It could be worse. You will fail."
+          ]
+        },
+        "talks": [
+          {
+            "line": "My interview starts in five minutes.",
+            "reply": "Deep breath. You've got this!"
+          },
+          {
+            "line": "I don't think I can finish this race.",
+            "reply": "Come on, you've got this!",
+            "ukrainian": "Давай, у тебе все вийде!"
+          },
+          {
+            "line": "I've never given a speech before.",
+            "reply": "You've got this. Just be yourself."
+          },
+          {
+            "line": "It's my first day tomorrow.",
+            "reply": "You've got this. They'll love you."
+          }
+        ]
+      },
+      {
+        "english": "Don't beat yourself up",
+        "ukrainian": "не картай себе",
+        "meaning": "Don't be so angry with yourself.",
+        "wrongMeanings": [
+          "Don't fight with other people.",
+          "Don't get up early."
+        ],
+        "choice": {
+          "situation": "Your friend forgot an important birthday and feels terrible about it.",
+          "line": "I can't believe I forgot. I'm the worst friend ever.",
+          "reply": "Don't beat yourself up. Everybody forgets things.",
+          "wrongReplies": [
+            "You've got this. Forget it again next year.",
+            "It could be worse. You're also the worst cook."
+          ]
+        },
+        "talks": [
+          {
+            "line": "I should have checked the date!",
+            "reply": "Don't beat yourself up about it."
+          },
+          {
+            "line": "We lost because of me.",
+            "reply": "Don't beat yourself up. We all made mistakes.",
+            "ukrainian": "Не картай себе. Ми всі припускалися помилок."
+          },
+          {
+            "line": "I ate the whole cake.",
+            "reply": "Don't beat yourself up. It was a small cake."
+          },
+          {
+            "line": "I said something stupid at dinner.",
+            "reply": "Don't beat yourself up. Nobody even noticed."
+          }
+        ]
+      },
+      {
+        "english": "It could be worse",
+        "ukrainian": "могло бути й гірше",
+        "meaning": "It's bad, but not very bad.",
+        "wrongMeanings": [
+          "It will get worse soon.",
+          "It is the worst day ever."
+        ],
+        "choice": {
+          "situation": "It's raining on your vacation, but the hotel is nice. You try to stay positive.",
+          "line": "It's been raining for three days!",
+          "reply": "It could be worse. At least the hotel has a pool.",
+          "wrongReplies": [
+            "You've got this. Rain harder!",
+            "Don't beat yourself up. You made the rain."
+          ]
+        },
+        "talks": [
+          {
+            "line": "How's your new apartment?",
+            "reply": "Small, but it could be worse."
+          },
+          {
+            "line": "My phone screen is cracked again.",
+            "reply": "It could be worse. At least it still works.",
+            "ukrainian": "Могло бути й гірше. Принаймні він працює."
+          },
+          {
+            "line": "We have to wait two hours.",
+            "reply": "It could be worse. We have snacks."
+          },
+          {
+            "line": "How was the exam?",
+            "reply": "Hard, but it could be worse."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6808",
+    "items": [
+      {
+        "english": "That must have been hard",
+        "ukrainian": "уявляю, як це було важко",
+        "meaning": "I understand that it was difficult for you.",
+        "wrongMeanings": [
+          "You must work harder.",
+          "The chair wasn't soft."
+        ],
+        "choice": {
+          "situation": "A friend tells you that she moved to a new country alone.",
+          "line": "I didn't know anybody there for a whole year.",
+          "reply": "That must have been hard.",
+          "wrongReplies": [
+            "I know how you feel. I've never been alone.",
+            "I'm here if you need to move again today."
+          ]
+        },
+        "talks": [
+          {
+            "line": "I had to tell my kids that we were moving.",
+            "reply": "That must have been hard."
+          },
+          {
+            "line": "We had to say goodbye to our old dog.",
+            "reply": "Oh no. That must have been hard for all of you.",
+            "ukrainian": "О ні. Це, мабуть, було важко для вас усіх."
+          },
+          {
+            "line": "I worked nights for three years.",
+            "reply": "Wow, that must have been hard."
+          },
+          {
+            "line": "I grew up without my dad.",
+            "reply": "That must have been hard. Do you want to talk about it?"
+          }
+        ]
+      },
+      {
+        "english": "I know how you feel",
+        "ukrainian": "я знаю, як це",
+        "meaning": "I have felt the same.",
+        "wrongMeanings": [
+          "I know how to touch it.",
+          "I don't care about it."
+        ],
+        "choice": {
+          "situation": "A friend misses home. You lived abroad too, and it was the same for you.",
+          "line": "I miss my family so much.",
+          "reply": "I know how you feel. My first year abroad was the same.",
+          "wrongReplies": [
+            "That must have been hard. You'll have a family soon.",
+            "I'm here if you need a family. I have two."
+          ]
+        },
+        "talks": [
+          {
+            "line": "I'm so tired of this winter.",
+            "reply": "I know how you feel. I need some sun."
+          },
+          {
+            "line": "I'm scared of the dentist.",
+            "reply": "I know how you feel. I hate it too.",
+            "ukrainian": "Я знаю, як це. Я теж це ненавиджу."
+          },
+          {
+            "line": "Nobody listens to me at work.",
+            "reply": "I know how you feel. It's the same at my office."
+          },
+          {
+            "line": "I can't sleep before a big day.",
+            "reply": "I know how you feel. I always count the hours."
+          }
+        ]
+      },
+      {
+        "english": "I'm here if you need",
+        "ukrainian": "я поруч, якщо тобі треба",
+        "meaning": "You can always ask me for help.",
+        "wrongMeanings": [
+          "I need you to come here.",
+          "I'm here because I'm lost."
+        ],
+        "choice": {
+          "situation": "A friend is going through a hard time. He doesn't want to talk now.",
+          "line": "Thanks, but I don't want to talk about it.",
+          "reply": "That's OK. I'm here if you need me.",
+          "wrongReplies": [
+            "I know how you feel. Let's talk about it now.",
+            "That must have been hard. Tell me everything!"
+          ]
+        },
+        "talks": [
+          {
+            "line": "This week has been awful.",
+            "reply": "I'm sorry. I'm here if you need to talk."
+          },
+          {
+            "line": "I'll try to do it by myself.",
+            "reply": "Sure. I'm here if you need any help.",
+            "ukrainian": "Звісно. Я поруч, якщо тобі потрібна допомога."
+          },
+          {
+            "line": "The baby doesn't let us sleep.",
+            "reply": "I'm here if you need a babysitter."
+          },
+          {
+            "line": "I start my treatment on Monday.",
+            "reply": "I'm here if you need a ride to the hospital."
+          }
+        ]
+      }
+    ]
+  }
+]

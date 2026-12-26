@@ -13,8 +13,10 @@ export default {
         sans: ['Nunito Variable', 'system-ui', 'sans-serif'],
       },
       screens: {
-        // A phone with the keyboard open
+        // A small phone, or one with the keyboard open
         short: { raw: '(max-width: 767px) and (max-height: 620px)' },
+        // A small laptop
+        low: { raw: '(min-width: 768px) and (max-height: 760px)' },
       },
       colors: {
         page: color('page'),
@@ -35,8 +37,13 @@ export default {
         'warn-ink': color('warn-ink'),
         danger: color('danger'),
         scrim: color('scrim'),
+        // Typing: the finger for each key
+        finger: Object.fromEntries(['pinky', 'ring', 'middle', 'left', 'right'].map(name => [name, color(`finger-${name}`)])),
       },
     },
   },
-  plugins: [],
+  plugins: [
+    // The keyboard of a small phone is open. Without it everything is shown
+    ({ addVariant }) => addVariant('typing', '@media (max-width: 767px) and (max-height: 620px) { #root:has(input:focus) & }'),
+  ],
 }

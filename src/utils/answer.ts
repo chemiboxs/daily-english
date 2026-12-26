@@ -16,7 +16,15 @@ export const matchesAnswer = (input: string, accepted: string[]): boolean => {
   return typed !== '' && accepted.some(answer => normalizeAnswer(answer) === typed);
 };
 
-/** A verb form can hold several variants: "was / were" accepts "was", "were" or the whole text. */
+/** Said after a wrong answer. Cyrillic letters are not a spelling mistake. */
+export const describeWrong = (input: string, message: string): string =>
+  /\p{Script=Cyrillic}/u.test(input) ? 'Switch to the English keyboard.' : message;
+
+/** "was" and "were" are both the past of "be", but only one of them fits a sentence. "Learned" and "learnt" both do. */
+export const fitsSubject = (input: string, form: string, sentence: { parts: { text: string; isGap: boolean }[] } | undefined): boolean =>
+  form !== 'was / were' || !sentence || matchesAnswer(input, [form, ...sentence.parts.filter(({ isGap }) => isGap).map(({ text }) => text)]);
+
+/** A verb form can hold several variants: "learned / learnt" accepts "learned", "learnt" or the whole text. */
 export const matchesVerbForm = (input: string, form: string): boolean =>
   matchesAnswer(input, [form, ...form.split('/')]);
 
@@ -38,6 +46,12 @@ const fillPlaceholder = (answer: string): string[] => {
 /** Every answer that counts as correct for a word, whatever sentences are shown. */
 export const acceptedAnswers = (word: Word): string[] =>
   [word.english, ...(word.alternatives ?? []), ...(word.british ?? [])].flatMap(fillPlaceholder);
+
+/** False if one could be taken for the other: the same translation, or an answer that is right for both. */
+export const isClearlyDifferent = (a: Word, b: Word): boolean =>
+  a.ukrainian.toLowerCase() !== b.ukrainian.toLowerCase() &&
+  !matchesAnswer(a.english, acceptedAnswers(b)) &&
+  !matchesAnswer(b.english, acceptedAnswers(a));
 
 /** The other accepted words, for example "restroom, toilet (Br)". Leaves out the word that was typed. */
 export const describeOtherAnswers = (word: Word, typed: string): string =>

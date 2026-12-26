@@ -1,0 +1,1364 @@
+{
+  "id": "quantity",
+  "title": "Quantity – there is, much, many",
+  "group": "Basics",
+  "example": "There are two eggs. How many do we need?",
+  "keywords": "quantity there are how much how many some any a lot of",
+  "badge": [
+    "how many"
+  ],
+  "explanation": {
+    "gist": "“There is” tells what is there. “Much” and “many” tell how much of it.",
+    "same": {
+      "ukrainian": "На столі є чашка.",
+      "english": "[There is] a cup on the table."
+    },
+    "path": [
+      {
+        "when": "One thing, or something you cannot count",
+        "word": "there is",
+        "example": "There is a cup on the table."
+      },
+      {
+        "when": "Two or more things",
+        "word": "there are",
+        "example": "There are two cups on the table."
+      }
+    ],
+    "uses": [
+      {
+        "title": "How many: you can count it",
+        "examples": [
+          "How many eggs do we need?"
+        ]
+      },
+      {
+        "title": "How much: you cannot count it, or a price",
+        "examples": [
+          "How much milk is there?",
+          "How much is this hat?"
+        ]
+      },
+      {
+        "title": "A lot of: with both",
+        "examples": [
+          "There are a lot of people here."
+        ]
+      },
+      {
+        "title": "Some and any",
+        "examples": [
+          "There is some bread.",
+          "There isn't any milk."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "Much and many",
+        "text": "They stand mostly in questions and after “not”. In other sentences “a lot of” sounds better."
+      },
+      {
+        "title": "Some or any",
+        "text": "“Some” stands in positive sentences, “any” in questions and after “not”."
+      },
+      {
+        "title": "There or it",
+        "text": "First “there is”, then “it”: There is a cat. It is black."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "On the table is a cup.",
+        "right": "There is a cup on the table.",
+        "why": "Something new begins with “there is”."
+      },
+      {
+        "wrong": "There is two chairs.",
+        "right": "There are two chairs.",
+        "why": "Two chairs take “are”."
+      },
+      {
+        "wrong": "How much eggs do we need?",
+        "right": "How many eggs do we need?",
+        "why": "You can count eggs."
+      },
+      {
+        "wrong": "There isn't some milk.",
+        "right": "There isn't any milk.",
+        "why": "After “not” we say “any”."
+      }
+    ],
+    "compare": {
+      "names": [
+        "How much",
+        "How many"
+      ],
+      "pairs": [
+        {
+          "own": "How much water do you drink?",
+          "ownWhy": "You cannot count water.",
+          "other": "How many glasses do you drink?",
+          "otherWhy": "You can count glasses."
+        },
+        {
+          "own": "How much money do you have?",
+          "ownWhy": "You cannot count the word “money”.",
+          "other": "How many coins do you have?",
+          "otherWhy": "You can count coins."
+        }
+      ]
+    },
+    "links": [
+      {
+        "topic": "articles",
+        "text": "a cup, but only milk"
+      },
+      {
+        "section": "mixups",
+        "text": "much and many, some and any"
+      }
+    ]
+  },
+  "rules": {
+    "one": "One thing takes “is”.",
+    "more": "Two or more things take “are” or “were”.",
+    "unc": "You cannot count it, so “is” or “was”.",
+    "many": "You can count it, so “many”.",
+    "much": "You cannot count it, so “much”.",
+    "price": "We ask about a price with “how much”.",
+    "lot": "It is “a lot of” before a thing.",
+    "some": "A positive sentence takes “some”.",
+    "any": "A question or a sentence with “not” takes “any”.",
+    "neg": "“Not” stands after is or are.",
+    "q": "In a question is or are comes before “there”.",
+    "wh": "First “how many” or “how much” with its thing, then the question.",
+    "there": "Something new begins with “there is” or “there are”.",
+    "it": "We know the thing now, so “it” or “they”."
+  },
+  "sort": [
+    {
+      "title": "There is or there are?",
+      "baskets": [
+        "There is",
+        "There are"
+      ],
+      "hints": [
+        "It is one thing, or you cannot count it.",
+        "It is more than one."
+      ],
+      "items": [
+        {
+          "text": "_ a cat.",
+          "basket": 0
+        },
+        {
+          "text": "_ milk in the fridge.",
+          "basket": 0
+        },
+        {
+          "text": "_ one chair.",
+          "basket": 0
+        },
+        {
+          "text": "_ a park here.",
+          "basket": 0
+        },
+        {
+          "text": "_ two cats.",
+          "basket": 1
+        },
+        {
+          "text": "_ many people.",
+          "basket": 1
+        },
+        {
+          "text": "_ five chairs.",
+          "basket": 1
+        },
+        {
+          "text": "_ trees in the park.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "How many or how much?",
+      "baskets": [
+        "How many",
+        "How much"
+      ],
+      "hints": [
+        "You can count it.",
+        "You cannot count it."
+      ],
+      "items": [
+        {
+          "text": "_ eggs?",
+          "basket": 0
+        },
+        {
+          "text": "_ friends?",
+          "basket": 0
+        },
+        {
+          "text": "_ days?",
+          "basket": 0
+        },
+        {
+          "text": "_ children?",
+          "basket": 0
+        },
+        {
+          "text": "_ sugar?",
+          "basket": 1
+        },
+        {
+          "text": "_ time?",
+          "basket": 1
+        },
+        {
+          "text": "_ water?",
+          "basket": 1
+        },
+        {
+          "text": "_ money?",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Some or any?",
+      "baskets": [
+        "some",
+        "any"
+      ],
+      "hints": [
+        "It is a positive sentence.",
+        "There is “not” in the sentence."
+      ],
+      "items": [
+        {
+          "text": "There is _ juice.",
+          "basket": 0
+        },
+        {
+          "text": "I bought _ apples.",
+          "basket": 0
+        },
+        {
+          "text": "We have _ bread.",
+          "basket": 0
+        },
+        {
+          "text": "There are _ keys here.",
+          "basket": 0
+        },
+        {
+          "text": "There isn't _ juice.",
+          "basket": 1
+        },
+        {
+          "text": "There aren't _ apples.",
+          "basket": 1
+        },
+        {
+          "text": "We don't have _ bread.",
+          "basket": 1
+        },
+        {
+          "text": "She didn't buy _ tea.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "There _ a bank near here.",
+        "answer": "is",
+        "rule": "one",
+        "wrong": [
+          {
+            "text": "are",
+            "rule": "one"
+          },
+          {
+            "text": "has",
+            "rule": "there"
+          }
+        ]
+      },
+      {
+        "text": "There _ three chairs in the room.",
+        "answer": "are",
+        "rule": "more",
+        "wrong": [
+          {
+            "text": "is",
+            "rule": "more"
+          },
+          {
+            "text": "have",
+            "rule": "there"
+          }
+        ]
+      },
+      {
+        "text": "How _ eggs do we need?",
+        "answer": "many",
+        "rule": "many",
+        "wrong": [
+          {
+            "text": "much",
+            "rule": "many"
+          },
+          {
+            "text": "a lot",
+            "rule": "many"
+          }
+        ]
+      },
+      {
+        "text": "How _ milk is there?",
+        "answer": "much",
+        "rule": "much",
+        "wrong": [
+          {
+            "text": "many",
+            "rule": "much"
+          },
+          {
+            "text": "a lot",
+            "rule": "much"
+          }
+        ]
+      },
+      {
+        "text": "There _ some water in the glass.",
+        "answer": "is",
+        "rule": "unc",
+        "wrong": [
+          {
+            "text": "are",
+            "rule": "unc"
+          },
+          {
+            "text": "have",
+            "rule": "there"
+          }
+        ]
+      },
+      {
+        "text": "How _ is this hat?",
+        "answer": "much",
+        "rule": "price",
+        "wrong": [
+          {
+            "text": "many",
+            "rule": "price"
+          },
+          {
+            "text": "cost",
+            "rule": "price"
+          }
+        ]
+      },
+      {
+        "text": "There are _ people here.",
+        "answer": "a lot of",
+        "rule": "lot",
+        "wrong": [
+          {
+            "text": "much",
+            "rule": "many"
+          },
+          {
+            "text": "a lot",
+            "rule": "lot"
+          }
+        ]
+      },
+      {
+        "text": "_ are two cats under the table.",
+        "answer": "There",
+        "rule": "there",
+        "wrong": [
+          {
+            "text": "It",
+            "rule": "there"
+          },
+          {
+            "text": "Their",
+            "rule": "there"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "There isn't _ milk.",
+        "answer": "any",
+        "rule": "any",
+        "wrong": [
+          {
+            "text": "some",
+            "rule": "any"
+          },
+          {
+            "text": "many",
+            "rule": "much"
+          }
+        ]
+      },
+      {
+        "text": "_ there a park near your house?",
+        "answer": "Is",
+        "rule": "q",
+        "wrong": [
+          {
+            "text": "Are",
+            "rule": "one"
+          },
+          {
+            "text": "Does",
+            "rule": "q"
+          }
+        ]
+      },
+      {
+        "text": "There are _ apples on the table.",
+        "answer": "some",
+        "rule": "some",
+        "wrong": [
+          {
+            "text": "any",
+            "rule": "some"
+          },
+          {
+            "text": "much",
+            "rule": "many"
+          }
+        ]
+      },
+      {
+        "text": "There _ any chairs.",
+        "answer": "aren't",
+        "rule": "neg",
+        "wrong": [
+          {
+            "text": "isn't",
+            "rule": "more"
+          },
+          {
+            "text": "don't",
+            "rule": "neg"
+          }
+        ]
+      },
+      {
+        "text": "I don't have _ time.",
+        "answer": "much",
+        "rule": "much",
+        "wrong": [
+          {
+            "text": "many",
+            "rule": "much"
+          },
+          {
+            "text": "a lot",
+            "rule": "lot"
+          }
+        ]
+      },
+      {
+        "text": "Are there _ questions?",
+        "answer": "any",
+        "rule": "any",
+        "wrong": [
+          {
+            "text": "much",
+            "rule": "many"
+          },
+          {
+            "text": "a",
+            "rule": "any"
+          }
+        ]
+      },
+      {
+        "text": "There aren't _ trees here.",
+        "answer": "many",
+        "rule": "many",
+        "wrong": [
+          {
+            "text": "much",
+            "rule": "many"
+          },
+          {
+            "text": "a lot",
+            "rule": "lot"
+          }
+        ]
+      },
+      {
+        "text": "How many students _ in your class?",
+        "answer": "are there",
+        "rule": "wh",
+        "wrong": [
+          {
+            "text": "there are",
+            "rule": "wh"
+          },
+          {
+            "text": "is there",
+            "rule": "more"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "There is a café here. _ is very nice.",
+        "answer": "It",
+        "rule": "it",
+        "wrong": [
+          {
+            "text": "There",
+            "rule": "it"
+          },
+          {
+            "text": "They",
+            "rule": "it"
+          }
+        ]
+      },
+      {
+        "text": "How _ people came to the party?",
+        "answer": "many",
+        "rule": "many",
+        "wrong": [
+          {
+            "text": "much",
+            "rule": "many"
+          },
+          {
+            "text": "any",
+            "rule": "many"
+          }
+        ]
+      },
+      {
+        "text": "There _ a lot of snow last winter.",
+        "answer": "was",
+        "rule": "unc",
+        "wrong": [
+          {
+            "text": "were",
+            "rule": "unc"
+          },
+          {
+            "text": "had",
+            "rule": "there"
+          }
+        ]
+      },
+      {
+        "text": "How much bread _?",
+        "answer": "is there",
+        "rule": "wh",
+        "wrong": [
+          {
+            "text": "there is",
+            "rule": "wh"
+          },
+          {
+            "text": "are there",
+            "rule": "unc"
+          }
+        ]
+      },
+      {
+        "text": "There are two dogs in the yard. _ are asleep.",
+        "answer": "They",
+        "rule": "it",
+        "wrong": [
+          {
+            "text": "There",
+            "rule": "it"
+          },
+          {
+            "text": "It",
+            "rule": "it"
+          }
+        ]
+      },
+      {
+        "text": "_ there any good movies tonight?",
+        "answer": "Are",
+        "rule": "q",
+        "wrong": [
+          {
+            "text": "Is",
+            "rule": "more"
+          },
+          {
+            "text": "Do",
+            "rule": "q"
+          }
+        ]
+      },
+      {
+        "text": "There _ any sugar, so I will go to the store.",
+        "answer": "isn't",
+        "rule": "unc",
+        "wrong": [
+          {
+            "text": "aren't",
+            "rule": "unc"
+          },
+          {
+            "text": "doesn't",
+            "rule": "neg"
+          }
+        ]
+      },
+      {
+        "text": "How much _ these shoes?",
+        "answer": "are",
+        "rule": "price",
+        "wrong": [
+          {
+            "text": "is",
+            "rule": "more"
+          },
+          {
+            "text": "do",
+            "rule": "price"
+          }
+        ]
+      }
+    ]
+  ],
+  "change": [
+    [
+      {
+        "task": "negative",
+        "from": "There is a bank here.",
+        "to": [
+          "There isn't a bank here."
+        ],
+        "extra": [
+          "doesn't",
+          "not"
+        ],
+        "rule": "neg"
+      },
+      {
+        "task": "question",
+        "from": "There is a park near here.",
+        "to": [
+          "Is there a park near here?"
+        ],
+        "extra": [
+          "Does",
+          "are"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "negative",
+        "from": "There is a test today.",
+        "to": [
+          "There isn't a test today."
+        ],
+        "extra": [
+          "don't",
+          "are"
+        ],
+        "rule": "neg"
+      },
+      {
+        "task": "question",
+        "from": "There are two beds in the room.",
+        "to": [
+          "Are there two beds in the room?"
+        ],
+        "extra": [
+          "Do",
+          "is"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "question",
+        "from": "There is a cat outside.",
+        "to": [
+          "Is there a cat outside?"
+        ],
+        "extra": [
+          "Has",
+          "it"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "negative",
+        "from": "There are two keys.",
+        "to": [
+          "There aren't two keys."
+        ],
+        "extra": [
+          "don't",
+          "is"
+        ],
+        "rule": "neg"
+      }
+    ],
+    [
+      {
+        "task": "ask",
+        "from": "There are ten rooms.",
+        "about": "ten",
+        "to": [
+          "How many rooms are there?"
+        ],
+        "extra": [
+          "much",
+          "is"
+        ],
+        "rule": "wh"
+      },
+      {
+        "task": "ask",
+        "from": "We need six eggs.",
+        "about": "six",
+        "to": [
+          "How many eggs do we need?"
+        ],
+        "extra": [
+          "much",
+          "are"
+        ],
+        "rule": "wh"
+      },
+      {
+        "task": "ask",
+        "from": "The hat is ten dollars.",
+        "about": "ten dollars",
+        "to": [
+          "How much is the hat?"
+        ],
+        "extra": [
+          "many",
+          "does"
+        ],
+        "rule": "price"
+      },
+      {
+        "task": "negative",
+        "from": "There are some cookies.",
+        "to": [
+          "There aren't any cookies."
+        ],
+        "extra": [
+          "some",
+          "isn't"
+        ],
+        "rule": "any"
+      },
+      {
+        "task": "negative",
+        "from": "There is some juice.",
+        "to": [
+          "There isn't any juice."
+        ],
+        "extra": [
+          "some",
+          "aren't"
+        ],
+        "rule": "any"
+      },
+      {
+        "task": "positive",
+        "from": "Are there any keys here?",
+        "to": [
+          "There are some keys here."
+        ],
+        "extra": [
+          "any",
+          "is"
+        ],
+        "rule": "some"
+      }
+    ],
+    [
+      {
+        "task": "question",
+        "from": "There are some good restaurants here.",
+        "to": [
+          "Are there any good restaurants here?",
+          "Are there some good restaurants here?",
+          "Are there good restaurants here?"
+        ],
+        "rule": "any"
+      },
+      {
+        "task": "ask",
+        "from": "There are five people in the car.",
+        "about": "five",
+        "to": [
+          "How many people are there in the car?",
+          "How many people are in the car?"
+        ],
+        "rule": "wh"
+      },
+      {
+        "task": "ask",
+        "from": "She has two sisters.",
+        "about": "two",
+        "to": [
+          "How many sisters does she have?",
+          "How many sisters has she got?"
+        ],
+        "rule": "wh"
+      },
+      {
+        "task": "negative",
+        "from": "There was a lot of snow.",
+        "to": [
+          "There wasn't much snow.",
+          "There wasn't a lot of snow."
+        ],
+        "rule": "much"
+      },
+      {
+        "task": "ask",
+        "from": "These shoes are fifty dollars.",
+        "about": "fifty dollars",
+        "to": [
+          "How much are these shoes?",
+          "How much do these shoes cost?"
+        ],
+        "rule": "price"
+      },
+      {
+        "task": "negative",
+        "from": "We have some bread.",
+        "to": [
+          "We don't have any bread.",
+          "We have no bread.",
+          "We don't have bread.",
+          "We haven't got any bread."
+        ],
+        "rule": "any"
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "There is two cats in the yard.",
+        "wrong": "is",
+        "right": [
+          "are"
+        ],
+        "rule": "more"
+      },
+      {
+        "text": "How much eggs do we need?",
+        "wrong": "much",
+        "right": [
+          "many"
+        ],
+        "rule": "many"
+      },
+      {
+        "text": "How many milk is there?",
+        "wrong": "many",
+        "right": [
+          "much"
+        ],
+        "rule": "much"
+      },
+      {
+        "text": "There is a cup on the table.",
+        "rule": "one"
+      },
+      {
+        "text": "There are a park near here.",
+        "wrong": "are",
+        "right": [
+          "is"
+        ],
+        "rule": "one"
+      },
+      {
+        "text": "It is many people here.",
+        "wrong": "It is",
+        "right": [
+          "There are"
+        ],
+        "rule": "there"
+      }
+    ],
+    [
+      {
+        "text": "There isn't some milk.",
+        "wrong": "isn't some",
+        "right": [
+          "isn't any",
+          "isn't much",
+          "is some",
+          "is no",
+          "any",
+          "much"
+        ],
+        "rule": "any"
+      },
+      {
+        "text": "There is any juice in the fridge.",
+        "wrong": "is any",
+        "right": [
+          "is some",
+          "isn't any",
+          "is no",
+          "some"
+        ],
+        "rule": "some"
+      },
+      {
+        "text": "Are there any questions?",
+        "rule": "any"
+      },
+      {
+        "text": "There don't are any chairs.",
+        "wrong": "don't are",
+        "right": [
+          "aren't"
+        ],
+        "rule": "neg"
+      },
+      {
+        "text": "How many is this hat?",
+        "wrong": "many",
+        "right": [
+          "much"
+        ],
+        "rule": "price"
+      },
+      {
+        "text": "Does there a bank near here?",
+        "wrong": "Does",
+        "right": [
+          "Is"
+        ],
+        "rule": "q"
+      }
+    ],
+    [
+      {
+        "text": "How many people there are in your family?",
+        "wrong": "there are",
+        "right": [
+          "are there",
+          "are"
+        ],
+        "rule": "wh"
+      },
+      {
+        "text": "I don't have many time.",
+        "wrong": "many",
+        "right": [
+          "much",
+          "a lot of",
+          "any"
+        ],
+        "rule": "much"
+      },
+      {
+        "text": "There was a lot of snow last winter.",
+        "rule": "unc"
+      },
+      {
+        "text": "I like this café. There is very nice.",
+        "wrong": "There",
+        "right": [
+          "It"
+        ],
+        "rule": "it"
+      },
+      {
+        "text": "There was many people at the party.",
+        "wrong": "was",
+        "right": [
+          "were"
+        ],
+        "rule": "more"
+      },
+      {
+        "text": "How much apples did you buy?",
+        "wrong": "much",
+        "right": [
+          "many"
+        ],
+        "rule": "many"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "My street",
+        "options": [
+          "is",
+          "are"
+        ],
+        "lines": [
+          {
+            "text": "There _ a park on my street.",
+            "gaps": [
+              {
+                "answers": [
+                  "is"
+                ],
+                "rule": "one"
+              }
+            ]
+          },
+          {
+            "text": "There _ two cafés next to it.",
+            "gaps": [
+              {
+                "answers": [
+                  "are"
+                ],
+                "rule": "more"
+              }
+            ]
+          },
+          {
+            "text": "There _ a lot of trees.",
+            "gaps": [
+              {
+                "answers": [
+                  "are"
+                ],
+                "rule": "more"
+              }
+            ]
+          },
+          {
+            "text": "There _ always music in the evening.",
+            "gaps": [
+              {
+                "answers": [
+                  "is"
+                ],
+                "rule": "unc"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "In the fridge",
+        "options": [
+          "is",
+          "are"
+        ],
+        "lines": [
+          {
+            "text": "There _ some milk.",
+            "gaps": [
+              {
+                "answers": [
+                  "is"
+                ],
+                "rule": "unc"
+              }
+            ]
+          },
+          {
+            "text": "There _ six eggs.",
+            "gaps": [
+              {
+                "answers": [
+                  "are"
+                ],
+                "rule": "more"
+              }
+            ]
+          },
+          {
+            "text": "There _ one tomato.",
+            "gaps": [
+              {
+                "answers": [
+                  "is"
+                ],
+                "rule": "one"
+              }
+            ]
+          },
+          {
+            "text": "But there _ no cookies!",
+            "gaps": [
+              {
+                "answers": [
+                  "are"
+                ],
+                "rule": "more"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "At the store",
+        "options": [
+          "much",
+          "many",
+          "some",
+          "any"
+        ],
+        "lines": [
+          {
+            "text": "— How _ apples do you want?",
+            "gaps": [
+              {
+                "answers": [
+                  "many"
+                ],
+                "rule": "many"
+              }
+            ]
+          },
+          {
+            "text": "— Five, please. Do you have _ bananas?",
+            "gaps": [
+              {
+                "answers": [
+                  "any",
+                  "some"
+                ],
+                "rule": "any"
+              }
+            ]
+          },
+          {
+            "text": "— Sorry, we don't have _ today. But we have _ nice pears.",
+            "gaps": [
+              {
+                "answers": [
+                  "any",
+                  "many"
+                ],
+                "rule": "any"
+              },
+              {
+                "answers": [
+                  "some",
+                  "many"
+                ],
+                "rule": "some"
+              }
+            ]
+          },
+          {
+            "text": "— OK. How _ is that?",
+            "gaps": [
+              {
+                "answers": [
+                  "much"
+                ],
+                "rule": "price"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A cake",
+        "options": [
+          "much",
+          "many",
+          "some",
+          "any"
+        ],
+        "lines": [
+          {
+            "text": "— How _ flour do we need?",
+            "gaps": [
+              {
+                "answers": [
+                  "much"
+                ],
+                "rule": "much"
+              }
+            ]
+          },
+          {
+            "text": "— Two cups. And we need _ milk.",
+            "gaps": [
+              {
+                "answers": [
+                  "some"
+                ],
+                "rule": "some"
+              }
+            ]
+          },
+          {
+            "text": "— How _ eggs?",
+            "gaps": [
+              {
+                "answers": [
+                  "many"
+                ],
+                "rule": "many"
+              }
+            ]
+          },
+          {
+            "text": "— Three. Oh no, there aren't _ eggs!",
+            "gaps": [
+              {
+                "answers": [
+                  "any",
+                  "many"
+                ],
+                "rule": "any"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A new home",
+        "options": [
+          "is",
+          "are",
+          "it",
+          "they",
+          "much",
+          "many"
+        ],
+        "lines": [
+          {
+            "text": "There _ a kitchen with a nice table.",
+            "gaps": [
+              {
+                "answers": [
+                  "is"
+                ],
+                "rule": "one"
+              }
+            ]
+          },
+          {
+            "text": "The kitchen is small, but _ is very bright.",
+            "gaps": [
+              {
+                "answers": [
+                  "it"
+                ],
+                "rule": "it"
+              }
+            ]
+          },
+          {
+            "text": "There _ big windows in the bedrooms.",
+            "gaps": [
+              {
+                "answers": [
+                  "are"
+                ],
+                "rule": "more"
+              }
+            ]
+          },
+          {
+            "text": "There isn't _ furniture yet.",
+            "gaps": [
+              {
+                "answers": [
+                  "much"
+                ],
+                "rule": "much"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A quiet hotel",
+        "options": [
+          "is",
+          "are",
+          "it",
+          "they",
+          "much",
+          "many"
+        ],
+        "lines": [
+          {
+            "text": "— How _ rooms _ there?",
+            "gaps": [
+              {
+                "answers": [
+                  "many"
+                ],
+                "rule": "many"
+              },
+              {
+                "answers": [
+                  "are"
+                ],
+                "rule": "more"
+              }
+            ]
+          },
+          {
+            "text": "— Only six. _ are all very quiet.",
+            "gaps": [
+              {
+                "answers": [
+                  "They"
+                ],
+                "rule": "it"
+              }
+            ]
+          },
+          {
+            "text": "— _ there a restaurant?",
+            "gaps": [
+              {
+                "answers": [
+                  "Is"
+                ],
+                "rule": "q"
+              }
+            ]
+          },
+          {
+            "text": "— Yes, and _ is open until ten.",
+            "gaps": [
+              {
+                "answers": [
+                  "it"
+                ],
+                "rule": "it"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

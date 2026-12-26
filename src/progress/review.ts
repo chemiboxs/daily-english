@@ -1,74 +1,149 @@
 import { Dictionary, dictionaries } from '../dictionaries';
 import { Mode } from '../types/vocabulary';
-import { readStorage, writeStorage } from '../utils/storage';
-import { collectDifficult, markHelped, markKnown } from './difficult';
-import { recordAnswered, recordReviewed } from './history';
+import { shuffle } from '../utils/shuffle';
+import { readStorage, removeStorage, writeStorage } from '../utils/storage';
+import { collectDifficult, loadDifficult, markHelped, markKnown } from './difficult';
+import { EntryKey, recordAnswered, recordReviewed } from './history';
 import { getToday, isDue, loadProgress, markReviewed, saveProgress } from './progress';
 
-/** The most words that come up for review in one day. The rest wait for the next day. */
+/** The most words that come up for review at once. Who wants more on the same day can take as many again. */
 export const DAILY_LIMIT = 20;
 
 /** The most words in one round of "Tricky words". */
-const AGAIN_LIMIT = 10;
+export const AGAIN_LIMIT = 10;
+
+/**
+ * Reviews are counted from 0, so this is the one after three days. Only one of them asks for the meaning, because
+ * choosing an answer is easier than remembering it.
+ */
+const MEANING_STEP = 1;
+
+const hasMeaning = (dictionary: Dictionary, id: string): boolean =>
+  dictionary.mode === 'phrases' && dictionary.items.some(item => item.id === id && item.meaning !== undefined && item.wrongMeanings !== undefined);
 
 const COUNT_KEY = 'reviewedToday';
+const MISSED_KEY = 'missedToday';
 
 /** Verbs and mix-ups have other screens, so every kind is reviewed in one go. */
-const ORDER: Mode[] = ['words', 'phrases', 'irregular', 'mixups'];
+const ORDER: Mode[] = ['words', 'phrases', 'irregular', 'mixups', 'talk', 'prepositions'];
 
 export interface ReviewItem {
   dictionary: Dictionary;
   id: string;
+  /** This time it is asked what the phrase means, instead of writing it. */
+  asksMeaning?: boolean;
+  /** It was not right today. Its result is saved, and it stays in the review until it is right. */
+  isMissed?: boolean;
 }
 
-const countReviewedToday = (): number => {
+const keyOf = ({ dictionary, id }: ReviewItem): EntryKey => `${dictionary.mode}:${id}`;
+
+const loadMissed = (): string[] => {
   try {
-    const saved = JSON.parse(readStorage(COUNT_KEY) ?? 'null');
-    return saved?.day === getToday() && Number.isInteger(saved.count) ? saved.count : 0;
+    const saved = JSON.parse(readStorage(MISSED_KEY) ?? 'null');
+    return saved?.day === getToday() && Array.isArray(saved.keys) ? saved.keys : [];
   } catch {
-    return 0;
+    return [];
   }
 };
 
-const shuffle = <T>(items: T[]): T[] => {
-  const result = [...items];
-  for (let i = result.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [result[i], result[j]] = [result[j], result[i]];
-  }
-  return result;
+/** Words of today's review that were not right yet. They wait there even if the learner leaves. */
+export const keepMissed = (item: ReviewItem, isWaiting: boolean): void => {
+  const others = loadMissed().filter(key => key !== keyOf(item));
+  writeStorage(MISSED_KEY, JSON.stringify({ day: getToday(), keys: isWaiting ? [...others, keyOf(item)] : others }));
 };
+
+/** How many were reviewed today, and how many may be. */
+const loadDay = (): { count: number; limit: number } => {
+  try {
+    const saved = JSON.parse(readStorage(COUNT_KEY) ?? 'null');
+    if (saved?.day === getToday() && Number.isInteger(saved.count)) {
+      return { count: saved.count, limit: Number.isInteger(saved.limit) ? saved.limit : DAILY_LIMIT };
+    }
+  } catch {
+    // Not readable: a new day
+  }
+  return { count: 0, limit: DAILY_LIMIT };
+};
+
+const saveDay = (day: ReturnType<typeof loadDay>): void => writeStorage(COUNT_KEY, JSON.stringify({ day: getToday(), ...day }));
 
 const arrange = (items: ReviewItem[]): ReviewItem[] =>
   ORDER.flatMap(mode => shuffle(items.filter(item => item.dictionary.mode === mode)));
 
-/** Learned words of every list that are due today: the longest waiting first in, then in random order. */
-export const collectDue = (): ReviewItem[] => {
+/** Learned words of every list that are due, without the daily limit: the most urgent first. */
+const findDue = (): { due: ReviewItem[]; missed: ReviewItem[] } => {
   const today = getToday();
+  const difficult = loadDifficult();
+  const missedKeys = new Set(loadMissed());
+  const missed: ReviewItem[] = [];
   const due = dictionaries.flatMap(dictionary => {
+    // Letters are only heard and picked, and texts are read aloud, which is no review
+    if (dictionary.mode === 'letters' || dictionary.mode === 'shadowing') return [];
     const progress = loadProgress(dictionary.name);
     const learned = new Set(progress.learned);
+    const isMissed = (id: string) => missedKeys.has(`${dictionary.mode}:${id}`);
+    missed.push(...dictionary.ids.filter(id => learned.has(id) && isMissed(id)).map(id => ({ dictionary, id, isMissed: true })));
     return dictionary.ids
-      .filter(id => learned.has(id) && isDue(progress, id, today))
-      .map(id => ({ dictionary, id, day: progress.reviews[id]?.due ?? today }));
+      .filter(id => learned.has(id) && !isMissed(id) && isDue(progress, id, today))
+      .map(id => ({
+        dictionary,
+        id,
+        asksMeaning: progress.reviews[id]?.step === MEANING_STEP && hasMeaning(dictionary, id),
+        // One that was wrong the last time comes before all the others, as the learner was told
+        day: progress.reviews[id]?.step === 0 && difficult[`${dictionary.mode}:${id}`] ? 0 : (progress.reviews[id]?.due ?? today),
+      }));
   });
-  const chosen = due.sort((a, b) => a.day - b.day).slice(0, Math.max(0, DAILY_LIMIT - countReviewedToday()));
-  return arrange(chosen);
+  return { due: due.sort((a, b) => a.day - b.day), missed };
+};
+
+/** Everything that waits for review, also what is left for the next days. */
+export const countDue = (): number => {
+  const { due, missed } = findDue();
+  return due.length + missed.length;
+};
+
+/** Today's review: words that were wrong the last time and the longest waiting ones, in random order. */
+export const collectDue = (): ReviewItem[] => {
+  const { due, missed } = findDue();
+  const { count, limit } = loadDay();
+  const chosen = due.slice(0, Math.max(0, limit - count));
+  // They were counted when they were asked for the first time
+  return arrange([...chosen, ...missed]);
+};
+
+/** Today's part is done, and the learner wants more of those that wait. */
+export const allowMore = (): void => {
+  if (collectDue().length > 0 || countDue() === 0) return;
+  const { count } = loadDay();
+  saveDay({ count, limit: count + DAILY_LIMIT });
 };
 
 /** Words that needed help, a short round at a time. */
-export const collectAgain = (): ReviewItem[] => arrange(collectDifficult().slice(0, AGAIN_LIMIT));
+export const collectAgain = (items: ReviewItem[] = collectDifficult()): ReviewItem[] => arrange(items.slice(0, AGAIN_LIMIT));
 
 /** Saves the result of one review and counts it towards the daily limit. */
-export const recordReview = ({ dictionary, id }: ReviewItem, isRemembered: boolean): void => {
+export const recordReview = (item: ReviewItem, isRemembered: boolean, isShown = true): void => {
+  const { dictionary, id } = item;
+  // It was reviewed in another tab a moment ago
+  if (!isDue(loadProgress(dictionary.name), id, getToday())) return recordAgain(item, isRemembered, isShown);
   saveProgress(dictionary.name, markReviewed(loadProgress(dictionary.name), id, isRemembered));
-  writeStorage(COUNT_KEY, JSON.stringify({ day: getToday(), count: countReviewedToday() + 1 }));
+  const { count, limit } = loadDay();
+  saveDay({ count: count + 1, limit });
   recordReviewed(dictionary.mode, id, isRemembered);
-  (isRemembered ? markKnown : markHelped)(dictionary.mode, id);
+  if (isRemembered) markKnown(dictionary.mode, id);
+  else markHelped(dictionary.mode, id, isShown);
 };
 
-/** "Tricky words" changes neither the learned words nor their review dates. */
-export const recordAgain = ({ dictionary, id }: ReviewItem, isRemembered: boolean): void => {
+/** Extra practice changes neither the learned words nor their review dates. */
+export const recordAgain = ({ dictionary, id }: ReviewItem, isRemembered: boolean, isShown = true): void => {
   recordAnswered(dictionary.mode, id);
-  (isRemembered ? markKnown : markHelped)(dictionary.mode, id);
+  if (isRemembered) markKnown(dictionary.mode, id);
+  else markHelped(dictionary.mode, id, isShown);
+};
+
+/** For "Reset progress": today's review begins again. */
+export const clearReviewDay = (): void => {
+  removeStorage(COUNT_KEY);
+  removeStorage(MISSED_KEY);
 };

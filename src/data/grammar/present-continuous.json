@@ -1,0 +1,467 @@
+{
+  "id": "present-continuous",
+  "title": "Present Continuous",
+  "group": "Tenses",
+  "part": "Present",
+  "example": "I am working now.",
+  "keywords": "tenses verbs",
+  "explanation": {
+    "gist": "For what is happening now or around now, and is not finished.",
+    "line": { "span": [50, 84] },
+    "uses": [
+      { "title": "Right now", "examples": ["Be quiet, the baby is sleeping."] },
+      { "title": "Around now, for some time", "examples": ["I am reading a good book this week."] },
+      { "title": "Plans that are already arranged", "examples": ["We are meeting Anna tomorrow."] },
+      { "title": "Changes", "examples": ["It is getting dark."] }
+    ],
+    "forms": [
+      {
+        "subjects": ["I"],
+        "positive": "_ [am] {working} now.",
+        "negative": "_ [am not] {working} now.",
+        "question": "[Am] _ {working} now?",
+        "answer": "Yes, _ am. / No, _'m not."
+      },
+      {
+        "subjects": ["You", "We", "They"],
+        "positive": "_ [are] {working} now.",
+        "negative": "_ [aren't] {working} now.",
+        "question": "[Are] _ {working} now?",
+        "answer": "Yes, _ are. / No, _ aren't."
+      },
+      {
+        "subjects": ["He", "She", "It"],
+        "positive": "_ [is] {working} now.",
+        "negative": "_ [isn't] {working} now.",
+        "question": "[Is] _ {working} now?",
+        "answer": "Yes, _ is. / No, _ isn't."
+      }
+    ],
+    "notes": [
+      { "title": "Spelling", "text": "Work: working. Make: making. Sit: sitting. Lie: lying." },
+      { "title": "Short forms", "text": "I'm working. She's working. They're working." },
+      { "title": "Verbs without -ing", "text": "Know, want, like, need and understand are not actions. They usually stay in Present Simple: I know." }
+    ],
+    "signals": ["now", "right now", "at the moment", "today", "this week", "Look!", "Listen!"],
+    "mistakes": [
+      { "wrong": "He playing now.", "right": "He is playing now.", "why": "English needs “am”, “is” or “are” here. Ukrainian does not." },
+      { "wrong": "I am work now.", "right": "I am working now.", "why": "After “am” the verb takes -ing." },
+      { "wrong": "I am knowing him.", "right": "I know him.", "why": "“Know” is not an action." },
+      { "wrong": "Do you sleeping?", "right": "Are you sleeping?", "why": "The question begins with “am”, “is” or “are”." }
+    ],
+    "compare": {
+      "with": "present-simple",
+      "pairs": [
+        { "own": "She is making tea.", "ownWhy": "She is in the kitchen now.", "other": "She makes tea at five.", "otherWhy": "She does it every day." },
+        { "own": "I am staying with my aunt.", "ownWhy": "It is only for some time.", "other": "I live with my aunt.", "otherWhy": "It is my home." }
+      ]
+    }
+  },
+  "rules": {
+    "be": "The verb with -ing needs “am”, “is” or “are” before it.",
+    "am": "I am. He, she, it is. You, we, they are.",
+    "ing": "After “am”, “is” or “are” the verb takes -ing.",
+    "spell": "Make: making. Sit: sitting. Lie: lying.",
+    "not": "“Not” stands after “am”, “is” or “are”.",
+    "q": "In a question “am”, “is” or “are” stands before the person.",
+    "nodo": "No “do” or “does” here. “Am”, “is” or “are” is enough.",
+    "wh": "First the question word, then “am”, “is” or “are”, then the person.",
+    "now": "It is happening now, so Present Continuous fits.",
+    "around": "It is for some time around now, so Present Continuous fits.",
+    "plan": "It is already arranged, so Present Continuous fits.",
+    "change": "Something is changing, so Present Continuous fits.",
+    "today": "Today is different from other days, so Present Continuous fits.",
+    "habit": "It is a habit, so Present Simple fits.",
+    "fact": "It is always true, so Present Simple fits.",
+    "timetable": "It is a timetable, so Present Simple fits.",
+    "state": "It is a feeling or a thought, not an action, so it takes no -ing.",
+    "s": "He, she and it need -s in Present Simple."
+  },
+  "sort": [
+    {
+      "title": "Which words go with which tense?",
+      "baskets": ["Present Simple", "Present Continuous"],
+      "hints": ["These words tell about habits.", "These words tell about now."],
+      "items": [
+        { "text": "every day", "basket": 0 },
+        { "text": "usually", "basket": 0 },
+        { "text": "on Mondays", "basket": 0 },
+        { "text": "twice a week", "basket": 0 },
+        { "text": "at the moment", "basket": 1 },
+        { "text": "right now", "basket": 1 },
+        { "text": "Look!", "basket": 1 },
+        { "text": "Listen!", "basket": 1 }
+      ]
+    },
+    {
+      "title": "Is it a habit, or is it happening now?",
+      "baskets": ["A habit", "Happening now"],
+      "hints": ["The verb has no -ing. Somebody does it again and again.", "There is “am”, “is” or “are” and a verb with -ing."],
+      "items": [
+        { "text": "She makes tea at five.", "basket": 0 },
+        { "text": "They play chess on Fridays.", "basket": 0 },
+        { "text": "Dad cooks on Sundays.", "basket": 0 },
+        { "text": "We go to the beach every summer.", "basket": 0 },
+        { "text": "She is making tea.", "basket": 1 },
+        { "text": "It is snowing.", "basket": 1 },
+        { "text": "The dog is barking.", "basket": 1 },
+        { "text": "I am waiting for you.", "basket": 1 }
+      ]
+    },
+    {
+      "title": "What does Present Continuous mean here?",
+      "baskets": ["Now", "A plan"],
+      "hints": ["It is happening at this moment.", "The sentence tells about the future."],
+      "items": [
+        { "text": "Shh, I am talking on the phone.", "basket": 0 },
+        { "text": "Look, the bus is coming!", "basket": 0 },
+        { "text": "He is washing the car right now.", "basket": 0 },
+        { "text": "Why are you laughing?", "basket": 0 },
+        { "text": "We are flying to Rome on Friday.", "basket": 1 },
+        { "text": "I am seeing the dentist tomorrow.", "basket": 1 },
+        { "text": "They are getting married next June.", "basket": 1 },
+        { "text": "Are you doing anything tonight?", "basket": 1 }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "I _ a letter now.",
+        "answer": "am writing",
+        "rule": "am",
+        "wrong": [
+          { "text": "is writing", "rule": "am" },
+          { "text": "writing", "rule": "be" }
+        ]
+      },
+      {
+        "text": "Look! It _ again.",
+        "answer": "is raining",
+        "rule": "now",
+        "wrong": [
+          { "text": "rains", "rule": "now" },
+          { "text": "raining", "rule": "be" }
+        ]
+      },
+      {
+        "text": "They _ football in the yard now.",
+        "answer": "are playing",
+        "rule": "ing",
+        "wrong": [
+          { "text": "is playing", "rule": "am" },
+          { "text": "are play", "rule": "ing" }
+        ]
+      },
+      {
+        "text": "Be quiet! Dad _.",
+        "answer": "is sleeping",
+        "rule": "now",
+        "wrong": [
+          { "text": "sleeps", "rule": "now" },
+          { "text": "are sleeping", "rule": "am" }
+        ]
+      },
+      {
+        "text": "We _ for the bus.",
+        "answer": "are waiting",
+        "rule": "be",
+        "wrong": [
+          { "text": "are wait", "rule": "ing" },
+          { "text": "waiting", "rule": "be" }
+        ]
+      },
+      {
+        "text": "The cat _ on my bed right now.",
+        "answer": "is lying",
+        "rule": "spell",
+        "wrong": [
+          { "text": "is lieing", "rule": "spell" },
+          { "text": "lying", "rule": "be" }
+        ]
+      },
+      {
+        "text": "She _ a cake at the moment.",
+        "answer": "is making",
+        "rule": "spell",
+        "wrong": [
+          { "text": "is makeing", "rule": "spell" },
+          { "text": "making", "rule": "be" }
+        ]
+      },
+      {
+        "text": "You _ on my foot!",
+        "answer": "are standing",
+        "rule": "am",
+        "wrong": [
+          { "text": "is standing", "rule": "am" },
+          { "text": "standing", "rule": "be" }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "I _ now, so you can use the computer.",
+        "answer": "am not working",
+        "rule": "not",
+        "wrong": [
+          { "text": "don't working", "rule": "nodo" },
+          { "text": "not working", "rule": "not" }
+        ]
+      },
+      { "text": "_ you listening to me?", "answer": "Are", "rule": "q", "wrong": [ { "text": "Do", "rule": "nodo" }, { "text": "Is", "rule": "am" } ] },
+      {
+        "text": "What _ now?",
+        "answer": "are you doing",
+        "rule": "q",
+        "wrong": [
+          { "text": "you are doing", "rule": "q" },
+          { "text": "do you doing", "rule": "nodo" }
+        ]
+      },
+      {
+        "text": "He is sick, so he _ today.",
+        "answer": "isn't working",
+        "rule": "not",
+        "wrong": [
+          { "text": "doesn't working", "rule": "nodo" },
+          { "text": "not working", "rule": "not" }
+        ]
+      },
+      {
+        "text": "I _ your name now.",
+        "answer": "remember",
+        "rule": "state",
+        "wrong": [
+          { "text": "am remembering", "rule": "state" },
+          { "text": "remembering", "rule": "state" }
+        ]
+      },
+      { "text": "_ it still snowing?", "answer": "Is", "rule": "q", "wrong": [ { "text": "Does", "rule": "nodo" }, { "text": "Are", "rule": "am" } ] },
+      {
+        "text": "She _ a new phone.",
+        "answer": "wants",
+        "rule": "state",
+        "wrong": [
+          { "text": "is wanting", "rule": "state" },
+          { "text": "wanting", "rule": "state" }
+        ]
+      },
+      {
+        "text": "Why _?",
+        "answer": "is the baby crying",
+        "rule": "q",
+        "wrong": [
+          { "text": "the baby is crying", "rule": "q" },
+          { "text": "does the baby crying", "rule": "nodo" }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "I usually walk to work, but today I _ the bus.",
+        "answer": "am taking",
+        "rule": "today",
+        "wrong": [
+          { "text": "take", "rule": "today" },
+          { "text": "taking", "rule": "be" }
+        ]
+      },
+      {
+        "text": "She _ her grandma every Sunday.",
+        "answer": "visits",
+        "rule": "habit",
+        "wrong": [
+          { "text": "is visiting", "rule": "habit" },
+          { "text": "visit", "rule": "s" }
+        ]
+      },
+      {
+        "text": "We have the tickets. We _ to Paris tomorrow.",
+        "answer": "are going",
+        "rule": "plan",
+        "wrong": [
+          { "text": "is going", "rule": "am" },
+          { "text": "going", "rule": "be" }
+        ]
+      },
+      {
+        "text": "This soup _ great!",
+        "answer": "tastes",
+        "rule": "state",
+        "wrong": [
+          { "text": "is tasting", "rule": "state" },
+          { "text": "tasting", "rule": "state" }
+        ]
+      },
+      {
+        "text": "He _ a book about Ukraine this month.",
+        "answer": "is reading",
+        "rule": "around",
+        "wrong": [
+          { "text": "reads", "rule": "around" },
+          { "text": "are reading", "rule": "am" }
+        ]
+      },
+      {
+        "text": "Water _ at zero degrees.",
+        "answer": "freezes",
+        "rule": "fact",
+        "wrong": [
+          { "text": "is freezing", "rule": "fact" },
+          { "text": "freeze", "rule": "s" }
+        ]
+      },
+      {
+        "text": "The days _ longer.",
+        "answer": "are getting",
+        "rule": "change",
+        "wrong": [
+          { "text": "is getting", "rule": "am" },
+          { "text": "getting", "rule": "be" }
+        ]
+      },
+      {
+        "text": "What _? Is it a cookie?",
+        "answer": "are you eating",
+        "rule": "now",
+        "wrong": [
+          { "text": "do you eat", "rule": "now" },
+          { "text": "you eat", "rule": "q" }
+        ]
+      }
+    ]
+  ],
+  "change": [
+    [
+      { "task": "negative", "from": "She is sleeping.", "to": ["She isn't sleeping."], "extra": ["doesn't", "sleep"], "rule": "not" },
+      { "task": "negative", "from": "I am joking.", "to": ["I am not joking."], "extra": ["don't", "joke"], "rule": "not" },
+      { "task": "negative", "from": "They are listening.", "to": ["They aren't listening."], "extra": ["don't", "listen"], "rule": "nodo" },
+      { "task": "negative", "from": "We are going home.", "to": ["We aren't going home."], "extra": ["don't", "go"], "rule": "not" },
+      { "task": "negative", "from": "The phone is ringing.", "to": ["The phone isn't ringing."], "extra": ["doesn't", "ring"], "rule": "nodo" },
+      { "task": "negative", "from": "It is raining now.", "to": ["It isn't raining now."], "extra": ["doesn't", "rain"], "rule": "not" }
+    ],
+    [
+      { "task": "question", "from": "They are waiting for us.", "to": ["Are they waiting for us?"], "extra": ["Do", "wait"], "rule": "q" },
+      { "task": "question", "from": "He is reading a book.", "to": ["Is he reading a book?"], "extra": ["Does", "read"], "rule": "nodo" },
+      { "task": "question", "from": "You are looking for me.", "to": ["Are you looking for me?"], "extra": ["Do", "look"], "rule": "q" },
+      { "task": "question", "from": "Dad is cooking dinner.", "to": ["Is Dad cooking dinner?"], "extra": ["Does", "cook"], "rule": "nodo" },
+      { "task": "question", "from": "The kids are swimming.", "to": ["Are the kids swimming?"], "extra": ["Do", "swim"], "rule": "q" },
+      { "task": "question", "from": "It is getting dark.", "to": ["Is it getting dark?"], "extra": ["Does", "get"], "rule": "q" }
+    ],
+    [
+      { "task": "ask", "from": "He is cooking dinner.", "about": "dinner", "to": ["What is he cooking?"], "rule": "wh" },
+      { "task": "ask", "from": "They are going to the park.", "about": "to the park", "to": ["Where are they going?"], "rule": "wh" },
+      { "task": "ask", "from": "She is crying because she is tired.", "about": "because she is tired", "to": ["Why is she crying?"], "rule": "wh" },
+      { "task": "negative", "from": "I am using the computer.", "to": ["I am not using the computer."], "rule": "not" },
+      { "task": "positive", "from": "Is Anna sitting here?", "to": ["Anna is sitting here."], "rule": "am" },
+      { "task": "question", "from": "You are meeting Tom tomorrow.", "to": ["Are you meeting Tom tomorrow?"], "rule": "q" }
+    ]
+  ],
+  "fix": [
+    [
+      { "text": "He is play football now.", "wrong": "play", "right": ["playing"], "rule": "ing" },
+      { "text": "My parents is watching a movie.", "wrong": "is", "right": ["are"], "rule": "am" },
+      { "text": "I is reading a book.", "wrong": "is", "right": ["am"], "rule": "am" },
+      { "text": "She is makeing lunch.", "wrong": "makeing", "right": ["making"], "rule": "spell" },
+      { "text": "We are sit in the kitchen.", "wrong": "are sit", "right": ["are sitting", "sit", "sitting"], "rule": "ing" },
+      { "text": "Look, the baby are smiling!", "wrong": "are", "right": ["is"], "rule": "am" }
+    ],
+    [
+      { "text": "Where do you going now?", "wrong": "do", "right": ["are"], "rule": "nodo" },
+      { "text": "Does it raining?", "wrong": "Does it raining", "right": ["Is it raining", "Does it rain", "Is"], "rule": "nodo" },
+      { "text": "Anna is sitting next to me.", "rule": "am" },
+      { "text": "He doesn't working today.", "wrong": "doesn't working", "right": ["isn't working", "doesn't work", "isn't"], "rule": "nodo" },
+      { "text": "What are you do now?", "wrong": "are you do", "right": ["are you doing", "do you do", "doing"], "rule": "ing" },
+      { "text": "They don't sleeping.", "wrong": "don't sleeping", "right": ["aren't sleeping", "don't sleep", "aren't"], "rule": "nodo" }
+    ],
+    [
+      { "text": "She plays the piano right now.", "wrong": "plays", "right": ["is playing"], "rule": "now" },
+      { "text": "I am needing your help.", "wrong": "am needing", "right": ["need"], "rule": "state" },
+      { "text": "Ice is melting at zero degrees.", "wrong": "is melting", "right": ["melts"], "rule": "fact" },
+      { "text": "My uncle is coming tomorrow.", "rule": "plan" },
+      { "text": "Shh! I watch a movie.", "wrong": "watch", "right": ["am watching"], "rule": "now" },
+      { "text": "He is knowing the answer.", "wrong": "is knowing", "right": ["knows"], "rule": "state" }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "Saturday morning",
+        "lines": [
+          { "text": "Look! Dad _ pancakes.", "gaps": [ { "verb": "make", "answers": ["is making"], "rule": "spell" } ] },
+          { "text": "Two cats _ next to him.", "gaps": [ { "verb": "sit", "answers": ["are sitting"], "rule": "spell" } ] },
+          { "text": "I _ with the tea.", "gaps": [ { "verb": "help", "answers": ["am helping"], "rule": "am" } ] },
+          { "text": "My sister _ on the sofa.", "gaps": [ { "verb": "lie", "answers": ["is lying"], "rule": "spell" } ] }
+        ]
+      },
+      {
+        "title": "In the park",
+        "lines": [
+          { "text": "Look! The sun _.", "gaps": [ { "verb": "shine", "answers": ["is shining"], "rule": "be" } ] },
+          { "text": "Some children _ in the lake.", "gaps": [ { "verb": "swim", "answers": ["are swimming"], "rule": "be" } ] },
+          { "text": "A man _ his dog.", "gaps": [ { "verb": "walk", "answers": ["is walking"], "rule": "am" } ] },
+          { "text": "We _ ice cream.", "gaps": [ { "verb": "eat", "answers": ["are eating"], "rule": "am" } ] }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A lazy day",
+        "lines": [
+          { "text": "— Hi! What _?", "gaps": [ { "verb": "you / do", "answers": ["are you doing"], "rule": "q" } ] },
+          {
+            "text": "— I _ today. I _ on the sofa.",
+            "gaps": [
+              { "verb": "not / work", "answers": ["am not working"], "rule": "not" },
+              { "verb": "lie", "answers": ["am lying"], "rule": "spell" }
+            ]
+          },
+          { "text": "— _ TV?", "gaps": [ { "verb": "you / watch", "answers": ["Are you watching"], "rule": "q" } ] },
+          { "text": "— No, I _ to music.", "gaps": [ { "verb": "listen", "answers": ["am listening"], "rule": "am" } ] }
+        ]
+      },
+      {
+        "title": "Where is everybody?",
+        "lines": [
+          { "text": "— Where is Mom? _?", "gaps": [ { "verb": "she / sleep", "answers": ["Is she sleeping"], "rule": "q" } ] },
+          {
+            "text": "— No, she _. She _ in the yard.",
+            "gaps": [
+              { "verb": "not / sleep", "answers": ["isn't sleeping"], "rule": "not" },
+              { "verb": "work", "answers": ["is working"], "rule": "now" }
+            ]
+          },
+          { "text": "— And what _?", "gaps": [ { "verb": "the boys / do", "answers": ["are the boys doing"], "rule": "q" } ] },
+          { "text": "— They _ their bikes.", "gaps": [ { "verb": "ride", "answers": ["are riding"], "rule": "now" } ] }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A day off",
+        "lines": [
+          { "text": "Tom _ in a bank.", "gaps": [ { "verb": "work", "answers": ["works"], "rule": "habit" } ] },
+          { "text": "But today he _.", "gaps": [ { "verb": "not / work", "answers": ["isn't working"], "rule": "today" } ] },
+          { "text": "He _ in the sea right now.", "gaps": [ { "verb": "swim", "answers": ["is swimming"], "rule": "now" } ] },
+          { "text": "He _ to go home!", "gaps": [ { "verb": "not / want", "answers": ["doesn't want"], "rule": "state" } ] }
+        ]
+      },
+      {
+        "title": "Plans for tonight",
+        "lines": [
+          { "text": "— _ anything tonight?", "gaps": [ { "verb": "you / do", "answers": ["Are you doing"], "rule": "plan" } ] },
+          {
+            "text": "— Yes, I _ Emma at six. We _ to the movies.",
+            "gaps": [
+              { "verb": "meet", "answers": ["am meeting"], "rule": "plan" },
+              { "verb": "go", "answers": ["are going"], "rule": "plan" }
+            ]
+          },
+          { "text": "— Lucky you! I _ movies.", "gaps": [ { "verb": "love", "answers": ["love"], "rule": "state" } ] },
+          { "text": "— Then come with us! The movie _ at seven.", "gaps": [ { "verb": "start", "answers": ["starts"], "rule": "timetable" } ] }
+        ]
+      }
+    ]
+  ]
+}

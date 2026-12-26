@@ -1,0 +1,419 @@
+[
+  {
+    "id": "6726",
+    "ukrainian": "тривожний сигнал",
+    "english": "red flag",
+    "phrases": [
+      "He was rude to the waiter. That's a red flag.",
+      "The low price was a red flag.",
+      "I ignored all the red flags.",
+      "No contract? Big red flag!",
+      "She sees red flags everywhere.",
+      "Is it a red flag if he never calls?"
+    ],
+    "meaning": "A sign that something is wrong or may go wrong.",
+    "wrongMeanings": [
+      "A flag of a country.",
+      "A sign that you may start."
+    ]
+  },
+  {
+    "id": "6727",
+    "ukrainian": "очевидне рішення, тут нема над чим думати",
+    "english": "no-brainer",
+    "phrases": [
+      "Free tickets? That's a no-brainer.",
+      "Taking the job was a no-brainer.",
+      "It's a no-brainer. Say yes!",
+      "For me, it was a no-brainer.",
+      "At this price, it's a no-brainer.",
+      "Choosing between work and family is a no-brainer."
+    ],
+    "meaning": "A decision that is very easy to make.",
+    "wrongMeanings": [
+      "A person who isn't smart.",
+      "A very hard question."
+    ]
+  },
+  {
+    "id": "6728",
+    "ukrainian": "усе змінює (про щось нове)",
+    "english": "game changer",
+    "phrases": [
+      "This app is a game changer.",
+      "Online shopping was a game changer.",
+      "My new glasses are a total game changer.",
+      "Sleeping eight hours is a game changer.",
+      "The vaccine was a game changer.",
+      "Getting a dishwasher was a game changer for us."
+    ],
+    "meaning": "Something new that changes everything.",
+    "wrongMeanings": [
+      "A person who changes the rules of a game.",
+      "A new player on a team."
+    ]
+  },
+  {
+    "id": "6729",
+    "ukrainian": "причина одразу відмовитися",
+    "english": "deal-breaker",
+    "phrases": [
+      "Lying is a deal-breaker for me.",
+      "The long commute was a deal-breaker.",
+      "He doesn't like dogs? That's a deal-breaker.",
+      "The price isn't a deal-breaker.",
+      "What's your biggest deal-breaker?",
+      "No parking is a deal-breaker for us."
+    ],
+    "meaning": "Something that makes you say no at once.",
+    "wrongMeanings": [
+      "A person who breaks things.",
+      "A very good offer."
+    ]
+  },
+  {
+    "id": "6730",
+    "ukrainian": "тривожний дзвінок, сигнал отямитися",
+    "english": "wake-up call",
+    "phrases": [
+      "Losing that client was a wake-up call.",
+      "My health scare was a real wake-up call.",
+      "The bad grade was a wake-up call for him.",
+      "It should be a wake-up call for all of us.",
+      "I needed a wake-up call.",
+      "The flood was a wake-up call for the city."
+    ],
+    "meaning": "A shock that makes you see a problem and act.",
+    "wrongMeanings": [
+      "A song in the morning.",
+      "A call from an old friend."
+    ]
+  },
+  {
+    "id": "6731",
+    "ukrainian": "очевидна проблема, про яку мовчать",
+    "english": "the elephant in the room",
+    "phrases": [
+      "Let's talk about the elephant in the room.",
+      "Money was the elephant in the room.",
+      "Nobody mentioned the elephant in the room.",
+      "The elephant in the room is that we're late.",
+      "OK, I'll say it. The elephant in the room is Tom.",
+      "We can't ignore the elephant in the room."
+    ],
+    "meaning": "A big problem that everyone sees, but nobody talks about.",
+    "wrongMeanings": [
+      "A very big person.",
+      "A pet that takes too much space."
+    ]
+  },
+  {
+    "id": "6732",
+    "ukrainian": "халтурити, економити на якості",
+    "english": "cut corners",
+    "phrases": [
+      "Don't cut corners on safety.",
+      "They cut corners to save money.",
+      "You can see that they cut corners.",
+      "We never cut corners.",
+      "If you cut corners now, you'll pay later.",
+      "The builders cut corners, and the roof leaks."
+    ],
+    "meaning": "To do a job badly to save time or money.",
+    "wrongMeanings": [
+      "To take a shorter road.",
+      "To make a round table."
+    ]
+  },
+  {
+    "id": "6733",
+    "ukrainian": "почати справу, зрушити з місця",
+    "english": "get the ball rolling",
+    "phrases": [
+      "Let's get the ball rolling.",
+      "I'll send an email to get the ball rolling.",
+      "Who wants to get the ball rolling?",
+      "We need money to get the ball rolling.",
+      "She got the ball rolling with a question.",
+      "It's time to get the ball rolling on this project."
+    ],
+    "meaning": "To start something.",
+    "wrongMeanings": [
+      "To play outside.",
+      "To lose control."
+    ]
+  },
+  {
+    "id": "6734",
+    "ukrainian": "спалювати мости",
+    "english": "burn bridges",
+    "phrases": [
+      "I left on good terms. I don't like to burn bridges.",
+      "Don't burn bridges with your old boss.",
+      "He burned bridges with everyone.",
+      "Be polite when you quit. Don't burn bridges.",
+      "She burned a lot of bridges in that company.",
+      "You never know who you'll need, so don't burn bridges."
+    ],
+    "meaning": "To end things so badly that you can't go back.",
+    "wrongMeanings": [
+      "To cross a river quickly.",
+      "To forget the past."
+    ]
+  },
+  {
+    "id": "6735",
+    "ukrainian": "у курсі справ",
+    "english": "in the loop",
+    "phrases": [
+      "Keep me in the loop.",
+      "Are you in the loop about the changes?",
+      "I like to be in the loop.",
+      "Nobody kept us in the loop.",
+      "I'll make sure you're in the loop.",
+      "She wasn't in the loop, so she was surprised."
+    ],
+    "meaning": "To know what is happening because people tell you.",
+    "wrongMeanings": [
+      "To go around and around.",
+      "To be in a hurry."
+    ]
+  },
+  {
+    "id": "6736",
+    "ukrainian": "добре подумати, перш ніж щось робити",
+    "english": "think twice",
+    "phrases": [
+      "Think twice before you send that message.",
+      "I'd think twice about buying a used phone.",
+      "She didn't think twice and jumped in to help.",
+      "You should think twice before you quit.",
+      "The price made me think twice.",
+      "He never thinks twice about spending money."
+    ],
+    "meaning": "To think carefully before you do something.",
+    "wrongMeanings": [
+      "To forget and remember again.",
+      "To have two good ideas."
+    ]
+  },
+  {
+    "id": "6737",
+    "ukrainian": "не сприймати на віру, ставитися скептично",
+    "english": "take it with a grain of salt",
+    "british": [
+      "take it with a pinch of salt"
+    ],
+    "phrases": [
+      "Take it with a grain of salt.",
+      "He exaggerates, so take it with a grain of salt.",
+      "I read it online, so take it with a grain of salt.",
+      "Whatever she says, take it with a grain of salt.",
+      "It's just a rumor. Take it with a grain of salt.",
+      "I heard they're closing, but take it with a grain of salt."
+    ],
+    "meaning": "Don't fully believe it.",
+    "wrongMeanings": [
+      "Take the medicine with food.",
+      "Make it more interesting."
+    ]
+  },
+  {
+    "id": "6738",
+    "ukrainian": "головне, суть",
+    "english": "the bottom line",
+    "phrases": [
+      "The bottom line is that we can't afford it.",
+      "So what's the bottom line?",
+      "The bottom line is, she's happy.",
+      "Just give me the bottom line.",
+      "The bottom line is that we need more people.",
+      "I love him, and that's the bottom line."
+    ],
+    "meaning": "The most important thing.",
+    "wrongMeanings": [
+      "The last words of a book.",
+      "The lowest price."
+    ]
+  },
+  {
+    "id": "6739",
+    "ukrainian": "вигідно для всіх",
+    "english": "win-win",
+    "phrases": [
+      "It's a win-win.",
+      "You get a house, and we get a tenant. Win-win!",
+      "We're looking for a win-win solution.",
+      "It was a win-win for everyone.",
+      "I cook and you clean. That's a win-win.",
+      "Biking to work is a win-win: it's free and healthy."
+    ],
+    "meaning": "Good for both sides.",
+    "wrongMeanings": [
+      "To win a game two times.",
+      "To win without trying."
+    ]
+  },
+  {
+    "id": "6740",
+    "ukrainian": "ще не вирішено, під питанням",
+    "english": "up in the air",
+    "phrases": [
+      "Our plans are still up in the air.",
+      "Everything is up in the air right now.",
+      "The date is up in the air.",
+      "My summer is completely up in the air.",
+      "I hate when things are up in the air.",
+      "The move is still up in the air because of the visa."
+    ],
+    "meaning": "Not decided yet.",
+    "wrongMeanings": [
+      "High above the ground.",
+      "Very easy to see."
+    ]
+  },
+  {
+    "id": "6741",
+    "ukrainian": "сприймати як належне",
+    "english": "take for granted",
+    "phrases": [
+      "Don't take her for granted.",
+      "We take clean water for granted.",
+      "I took my health for granted.",
+      "He takes everything for granted.",
+      "I felt taken for granted at work.",
+      "You don't know what you take for granted until it's gone."
+    ],
+    "meaning": "To forget how lucky you are to have it.",
+    "wrongMeanings": [
+      "To get something for free.",
+      "To say thank you too often."
+    ]
+  },
+  {
+    "id": "6742",
+    "ukrainian": "навчитися на власних помилках",
+    "english": "learn the hard way",
+    "phrases": [
+      "I learned that the hard way.",
+      "Back up your files. I learned the hard way.",
+      "Some people have to learn the hard way.",
+      "She learned the hard way not to trust him.",
+      "We learned the hard way that cheap isn't always good.",
+      "Don't learn the hard way, listen to me!"
+    ],
+    "meaning": "To learn from your own bad experience.",
+    "wrongMeanings": [
+      "To study at a difficult school.",
+      "To learn by heart."
+    ]
+  },
+  {
+    "id": "6743",
+    "ukrainian": "читати між рядків",
+    "english": "read between the lines",
+    "phrases": [
+      "Read between the lines. She's not happy.",
+      "If you read between the lines, he wants to quit.",
+      "I'm not good at reading between the lines.",
+      "You have to read between the lines with my mom.",
+      "The email is polite, but read between the lines.",
+      "Reading between the lines, I'd say they're worried."
+    ],
+    "meaning": "To understand what people mean but don't say.",
+    "wrongMeanings": [
+      "To read very slowly.",
+      "To read only the titles."
+    ]
+  },
+  {
+    "id": "6744",
+    "ukrainian": "опуститися на саме дно",
+    "english": "hit rock bottom",
+    "phrases": [
+      "He hit rock bottom after the divorce.",
+      "I had to hit rock bottom to change my life.",
+      "She hit rock bottom and then asked for help.",
+      "When you hit rock bottom, the only way is up.",
+      "The team hit rock bottom last season.",
+      "I hit rock bottom when I lost my job."
+    ],
+    "meaning": "To be at the worst point in your life.",
+    "wrongMeanings": [
+      "To fall into the water.",
+      "To find something hard."
+    ]
+  },
+  {
+    "id": "6745",
+    "ukrainian": "верхівка айсберга",
+    "english": "the tip of the iceberg",
+    "phrases": [
+      "That's just the tip of the iceberg.",
+      "These complaints are only the tip of the iceberg.",
+      "The broken window was the tip of the iceberg.",
+      "What we know is just the tip of the iceberg.",
+      "The first bill was only the tip of the iceberg.",
+      "I'm afraid this is the tip of the iceberg."
+    ],
+    "meaning": "A small part of a much bigger problem.",
+    "wrongMeanings": [
+      "The coldest place.",
+      "The best part of something."
+    ]
+  },
+  {
+    "id": "6746",
+    "ukrainian": "поза зоною комфорту",
+    "english": "out of your comfort zone",
+    "phrases": [
+      "Try something out of your comfort zone.",
+      "Karaoke is way out of my comfort zone.",
+      "This job pushed me out of my comfort zone.",
+      "I felt way out of my comfort zone on stage.",
+      "She's not afraid to go out of her comfort zone.",
+      "Get out of your comfort zone and talk to people!"
+    ],
+    "meaning": "In a new situation where you don't feel safe or sure.",
+    "wrongMeanings": [
+      "Far from your house.",
+      "On a chair that isn't soft."
+    ]
+  },
+  {
+    "id": "6747",
+    "ukrainian": "відчути настрій людей навколо",
+    "english": "read the room",
+    "phrases": [
+      "Read the room! Nobody is laughing.",
+      "He can't read the room at all.",
+      "A good speaker knows how to read the room.",
+      "I read the room and changed the topic.",
+      "Learn to read the room before you joke.",
+      "She read the room and kept quiet."
+    ],
+    "meaning": "To notice how the people around you feel.",
+    "wrongMeanings": [
+      "To read a sign on a door.",
+      "To read out loud."
+    ]
+  },
+  {
+    "id": "6748",
+    "ukrainian": "тепер вирішувати тобі",
+    "english": "the ball is in your court",
+    "phrases": [
+      "I made my offer. The ball is in your court.",
+      "I've apologized, so now the ball is in her court.",
+      "The ball is in your court now.",
+      "They said yes, so the ball is in our court.",
+      "I can't decide for you. The ball is in your court.",
+      "We sent the contract, and the ball is in their court."
+    ],
+    "meaning": "It is your turn to decide or act.",
+    "wrongMeanings": [
+      "You have to play a game.",
+      "You have to go to a judge."
+    ]
+  }
+]

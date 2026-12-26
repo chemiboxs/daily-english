@@ -1,0 +1,460 @@
+{
+  "id": "present-simple",
+  "title": "Present Simple",
+  "group": "Tenses",
+  "part": "Present",
+  "example": "I work every day.",
+  "keywords": "tenses verbs",
+  "explanation": {
+    "gist": "For habits, facts and things that are true in general.",
+    "line": { "dots": [10, 30, 50, 70, 90] },
+    "uses": [
+      { "title": "Habits", "examples": ["I drink coffee every morning.", "We never eat meat."] },
+      { "title": "Facts", "examples": ["The sun rises in the east."] },
+      { "title": "What is true for a long time", "examples": ["She lives in London.", "My dad drives a bus."] },
+      { "title": "Timetables", "examples": ["The train leaves at six."] },
+      { "title": "Feelings and thoughts", "examples": ["I know him, but I do not like him."] }
+    ],
+    "forms": [
+      {
+        "subjects": ["I", "You", "We", "They"],
+        "positive": "_ {work} every day.",
+        "negative": "_ [don't] {work} every day.",
+        "question": "[Do] _ {work} every day?",
+        "answer": "Yes, _ do. / No, _ don't."
+      },
+      {
+        "subjects": ["He", "She", "It"],
+        "positive": "_ {works} every day.",
+        "negative": "_ [doesn't] {work} every day.",
+        "question": "[Does] _ {work} every day?",
+        "answer": "Yes, _ does. / No, _ doesn't."
+      }
+    ],
+    "notes": [
+      { "title": "He, she, it", "text": "Work: works. Watch: watches. Go: goes. Study: studies. Have: has." },
+      { "title": "The verb “be”", "text": "I am, you are, he is. It needs no “do”: Are you ready? I am not tired." },
+      { "title": "Always, usually, often, never", "text": "They stand before the verb, but after “be”: I often read. I am often late." }
+    ],
+    "signals": ["always", "usually", "often", "sometimes", "never", "every day", "on Mondays", "twice a week"],
+    "mistakes": [
+      { "wrong": "She work here.", "right": "She works here.", "why": "He, she and it need -s." },
+      { "wrong": "He doesn't likes tea.", "right": "He doesn't like tea.", "why": "“Doesn't” already has the -s." },
+      { "wrong": "I am agree.", "right": "I agree.", "why": "No “am” before another verb here." },
+      { "wrong": "You like pizza?", "right": "Do you like pizza?", "why": "A question needs “do” or “does”." }
+    ],
+    "compare": {
+      "with": "present-continuous",
+      "pairs": [
+        {
+          "own": "I read a lot.",
+          "ownWhy": "It is a habit. Maybe there is no book in my hands now.",
+          "other": "I am reading.",
+          "otherWhy": "The book is in my hands now."
+        },
+        { "own": "He works in a bank.", "ownWhy": "It is his job.", "other": "He is working at home this week.", "otherWhy": "It is only for some time." }
+      ]
+    }
+  },
+  "rules": {
+    "s": "He, she and it need -s: she works.",
+    "base": "I, you, we and they take the verb without -s.",
+    "spell": "Watch: watches. Go: goes. Study: studies.",
+    "have": "“Have” becomes “has” with he, she and it.",
+    "every": "“Everybody” is like “he”: the verb needs -s.",
+    "ing": "A verb with -ing cannot stand alone.",
+    "be": "“Be” has its own forms: I am, you are, he is.",
+    "noam": "No “am”, “is” or “are” before another verb here.",
+    "nobe": "With “be” no “do” is needed: Are you ready?",
+    "does": "He, she and it need “does” or “doesn't”.",
+    "do": "I, you, we and they need “do” or “don't”.",
+    "plain": "After “does” and “doesn't” the verb has no -s.",
+    "dont": "Make a negative with “don't” or “doesn't”.",
+    "q": "A question needs “do” or “does” before the person.",
+    "wh": "First the question word, then “do” or “does”, then the person and the verb.",
+    "habit": "It is a habit, so Present Simple fits.",
+    "fact": "It is always true, so Present Simple fits.",
+    "timetable": "It is a timetable, so Present Simple fits.",
+    "state": "It is a feeling or a thought, not an action, so it takes no -ing.",
+    "now": "It is happening now, so Present Continuous fits.",
+    "today": "Today is different from other days, so Present Continuous fits."
+  },
+  "sort": [
+    {
+      "title": "Which verb goes with it?",
+      "baskets": ["like", "likes"],
+      "hints": ["There is more than one person here, so the verb has no -s.", "It is one person or animal: he, she or it. The verb needs -s."],
+      "items": [
+        { "text": "we", "basket": 0 },
+        { "text": "they", "basket": 0 },
+        { "text": "my parents", "basket": 0 },
+        { "text": "you and I", "basket": 0 },
+        { "text": "he", "basket": 1 },
+        { "text": "Anna", "basket": 1 },
+        { "text": "my dog", "basket": 1 },
+        { "text": "the teacher", "basket": 1 }
+      ]
+    },
+    {
+      "title": "Is it a habit or a fact?",
+      "baskets": ["A habit", "A fact"],
+      "hints": ["Somebody does it again and again.", "It is always true."],
+      "items": [
+        { "text": "I brush my teeth twice a day.", "basket": 0 },
+        { "text": "We visit Grandma on Sundays.", "basket": 0 },
+        { "text": "She often walks to work.", "basket": 0 },
+        { "text": "He reads before bed every night.", "basket": 0 },
+        { "text": "Snow is cold.", "basket": 1 },
+        { "text": "Fish live in water.", "basket": 1 },
+        { "text": "Spiders have eight legs.", "basket": 1 },
+        { "text": "The sun rises in the east.", "basket": 1 }
+      ]
+    },
+    {
+      "title": "Which one fits?",
+      "baskets": ["He plays", "He is playing"],
+      "hints": ["It is a habit, or something that he can do.", "It is happening now."],
+      "items": [
+        { "text": "_ tennis on Mondays.", "basket": 0 },
+        { "text": "_ chess twice a week.", "basket": 0 },
+        { "text": "_ football very well.", "basket": 0 },
+        { "text": "_ the guitar every evening.", "basket": 0 },
+        { "text": "Look! _ with the cat.", "basket": 1 },
+        { "text": "Be quiet! _ the violin.", "basket": 1 },
+        { "text": "_ in the yard right now.", "basket": 1 },
+        { "text": "_ outside at the moment.", "basket": 1 }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "My sister _ in a bank.",
+        "answer": "works",
+        "rule": "s",
+        "wrong": [
+          { "text": "work", "rule": "s" },
+          { "text": "working", "rule": "ing" }
+        ]
+      },
+      {
+        "text": "We _ dinner at seven.",
+        "answer": "have",
+        "rule": "base",
+        "wrong": [
+          { "text": "has", "rule": "base" },
+          { "text": "having", "rule": "ing" }
+        ]
+      },
+      {
+        "text": "He _ TV in the evening.",
+        "answer": "watches",
+        "rule": "spell",
+        "wrong": [
+          { "text": "watch", "rule": "s" },
+          { "text": "watchs", "rule": "spell" }
+        ]
+      },
+      { "text": "Cats _ milk.", "answer": "like", "rule": "base", "wrong": [ { "text": "likes", "rule": "base" }, { "text": "liking", "rule": "ing" } ] },
+      { "text": "I _ from Ukraine.", "answer": "am", "rule": "be", "wrong": [ { "text": "is", "rule": "be" }, { "text": "be", "rule": "be" } ] },
+      { "text": "The store _ at nine.", "answer": "opens", "rule": "s", "wrong": [ { "text": "open", "rule": "s" }, { "text": "opening", "rule": "ing" } ] },
+      {
+        "text": "They _ in a small house.",
+        "answer": "live",
+        "rule": "base",
+        "wrong": [
+          { "text": "lives", "rule": "base" },
+          { "text": "living", "rule": "ing" }
+        ]
+      },
+      {
+        "text": "My friend _ two dogs.",
+        "answer": "has",
+        "rule": "have",
+        "wrong": [
+          { "text": "have", "rule": "have" },
+          { "text": "haves", "rule": "have" }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "I _ meat.",
+        "answer": "don't eat",
+        "rule": "do",
+        "wrong": [
+          { "text": "doesn't eat", "rule": "do" },
+          { "text": "not eat", "rule": "dont" }
+        ]
+      },
+      {
+        "text": "She _ coffee.",
+        "answer": "doesn't drink",
+        "rule": "does",
+        "wrong": [
+          { "text": "don't drink", "rule": "does" },
+          { "text": "doesn't drinks", "rule": "plain" }
+        ]
+      },
+      { "text": "_ you speak English?", "answer": "Do", "rule": "do", "wrong": [ { "text": "Does", "rule": "do" }, { "text": "Are", "rule": "noam" } ] },
+      { "text": "_ he live near here?", "answer": "Does", "rule": "does", "wrong": [ { "text": "Do", "rule": "does" }, { "text": "Is", "rule": "noam" } ] },
+      {
+        "text": "My parents _ a car.",
+        "answer": "don't have",
+        "rule": "do",
+        "wrong": [
+          { "text": "doesn't have", "rule": "do" },
+          { "text": "aren't have", "rule": "noam" }
+        ]
+      },
+      { "text": "_ you tired?", "answer": "Are", "rule": "nobe", "wrong": [ { "text": "Do", "rule": "nobe" }, { "text": "Does", "rule": "nobe" } ] },
+      {
+        "text": "Where _ your brother work?",
+        "answer": "does",
+        "rule": "does",
+        "wrong": [
+          { "text": "do", "rule": "does" },
+          { "text": "is", "rule": "noam" }
+        ]
+      },
+      {
+        "text": "It _ much here in summer.",
+        "answer": "doesn't rain",
+        "rule": "does",
+        "wrong": [
+          { "text": "don't rain", "rule": "does" },
+          { "text": "isn't rain", "rule": "noam" }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "He usually drives, but today he _ the bus.",
+        "answer": "is taking",
+        "rule": "today",
+        "wrong": [
+          { "text": "takes", "rule": "today" },
+          { "text": "take", "rule": "today" }
+        ]
+      },
+      {
+        "text": "I _ this song. It is great!",
+        "answer": "love",
+        "rule": "state",
+        "wrong": [
+          { "text": "am loving", "rule": "state" },
+          { "text": "loves", "rule": "base" }
+        ]
+      },
+      {
+        "text": "Water _ at 100 degrees.",
+        "answer": "boils",
+        "rule": "fact",
+        "wrong": [
+          { "text": "is boiling", "rule": "fact" },
+          { "text": "boil", "rule": "s" }
+        ]
+      },
+      {
+        "text": "Please be quiet. The baby _.",
+        "answer": "is sleeping",
+        "rule": "now",
+        "wrong": [
+          { "text": "sleeps", "rule": "now" },
+          { "text": "sleep", "rule": "now" }
+        ]
+      },
+      {
+        "text": "What time _ the movie start tonight?",
+        "answer": "does",
+        "rule": "timetable",
+        "wrong": [
+          { "text": "is", "rule": "noam" },
+          { "text": "do", "rule": "does" }
+        ]
+      },
+      {
+        "text": "She _ never late for school.",
+        "answer": "is",
+        "rule": "be",
+        "wrong": [
+          { "text": "does", "rule": "be" },
+          { "text": "are", "rule": "be" }
+        ]
+      },
+      {
+        "text": "How often _ to the gym?",
+        "answer": "do you go",
+        "rule": "habit",
+        "wrong": [
+          { "text": "are you going", "rule": "habit" },
+          { "text": "you go", "rule": "q" }
+        ]
+      },
+      {
+        "text": "Now I _ what you mean.",
+        "answer": "understand",
+        "rule": "state",
+        "wrong": [
+          { "text": "am understanding", "rule": "state" },
+          { "text": "understands", "rule": "base" }
+        ]
+      }
+    ]
+  ],
+  "change": [
+    [
+      { "task": "negative", "from": "I like fish.", "to": ["I don't like fish."], "extra": ["doesn't", "not"], "rule": "do" },
+      { "task": "negative", "from": "She works on Fridays.", "to": ["She doesn't work on Fridays."], "extra": ["works", "don't"], "rule": "plain" },
+      { "task": "negative", "from": "We have a garden.", "to": ["We don't have a garden."], "extra": ["doesn't", "has"], "rule": "do" },
+      { "task": "negative", "from": "He plays the guitar.", "to": ["He doesn't play the guitar."], "extra": ["plays", "isn't"], "rule": "plain" },
+      { "task": "negative", "from": "It is cold today.", "to": ["It isn't cold today."], "extra": ["doesn't", "not"], "rule": "nobe" },
+      { "task": "negative", "from": "They live in London.", "to": ["They don't live in London."], "extra": ["aren't", "lives"], "rule": "do" }
+    ],
+    [
+      { "task": "question", "from": "You like music.", "to": ["Do you like music?"], "extra": ["Does", "Are"], "rule": "q" },
+      { "task": "question", "from": "Anna speaks German.", "to": ["Does Anna speak German?"], "extra": ["speaks", "Do"], "rule": "plain" },
+      { "task": "question", "from": "They play chess.", "to": ["Do they play chess?"], "extra": ["Are", "plays"], "rule": "q" },
+      { "task": "question", "from": "The bus stops here.", "to": ["Does the bus stop here?"], "extra": ["stops", "Is"], "rule": "plain" },
+      { "task": "question", "from": "He is a doctor.", "to": ["Is he a doctor?"], "extra": ["Does", "be"], "rule": "nobe" },
+      { "task": "question", "from": "Your parents cook every day.", "to": ["Do your parents cook every day?"], "extra": ["Does", "Are"], "rule": "q" }
+    ],
+    [
+      { "task": "ask", "from": "She lives in London.", "about": "in London", "to": ["Where does she live?"], "rule": "wh" },
+      {
+        "task": "ask",
+        "from": "They start work at eight.",
+        "about": "at eight",
+        "to": ["When do they start work?", "What time do they start work?"],
+        "rule": "wh"
+      },
+      { "task": "ask", "from": "He drinks tea in the morning.", "about": "tea", "to": ["What does he drink in the morning?"], "rule": "wh" },
+      { "task": "negative", "from": "My brother watches TV.", "to": ["My brother doesn't watch TV."], "rule": "plain" },
+      { "task": "question", "from": "The children go to bed early.", "to": ["Do the children go to bed early?"], "rule": "q" },
+      { "task": "positive", "from": "Does she study at home?", "to": ["She studies at home."], "rule": "spell" }
+    ]
+  ],
+  "fix": [
+    [
+      { "text": "She work in a hospital.", "wrong": "work", "right": ["works"], "rule": "s" },
+      { "text": "My cat sleep all day.", "wrong": "sleep", "right": ["sleeps"], "rule": "s" },
+      { "text": "We goes to school by bus.", "wrong": "goes", "right": ["go"], "rule": "base" },
+      { "text": "He don't like onions.", "wrong": "don't", "right": ["doesn't"], "rule": "does" },
+      { "text": "I are very hungry.", "wrong": "are", "right": ["am"], "rule": "be" },
+      { "text": "Tom have a new bike.", "wrong": "have", "right": ["has"], "rule": "have" }
+    ],
+    [
+      { "text": "She doesn't likes milk.", "wrong": "likes", "right": ["like"], "rule": "plain" },
+      { "text": "Does he plays tennis?", "wrong": "plays", "right": ["play"], "rule": "plain" },
+      { "text": "Are you like pizza?", "wrong": "Are", "right": ["Do"], "rule": "noam" },
+      { "text": "My friends doesn't eat fish.", "wrong": "doesn't", "right": ["don't"], "rule": "do" },
+      { "text": "The train leaves at noon.", "rule": "timetable" },
+      { "text": "He studys every evening.", "wrong": "studys", "right": ["studies"], "rule": "spell" }
+    ],
+    [
+      { "text": "Where do your sister work?", "wrong": "do", "right": ["does"], "rule": "does" },
+      { "text": "She is always tired after work.", "rule": "be" },
+      { "text": "I am agree with you.", "wrong": "am agree", "right": ["agree"], "rule": "noam" },
+      { "text": "How often does he visits you?", "wrong": "visits", "right": ["visit"], "rule": "plain" },
+      { "text": "Everybody know this song.", "wrong": "know", "right": ["knows"], "rule": "every" },
+      { "text": "Look! It rains.", "wrong": "rains", "right": ["is raining"], "rule": "now" }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "My morning",
+        "lines": [
+          { "text": "I _ up at seven.", "gaps": [ { "verb": "wake", "answers": ["wake"], "rule": "base" } ] },
+          {
+            "text": "My mom _ breakfast, and my brother _ the dog.",
+            "gaps": [
+              { "verb": "make", "answers": ["makes"], "rule": "s" },
+              { "verb": "walk", "answers": ["walks"], "rule": "s" }
+            ]
+          },
+          { "text": "We _ the house at eight.", "gaps": [ { "verb": "leave", "answers": ["leave"], "rule": "base" } ] }
+        ]
+      },
+      {
+        "title": "My friend Max",
+        "lines": [
+          { "text": "Max _ in a small town.", "gaps": [ { "verb": "live", "answers": ["lives"], "rule": "s" } ] },
+          { "text": "He _ a big dog.", "gaps": [ { "verb": "have", "answers": ["has"], "rule": "have" } ] },
+          { "text": "They _ in the park every day.", "gaps": [ { "verb": "run", "answers": ["run"], "rule": "base" } ] },
+          { "text": "In the evening Max _ his homework.", "gaps": [ { "verb": "do", "answers": ["does"], "rule": "spell" } ] }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "At the café",
+        "lines": [
+          { "text": "— _ coffee?", "gaps": [ { "verb": "you / like", "answers": ["Do you like"], "rule": "q" } ] },
+          {
+            "text": "— No, I _ coffee. I _ tea.",
+            "gaps": [
+              { "verb": "not / drink", "answers": ["don't drink"], "rule": "dont" },
+              { "verb": "like", "answers": ["like"], "rule": "base" }
+            ]
+          },
+          { "text": "— And your sister?", "gaps": [] },
+          {
+            "text": "— She _ tea, but she _ juice.",
+            "gaps": [
+              { "verb": "not / like", "answers": ["doesn't like"], "rule": "does" },
+              { "verb": "love", "answers": ["loves"], "rule": "s" }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A new neighbor",
+        "lines": [
+          { "text": "— Where _?", "gaps": [ { "verb": "he / work", "answers": ["does he work"], "rule": "q" } ] },
+          { "text": "— He _ music at a school.", "gaps": [ { "verb": "teach", "answers": ["teaches"], "rule": "spell" } ] },
+          { "text": "— _ children?", "gaps": [ { "verb": "he / have", "answers": ["Does he have"], "rule": "q" } ] },
+          {
+            "text": "— No, he _ children. He _ a parrot.",
+            "gaps": [
+              { "verb": "not / have", "answers": ["doesn't have"], "rule": "does" },
+              { "verb": "have", "answers": ["has"], "rule": "have" }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A rainy day",
+        "lines": [
+          { "text": "Emma usually _ to school.", "gaps": [ { "verb": "walk", "answers": ["walks"], "rule": "habit" } ] },
+          { "text": "But look, today it _.", "gaps": [ { "verb": "rain", "answers": ["is raining"], "rule": "now" } ] },
+          { "text": "So today her mom _ her there.", "gaps": [ { "verb": "drive", "answers": ["is driving"], "rule": "today" } ] },
+          {
+            "text": "Emma _ rainy days, because Mom always _ in the car.",
+            "gaps": [
+              { "verb": "like", "answers": ["likes"], "rule": "state" },
+              { "verb": "sing", "answers": ["sings"], "rule": "habit" }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A cake for Dad",
+        "lines": [
+          { "text": "— Hi! What _ now?", "gaps": [ { "verb": "you / do", "answers": ["are you doing"], "rule": "now" } ] },
+          { "text": "— I _ a cake. It is Dad's birthday.", "gaps": [ { "verb": "make", "answers": ["am making"], "rule": "now" } ] },
+          { "text": "— _ cakes often?", "gaps": [ { "verb": "you / make", "answers": ["Do you make"], "rule": "habit" } ] },
+          {
+            "text": "— No, I _ cooking. But Dad _ chocolate cake.",
+            "gaps": [
+              { "verb": "not / like", "answers": ["don't like"], "rule": "state" },
+              { "verb": "love", "answers": ["loves"], "rule": "state" }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

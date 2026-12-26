@@ -1,11 +1,29 @@
 import React, { useState } from 'react';
+import { Dictionary } from '../dictionaries';
 import { ListEntry } from '../types/vocabulary';
 import { describeOtherAnswers } from '../utils/answer';
+import { Icon } from './Icon';
 import { LookupWords } from './LookupWords';
+import { SourcePath } from './SourcePath';
 import { SpeakButton } from './SpeakButton';
 
-/** An entry of a word list. Its sentences are shown after a tap. */
-export const ListRow: React.FC<{ entry: ListEntry }> = ({ entry }) => {
+interface ListRowProps {
+  entry: ListEntry;
+  /** Another accepted answer that the search found. */
+  via?: string;
+  state?: string;
+  action?: { label: string; onClick: () => void };
+  onOpenList?: (list: Dictionary) => void;
+}
+
+/** An entry of a word list. Its sentences are shown after a tap, and a button to change its state. */
+export const ListRow: React.FC<ListRowProps> = ({
+  entry,
+  via,
+  state,
+  action,
+  onOpenList,
+}) => {
   const [isOpen, setIsOpen] = useState(false);
   const otherAnswers = describeOtherAnswers(entry, entry.english);
 
@@ -16,18 +34,25 @@ export const ListRow: React.FC<{ entry: ListEntry }> = ({ entry }) => {
           type="button"
           aria-expanded={isOpen}
           onClick={() => setIsOpen(!isOpen)}
-          className="grid min-h-[52px] min-w-0 flex-1 grid-cols-2 items-center gap-3 py-1.5 text-left text-[17px] leading-snug -outline-offset-2"
+          className="grid min-h-[52px] min-w-0 flex-1 grid-cols-[1fr_1fr_16px] items-center gap-2 py-1.5 text-left text-[17px] leading-snug -outline-offset-2"
         >
-          <span className="break-words font-bold">{entry.english}</span>
+          <span className="break-words font-bold">
+            {entry.english}
+            {via && <span className="block text-[15px] font-medium text-muted">also: {via}</span>}
+          </span>
           <span lang="uk" className="break-words">
             {entry.ukrainian}
+            {state && <span lang="en" className="block text-[14px] font-semibold text-muted">{state}</span>}
+          </span>
+          <span className={`text-muted ${isOpen ? 'rotate-180' : ''}`}>
+            <Icon name="down" size={16} />
           </span>
         </button>
         {/* The voice makes a pause at a comma, and could read a slash aloud */}
         <SpeakButton
-          text={entry.english.split(' / ').join(', ')}
+          text={entry.speech ?? entry.english.split(' / ').join(', ')}
           label={`Listen: ${entry.english}`}
-          className="-mr-2.5"
+          className="-mr-1.5"
         />
       </div>
       {isOpen && (
@@ -39,14 +64,24 @@ export const ListRow: React.FC<{ entry: ListEntry }> = ({ entry }) => {
           )}
           {otherAnswers && <p className="pb-1">Also accepted: {otherAnswers}</p>}
           {entry.phrases?.map(phrase => (
-            <div key={phrase} className="flex items-center justify-between gap-2">
-              <p>
-                <LookupWords text={phrase} />
-              </p>
-              <SpeakButton text={phrase} label={`Listen: ${phrase}`} className="-mr-2.5" />
+            <div key={phrase} className="mb-1">
+              <div className="flex items-center justify-between gap-2">
+                <p>
+                  <LookupWords text={phrase} />
+                </p>
+                <SpeakButton text={phrase} label={`Listen: ${phrase}`} className="-mr-1.5" />
+              </div>
+              {entry.examplesOf?.[phrase] && onOpenList && (
+                <SourcePath list={entry.examplesOf[phrase].list} word={entry.examplesOf[phrase].english} onOpen={onOpenList} />
+              )}
             </div>
           ))}
-          {entry.source && <p className="pt-1 text-[15px]">From: {entry.source}</p>}
+          {action && (
+            <button type="button" onClick={action.onClick} className="text-button -ml-3">
+              {action.label}
+            </button>
+          )}
+          {entry.list && onOpenList && <SourcePath list={entry.list} onOpen={onOpenList} />}
         </div>
       )}
     </li>

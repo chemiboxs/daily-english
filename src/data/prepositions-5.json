@@ -1,0 +1,176 @@
+[
+  {
+    "id": "5415",
+    "tip": "Into — рух усередину. Out of — рух назовні.",
+    "words": [
+      {
+        "english": "into",
+        "ukrainian": "у, в (рух усередину)",
+        "phrases": [
+          "She got into the car.",
+          "Pour the milk into a bowl.",
+          "Speak into the microphone.",
+          "Drag the word into the box.",
+          "Copy this into your notebook."
+        ]
+      },
+      {
+        "english": "out of",
+        "ukrainian": "з (рух назовні)",
+        "phrases": [
+          "Get out of my room!",
+          "Water came out of the tap.",
+          "How do we get out of here?",
+          "Steam came out of the pot.",
+          "We ran out of milk."
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "Baby birds come out of eggs.",
+        "isTrue": true
+      },
+      {
+        "text": "We pour soup into a shoe.",
+        "isTrue": false,
+        "right": "We pour soup into a bowl."
+      }
+    ]
+  },
+  {
+    "id": "5416",
+    "tip": "Through — крізь, наскрізь. Across — з одного боку на інший. Along — уздовж.",
+    "words": [
+      {
+        "english": "through",
+        "ukrainian": "крізь, через",
+        "phrases": [
+          "We walked through the forest.",
+          "The train went through a tunnel.",
+          "I can see you through the window.",
+          "Look through this hole.",
+          "A bird came in through the window."
+        ]
+      },
+      {
+        "english": "across",
+        "ukrainian": "через (на інший бік)",
+        "phrases": [
+          "The deer ran across the road.",
+          "We swam across the lake.",
+          "Pirates sailed across the sea.",
+          "They built a bridge across the river.",
+          "The ship sailed across the ocean."
+        ]
+      },
+      {
+        "english": "along",
+        "ukrainian": "уздовж",
+        "phrases": [
+          "We walked along the beach.",
+          "We drove along the coast.",
+          "Cut along the line with scissors.",
+          "Drive along this road for a kilometer.",
+          "There are little shops all along the street."
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "Trains can go through tunnels.",
+        "isTrue": true
+      },
+      {
+        "text": "You can walk through a wall.",
+        "isTrue": false,
+        "right": "You can walk through a door."
+      },
+      {
+        "text": "A bridge goes across a river.",
+        "isTrue": true
+      }
+    ]
+  },
+  {
+    "id": "5417",
+    "tip": "Over — над, поверх. Under — під.",
+    "words": [
+      {
+        "english": "over",
+        "ukrainian": "над, через (поверх)",
+        "phrases": [
+          "The dog jumped over the fence.",
+          "I can't see over the wall.",
+          "The ball went over the fence again!",
+          "The horse jumped over the gate.",
+          "There's a bridge over the river."
+        ]
+      },
+      {
+        "english": "under",
+        "ukrainian": "під",
+        "phrases": [
+          "The coin rolled under the sofa.",
+          "The river goes under the bridge.",
+          "We sat under a big umbrella.",
+          "I held my breath under the water."
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "Horses can jump over a fence.",
+        "isTrue": true
+      },
+      {
+        "text": "Fish swim over the water.",
+        "isTrue": false,
+        "right": "Fish swim under the water."
+      }
+    ]
+  },
+  {
+    "id": "5418",
+    "tip": "To — куди. From — звідки.",
+    "words": [
+      {
+        "english": "to",
+        "ukrainian": "до, у, в, на (куди)",
+        "phrases": [
+          "I go to school by bus.",
+          "My dad goes to work by car.",
+          "She goes to dance class on Tuesdays.",
+          "They went on vacation to Italy.",
+          "I go to bed at eight o'clock."
+        ]
+      },
+      {
+        "english": "from",
+        "ukrainian": "з, від (звідки)",
+        "phrases": [
+          "I'm from Ukraine.",
+          "School is from nine to three.",
+          "We buy eggs from a farmer near here.",
+          "She took a book from the shelf.",
+          "I got a present from my aunt."
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "Milk comes from cows.",
+        "isTrue": true
+      },
+      {
+        "text": "Honey comes from birds.",
+        "isTrue": false,
+        "right": "Honey comes from bees."
+      },
+      {
+        "text": "Many children go to school in the morning.",
+        "isTrue": true
+      }
+    ]
+  }
+]

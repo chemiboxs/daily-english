@@ -39,11 +39,9 @@ export const moveSortedMarks = (dictionaries: Dictionary[]): void => {
       const own = loadProgress(name);
       const sources = [...old, own];
       const learned = sources.flatMap(progress => progress.learned).filter(id => known.has(id));
-      const skipped = sources.flatMap(progress => progress.skipped).filter(id => known.has(id));
-      const marks = [learned, skipped, own.learned, own.skipped];
-      if (marks.every(ids => ids.length === 0)) continue;
+      if (learned.length === 0) continue;
       // Repeated and unknown ids are cleaned up when the progress is loaded again
-      saveProgress(name, { ...own, learned, skipped, reviews: Object.assign({}, ...sources.map(p => p.reviews)) });
+      saveProgress(name, { ...own, learned, reviews: Object.assign({}, ...sources.map(p => p.reviews)) });
     }
     writeStorage(doneKey, '1');
   }

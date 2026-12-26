@@ -7,11 +7,13 @@ import { SpeechProvider } from './context/SpeechProvider';
 import { dictionaries } from './dictionaries';
 import { startTiming } from './progress/activity';
 import { migrateLegacyStorage } from './progress/migrateLegacyStorage';
+import { moveSkipped } from './progress/moveSkipped';
 import { moveSortedMarks } from './progress/moveSortedMarks';
 import { applyTheme, loadTheme } from './settings';
 import './index.css';
 
 migrateLegacyStorage(dictionaries);
+moveSkipped(dictionaries);
 moveSortedMarks(dictionaries);
 applyTheme(loadTheme());
 startTiming();

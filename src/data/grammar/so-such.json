@@ -1,0 +1,1352 @@
+{
+  "id": "so-such",
+  "title": "So and such – so good, such a good day",
+  "group": "More",
+  "example": "It was such a good film! It was so funny!",
+  "keywords": "so such a such an that very",
+  "badge": [
+    "so",
+    "such"
+  ],
+  "explanation": {
+    "gist": "Both make a word stronger. “So” stands before “good”, “such” stands before “a good film”.",
+    "path": [
+      {
+        "when": "Only a word like “good” or “fast”",
+        "word": "so",
+        "example": "The film was so good!"
+      },
+      {
+        "when": "One thing comes after it",
+        "word": "such a",
+        "example": "It was such a good film!"
+      },
+      {
+        "when": "Many things, or something we don't count",
+        "word": "such",
+        "example": "They are such nice people."
+      }
+    ],
+    "uses": [
+      {
+        "title": "We feel something strongly",
+        "examples": [
+          "You are so kind!",
+          "What happened? You have such a sad face."
+        ]
+      },
+      {
+        "title": "What happened because of it: that",
+        "examples": [
+          "It was so cold that the lake froze.",
+          "It was such a cold night that the lake froze."
+        ]
+      },
+      {
+        "title": "A lot or a little",
+        "examples": [
+          "There were so many people!",
+          "Why do you have so much work?"
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "An",
+        "text": "Before words like “easy” or “old” it is “such an”: such an easy test."
+      },
+      {
+        "title": "That",
+        "text": "We often leave it out: I was so tired (that) I fell asleep."
+      },
+      {
+        "title": "Many and much",
+        "text": "Before them we say “so”, not “such”: so many friends, so much noise."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "It was a so good film.",
+        "right": "It was such a good film.",
+        "why": "“A good film” is a thing, so “such”."
+      },
+      {
+        "wrong": "The film was such good.",
+        "right": "The film was so good.",
+        "why": "There is no thing after “good”, so “so”."
+      },
+      {
+        "wrong": "They are such a nice people.",
+        "right": "They are such nice people.",
+        "why": "People are many, so there is no “a”."
+      }
+    ],
+    "compare": {
+      "names": [
+        "So",
+        "Such"
+      ],
+      "pairs": [
+        {
+          "own": "The soup is so hot!",
+          "ownWhy": "Nothing comes after “hot”.",
+          "other": "It is such hot soup!",
+          "otherWhy": "“Soup” comes after “hot”."
+        },
+        {
+          "own": "Your dog is so clever.",
+          "ownWhy": "The dog stands before it.",
+          "other": "You have such a clever dog.",
+          "otherWhy": "The dog comes after it."
+        }
+      ]
+    },
+    "links": [
+      {
+        "topic": "too-enough",
+        "text": "too big, big enough"
+      },
+      {
+        "topic": "articles",
+        "text": "a, an, the"
+      }
+    ]
+  },
+  "rules": {
+    "so": "No thing comes after the word, so “so”.",
+    "such": "A thing or a person comes after the word, so “such”.",
+    "a": "It is one thing, so “such a” or “such an”.",
+    "plural": "There are many, or we don't count it, so “such” without “a”.",
+    "many": "Before “many”, “much”, “few” and “little” we say “so”.",
+    "that": "“That” shows what happened because of it."
+  },
+  "sort": [
+    {
+      "title": "So or such a?",
+      "baskets": [
+        "so",
+        "such a"
+      ],
+      "hints": [
+        "Nothing comes after the last word.",
+        "It is about one thing or person, and it comes at the end."
+      ],
+      "items": [
+        {
+          "text": "The film is _ funny.",
+          "basket": 0
+        },
+        {
+          "text": "You are _ kind.",
+          "basket": 0
+        },
+        {
+          "text": "The bag is _ heavy.",
+          "basket": 0
+        },
+        {
+          "text": "She runs _ fast.",
+          "basket": 0
+        },
+        {
+          "text": "It is _ funny film.",
+          "basket": 1
+        },
+        {
+          "text": "You are _ kind girl.",
+          "basket": 1
+        },
+        {
+          "text": "It is _ heavy bag.",
+          "basket": 1
+        },
+        {
+          "text": "She is _ fast runner.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Such or such a?",
+      "baskets": [
+        "such",
+        "such a"
+      ],
+      "hints": [
+        "There are many, or we don't count it.",
+        "There is only one."
+      ],
+      "items": [
+        {
+          "text": "_ nice people",
+          "basket": 0
+        },
+        {
+          "text": "_ cold weather",
+          "basket": 0
+        },
+        {
+          "text": "_ good friends",
+          "basket": 0
+        },
+        {
+          "text": "_ beautiful eyes",
+          "basket": 0
+        },
+        {
+          "text": "_ nice man",
+          "basket": 1
+        },
+        {
+          "text": "_ cold day",
+          "basket": 1
+        },
+        {
+          "text": "_ good friend",
+          "basket": 1
+        },
+        {
+          "text": "_ beautiful song",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "So or such?",
+      "baskets": [
+        "so",
+        "such"
+      ],
+      "hints": [
+        "“Many”, “much” or no thing comes after it.",
+        "A thing comes after it."
+      ],
+      "items": [
+        {
+          "text": "_ many books",
+          "basket": 0
+        },
+        {
+          "text": "_ much noise",
+          "basket": 0
+        },
+        {
+          "text": "It was _ late.",
+          "basket": 0
+        },
+        {
+          "text": "He eats _ slowly.",
+          "basket": 0
+        },
+        {
+          "text": "_ good books",
+          "basket": 1
+        },
+        {
+          "text": "_ loud music",
+          "basket": 1
+        },
+        {
+          "text": "It was _ a late train.",
+          "basket": 1
+        },
+        {
+          "text": "He is _ a slow eater.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "This cake is _ good!",
+        "answer": "so",
+        "rule": "so",
+        "wrong": [
+          {
+            "text": "such",
+            "rule": "so"
+          },
+          {
+            "text": "such a",
+            "rule": "so"
+          }
+        ]
+      },
+      {
+        "text": "It was _ good day!",
+        "answer": "such a",
+        "rule": "a",
+        "wrong": [
+          {
+            "text": "so",
+            "rule": "such"
+          },
+          {
+            "text": "such",
+            "rule": "a"
+          },
+          {
+            "text": "so a",
+            "rule": "such"
+          }
+        ]
+      },
+      {
+        "text": "You are _ nice!",
+        "answer": "so",
+        "rule": "so",
+        "wrong": [
+          {
+            "text": "such",
+            "rule": "so"
+          },
+          {
+            "text": "such a",
+            "rule": "so"
+          }
+        ]
+      },
+      {
+        "text": "She has _ big dog!",
+        "answer": "such a",
+        "rule": "a",
+        "wrong": [
+          {
+            "text": "so",
+            "rule": "such"
+          },
+          {
+            "text": "such",
+            "rule": "a"
+          },
+          {
+            "text": "a so",
+            "rule": "such"
+          }
+        ]
+      },
+      {
+        "text": "They are _ nice people.",
+        "answer": "such",
+        "rule": "plural",
+        "wrong": [
+          {
+            "text": "so",
+            "rule": "such"
+          },
+          {
+            "text": "such a",
+            "rule": "plural"
+          }
+        ]
+      },
+      {
+        "text": "Why are you _ sad?",
+        "answer": "so",
+        "rule": "so",
+        "wrong": [
+          {
+            "text": "such",
+            "rule": "so"
+          },
+          {
+            "text": "such a",
+            "rule": "so"
+          }
+        ]
+      },
+      {
+        "text": "We have _ good friends.",
+        "answer": "such",
+        "rule": "plural",
+        "wrong": [
+          {
+            "text": "so",
+            "rule": "such"
+          },
+          {
+            "text": "such a",
+            "rule": "plural"
+          }
+        ]
+      },
+      {
+        "text": "It is _ easy game!",
+        "answer": "such an",
+        "rule": "a",
+        "wrong": [
+          {
+            "text": "so",
+            "rule": "such"
+          },
+          {
+            "text": "such a",
+            "rule": "a"
+          },
+          {
+            "text": "such",
+            "rule": "a"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "There were _ many people!",
+        "answer": "so",
+        "rule": "many",
+        "wrong": [
+          {
+            "text": "such",
+            "rule": "many"
+          },
+          {
+            "text": "such a",
+            "rule": "many"
+          }
+        ]
+      },
+      {
+        "text": "It was so cold _ we went home.",
+        "answer": "that",
+        "rule": "that",
+        "wrong": [
+          {
+            "text": "what",
+            "rule": "that"
+          },
+          {
+            "text": "than",
+            "rule": "that"
+          },
+          {
+            "text": "then",
+            "rule": "that"
+          }
+        ]
+      },
+      {
+        "text": "We had _ bad weather last week.",
+        "answer": "such",
+        "rule": "plural",
+        "wrong": [
+          {
+            "text": "so",
+            "rule": "such"
+          },
+          {
+            "text": "such a",
+            "rule": "plural"
+          }
+        ]
+      },
+      {
+        "text": "He speaks _ quickly!",
+        "answer": "so",
+        "rule": "so",
+        "wrong": [
+          {
+            "text": "such",
+            "rule": "so"
+          },
+          {
+            "text": "such a",
+            "rule": "so"
+          }
+        ]
+      },
+      {
+        "text": "I have never seen _ old car.",
+        "answer": "such an",
+        "rule": "a",
+        "wrong": [
+          {
+            "text": "so",
+            "rule": "such"
+          },
+          {
+            "text": "such a",
+            "rule": "a"
+          },
+          {
+            "text": "such",
+            "rule": "a"
+          }
+        ]
+      },
+      {
+        "text": "Why do you make _ much noise?",
+        "answer": "so",
+        "rule": "many",
+        "wrong": [
+          {
+            "text": "such",
+            "rule": "many"
+          },
+          {
+            "text": "such a",
+            "rule": "many"
+          }
+        ]
+      },
+      {
+        "text": "It was _ long film that I fell asleep.",
+        "answer": "such a",
+        "rule": "a",
+        "wrong": [
+          {
+            "text": "so",
+            "rule": "such"
+          },
+          {
+            "text": "such",
+            "rule": "a"
+          },
+          {
+            "text": "so a",
+            "rule": "such"
+          }
+        ]
+      },
+      {
+        "text": "Your eyes are _ blue!",
+        "answer": "so",
+        "rule": "so",
+        "wrong": [
+          {
+            "text": "such",
+            "rule": "so"
+          },
+          {
+            "text": "such a",
+            "rule": "so"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "I was so tired _ I went to bed at eight.",
+        "answer": "that",
+        "rule": "that",
+        "wrong": [
+          {
+            "text": "what",
+            "rule": "that"
+          },
+          {
+            "text": "as",
+            "rule": "that"
+          },
+          {
+            "text": "than",
+            "rule": "that"
+          }
+        ]
+      },
+      {
+        "text": "We have _ little time!",
+        "answer": "so",
+        "rule": "many",
+        "wrong": [
+          {
+            "text": "such",
+            "rule": "many"
+          },
+          {
+            "text": "such a",
+            "rule": "many"
+          }
+        ]
+      },
+      {
+        "text": "That was _ useful advice. Thank you!",
+        "answer": "such",
+        "rule": "plural",
+        "wrong": [
+          {
+            "text": "so",
+            "rule": "such"
+          },
+          {
+            "text": "such a",
+            "rule": "plural"
+          },
+          {
+            "text": "such an",
+            "rule": "plural"
+          }
+        ]
+      },
+      {
+        "text": "She is _ honest girl.",
+        "answer": "such an",
+        "rule": "a",
+        "wrong": [
+          {
+            "text": "so",
+            "rule": "such"
+          },
+          {
+            "text": "such a",
+            "rule": "a"
+          },
+          {
+            "text": "such",
+            "rule": "a"
+          }
+        ]
+      },
+      {
+        "text": "The test was _ easy that everybody passed.",
+        "answer": "so",
+        "rule": "so",
+        "wrong": [
+          {
+            "text": "such",
+            "rule": "so"
+          },
+          {
+            "text": "such an",
+            "rule": "so"
+          }
+        ]
+      },
+      {
+        "text": "She tells _ funny stories.",
+        "answer": "such",
+        "rule": "plural",
+        "wrong": [
+          {
+            "text": "so",
+            "rule": "such"
+          },
+          {
+            "text": "such a",
+            "rule": "plural"
+          }
+        ]
+      },
+      {
+        "text": "It was _ hot day that we stayed inside.",
+        "answer": "such a",
+        "rule": "a",
+        "wrong": [
+          {
+            "text": "so",
+            "rule": "such"
+          },
+          {
+            "text": "such",
+            "rule": "a"
+          },
+          {
+            "text": "so a",
+            "rule": "such"
+          }
+        ]
+      },
+      {
+        "text": "So _ people came that there were no chairs left.",
+        "answer": "many",
+        "rule": "many",
+        "wrong": [
+          {
+            "text": "much",
+            "rule": "many"
+          },
+          {
+            "text": "such",
+            "rule": "many"
+          },
+          {
+            "text": "more",
+            "rule": "many"
+          }
+        ]
+      }
+    ]
+  ],
+  "change": [
+    [
+      {
+        "task": "join",
+        "from": "The soup was very hot. I waited.",
+        "to": [
+          "The soup was so hot that I waited."
+        ],
+        "extra": [
+          "such",
+          "very"
+        ],
+        "rule": "that"
+      },
+      {
+        "task": "join",
+        "from": "I was very tired. I fell asleep.",
+        "to": [
+          "I was so tired that I fell asleep."
+        ],
+        "extra": [
+          "such",
+          "very"
+        ],
+        "rule": "that"
+      },
+      {
+        "task": "join",
+        "from": "It was a very cold day. We stayed home.",
+        "to": [
+          "It was such a cold day that we stayed home."
+        ],
+        "extra": [
+          "so",
+          "very"
+        ],
+        "rule": "a"
+      },
+      {
+        "task": "join",
+        "from": "He ran very fast. We lost him.",
+        "to": [
+          "He ran so fast that we lost him."
+        ],
+        "extra": [
+          "such",
+          "very"
+        ],
+        "rule": "that"
+      },
+      {
+        "task": "join",
+        "from": "It was a very good book. I read it twice.",
+        "to": [
+          "It was such a good book that I read it twice."
+        ],
+        "extra": [
+          "so",
+          "very"
+        ],
+        "rule": "a"
+      },
+      {
+        "task": "join",
+        "from": "The bag was very heavy. She put it down.",
+        "to": [
+          "The bag was so heavy that she put it down."
+        ],
+        "extra": [
+          "such",
+          "very"
+        ],
+        "rule": "that"
+      }
+    ],
+    [
+      {
+        "task": "join",
+        "from": "They are very nice people. Everybody likes them.",
+        "to": [
+          "They are such nice people that everybody likes them."
+        ],
+        "extra": [
+          "so",
+          "very"
+        ],
+        "rule": "plural"
+      },
+      {
+        "task": "join",
+        "from": "The box was very big. It didn't fit in the car.",
+        "to": [
+          "The box was so big that it didn't fit in the car."
+        ],
+        "extra": [
+          "such",
+          "very"
+        ],
+        "rule": "that"
+      },
+      {
+        "task": "join",
+        "from": "It was a very easy test. Everybody passed.",
+        "to": [
+          "It was such an easy test that everybody passed."
+        ],
+        "extra": [
+          "so",
+          "a"
+        ],
+        "rule": "a"
+      },
+      {
+        "task": "join",
+        "from": "There were a lot of people. We left.",
+        "to": [
+          "There were so many people that we left."
+        ],
+        "extra": [
+          "such",
+          "very"
+        ],
+        "rule": "many"
+      },
+      {
+        "task": "join",
+        "from": "She spoke very quietly. Nobody heard her.",
+        "to": [
+          "She spoke so quietly that nobody heard her."
+        ],
+        "extra": [
+          "such",
+          "very"
+        ],
+        "rule": "that"
+      },
+      {
+        "task": "join",
+        "from": "It was very bad weather. The bus didn't come.",
+        "to": [
+          "It was such bad weather that the bus didn't come."
+        ],
+        "extra": [
+          "so",
+          "a"
+        ],
+        "rule": "plural"
+      }
+    ],
+    [
+      {
+        "task": "join",
+        "from": "The film was very sad. I cried.",
+        "to": [
+          "The film was so sad that I cried.",
+          "The film was so sad I cried."
+        ],
+        "rule": "that"
+      },
+      {
+        "task": "join",
+        "from": "It was a very long trip. We slept in the car.",
+        "to": [
+          "It was such a long trip that we slept in the car.",
+          "It was such a long trip we slept in the car."
+        ],
+        "rule": "a"
+      },
+      {
+        "task": "join",
+        "from": "He was very angry. He left.",
+        "to": [
+          "He was so angry that he left.",
+          "He was so angry he left."
+        ],
+        "rule": "that"
+      },
+      {
+        "task": "join",
+        "from": "They were very good seats. We saw everything.",
+        "to": [
+          "They were such good seats that we saw everything.",
+          "They were such good seats we saw everything."
+        ],
+        "rule": "plural"
+      },
+      {
+        "task": "join",
+        "from": "I had a lot of work. I forgot about lunch.",
+        "to": [
+          "I had so much work that I forgot about lunch.",
+          "I had so much work I forgot about lunch."
+        ],
+        "rule": "many"
+      },
+      {
+        "task": "join",
+        "from": "It was a very old house. Nobody wanted it.",
+        "to": [
+          "It was such an old house that nobody wanted it.",
+          "It was such an old house nobody wanted it."
+        ],
+        "rule": "a"
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "The film was such good.",
+        "wrong": "such",
+        "right": [
+          "so"
+        ],
+        "rule": "so"
+      },
+      {
+        "text": "It was a so nice day.",
+        "wrong": "a so",
+        "right": [
+          "such a"
+        ],
+        "rule": "a"
+      },
+      {
+        "text": "You are so kind!",
+        "rule": "so"
+      },
+      {
+        "text": "She is so good friend.",
+        "wrong": "so",
+        "right": [
+          "such a"
+        ],
+        "rule": "a"
+      },
+      {
+        "text": "They are such a nice people.",
+        "wrong": "such a",
+        "right": [
+          "such"
+        ],
+        "rule": "plural"
+      },
+      {
+        "text": "Why are you such sad?",
+        "wrong": "such",
+        "right": [
+          "so"
+        ],
+        "rule": "so"
+      }
+    ],
+    [
+      {
+        "text": "There were such many people.",
+        "wrong": "such",
+        "right": [
+          "so"
+        ],
+        "rule": "many"
+      },
+      {
+        "text": "It was such beautiful day.",
+        "wrong": "such",
+        "right": [
+          "such a"
+        ],
+        "rule": "a"
+      },
+      {
+        "text": "He has such a beautiful eyes.",
+        "wrong": "such a",
+        "right": [
+          "such"
+        ],
+        "rule": "plural"
+      },
+      {
+        "text": "It was such a cold night that the lake froze.",
+        "rule": "a"
+      },
+      {
+        "text": "I was so tired what I fell asleep.",
+        "wrong": "what",
+        "right": [
+          "that"
+        ],
+        "rule": "that"
+      },
+      {
+        "text": "We had so bad weather.",
+        "wrong": "so",
+        "right": [
+          "such"
+        ],
+        "rule": "such"
+      }
+    ],
+    [
+      {
+        "text": "It was such a easy test.",
+        "wrong": "such a",
+        "right": [
+          "such an"
+        ],
+        "rule": "a"
+      },
+      {
+        "text": "Don't make such much noise.",
+        "wrong": "such",
+        "right": [
+          "so"
+        ],
+        "rule": "many"
+      },
+      {
+        "text": "She gave me such a good advice.",
+        "wrong": "such a",
+        "right": [
+          "such"
+        ],
+        "rule": "plural"
+      },
+      {
+        "text": "He was such angry that he left.",
+        "wrong": "such",
+        "right": [
+          "so"
+        ],
+        "rule": "so"
+      },
+      {
+        "text": "We have so little time.",
+        "rule": "many"
+      },
+      {
+        "text": "It was so long trip that we slept.",
+        "wrong": "so",
+        "right": [
+          "such a"
+        ],
+        "rule": "a"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "My birthday",
+        "options": [
+          "so",
+          "such",
+          "such a"
+        ],
+        "lines": [
+          {
+            "text": "Yesterday was _ good day!",
+            "gaps": [
+              {
+                "answers": [
+                  "such a"
+                ],
+                "rule": "a"
+              }
+            ]
+          },
+          {
+            "text": "The cake was _ big!",
+            "gaps": [
+              {
+                "answers": [
+                  "so"
+                ],
+                "rule": "so"
+              }
+            ]
+          },
+          {
+            "text": "My friends are _ nice people.",
+            "gaps": [
+              {
+                "answers": [
+                  "such"
+                ],
+                "rule": "plural"
+              }
+            ]
+          },
+          {
+            "text": "I was _ happy!",
+            "gaps": [
+              {
+                "answers": [
+                  "so"
+                ],
+                "rule": "so"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The new puppy",
+        "options": [
+          "so",
+          "such",
+          "such a"
+        ],
+        "lines": [
+          {
+            "text": "We have a new puppy. He is _ small!",
+            "gaps": [
+              {
+                "answers": [
+                  "so"
+                ],
+                "rule": "so"
+              }
+            ]
+          },
+          {
+            "text": "He has _ big ears.",
+            "gaps": [
+              {
+                "answers": [
+                  "such"
+                ],
+                "rule": "plural"
+              }
+            ]
+          },
+          {
+            "text": "He is _ clever dog.",
+            "gaps": [
+              {
+                "answers": [
+                  "such a"
+                ],
+                "rule": "a"
+              }
+            ]
+          },
+          {
+            "text": "But he eats _ fast!",
+            "gaps": [
+              {
+                "answers": [
+                  "so"
+                ],
+                "rule": "so"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A day at the beach",
+        "options": [
+          "so",
+          "such",
+          "such a"
+        ],
+        "lines": [
+          {
+            "text": "It was _ hot day that we went to the sea.",
+            "gaps": [
+              {
+                "answers": [
+                  "such a"
+                ],
+                "rule": "a"
+              }
+            ]
+          },
+          {
+            "text": "There were _ many people there!",
+            "gaps": [
+              {
+                "answers": [
+                  "so"
+                ],
+                "rule": "many"
+              }
+            ]
+          },
+          {
+            "text": "The water was _ warm that we swam for hours.",
+            "gaps": [
+              {
+                "answers": [
+                  "so"
+                ],
+                "rule": "so"
+              }
+            ]
+          },
+          {
+            "text": "We had _ good ice cream!",
+            "gaps": [
+              {
+                "answers": [
+                  "such"
+                ],
+                "rule": "plural"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The concert",
+        "options": [
+          "so",
+          "such",
+          "such a"
+        ],
+        "lines": [
+          {
+            "text": "We waited for _ long time!",
+            "gaps": [
+              {
+                "answers": [
+                  "such a"
+                ],
+                "rule": "a"
+              }
+            ]
+          },
+          {
+            "text": "Then the music was _ loud that I couldn't hear Tom.",
+            "gaps": [
+              {
+                "answers": [
+                  "so"
+                ],
+                "rule": "so"
+              }
+            ]
+          },
+          {
+            "text": "But they played _ beautiful songs.",
+            "gaps": [
+              {
+                "answers": [
+                  "such"
+                ],
+                "rule": "plural"
+              }
+            ]
+          },
+          {
+            "text": "I have never had _ much fun!",
+            "gaps": [
+              {
+                "answers": [
+                  "so"
+                ],
+                "rule": "many"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A bad trip",
+        "options": [
+          "so",
+          "such",
+          "such a",
+          "such an"
+        ],
+        "lines": [
+          {
+            "text": "It was _ awful trip!",
+            "gaps": [
+              {
+                "answers": [
+                  "such an"
+                ],
+                "rule": "a"
+              }
+            ]
+          },
+          {
+            "text": "We had _ bad weather that all the trains were late.",
+            "gaps": [
+              {
+                "answers": [
+                  "such"
+                ],
+                "rule": "plural"
+              }
+            ]
+          },
+          {
+            "text": "I was _ hungry that I ate all the cookies.",
+            "gaps": [
+              {
+                "answers": [
+                  "so"
+                ],
+                "rule": "so"
+              }
+            ]
+          },
+          {
+            "text": "We had _ little money that we walked home.",
+            "gaps": [
+              {
+                "answers": [
+                  "so"
+                ],
+                "rule": "many"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The old teacher",
+        "options": [
+          "so",
+          "such",
+          "such a",
+          "such an"
+        ],
+        "lines": [
+          {
+            "text": "He was _ interesting man.",
+            "gaps": [
+              {
+                "answers": [
+                  "such an"
+                ],
+                "rule": "a"
+              }
+            ]
+          },
+          {
+            "text": "He knew _ many stories!",
+            "gaps": [
+              {
+                "answers": [
+                  "so"
+                ],
+                "rule": "many"
+              }
+            ]
+          },
+          {
+            "text": "He gave _ good lessons that nobody wanted to go home.",
+            "gaps": [
+              {
+                "answers": [
+                  "such"
+                ],
+                "rule": "plural"
+              }
+            ]
+          },
+          {
+            "text": "It was _ sad day when he left.",
+            "gaps": [
+              {
+                "answers": [
+                  "such a"
+                ],
+                "rule": "a"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

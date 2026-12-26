@@ -1,0 +1,154 @@
+[
+  {
+    "id": "5425",
+    "tip": "By + транспорт без the і my: by bus, by car. Пішки — on foot. Але: on my bike, on a horse.",
+    "words": [
+      {
+        "english": "by",
+        "ukrainian": "by bus — автобусом; by car — машиною",
+        "phrases": [
+          "I go to school by bus.",
+          "My dad goes to work by car.",
+          "He goes everywhere by bike.",
+          "We flew to Spain by plane.",
+          "We flew to London by plane."
+        ],
+        "short": [
+          "_ bus",
+          "_ car",
+          "_ train"
+        ]
+      },
+      {
+        "english": "on",
+        "ukrainian": "on foot — пішки",
+        "phrases": [
+          "I always go to school on foot.",
+          "It takes ten minutes on foot.",
+          "We went to the park on foot.",
+          "My bike is broken, so I came on foot."
+        ],
+        "short": [
+          "_ foot",
+          "_ my bike",
+          "_ a horse"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "Many children go to school on foot.",
+        "isTrue": true
+      },
+      {
+        "text": "People fly to the moon by bus.",
+        "isTrue": false,
+        "right": "People can't fly to the moon by bus."
+      }
+    ]
+  },
+  {
+    "id": "5426",
+    "tip": "On time — вчасно, за розкладом. In time — встигнути, поки не пізно.",
+    "words": [
+      {
+        "english": "on time",
+        "ukrainian": "вчасно (за розкладом)",
+        "phrases": [
+          "Lessons always start on time.",
+          "The bus is never on time.",
+          "My brother never wakes up on time.",
+          "Did you hand in your homework on time?",
+          "The trains aren't running on time, as usual."
+        ]
+      },
+      {
+        "english": "in time",
+        "ukrainian": "вчасно (поки не пізно)",
+        "phrases": [
+          "We got to the station just in time.",
+          "I caught the vase just in time!",
+          "Will you be home in time for dinner?",
+          "If we run, we'll be in time for the bus.",
+          "He didn't stop in time."
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "If you come in time for a movie, you can see the start.",
+        "isTrue": true
+      },
+      {
+        "text": "If a bus comes ten minutes late, it is on time.",
+        "isTrue": false,
+        "right": "If a bus comes ten minutes late, it is not on time."
+      }
+    ]
+  },
+  {
+    "id": "5427",
+    "tip": "By mistake, by heart, by chance. On purpose, on vacation. In a hurry, in a good mood, in common.",
+    "words": [
+      {
+        "english": "by",
+        "ukrainian": "by mistake — помилково; by heart — напам’ять",
+        "phrases": [
+          "I took your bag by mistake.",
+          "I know this song by heart.",
+          "She called me by mistake.",
+          "I know this poem by heart.",
+          "Sorry, I did it by mistake."
+        ],
+        "short": [
+          "_ mistake",
+          "_ heart",
+          "_ chance"
+        ]
+      },
+      {
+        "english": "on",
+        "ukrainian": "on purpose — навмисно; on vacation — на канікулах",
+        "phrases": [
+          "You did that on purpose!",
+          "Where did you go on vacation?",
+          "I didn't do it on purpose.",
+          "He lost the game on purpose.",
+          "I can't wait to go on vacation!"
+        ],
+        "short": [
+          "_ purpose",
+          "_ vacation",
+          "_ foot"
+        ]
+      },
+      {
+        "english": "in",
+        "ukrainian": "in a hurry — поспішає; in common — спільне",
+        "phrases": [
+          "My handwriting gets worse when I'm in a hurry.",
+          "You're in a good mood today!",
+          "We have a lot in common.",
+          "I've never met him in person.",
+          "Don't talk to him, he's in a bad mood."
+        ],
+        "short": [
+          "_ a hurry",
+          "_ a good mood",
+          "_ common"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "If you know a song by heart, you don't need to read the words.",
+        "isTrue": true
+      },
+      {
+        "text": "If you break a cup by mistake, you wanted to break it.",
+        "isTrue": false,
+        "right": "If you break a cup on purpose, you wanted to break it."
+      }
+    ]
+  }
+]

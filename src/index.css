@@ -25,8 +25,24 @@
   --warn: 241 229 211;
   --warn-ink: 116 69 16;
   --danger: 142 59 50;
+  --finger-pinky: 230 201 195;
+  --finger-ring: 236 220 184;
+  --finger-middle: 201 223 198;
+  --finger-left: 188 214 226;
+  --finger-right: 211 203 230;
   --scrim: 30 40 37;
   --scrim-opacity: 0.4;
+  /* The creature on the home screen: --page with 22, 45 and 65% of --accent */
+  --peeker-body: 187 203 200;
+  --peeker-stripe: 145 172 168;
+  --peeker-outline: 108 145 141;
+  --peeker-eye: var(--field);
+  --peeker-pupil: var(--ink);
+  --flag-white: #fff;
+  --flag-us-red: #b22234;
+  --flag-us-blue: #3c3b6e;
+  --flag-uk-red: #c8102e;
+  --flag-uk-blue: #012169;
 }
 
 :root[data-theme='lavender'] {
@@ -42,6 +58,9 @@
   --line: 204 200 216;
   --edge: 127 121 145;
   --scrim: 38 34 50;
+  --peeker-body: 199 194 217;
+  --peeker-stripe: 167 159 196;
+  --peeker-outline: 138 128 177;
 }
 
 /* Dark, but not black, with softened text: less glare in a dim room */
@@ -63,8 +82,23 @@
   --warn: 58 48 35;
   --warn-ink: 228 192 143;
   --danger: 229 167 159;
+  --finger-pinky: 84 56 52;
+  --finger-ring: 80 68 42;
+  --finger-middle: 48 74 50;
+  --finger-left: 42 70 84;
+  --finger-right: 66 58 90;
   --scrim: 8 12 11;
   --scrim-opacity: 0.6;
+  --peeker-body: 53 69 66;
+  --peeker-stripe: 79 106 102;
+  --peeker-outline: 102 139 133;
+  --peeker-eye: var(--muted);
+  --peeker-pupil: var(--page);
+  --flag-white: #eef3f1;
+  --flag-us-red: #e5777f;
+  --flag-us-blue: #6f8fd8;
+  --flag-uk-red: #e5777f;
+  --flag-uk-blue: #6f8fd8;
 }
 
 html {
@@ -133,6 +167,23 @@ input::placeholder {
     contain-intrinsic-size: auto 53px;
   }
 
+  /* Only to read. What has a border can be tapped */
+  .read-card {
+    @apply rounded-2xl bg-accent/[0.07];
+  }
+
+  /* The key that picks this answer. Only for the eyes */
+  [data-key]::before {
+    content: attr(data-key);
+    content: attr(data-key) / '';
+    @apply absolute left-1.5 top-1 text-[13px] font-semibold leading-none text-muted;
+  }
+
+  /* Long answers begin at the left, so the number stands before the text */
+  [data-key].text-left::before {
+    @apply left-3.5 top-1/2 -translate-y-1/2;
+  }
+
   .text-button {
     @apply h-11 whitespace-nowrap rounded-[10px] px-3 font-bold text-accent hover:bg-accent/10 disabled:cursor-not-allowed disabled:text-muted disabled:opacity-60;
   }
@@ -140,4 +191,48 @@ input::placeholder {
   .icon-button {
     @apply grid h-11 w-11 shrink-0 place-items-center rounded-full hover:bg-accent/10 disabled:cursor-not-allowed disabled:opacity-40;
   }
+}
+
+/* The creature that looks out from behind a tile of the home screen, see Peeker.tsx */
+.peeker-body { animation: peeker-body 5s ease-in-out both; }
+.peeker-paws { animation: peeker-paws 5s ease-in-out both; }
+.peeker-look { animation: peeker-look 5s ease-in-out both; }
+.peeker-blink { animation: peeker-blink 5s linear both; }
+.peeker-wink { animation: peeker-wink 5s linear both; }
+
+@keyframes peeker-body {
+  0%, 4% { transform: translateY(100%); }
+  12%, 22% { transform: translateY(55%); }
+  32% { transform: translateY(-3%); }
+  36%, 86% { transform: translateY(4%); }
+  96%, 100% { transform: translateY(105%); }
+}
+@keyframes peeker-paws {
+  0% { opacity: 0; transform: translateY(-4px); }
+  5%, 90% { opacity: 1; transform: none; }
+  96%, 100% { opacity: 0; transform: translateY(-4px); }
+}
+@keyframes peeker-look {
+  0%, 38% { transform: none; }
+  43%, 50% { transform: translateX(-3px); }
+  56%, 63% { transform: translateX(3px); }
+  68%, 100% { transform: none; }
+}
+@keyframes peeker-blink {
+  0%, 16%, 20%, 38%, 41%, 44%, 70%, 73%, 100% { transform: none; }
+  18%, 39.5%, 42.5%, 71.5% { transform: scaleY(0.08); }
+}
+@keyframes peeker-wink {
+  0%, 16%, 20%, 38%, 41%, 44%, 70%, 73%, 77%, 84%, 100% { transform: none; }
+  18%, 39.5%, 42.5%, 71.5%, 79%, 82% { transform: scaleY(0.08); }
+}
+
+/* Motion is switched off on the device: it only appears and disappears */
+@media (prefers-reduced-motion: reduce) {
+  .peeker-body, .peeker-paws { animation-name: peeker-fade; }
+  .peeker-look, .peeker-blink, .peeker-wink { animation: none; }
+}
+@keyframes peeker-fade {
+  0%, 100% { opacity: 0; }
+  15%, 85% { opacity: 1; }
 }

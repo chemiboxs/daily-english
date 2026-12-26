@@ -1,0 +1,214 @@
+[
+  {
+    "id": "5404",
+    "tip": "For — скільки часу: for two hours. Since — з якого моменту дотепер: since Monday. Until — до якого моменту: until ten.",
+    "words": [
+      {
+        "english": "for",
+        "ukrainian": "протягом (скільки часу)",
+        "phrases": [
+          "I waited for two hours.",
+          "She was sick for a week.",
+          "We stayed there for a week.",
+          "I've lived here for ten years.",
+          "The band played for three hours."
+        ],
+        "short": [
+          "wait _ two hours",
+          "stay _ a week",
+          "play _ ten minutes"
+        ]
+      },
+      {
+        "english": "since",
+        "ukrainian": "з, від (якогось моменту дотепер)",
+        "phrases": [
+          "I have been here since Monday.",
+          "We have been friends since 2020.",
+          "She's been sick since Monday.",
+          "It has been raining since morning.",
+          "We haven't seen them since last summer."
+        ],
+        "short": [
+          "I've been here _ Monday",
+          "We've been friends _ 2020",
+          "I've known him _ last year"
+        ]
+      },
+      {
+        "english": "until",
+        "ukrainian": "до (якогось моменту)",
+        "phrases": [
+          "I watched TV until ten.",
+          "We stayed until the end.",
+          "We stayed up until midnight.",
+          "The shop is open until eight.",
+          "Our guests stayed until midnight."
+        ],
+        "short": [
+          "wait _ ten o'clock",
+          "stay _ the end",
+          "sleep _ noon"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "Many bears sleep until spring.",
+        "isTrue": true
+      },
+      {
+        "text": "A week lasts for seven days.",
+        "isTrue": true
+      },
+      {
+        "text": "A football match lasts for ten hours.",
+        "isTrue": false,
+        "right": "A football match lasts for ninety minutes."
+      }
+    ]
+  },
+  {
+    "id": "5405",
+    "tip": "Until — дія триває весь час до цього моменту. By — щось треба зробити не пізніше цього моменту.",
+    "words": [
+      {
+        "english": "until",
+        "ukrainian": "до (весь цей час)",
+        "phrases": [
+          "The shop is open until eight.",
+          "They serve breakfast until ten.",
+          "We played on the beach until dark.",
+          "I watched TV until ten.",
+          "We stayed until the end."
+        ],
+        "short": [
+          "wait _ six",
+          "sleep _ noon",
+          "stay in bed _ ten"
+        ]
+      },
+      {
+        "english": "by",
+        "ukrainian": "до (не пізніше)",
+        "phrases": [
+          "I need to finish my project by Friday.",
+          "We have to leave the hotel by noon.",
+          "We have to be at the airport by six.",
+          "We have to complete the project by Friday."
+        ],
+        "short": [
+          "finish it _ Friday",
+          "be home _ six",
+          "bring it back _ Monday"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "If a shop is open until eight, you can go there at seven.",
+        "isTrue": true
+      },
+      {
+        "text": "If you must be home by six, you can come at nine.",
+        "isTrue": false,
+        "right": "If you must be home by six, you can come at five."
+      }
+    ]
+  },
+  {
+    "id": "5406",
+    "tip": "During — під час чого: during the lesson. For — скільки часу: for an hour.",
+    "words": [
+      {
+        "english": "during",
+        "ukrainian": "під час",
+        "phrases": [
+          "I fell asleep during the movie.",
+          "Bats sleep during the day.",
+          "My phone rang during the lesson.",
+          "It started to rain during the game.",
+          "I fell asleep during the concert."
+        ],
+        "short": [
+          "_ the lesson",
+          "_ the movie",
+          "_ the storm"
+        ]
+      },
+      {
+        "english": "for",
+        "ukrainian": "протягом (скільки часу)",
+        "phrases": [
+          "The movie went on for three hours.",
+          "Can we talk for a minute?",
+          "Cook the beans for an hour.",
+          "We had no Wi-Fi for a week.",
+          "Boil the pasta for ten minutes."
+        ],
+        "short": [
+          "_ an hour",
+          "_ three days",
+          "_ five minutes"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "Bats sleep during the day.",
+        "isTrue": true
+      },
+      {
+        "text": "The sun shines during the night.",
+        "isTrue": false,
+        "right": "The sun shines during the day."
+      },
+      {
+        "text": "A lesson at school lasts for ten hours.",
+        "isTrue": false,
+        "right": "A lesson at school lasts for forty-five minutes."
+      }
+    ]
+  },
+  {
+    "id": "5407",
+    "tip": "Before — раніше, ніж це. After — пізніше, ніж це.",
+    "words": [
+      {
+        "english": "before",
+        "ukrainian": "перед, до",
+        "phrases": [
+          "Wash your hands before you eat.",
+          "Grandma gets up before the sun.",
+          "Look both ways before you cross the road.",
+          "Read the question before you answer it."
+        ]
+      },
+      {
+        "english": "after",
+        "ukrainian": "після",
+        "phrases": [
+          "The grass is wet after the rain.",
+          "My ears hurt after the concert.",
+          "My shoes are wet after the rain.",
+          "He was tired after the long race."
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "Monday comes before Tuesday.",
+        "isTrue": true
+      },
+      {
+        "text": "Lunch comes before breakfast.",
+        "isTrue": false,
+        "right": "Lunch comes after breakfast."
+      },
+      {
+        "text": "Spring comes after winter.",
+        "isTrue": true
+      }
+    ]
+  }
+]

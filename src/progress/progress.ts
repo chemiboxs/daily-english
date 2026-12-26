@@ -6,8 +6,8 @@ import { readStorage, writeStorage } from '../utils/storage';
  */
 export interface Progress {
   learned: string[];
-  skipped: string[];
-  repeatSkipped: boolean;
+  /** Marked with "I know it". These are never asked, and they count when a list is finished. */
+  known: string[];
   /** When each learned word comes back for review. Words learned before reviews existed have no entry yet. */
   reviews: Record<string, ReviewDate>;
 }
@@ -19,10 +19,10 @@ interface ReviewDate {
   due: number;
 }
 
-/** Days until the next review: after learning a word, after its first right review, and so on. */
-const REVIEW_DAYS = [1, 3, 7, 16, 35];
+/** Days until the next review: after learning a word, after its first right review, and so on. Only add at the end: the steps are saved. */
+const REVIEW_DAYS = [1, 3, 7, 16, 35, 75, 150];
 
-const EMPTY: Progress = { learned: [], skipped: [], repeatSkipped: false, reviews: {} };
+export const EMPTY: Progress = { learned: [], known: [], reviews: {} };
 
 /** Number of the current day in the local time zone. */
 export const getToday = (): number => {
@@ -52,8 +52,7 @@ export const parseProgress = (value: unknown): Progress => {
   const learned = toIds(saved.learned);
   return {
     learned,
-    skipped: toIds(saved.skipped).filter(id => !learned.includes(id)),
-    repeatSkipped: saved.repeatSkipped === true,
+    known: toIds(saved.known).filter(id => !learned.includes(id)),
     reviews: toReviews(saved.reviews, learned),
   };
 };
@@ -75,10 +74,8 @@ const schedule = (progress: Progress, id: string, step: number): Progress => ({
 });
 
 export const markLearned = (progress: Progress, id: string): Progress => {
-  const skipped = progress.skipped.filter(skippedId => skippedId !== id);
-  return progress.learned.includes(id)
-    ? { ...progress, skipped }
-    : schedule({ ...progress, learned: [...progress.learned, id], skipped }, id, 0);
+  const known = progress.known.filter(knownId => knownId !== id);
+  return progress.learned.includes(id) ? progress : schedule({ ...progress, learned: [...progress.learned, id], known }, id, 0);
 };
 
 export const isDue = (progress: Progress, id: string, today: number): boolean =>
@@ -92,10 +89,11 @@ export const markReviewed = (progress: Progress, id: string, isRemembered: boole
   return schedule(progress, id, isRemembered ? Math.min(step + 1, REVIEW_DAYS.length - 1) : 0);
 };
 
-export const markSkipped = (progress: Progress, id: string): Progress =>
-  progress.skipped.includes(id) || progress.learned.includes(id)
-    ? progress
-    : { ...progress, skipped: [...progress.skipped, id] };
+/** "I know it", or the way back. A learned entry stays learned. */
+export const changeKnown = (progress: Progress, id: string, isKnown: boolean): Progress => {
+  const known = progress.known.filter(other => other !== id);
+  return { ...progress, known: isKnown && !progress.learned.includes(id) ? [...known, id] : known };
+};
 
 /** The day of the last answer, on which the date was set. */
 const getAnswerDay = ({ step, due }: ReviewDate): number => due - REVIEW_DAYS[step];
@@ -108,24 +106,26 @@ export const mergeProgress = (own: Progress, other: Progress): Progress => {
   }
   return parseProgress({
     learned: [...own.learned, ...other.learned],
-    skipped: [...own.skipped, ...other.skipped],
-    repeatSkipped: own.repeatSkipped,
+    known: [...own.known, ...other.known],
     reviews,
   });
 };
 
-export const clearProgress = (progress: Progress): Progress => ({
-  ...progress,
-  learned: [],
-  skipped: [],
-  reviews: {},
-});
-
-/** Ids that can be asked next. An empty pool means the dictionary is completed. */
+/** Ids that can be asked next. An empty pool means that nothing is left to learn. */
 export const getPool = (ids: string[], progress: Progress): string[] => {
-  const learned = new Set(progress.learned);
-  const skipped = new Set(progress.skipped);
-  return ids.filter(id => !learned.has(id) && (progress.repeatSkipped || !skipped.has(id)));
+  const closed = new Set([...progress.learned, ...progress.known]);
+  return ids.filter(id => !closed.has(id));
+};
+
+/** The next id. Those put off with "Later" wait until all the others were asked, and come back in the same order. */
+export const pickInTurn = (pool: string[], currentId: string | null, later: string[], first: string[][] = []): { currentId: string | null; later: string[] } => {
+  const waiting = later.filter(id => pool.includes(id));
+  const others = pool.filter(id => id !== currentId && !waiting.includes(id));
+  // The first of these groups that has something to ask
+  const group = first.map(ids => others.filter(id => ids.includes(id))).find(ids => ids.length > 0) ?? others;
+  if (others.length > 0) return { currentId: pickNext(group, null), later: waiting };
+  const next = waiting.find(id => id !== currentId) ?? pool[0] ?? null;
+  return { currentId: next, later: waiting.filter(id => id !== next) };
 };
 
 /** Picks a random id, never the current one again unless it is the only one left. */

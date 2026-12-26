@@ -1,0 +1,234 @@
+[
+  {
+    "id": "6805",
+    "items": [
+      {
+        "english": "I'd rather not",
+        "ukrainian": "краще не треба; я б не хотів",
+        "meaning": "I don't want to, but I say it politely.",
+        "wrongMeanings": [
+          "I'm not very fast.",
+          "I'd like it a lot."
+        ],
+        "choice": {
+          "situation": "Someone asks how much money you make. You don't want to tell them.",
+          "line": "So how much do you make?",
+          "reply": "I'd rather not say, if that's OK.",
+          "wrongReplies": [
+            "Maybe some other time I'll make you.",
+            "I'll have to pass you the money."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Do you want to talk about it?",
+            "reply": "I'd rather not."
+          },
+          {
+            "line": "Can I post this photo of you?",
+            "reply": "I'd rather not be online, sorry.",
+            "ukrainian": "Я б не хотів бути в інтернеті, вибач."
+          },
+          {
+            "line": "Should we walk home in this rain?",
+            "reply": "I'd rather not. Let's get a taxi."
+          },
+          {
+            "line": "Could you work this Sunday?",
+            "reply": "I'd rather not. It's my son's birthday."
+          }
+        ]
+      },
+      {
+        "english": "Maybe some other time",
+        "ukrainian": "може, іншим разом",
+        "meaning": "Not now, but I may say yes later.",
+        "wrongMeanings": [
+          "I don't know what time it is.",
+          "Never ask me again."
+        ],
+        "choice": {
+          "situation": "A nice neighbor invites you for coffee. You're too busy today.",
+          "line": "Do you want to come in for coffee?",
+          "reply": "I'd love to, but I have to run. Maybe some other time?",
+          "wrongReplies": [
+            "I'd rather not. I'd love to come in right now.",
+            "I'll have to pass out in your kitchen."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Do you want to go dancing tonight?",
+            "reply": "I'm so tired. Maybe some other time."
+          },
+          {
+            "line": "I can show you my photos now.",
+            "reply": "Maybe some other time. I'm late for work.",
+            "ukrainian": "Може, іншим разом. Я запізнююся на роботу."
+          },
+          {
+            "line": "Let's play one more game!",
+            "reply": "It's midnight. Maybe some other time."
+          },
+          {
+            "line": "Are you coming with us to the lake?",
+            "reply": "I can't this weekend. Maybe some other time!"
+          }
+        ]
+      },
+      {
+        "english": "I'll have to pass",
+        "ukrainian": "цього разу я пас",
+        "meaning": "I have to say no this time.",
+        "wrongMeanings": [
+          "I must pass the exam.",
+          "I have to walk past it."
+        ],
+        "choice": {
+          "situation": "Your friends want to go to an expensive restaurant. You're saving money.",
+          "line": "We're going to that new steak place. Are you in?",
+          "reply": "I'll have to pass. I'm saving for a trip.",
+          "wrongReplies": [
+            "I'd rather not save money, so no.",
+            "Maybe some other time I'll be hungry yesterday."
+          ]
+        },
+        "talks": [
+          {
+            "line": "There's one more piece of cake. Do you want it?",
+            "reply": "I'll have to pass. I'm so full."
+          },
+          {
+            "line": "Do you want to join our running club?",
+            "reply": "I'll have to pass. My knee still hurts.",
+            "ukrainian": "Цього разу я пас. У мене досі болить коліно."
+          },
+          {
+            "line": "A movie at eleven tonight?",
+            "reply": "I'll have to pass. I get up at five."
+          },
+          {
+            "line": "Do you want to buy my old car?",
+            "reply": "Thanks, but I'll have to pass."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6806",
+    "items": [
+      {
+        "english": "There must be some mistake",
+        "ukrainian": "це точно якась помилка",
+        "meaning": "I think something here is wrong.",
+        "wrongMeanings": [
+          "I must make a mistake.",
+          "There are many mistakes in my text."
+        ],
+        "choice": {
+          "situation": "You get a restaurant bill for two hundred dollars. You had only soup.",
+          "line": "Here is your bill.",
+          "reply": "There must be some mistake. I only had soup.",
+          "wrongReplies": [
+            "This isn't what I ordered. I ordered the bill.",
+            "What are my options for soup tomorrow?"
+          ]
+        },
+        "talks": [
+          {
+            "line": "Your name isn't on the list.",
+            "reply": "There must be some mistake. I booked last week."
+          },
+          {
+            "line": "You owe us three hundred dollars.",
+            "reply": "There must be some mistake. I've already paid.",
+            "ukrainian": "Тут, мабуть, якась помилка. Я вже заплатив."
+          },
+          {
+            "line": "This seat is mine, I think.",
+            "reply": "Really? There must be some mistake."
+          },
+          {
+            "line": "Your flight was yesterday.",
+            "reply": "No, there must be some mistake!"
+          }
+        ]
+      },
+      {
+        "english": "This isn't what I ordered",
+        "ukrainian": "я замовляв не це",
+        "meaning": "You brought or sent me the wrong thing.",
+        "wrongMeanings": [
+          "I don't give orders here.",
+          "This isn't in order."
+        ],
+        "choice": {
+          "situation": "You asked for chicken, but the waiter brings you fish.",
+          "line": "Here you go. Enjoy!",
+          "reply": "Sorry, this isn't what I ordered. I asked for the chicken.",
+          "wrongReplies": [
+            "Sorry, what are my options? I love this fish.",
+            "Sorry, there must be some mistake. It's perfect."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Here's your pizza.",
+            "reply": "Excuse me, this isn't what I ordered."
+          },
+          {
+            "line": "Did your package arrive?",
+            "reply": "Yes, but this isn't what I ordered. The shoes are blue!",
+            "ukrainian": "Так, але я замовляв не це. Кросівки сині!"
+          },
+          {
+            "line": "One black coffee for you.",
+            "reply": "Oh, this isn't what I ordered. I asked for tea."
+          },
+          {
+            "line": "Is everything all right with your meal?",
+            "reply": "It looks great, but this isn't what I ordered."
+          }
+        ]
+      },
+      {
+        "english": "What are my options",
+        "ukrainian": "які в мене є варіанти?",
+        "meaning": "What can I choose or do now?",
+        "wrongMeanings": [
+          "What are my opinions?",
+          "What did I choose?"
+        ],
+        "choice": {
+          "situation": "Your flight is canceled. You want to know what you can do.",
+          "line": "I'm afraid your flight is canceled.",
+          "reply": "Oh no. What are my options?",
+          "wrongReplies": [
+            "Oh no. This isn't what I ordered for lunch.",
+            "Oh no. There must be some mistake in my sandwich."
+          ]
+        },
+        "talks": [
+          {
+            "line": "We don't have your size in black.",
+            "reply": "OK, what are my options?"
+          },
+          {
+            "line": "The repair will cost more than a new phone.",
+            "reply": "I see. So what are my options?",
+            "ukrainian": "Зрозуміло. То які в мене є варіанти?"
+          },
+          {
+            "line": "You can't change this ticket.",
+            "reply": "Then what are my options?"
+          },
+          {
+            "line": "The last bus has already left.",
+            "reply": "What are my options? Is there a taxi?"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,1694 @@
+{
+  "id": "if-had-known",
+  "title": "If I had known – I would have called",
+  "group": "More",
+  "example": "If I had known, I would have called you.",
+  "keywords": "third conditional would have could have past regret unreal if I had been",
+  "badge": [
+    "had known"
+  ],
+  "explanation": {
+    "gist": "We imagine another past. It is too late to change it.",
+    "same": {
+      "ukrainian": "Якби я знав, я б тобі подзвонив.",
+      "english": "If I [had] {known}, I [would have] {called} you."
+    },
+    "path": [
+      {
+        "when": "It is about the past",
+        "word": "had known, would have called",
+        "example": "If I had known, I would have called you."
+      },
+      {
+        "when": "It is about now",
+        "word": "knew, would call",
+        "example": "If I knew her number, I would call her."
+      }
+    ],
+    "uses": [
+      {
+        "title": "We are sorry about something",
+        "examples": [
+          "If I had left earlier, I would have caught the train."
+        ]
+      },
+      {
+        "title": "We are glad that it went well",
+        "examples": [
+          "If you hadn't helped me, I would have failed."
+        ]
+      },
+      {
+        "title": "We ask about another past",
+        "examples": [
+          "What would you have done?"
+        ]
+      }
+    ],
+    "forms": [
+      {
+        "subjects": [
+          "I",
+          "You",
+          "He",
+          "She",
+          "It",
+          "We",
+          "They"
+        ],
+        "positive": "_ [would have] {helped} if you had asked.",
+        "negative": "_ [wouldn't have] {helped} if you had asked.",
+        "question": "[Would] _ [have] {helped} if you had asked?",
+        "answer": "Yes, _ would have. / No, _ wouldn't have."
+      }
+    ],
+    "notes": [
+      {
+        "title": "How it sounds",
+        "text": "People say “I would've” and “I'd have”. In fast speech “have” is almost “uh”: “I woulda called”."
+      },
+      {
+        "title": "Could have",
+        "text": "It means “would have been able to”: If you had called, I could have helped."
+      },
+      {
+        "title": "The result is now",
+        "text": "Then “would” without “have”: If I had slept more, I wouldn't be tired now."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "If I would have known, I would have called.",
+        "right": "If I had known, I would have called.",
+        "why": "After “if” we say “had known”. Some people say “would have” here, but it counts as a mistake."
+      },
+      {
+        "wrong": "If I had known, I would called.",
+        "right": "If I had known, I would have called.",
+        "why": "It is about the past, so “would have”."
+      },
+      {
+        "wrong": "If I had known, I would of called.",
+        "right": "If I had known, I would have called.",
+        "why": "“Would've” sounds like “would of”, but we write “have”."
+      }
+    ],
+    "compare": {
+      "names": [
+        "If I had known",
+        "If I knew"
+      ],
+      "pairs": [
+        {
+          "own": "If I had had money, I would have bought it.",
+          "ownWhy": "It was yesterday. It is too late.",
+          "other": "If I had money, I would buy it.",
+          "otherWhy": "It is about now."
+        }
+      ]
+    },
+    "links": [
+      {
+        "topic": "if-had",
+        "text": "If I had wings, I would fly"
+      },
+      {
+        "topic": "past-perfect",
+        "text": "had known"
+      },
+      {
+        "section": "verbs",
+        "text": "know, knew, known"
+      }
+    ]
+  },
+  "rules": {
+    "had": "It is about another past, so after “if” we say “had” and the third form.",
+    "would": "It is about another past, so the other half has “would have” and the third form.",
+    "nowould": "After “if” there is no “would”.",
+    "third": "After “had” and “have” stands the third form: gone, seen, taken.",
+    "could": "“Could have” means that it was possible, but it did not happen.",
+    "now": "This part is about now, so “would” without “have”."
+  },
+  "sort": [
+    {
+      "title": "Did it happen?",
+      "baskets": [
+        "It happened",
+        "It did not happen"
+      ],
+      "hints": [
+        "It is a simple story about the past.",
+        "“Would have” and “if I had” are about something that did not happen."
+      ],
+      "items": [
+        {
+          "text": "I called you.",
+          "basket": 0
+        },
+        {
+          "text": "She caught the train.",
+          "basket": 0
+        },
+        {
+          "text": "We went by car.",
+          "basket": 0
+        },
+        {
+          "text": "He passed the test.",
+          "basket": 0
+        },
+        {
+          "text": "I would have called you.",
+          "basket": 1
+        },
+        {
+          "text": "If she had caught the train…",
+          "basket": 1
+        },
+        {
+          "text": "We would have gone by car.",
+          "basket": 1
+        },
+        {
+          "text": "If he had passed the test…",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "After “if” or in the other half?",
+      "baskets": [
+        "After “if”",
+        "The other half"
+      ],
+      "hints": [
+        "“Had” and the third form stand after “if”.",
+        "“Would have” stands in the other half."
+      ],
+      "items": [
+        {
+          "text": "I had known",
+          "basket": 0
+        },
+        {
+          "text": "you had asked",
+          "basket": 0
+        },
+        {
+          "text": "it had rained",
+          "basket": 0
+        },
+        {
+          "text": "they had seen us",
+          "basket": 0
+        },
+        {
+          "text": "I would have come",
+          "basket": 1
+        },
+        {
+          "text": "we would have stayed home",
+          "basket": 1
+        },
+        {
+          "text": "you would have laughed",
+          "basket": 1
+        },
+        {
+          "text": "she would have told me",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Now or the past?",
+      "baskets": [
+        "Now",
+        "The past"
+      ],
+      "hints": [
+        "It is about now: “if I had”, “would go”.",
+        "It is about another past: “if I had had”, “would have gone”."
+      ],
+      "items": [
+        {
+          "text": "If I knew, I would tell you.",
+          "basket": 0
+        },
+        {
+          "text": "I would go if I were free.",
+          "basket": 0
+        },
+        {
+          "text": "If we lived closer, we would walk.",
+          "basket": 0
+        },
+        {
+          "text": "What would you do?",
+          "basket": 0
+        },
+        {
+          "text": "If I had known, I would have told you.",
+          "basket": 1
+        },
+        {
+          "text": "I would have gone if I had been free.",
+          "basket": 1
+        },
+        {
+          "text": "If we had lived closer, we would have walked.",
+          "basket": 1
+        },
+        {
+          "text": "What would you have done?",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "If I had _, I would have called you.",
+        "answer": "known",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "knew",
+            "rule": "third"
+          },
+          {
+            "text": "know",
+            "rule": "third"
+          },
+          {
+            "text": "knowing",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "If you _ asked me, I would have helped.",
+        "answer": "had",
+        "rule": "had",
+        "wrong": [
+          {
+            "text": "would",
+            "rule": "nowould"
+          },
+          {
+            "text": "have",
+            "rule": "had"
+          },
+          {
+            "text": "did",
+            "rule": "had"
+          }
+        ]
+      },
+      {
+        "text": "If it had rained, we _ stayed home.",
+        "answer": "would have",
+        "rule": "would",
+        "wrong": [
+          {
+            "text": "would",
+            "rule": "would"
+          },
+          {
+            "text": "had",
+            "rule": "would"
+          },
+          {
+            "text": "will have",
+            "rule": "would"
+          }
+        ]
+      },
+      {
+        "text": "If she had left earlier, she would have _ the bus.",
+        "answer": "caught",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "catch",
+            "rule": "third"
+          },
+          {
+            "text": "catches",
+            "rule": "third"
+          },
+          {
+            "text": "catching",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "I would have come if you _ invited me.",
+        "answer": "had",
+        "rule": "had",
+        "wrong": [
+          {
+            "text": "would have",
+            "rule": "nowould"
+          },
+          {
+            "text": "have",
+            "rule": "had"
+          },
+          {
+            "text": "did",
+            "rule": "had"
+          }
+        ]
+      },
+      {
+        "text": "If we had seen you, we would _ said hello.",
+        "answer": "have",
+        "rule": "would",
+        "wrong": [
+          {
+            "text": "has",
+            "rule": "would"
+          },
+          {
+            "text": "had",
+            "rule": "would"
+          },
+          {
+            "text": "of",
+            "rule": "would"
+          }
+        ]
+      },
+      {
+        "text": "If he had _ the letter, he would have understood.",
+        "answer": "read",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "reads",
+            "rule": "third"
+          },
+          {
+            "text": "reading",
+            "rule": "third"
+          },
+          {
+            "text": "to read",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "They would have _ the game if Tom had played.",
+        "answer": "won",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "win",
+            "rule": "third"
+          },
+          {
+            "text": "wins",
+            "rule": "third"
+          },
+          {
+            "text": "winning",
+            "rule": "third"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "If you hadn't helped me, I _ failed.",
+        "answer": "would have",
+        "rule": "would",
+        "wrong": [
+          {
+            "text": "would",
+            "rule": "would"
+          },
+          {
+            "text": "had",
+            "rule": "would"
+          },
+          {
+            "text": "will have",
+            "rule": "would"
+          }
+        ]
+      },
+      {
+        "text": "If I _ my phone, I would have called.",
+        "answer": "hadn't lost",
+        "rule": "had",
+        "wrong": [
+          {
+            "text": "wouldn't have lost",
+            "rule": "nowould"
+          },
+          {
+            "text": "don't lose",
+            "rule": "had"
+          },
+          {
+            "text": "haven't lost",
+            "rule": "had"
+          }
+        ]
+      },
+      {
+        "text": "We wouldn't have been late if you _ up on time.",
+        "answer": "had gotten",
+        "rule": "had",
+        "wrong": [
+          {
+            "text": "would have gotten",
+            "rule": "nowould"
+          },
+          {
+            "text": "have gotten",
+            "rule": "had"
+          },
+          {
+            "text": "get",
+            "rule": "had"
+          }
+        ]
+      },
+      {
+        "text": "If I had known about the traffic, I _ the train.",
+        "answer": "would have taken",
+        "rule": "would",
+        "wrong": [
+          {
+            "text": "would took",
+            "rule": "would"
+          },
+          {
+            "text": "had taken",
+            "rule": "would"
+          },
+          {
+            "text": "will take",
+            "rule": "would"
+          }
+        ]
+      },
+      {
+        "text": "What _ you have done?",
+        "answer": "would",
+        "rule": "would",
+        "wrong": [
+          {
+            "text": "did",
+            "rule": "would"
+          },
+          {
+            "text": "had",
+            "rule": "would"
+          },
+          {
+            "text": "will",
+            "rule": "would"
+          }
+        ]
+      },
+      {
+        "text": "She _ the job if she had practiced more.",
+        "answer": "could have gotten",
+        "rule": "could",
+        "wrong": [
+          {
+            "text": "can get",
+            "rule": "could"
+          },
+          {
+            "text": "could got",
+            "rule": "could"
+          },
+          {
+            "text": "had gotten",
+            "rule": "would"
+          }
+        ]
+      },
+      {
+        "text": "If the food _ better, we would have stayed.",
+        "answer": "had been",
+        "rule": "had",
+        "wrong": [
+          {
+            "text": "would have been",
+            "rule": "nowould"
+          },
+          {
+            "text": "has been",
+            "rule": "had"
+          },
+          {
+            "text": "was being",
+            "rule": "had"
+          }
+        ]
+      },
+      {
+        "text": "I wouldn't have _ that if I had been you.",
+        "answer": "said",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "say",
+            "rule": "third"
+          },
+          {
+            "text": "saying",
+            "rule": "third"
+          },
+          {
+            "text": "says",
+            "rule": "third"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "If I had slept more, I _ so tired now.",
+        "answer": "wouldn't be",
+        "rule": "now",
+        "wrong": [
+          {
+            "text": "wouldn't have been",
+            "rule": "now"
+          },
+          {
+            "text": "won't be",
+            "rule": "now"
+          },
+          {
+            "text": "hadn't been",
+            "rule": "now"
+          }
+        ]
+      },
+      {
+        "text": "If you had told me the truth, I _ so angry last night.",
+        "answer": "wouldn't have been",
+        "rule": "would",
+        "wrong": [
+          {
+            "text": "won't be",
+            "rule": "would"
+          },
+          {
+            "text": "hadn't been",
+            "rule": "would"
+          },
+          {
+            "text": "wouldn't being",
+            "rule": "would"
+          }
+        ]
+      },
+      {
+        "text": "If he had studied medicine, he _ a doctor today.",
+        "answer": "would be",
+        "rule": "now",
+        "wrong": [
+          {
+            "text": "would have been",
+            "rule": "now"
+          },
+          {
+            "text": "will be",
+            "rule": "now"
+          },
+          {
+            "text": "had been",
+            "rule": "now"
+          }
+        ]
+      },
+      {
+        "text": "_ you have come if I had asked?",
+        "answer": "Would",
+        "rule": "would",
+        "wrong": [
+          {
+            "text": "Had",
+            "rule": "would"
+          },
+          {
+            "text": "Did",
+            "rule": "would"
+          },
+          {
+            "text": "Have",
+            "rule": "would"
+          }
+        ]
+      },
+      {
+        "text": "If they _ us the address, we could have found the house.",
+        "answer": "had given",
+        "rule": "had",
+        "wrong": [
+          {
+            "text": "would have given",
+            "rule": "nowould"
+          },
+          {
+            "text": "have given",
+            "rule": "had"
+          },
+          {
+            "text": "give",
+            "rule": "had"
+          }
+        ]
+      },
+      {
+        "text": "You _ told me! I waited for an hour.",
+        "answer": "could have",
+        "rule": "could",
+        "wrong": [
+          {
+            "text": "can have",
+            "rule": "could"
+          },
+          {
+            "text": "could",
+            "rule": "could"
+          },
+          {
+            "text": "could had",
+            "rule": "could"
+          }
+        ]
+      },
+      {
+        "text": "If I hadn't missed that bus, I would never have _ your mom.",
+        "answer": "met",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "meet",
+            "rule": "third"
+          },
+          {
+            "text": "meeting",
+            "rule": "third"
+          },
+          {
+            "text": "meets",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "If she _ her umbrella, she wouldn't have gotten wet.",
+        "answer": "had taken",
+        "rule": "had",
+        "wrong": [
+          {
+            "text": "would have taken",
+            "rule": "nowould"
+          },
+          {
+            "text": "takes",
+            "rule": "had"
+          },
+          {
+            "text": "has taken",
+            "rule": "had"
+          }
+        ]
+      }
+    ]
+  ],
+  "change": [
+    [
+      {
+        "task": "imagine",
+        "from": "I didn't know, so I didn't call.",
+        "to": [
+          "If I had known, I would have called.",
+          "If I had known, I would've called.",
+          "If I'd known, I'd have called.",
+          "If I'd known, I would have called.",
+          "If I'd known, I'd've called.",
+          "If I'd known, I would've called."
+        ],
+        "extra": [
+          "knew",
+          "did"
+        ],
+        "rule": "had"
+      },
+      {
+        "task": "imagine",
+        "from": "You didn't ask, so I didn't help.",
+        "to": [
+          "If you had asked, I would have helped.",
+          "If you had asked, I would've helped.",
+          "If you'd asked, I'd have helped.",
+          "If you'd asked, I would have helped.",
+          "If you'd asked, I'd've helped.",
+          "If you'd asked, I would've helped."
+        ],
+        "extra": [
+          "ask",
+          "did"
+        ],
+        "rule": "had"
+      },
+      {
+        "task": "imagine",
+        "from": "It didn't rain, so we went out.",
+        "to": [
+          "If it had rained, we wouldn't have gone out.",
+          "If it had rained, we would not have gone out.",
+          "If it had rained, we'd not have gone out."
+        ],
+        "extra": [
+          "went",
+          "rains"
+        ],
+        "rule": "would"
+      },
+      {
+        "task": "imagine",
+        "from": "She didn't see us, so she didn't stop.",
+        "to": [
+          "If she had seen us, she would have stopped.",
+          "If she had seen us, she would've stopped.",
+          "If she'd seen us, she'd have stopped.",
+          "If she'd seen us, she would have stopped.",
+          "If she'd seen us, she'd've stopped.",
+          "If she'd seen us, she would've stopped."
+        ],
+        "extra": [
+          "saw",
+          "stop"
+        ],
+        "rule": "third"
+      },
+      {
+        "task": "imagine",
+        "from": "He didn't run, so he missed the bus.",
+        "to": [
+          "If he had run, he wouldn't have missed the bus.",
+          "If he had run, he would not have missed the bus.",
+          "If he'd run, he wouldn't have missed the bus.",
+          "If he'd run, he'd not have missed the bus.",
+          "If he'd run, he would not have missed the bus."
+        ],
+        "extra": [
+          "ran",
+          "miss"
+        ],
+        "rule": "would"
+      },
+      {
+        "task": "imagine",
+        "from": "We didn't have a map, so we got lost.",
+        "to": [
+          "If we had had a map, we wouldn't have gotten lost.",
+          "If we had had a map, we would not have gotten lost.",
+          "If we'd had a map, we wouldn't have gotten lost.",
+          "If we'd had a map, we'd not have gotten lost.",
+          "If we'd had a map, we would not have gotten lost."
+        ],
+        "extra": [
+          "got",
+          "would"
+        ],
+        "rule": "had"
+      }
+    ],
+    [
+      {
+        "task": "imagine",
+        "from": "I didn't have time, so I didn't cook.",
+        "to": [
+          "If I had had time, I would have cooked.",
+          "I would have cooked if I had had time.",
+          "If I had had time, I could have cooked.",
+          "I could have cooked if I had had time.",
+          "If I had had time, I would've cooked.",
+          "If I'd had time, I'd have cooked.",
+          "If I'd had time, I would have cooked.",
+          "I would've cooked if I had had time.",
+          "I'd have cooked if I'd had time.",
+          "I'd have cooked if I had had time.",
+          "If I had had time, I could've cooked.",
+          "If I'd had time, I could have cooked.",
+          "I could've cooked if I had had time.",
+          "I could have cooked if I'd had time.",
+          "If I'd had time, I'd've cooked.",
+          "If I'd had time, I would've cooked.",
+          "I'd've cooked if I'd had time.",
+          "I'd've cooked if I had had time.",
+          "If I'd had time, I could've cooked.",
+          "I could've cooked if I'd had time."
+        ],
+        "rule": "had"
+      },
+      {
+        "task": "imagine",
+        "from": "You didn't call, so I didn't wait.",
+        "to": [
+          "If you had called, I would have waited.",
+          "I would have waited if you had called.",
+          "If you had called, I would've waited.",
+          "If you'd called, I'd have waited.",
+          "If you'd called, I would have waited.",
+          "I would've waited if you had called.",
+          "I'd have waited if you'd called.",
+          "I'd have waited if you had called.",
+          "If you'd called, I'd've waited.",
+          "If you'd called, I would've waited.",
+          "I'd've waited if you'd called.",
+          "I'd've waited if you had called."
+        ],
+        "rule": "had"
+      },
+      {
+        "task": "imagine",
+        "from": "The shop was closed, so we didn't buy milk.",
+        "to": [
+          "If the shop hadn't been closed, we would have bought milk.",
+          "We would have bought milk if the shop hadn't been closed.",
+          "If the shop had been open, we would have bought milk.",
+          "We would have bought milk if the shop had been open.",
+          "If the shop hadn't been closed, we could have bought milk.",
+          "We could have bought milk if the shop hadn't been closed.",
+          "If the shop had been open, we could have bought milk.",
+          "We could have bought milk if the shop had been open.",
+          "If the shop hadn't been closed, we would've bought milk.",
+          "If the shop had not been closed, we would have bought milk.",
+          "If the shop hadn't been closed, we'd have bought milk.",
+          "We would've bought milk if the shop hadn't been closed.",
+          "We would have bought milk if the shop had not been closed.",
+          "We'd have bought milk if the shop hadn't been closed.",
+          "If the shop had been open, we would've bought milk.",
+          "If the shop had been open, we'd have bought milk.",
+          "We would've bought milk if the shop had been open.",
+          "We'd have bought milk if the shop had been open.",
+          "If the shop hadn't been closed, we could've bought milk.",
+          "If the shop had not been closed, we could have bought milk.",
+          "We could've bought milk if the shop hadn't been closed.",
+          "We could have bought milk if the shop had not been closed.",
+          "If the shop had been open, we could've bought milk.",
+          "We could've bought milk if the shop had been open.",
+          "If the shop had not been closed, we would've bought milk.",
+          "If the shop hadn't been closed, we'd've bought milk.",
+          "If the shop had not been closed, we'd have bought milk.",
+          "We would've bought milk if the shop had not been closed.",
+          "We'd've bought milk if the shop hadn't been closed.",
+          "We'd have bought milk if the shop had not been closed.",
+          "If the shop had been open, we'd've bought milk.",
+          "We'd've bought milk if the shop had been open.",
+          "If the shop had not been closed, we could've bought milk.",
+          "We could've bought milk if the shop had not been closed.",
+          "If the shop had not been closed, we'd've bought milk.",
+          "We'd've bought milk if the shop had not been closed."
+        ],
+        "rule": "had"
+      },
+      {
+        "task": "imagine",
+        "from": "She was sick, so she didn't come.",
+        "to": [
+          "If she hadn't been sick, she would have come.",
+          "She would have come if she hadn't been sick.",
+          "If she hadn't been sick, she could have come.",
+          "She could have come if she hadn't been sick.",
+          "If she hadn't been sick, she would've come.",
+          "If she had not been sick, she would have come.",
+          "If she hadn't been sick, she'd have come.",
+          "She would've come if she hadn't been sick.",
+          "She would have come if she had not been sick.",
+          "She'd have come if she hadn't been sick.",
+          "If she hadn't been sick, she could've come.",
+          "If she had not been sick, she could have come.",
+          "She could've come if she hadn't been sick.",
+          "She could have come if she had not been sick.",
+          "If she had not been sick, she would've come.",
+          "If she hadn't been sick, she'd've come.",
+          "If she'd not been sick, she'd have come.",
+          "If she'd not been sick, she would have come.",
+          "If she had not been sick, she'd have come.",
+          "She would've come if she had not been sick.",
+          "She'd've come if she hadn't been sick.",
+          "She'd have come if she'd not been sick.",
+          "She'd have come if she had not been sick.",
+          "If she had not been sick, she could've come.",
+          "If she'd not been sick, she could have come.",
+          "She could've come if she had not been sick.",
+          "She could have come if she'd not been sick.",
+          "If she'd not been sick, she'd've come.",
+          "If she'd not been sick, she would've come.",
+          "If she had not been sick, she'd've come.",
+          "She'd've come if she'd not been sick.",
+          "She'd've come if she had not been sick.",
+          "If she'd not been sick, she could've come.",
+          "She could've come if she'd not been sick."
+        ],
+        "rule": "would"
+      },
+      {
+        "task": "imagine",
+        "from": "They didn't study, so they failed.",
+        "to": [
+          "If they had studied, they wouldn't have failed.",
+          "They wouldn't have failed if they had studied.",
+          "If they had studied, they would not have failed.",
+          "If they'd studied, they wouldn't have failed.",
+          "They would not have failed if they had studied.",
+          "They wouldn't have failed if they'd studied.",
+          "If they'd studied, they'd not have failed.",
+          "If they'd studied, they would not have failed.",
+          "They'd not have failed if they'd studied.",
+          "They'd not have failed if they had studied.",
+          "They would not have failed if they'd studied."
+        ],
+        "rule": "would"
+      }
+    ],
+    [
+      {
+        "task": "imagine",
+        "from": "I forgot my keys, so I couldn't get in.",
+        "to": [
+          "If I hadn't forgotten my keys, I could have gotten in.",
+          "I could have gotten in if I hadn't forgotten my keys.",
+          "If I hadn't forgotten my keys, I could have got in.",
+          "I could have got in if I hadn't forgotten my keys.",
+          "If I hadn't forgotten my keys, I would have gotten in.",
+          "I would have gotten in if I hadn't forgotten my keys.",
+          "If I hadn't forgotten my keys, I would have been able to get in.",
+          "I would have been able to get in if I hadn't forgotten my keys.",
+          "If I hadn't forgotten my keys, I could've gotten in.",
+          "If I had not forgotten my keys, I could have gotten in.",
+          "I could've gotten in if I hadn't forgotten my keys.",
+          "I could have gotten in if I had not forgotten my keys.",
+          "If I hadn't forgotten my keys, I could've got in.",
+          "If I had not forgotten my keys, I could have got in.",
+          "I could've got in if I hadn't forgotten my keys.",
+          "I could have got in if I had not forgotten my keys.",
+          "If I hadn't forgotten my keys, I would've gotten in.",
+          "If I had not forgotten my keys, I would have gotten in.",
+          "If I hadn't forgotten my keys, I'd have gotten in.",
+          "I would've gotten in if I hadn't forgotten my keys.",
+          "I would have gotten in if I had not forgotten my keys.",
+          "I'd have gotten in if I hadn't forgotten my keys.",
+          "If I hadn't forgotten my keys, I would've been able to get in.",
+          "If I had not forgotten my keys, I would have been able to get in.",
+          "If I hadn't forgotten my keys, I'd have been able to get in.",
+          "I would've been able to get in if I hadn't forgotten my keys.",
+          "I would have been able to get in if I had not forgotten my keys.",
+          "I'd have been able to get in if I hadn't forgotten my keys.",
+          "If I had not forgotten my keys, I could've gotten in.",
+          "If I'd not forgotten my keys, I could have gotten in.",
+          "I could've gotten in if I had not forgotten my keys.",
+          "I could have gotten in if I'd not forgotten my keys.",
+          "If I had not forgotten my keys, I could've got in.",
+          "If I'd not forgotten my keys, I could have got in.",
+          "I could've got in if I had not forgotten my keys.",
+          "I could have got in if I'd not forgotten my keys.",
+          "If I had not forgotten my keys, I would've gotten in.",
+          "If I hadn't forgotten my keys, I'd've gotten in.",
+          "If I'd not forgotten my keys, I'd have gotten in.",
+          "If I'd not forgotten my keys, I would have gotten in.",
+          "If I had not forgotten my keys, I'd have gotten in.",
+          "I would've gotten in if I had not forgotten my keys.",
+          "I'd've gotten in if I hadn't forgotten my keys.",
+          "I'd have gotten in if I'd not forgotten my keys.",
+          "I'd have gotten in if I had not forgotten my keys.",
+          "If I had not forgotten my keys, I would've been able to get in.",
+          "If I hadn't forgotten my keys, I'd've been able to get in.",
+          "If I'd not forgotten my keys, I'd have been able to get in.",
+          "If I'd not forgotten my keys, I would have been able to get in.",
+          "If I had not forgotten my keys, I'd have been able to get in.",
+          "I would've been able to get in if I had not forgotten my keys.",
+          "I'd've been able to get in if I hadn't forgotten my keys.",
+          "I'd have been able to get in if I'd not forgotten my keys.",
+          "I'd have been able to get in if I had not forgotten my keys.",
+          "If I'd not forgotten my keys, I could've gotten in.",
+          "I could've gotten in if I'd not forgotten my keys.",
+          "If I'd not forgotten my keys, I could've got in.",
+          "I could've got in if I'd not forgotten my keys.",
+          "If I'd not forgotten my keys, I'd've gotten in.",
+          "If I'd not forgotten my keys, I would've gotten in.",
+          "If I had not forgotten my keys, I'd've gotten in.",
+          "I'd've gotten in if I'd not forgotten my keys.",
+          "I'd've gotten in if I had not forgotten my keys.",
+          "If I'd not forgotten my keys, I'd've been able to get in.",
+          "If I'd not forgotten my keys, I would've been able to get in.",
+          "If I had not forgotten my keys, I'd've been able to get in.",
+          "I'd've been able to get in if I'd not forgotten my keys.",
+          "I'd've been able to get in if I had not forgotten my keys."
+        ],
+        "rule": "could"
+      },
+      {
+        "task": "imagine",
+        "from": "He drove too fast, so he got a fine.",
+        "to": [
+          "If he hadn't driven too fast, he wouldn't have gotten a fine.",
+          "He wouldn't have gotten a fine if he hadn't driven too fast.",
+          "If he hadn't driven too fast, he wouldn't have got a fine.",
+          "He wouldn't have got a fine if he hadn't driven too fast.",
+          "If he hadn't driven so fast, he wouldn't have gotten a fine.",
+          "He wouldn't have gotten a fine if he hadn't driven so fast.",
+          "If he hadn't driven so fast, he wouldn't have got a fine.",
+          "He wouldn't have got a fine if he hadn't driven so fast.",
+          "If he had not driven too fast, he would not have gotten a fine.",
+          "If he had not driven too fast, he wouldn't have gotten a fine.",
+          "He would not have gotten a fine if he had not driven too fast.",
+          "He would not have gotten a fine if he hadn't driven too fast.",
+          "If he had not driven too fast, he would not have got a fine.",
+          "If he had not driven too fast, he wouldn't have got a fine.",
+          "He would not have got a fine if he had not driven too fast.",
+          "He would not have got a fine if he hadn't driven too fast.",
+          "If he had not driven so fast, he would not have gotten a fine.",
+          "If he had not driven so fast, he wouldn't have gotten a fine.",
+          "He would not have gotten a fine if he had not driven so fast.",
+          "He would not have gotten a fine if he hadn't driven so fast.",
+          "If he had not driven so fast, he would not have got a fine.",
+          "If he had not driven so fast, he wouldn't have got a fine.",
+          "He would not have got a fine if he had not driven so fast.",
+          "He would not have got a fine if he hadn't driven so fast.",
+          "If he'd not driven too fast, he'd not have gotten a fine.",
+          "If he'd not driven too fast, he would not have gotten a fine.",
+          "If he hadn't driven too fast, he would not have gotten a fine.",
+          "If he'd not driven too fast, he wouldn't have gotten a fine.",
+          "He'd not have gotten a fine if he'd not driven too fast.",
+          "He'd not have gotten a fine if he had not driven too fast.",
+          "He wouldn't have gotten a fine if he had not driven too fast.",
+          "He'd not have gotten a fine if he hadn't driven too fast.",
+          "If he'd not driven too fast, he'd not have got a fine.",
+          "If he'd not driven too fast, he would not have got a fine.",
+          "If he hadn't driven too fast, he would not have got a fine.",
+          "If he'd not driven too fast, he wouldn't have got a fine.",
+          "He'd not have got a fine if he'd not driven too fast.",
+          "He'd not have got a fine if he had not driven too fast.",
+          "He wouldn't have got a fine if he had not driven too fast.",
+          "He'd not have got a fine if he hadn't driven too fast.",
+          "If he'd not driven so fast, he'd not have gotten a fine.",
+          "If he'd not driven so fast, he would not have gotten a fine.",
+          "If he hadn't driven so fast, he would not have gotten a fine.",
+          "If he'd not driven so fast, he wouldn't have gotten a fine.",
+          "He'd not have gotten a fine if he'd not driven so fast.",
+          "He'd not have gotten a fine if he had not driven so fast.",
+          "He wouldn't have gotten a fine if he had not driven so fast.",
+          "He'd not have gotten a fine if he hadn't driven so fast.",
+          "If he'd not driven so fast, he'd not have got a fine.",
+          "If he'd not driven so fast, he would not have got a fine.",
+          "If he hadn't driven so fast, he would not have got a fine.",
+          "If he'd not driven so fast, he wouldn't have got a fine.",
+          "He'd not have got a fine if he'd not driven so fast.",
+          "He'd not have got a fine if he had not driven so fast.",
+          "He wouldn't have got a fine if he had not driven so fast.",
+          "He'd not have got a fine if he hadn't driven so fast.",
+          "If he hadn't driven too fast, he'd not have gotten a fine.",
+          "He wouldn't have gotten a fine if he'd not driven too fast.",
+          "If he hadn't driven too fast, he'd not have got a fine.",
+          "He wouldn't have got a fine if he'd not driven too fast.",
+          "If he hadn't driven so fast, he'd not have gotten a fine.",
+          "He wouldn't have gotten a fine if he'd not driven so fast.",
+          "If he hadn't driven so fast, he'd not have got a fine.",
+          "He wouldn't have got a fine if he'd not driven so fast."
+        ],
+        "rule": "third"
+      },
+      {
+        "task": "imagine",
+        "from": "I didn't sleep last night, so I am tired now.",
+        "to": [
+          "If I had slept last night, I wouldn't be tired now.",
+          "I wouldn't be tired now if I had slept last night.",
+          "If I had slept last night, I would not be tired now.",
+          "If I'd slept last night, I wouldn't be tired now.",
+          "I would not be tired now if I had slept last night.",
+          "I wouldn't be tired now if I'd slept last night.",
+          "If I'd slept last night, I'd not be tired now.",
+          "If I'd slept last night, I would not be tired now.",
+          "I'd not be tired now if I'd slept last night.",
+          "I'd not be tired now if I had slept last night.",
+          "I would not be tired now if I'd slept last night."
+        ],
+        "rule": "now"
+      },
+      {
+        "task": "imagine",
+        "from": "You helped me, so I finished on time.",
+        "to": [
+          "If you hadn't helped me, I wouldn't have finished on time.",
+          "I wouldn't have finished on time if you hadn't helped me.",
+          "If you had not helped me, I would not have finished on time.",
+          "If you had not helped me, I wouldn't have finished on time.",
+          "I would not have finished on time if you had not helped me.",
+          "I would not have finished on time if you hadn't helped me.",
+          "If you'd not helped me, I'd not have finished on time.",
+          "If you'd not helped me, I would not have finished on time.",
+          "If you hadn't helped me, I would not have finished on time.",
+          "If you'd not helped me, I wouldn't have finished on time.",
+          "I'd not have finished on time if you'd not helped me.",
+          "I'd not have finished on time if you had not helped me.",
+          "I wouldn't have finished on time if you had not helped me.",
+          "I'd not have finished on time if you hadn't helped me.",
+          "If you hadn't helped me, I'd not have finished on time.",
+          "I wouldn't have finished on time if you'd not helped me."
+        ],
+        "rule": "would"
+      },
+      {
+        "task": "imagine",
+        "from": "We didn't book a table, so we are still hungry.",
+        "to": [
+          "If we had booked a table, we wouldn't still be hungry.",
+          "We wouldn't still be hungry if we had booked a table.",
+          "If we had booked a table, we wouldn't be hungry.",
+          "We wouldn't be hungry if we had booked a table.",
+          "If we had booked a table, we wouldn't be still hungry.",
+          "We wouldn't be still hungry if we had booked a table.",
+          "If we had booked a table, we would not still be hungry.",
+          "If we'd booked a table, we wouldn't still be hungry.",
+          "We would not still be hungry if we had booked a table.",
+          "We wouldn't still be hungry if we'd booked a table.",
+          "If we had booked a table, we would not be hungry.",
+          "If we'd booked a table, we wouldn't be hungry.",
+          "We would not be hungry if we had booked a table.",
+          "We wouldn't be hungry if we'd booked a table.",
+          "If we had booked a table, we would not be still hungry.",
+          "If we'd booked a table, we wouldn't be still hungry.",
+          "We would not be still hungry if we had booked a table.",
+          "We wouldn't be still hungry if we'd booked a table.",
+          "If we'd booked a table, we'd not still be hungry.",
+          "If we'd booked a table, we would not still be hungry.",
+          "We'd not still be hungry if we'd booked a table.",
+          "We'd not still be hungry if we had booked a table.",
+          "We would not still be hungry if we'd booked a table.",
+          "If we'd booked a table, we'd not be hungry.",
+          "If we'd booked a table, we would not be hungry.",
+          "We'd not be hungry if we'd booked a table.",
+          "We'd not be hungry if we had booked a table.",
+          "We would not be hungry if we'd booked a table.",
+          "If we'd booked a table, we'd not be still hungry.",
+          "If we'd booked a table, we would not be still hungry.",
+          "We'd not be still hungry if we'd booked a table.",
+          "We'd not be still hungry if we had booked a table.",
+          "We would not be still hungry if we'd booked a table."
+        ],
+        "rule": "now"
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "If I would have known, I would have come.",
+        "wrong": "would have known",
+        "right": [
+          "had known"
+        ],
+        "rule": "nowould"
+      },
+      {
+        "text": "If you had asked, I would helped you.",
+        "wrong": "would helped",
+        "right": [
+          "would have helped",
+          "would've helped"
+        ],
+        "rule": "would"
+      },
+      {
+        "text": "If we had left earlier, we would have caught the train.",
+        "rule": "had"
+      },
+      {
+        "text": "If she had saw it, she would have laughed.",
+        "wrong": "had saw",
+        "right": [
+          "had seen"
+        ],
+        "rule": "third"
+      },
+      {
+        "text": "If he had called, I would of answered.",
+        "wrong": "would of",
+        "right": [
+          "would have",
+          "would've"
+        ],
+        "rule": "would"
+      },
+      {
+        "text": "I would have gone if I had had time.",
+        "rule": "had"
+      }
+    ],
+    [
+      {
+        "text": "If it hadn't rained, we would have went to the park.",
+        "wrong": "would have went",
+        "right": [
+          "would have gone",
+          "would've gone"
+        ],
+        "rule": "third"
+      },
+      {
+        "text": "If you would have told me, I would have waited.",
+        "wrong": "would have told",
+        "right": [
+          "had told"
+        ],
+        "rule": "nowould"
+      },
+      {
+        "text": "If I hadn't been so tired, I would have cooked.",
+        "rule": "would"
+      },
+      {
+        "text": "What had you done if you had seen him?",
+        "wrong": "had you done",
+        "right": [
+          "would you have done"
+        ],
+        "rule": "would"
+      },
+      {
+        "text": "She could won the race if she had trained.",
+        "wrong": "could won",
+        "right": [
+          "could have won",
+          "could've won"
+        ],
+        "rule": "could"
+      },
+      {
+        "text": "If they had been careful, nothing would have happened.",
+        "rule": "would"
+      }
+    ],
+    [
+      {
+        "text": "If I had eaten breakfast, I wouldn't have been hungry now.",
+        "wrong": "wouldn't have been",
+        "right": [
+          "wouldn't be",
+          "would not be"
+        ],
+        "rule": "now"
+      },
+      {
+        "text": "If he hadn't moved to London, they would never have met.",
+        "rule": "third"
+      },
+      {
+        "text": "If you had listened to me, we wouldn't have been lost right now.",
+        "wrong": "wouldn't have been",
+        "right": [
+          "wouldn't be",
+          "would not be"
+        ],
+        "rule": "now"
+      },
+      {
+        "text": "I could have help you if you had said something.",
+        "wrong": "could have help",
+        "right": [
+          "could have helped",
+          "could've helped"
+        ],
+        "rule": "could"
+      },
+      {
+        "text": "If I had known that it was your birthday, I would have baked a cake.",
+        "rule": "would"
+      },
+      {
+        "text": "If she hadn't would have left, we would have talked.",
+        "wrong": "hadn't would have left",
+        "right": [
+          "hadn't left",
+          "had not left"
+        ],
+        "rule": "nowould"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "Why didn't you call?",
+        "lines": [
+          {
+            "text": "— Why didn't you come to my party? — I didn't know! If I _, I would have come.",
+            "gaps": [
+              {
+                "verb": "know",
+                "answers": [
+                  "had known"
+                ],
+                "rule": "had"
+              }
+            ]
+          },
+          {
+            "text": "— I sent you a message. — If I _ it, I would have answered.",
+            "gaps": [
+              {
+                "verb": "see",
+                "answers": [
+                  "had seen"
+                ],
+                "rule": "third"
+              }
+            ]
+          },
+          {
+            "text": "— So you would have come? — Of course. I _ a cake, too!",
+            "gaps": [
+              {
+                "verb": "bring",
+                "answers": [
+                  "would have brought",
+                  "would've brought"
+                ],
+                "rule": "would"
+              }
+            ]
+          },
+          {
+            "text": "— If you _ a cake, it would have been the best party ever.",
+            "gaps": [
+              {
+                "verb": "bring",
+                "answers": [
+                  "had brought"
+                ],
+                "rule": "had"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The late train",
+        "lines": [
+          {
+            "text": "— If we _ earlier, we would have caught the train.",
+            "gaps": [
+              {
+                "verb": "leave",
+                "answers": [
+                  "had left"
+                ],
+                "rule": "had"
+              }
+            ]
+          },
+          {
+            "text": "— If you hadn't lost the tickets, we _ earlier!",
+            "gaps": [
+              {
+                "verb": "leave",
+                "answers": [
+                  "would have left",
+                  "would've left"
+                ],
+                "rule": "would"
+              }
+            ]
+          },
+          {
+            "text": "— If you _ me, I would have found them faster.",
+            "gaps": [
+              {
+                "verb": "help",
+                "answers": [
+                  "had helped"
+                ],
+                "rule": "had"
+              }
+            ]
+          },
+          {
+            "text": "— OK, OK. Look, there is a café. If we had caught the train, we _ it.",
+            "gaps": [
+              {
+                "verb": "not / find",
+                "answers": [
+                  "wouldn't have found",
+                  "would not have found",
+                  "would never have found"
+                ],
+                "rule": "would"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "The job interview",
+        "lines": [
+          {
+            "text": "— How was it? — Terrible. If I _ better, I would have known the answers.",
+            "gaps": [
+              {
+                "verb": "sleep",
+                "answers": [
+                  "had slept"
+                ],
+                "rule": "had"
+              }
+            ]
+          },
+          {
+            "text": "— What did they ask? — Everything! What _ in my place?",
+            "gaps": [
+              {
+                "verb": "you / say",
+                "answers": [
+                  "would you have said"
+                ],
+                "rule": "would"
+              }
+            ]
+          },
+          {
+            "text": "— I _ them the truth.",
+            "gaps": [
+              {
+                "verb": "tell",
+                "answers": [
+                  "would have told",
+                  "'d have told",
+                  "would've told"
+                ],
+                "rule": "would"
+              }
+            ]
+          },
+          {
+            "text": "— If I _ the truth, they would have laughed. I forgot the name of the company!",
+            "gaps": [
+              {
+                "verb": "tell",
+                "answers": [
+                  "had told"
+                ],
+                "rule": "had"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "How we met",
+        "lines": [
+          {
+            "text": "— If it _ that day, I would never have met your dad.",
+            "gaps": [
+              {
+                "verb": "not / rain",
+                "answers": [
+                  "hadn't rained",
+                  "had not rained"
+                ],
+                "rule": "had"
+              }
+            ]
+          },
+          {
+            "text": "— Why? — I _ home by bike, not by bus.",
+            "gaps": [
+              {
+                "verb": "go",
+                "answers": [
+                  "would have gone",
+                  "would've gone"
+                ],
+                "rule": "would"
+              }
+            ]
+          },
+          {
+            "text": "— And if he _ the last seat, you wouldn't have talked!",
+            "gaps": [
+              {
+                "verb": "not / take",
+                "answers": [
+                  "hadn't taken",
+                  "had not taken"
+                ],
+                "rule": "third"
+              }
+            ]
+          },
+          {
+            "text": "— Right. And you _ here now!",
+            "gaps": [
+              {
+                "verb": "not / be",
+                "answers": [
+                  "wouldn't be",
+                  "would not be"
+                ],
+                "rule": "now"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "The wrong turn",
+        "lines": [
+          {
+            "text": "— If you had turned left, we _ at the hotel now.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "would be"
+                ],
+                "rule": "now"
+              }
+            ]
+          },
+          {
+            "text": "— If you _ the map, I would have turned left!",
+            "gaps": [
+              {
+                "verb": "read",
+                "answers": [
+                  "had read"
+                ],
+                "rule": "had"
+              }
+            ]
+          },
+          {
+            "text": "— You _ someone, you know.",
+            "gaps": [
+              {
+                "verb": "can / ask",
+                "answers": [
+                  "could have asked",
+                  "could've asked"
+                ],
+                "rule": "could"
+              }
+            ]
+          },
+          {
+            "text": "— I did ask someone. You! And if I _, we would have had dinner by now.",
+            "gaps": [
+              {
+                "verb": "not / ask",
+                "answers": [
+                  "hadn't asked",
+                  "had not asked"
+                ],
+                "rule": "had"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Close call",
+        "lines": [
+          {
+            "text": "— If the dog _, nobody would have noticed the smoke.",
+            "gaps": [
+              {
+                "verb": "not / bark",
+                "answers": [
+                  "hadn't barked",
+                  "had not barked"
+                ],
+                "rule": "had"
+              }
+            ]
+          },
+          {
+            "text": "— We _ everything.",
+            "gaps": [
+              {
+                "verb": "can / lose",
+                "answers": [
+                  "could have lost",
+                  "could've lost"
+                ],
+                "rule": "could"
+              }
+            ]
+          },
+          {
+            "text": "— If we had been asleep, what _?",
+            "gaps": [
+              {
+                "verb": "happen",
+                "answers": [
+                  "would have happened",
+                  "would've happened"
+                ],
+                "rule": "would"
+              }
+            ]
+          },
+          {
+            "text": "— Don't think about it. If he weren't such a loud dog, we _ in this kitchen now.",
+            "gaps": [
+              {
+                "verb": "not / sit",
+                "answers": [
+                  "wouldn't be sitting",
+                  "would not be sitting",
+                  "wouldn't sit",
+                  "would not sit"
+                ],
+                "rule": "now"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

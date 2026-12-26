@@ -1,0 +1,483 @@
+[
+  {
+    "id": "6540",
+    "ukrainian": "домовлятися, вести переговори",
+    "english": "negotiate",
+    "phrases": [
+      "You should negotiate your salary.",
+      "We negotiated a better price.",
+      "They're negotiating a new contract.",
+      "I'm terrible at negotiating.",
+      "My kids negotiate about bedtime every night.",
+      "The price is fixed. We don't negotiate."
+    ]
+  },
+  {
+    "id": "6541",
+    "ukrainian": "відгук, зворотний зв'язок",
+    "english": "feedback",
+    "phrases": [
+      "Thanks for the feedback!",
+      "Can you give me some feedback on my presentation?",
+      "The feedback was mostly positive.",
+      "I need honest feedback.",
+      "We got a lot of feedback from customers.",
+      "She doesn't take feedback well."
+    ]
+  },
+  {
+    "id": "6542",
+    "ukrainian": "придумувати ідеї разом",
+    "english": "brainstorm",
+    "phrases": [
+      "Let's brainstorm some ideas.",
+      "We brainstormed for an hour.",
+      "They're brainstorming names for the baby.",
+      "I need someone to brainstorm with.",
+      "We always brainstorm before a new project.",
+      "She likes to brainstorm on paper."
+    ]
+  },
+  {
+    "id": "6543",
+    "ukrainian": "результат, підсумок (події)",
+    "english": "outcome",
+    "phrases": [
+      "Nobody expected this outcome.",
+      "What was the outcome of the meeting?",
+      "We're happy with the outcome.",
+      "It's too early to know the outcome.",
+      "The outcome depends on you.",
+      "There are two possible outcomes."
+    ]
+  },
+  {
+    "id": "6544",
+    "ukrainian": "пріоритет",
+    "english": "priority",
+    "phrases": [
+      "My family is my priority.",
+      "Sleep isn't a priority for students.",
+      "What are our priorities this week?",
+      "Safety is the top priority.",
+      "You need to get your priorities straight.",
+      "That's not a priority right now."
+    ]
+  },
+  {
+    "id": "6545",
+    "ukrainian": "обсяг роботи",
+    "english": "workload",
+    "phrases": [
+      "My workload is crazy this month.",
+      "We need to share the workload.",
+      "How's your workload?",
+      "She asked for a smaller workload.",
+      "The workload gets heavier in December.",
+      "I can't handle this workload alone."
+    ]
+  },
+  {
+    "id": "6546",
+    "ukrainian": "сильна сторона; сила",
+    "english": "strength",
+    "phrases": [
+      "What are your strengths?",
+      "Patience is her biggest strength.",
+      "I don't have the strength to argue.",
+      "Our strength is good service.",
+      "He was surprised by his own strength.",
+      "Know your strengths and use them."
+    ]
+  },
+  {
+    "id": "6547",
+    "ukrainian": "слабкість, слабке місце",
+    "english": "weakness",
+    "phrases": [
+      "What's your biggest weakness?",
+      "Chocolate is my weakness.",
+      "Asking for help isn't a weakness.",
+      "The plan has one weakness.",
+      "I have a weakness for old cars.",
+      "She turned her weakness into a strength."
+    ]
+  },
+  {
+    "id": "6548",
+    "ukrainian": "ініціатива",
+    "english": "initiative",
+    "phrases": [
+      "He took the initiative and called them.",
+      "We like people who show initiative.",
+      "It was her initiative.",
+      "Take some initiative!",
+      "The initiative came from the students.",
+      "Nobody took the initiative, so I did."
+    ]
+  },
+  {
+    "id": "6549",
+    "ukrainian": "прибуток",
+    "english": "profit",
+    "phrases": [
+      "The company made a profit this year.",
+      "We sold the car for a small profit.",
+      "All profits go to charity.",
+      "There's no profit in it.",
+      "Profits are down.",
+      "He cares only about profit."
+    ]
+  },
+  {
+    "id": "6550",
+    "ukrainian": "вкладати (гроші, час)",
+    "english": "invest",
+    "phrases": [
+      "I invested in a good chair.",
+      "They invested a lot of time in this project.",
+      "It's smart to invest in your health.",
+      "The city is investing in new buses.",
+      "She invested all her energy in the show.",
+      "We need to invest in better tools."
+    ]
+  },
+  {
+    "id": "6551",
+    "ukrainian": "іпотека",
+    "english": "mortgage",
+    "phrases": [
+      "We're still paying the mortgage.",
+      "They got a mortgage last year.",
+      "Our mortgage is higher than the old rent.",
+      "He paid off his mortgage at forty.",
+      "The bank refused to give us a mortgage.",
+      "Do you rent, or do you have a mortgage?"
+    ]
+  },
+  {
+    "id": "6552",
+    "ukrainian": "борг",
+    "english": "debt",
+    "phrases": [
+      "He's in debt.",
+      "I finally paid off my debt.",
+      "She has a lot of student debt.",
+      "They got into debt because of the wedding.",
+      "I hate being in debt.",
+      "The company is deep in debt."
+    ]
+  },
+  {
+    "id": "6553",
+    "ukrainian": "заощадження",
+    "english": "savings",
+    "phrases": [
+      "I spent all my savings on this trip.",
+      "She has some savings for a rainy day.",
+      "We used our savings to buy the car.",
+      "Do you have any savings?",
+      "His savings are almost gone.",
+      "I keep my savings in the bank."
+    ]
+  },
+  {
+    "id": "6554",
+    "ukrainian": "банкрут, збанкрутілий",
+    "english": "bankrupt",
+    "phrases": [
+      "The airline went bankrupt.",
+      "If we lose this client, we'll go bankrupt.",
+      "He was bankrupt at thirty and rich at forty.",
+      "The store is almost bankrupt.",
+      "This wedding will leave me bankrupt!",
+      "Many small companies went bankrupt that year."
+    ]
+  },
+  {
+    "id": "6555",
+    "ukrainian": "витрата",
+    "english": "expense",
+    "phrases": [
+      "Food is our biggest expense.",
+      "The company covers all travel expenses.",
+      "We need to cut our expenses.",
+      "I write down every expense.",
+      "A car is a big expense.",
+      "We didn't plan for this expense."
+    ]
+  },
+  {
+    "id": "6556",
+    "ukrainian": "відсоткова ставка",
+    "english": "interest rate",
+    "phrases": [
+      "Interest rates went up again.",
+      "What's the interest rate on your loan?",
+      "The interest rate is too high for us.",
+      "Low interest rates make it easier to buy a home.",
+      "The bank changed the interest rate.",
+      "We're waiting for interest rates to fall."
+    ]
+  },
+  {
+    "id": "6557",
+    "ukrainian": "за завищеною ціною",
+    "english": "overpriced",
+    "phrases": [
+      "The food was good but overpriced.",
+      "These sneakers are so overpriced!",
+      "Everything at the airport is overpriced.",
+      "It's an overpriced tourist place.",
+      "That apartment is overpriced for this area.",
+      "I refuse to buy overpriced coffee."
+    ]
+  },
+  {
+    "id": "6558",
+    "ukrainian": "ефективний, продуктивний",
+    "english": "efficient",
+    "phrases": [
+      "This isn't a very efficient way to do it.",
+      "She's fast and efficient.",
+      "The new system is more efficient.",
+      "We need to be more efficient with our time.",
+      "It's more efficient to do it in groups.",
+      "The heating isn't very efficient."
+    ]
+  },
+  {
+    "id": "6559",
+    "ukrainian": "складний, але цікавий",
+    "english": "challenging",
+    "phrases": [
+      "My job is challenging, but I love it.",
+      "The course was more challenging than I expected.",
+      "It's been a challenging year.",
+      "I want something more challenging.",
+      "That's a challenging question.",
+      "Raising twins is challenging."
+    ]
+  },
+  {
+    "id": "6560",
+    "ukrainian": "вимогливий; який забирає багато сил",
+    "english": "demanding",
+    "phrases": [
+      "She has a demanding job.",
+      "My boss is demanding but fair.",
+      "A puppy can be really demanding.",
+      "The role is physically demanding.",
+      "We have some demanding customers.",
+      "He's more demanding with himself than with others."
+    ]
+  },
+  {
+    "id": "6561",
+    "ukrainian": "який приносить задоволення",
+    "english": "rewarding",
+    "phrases": [
+      "Teaching is hard but rewarding.",
+      "It was a rewarding experience.",
+      "I want a more rewarding job.",
+      "Helping people is so rewarding.",
+      "Growing your own food is really rewarding.",
+      "It's the most rewarding thing I've ever done."
+    ]
+  },
+  {
+    "id": "6562",
+    "ukrainian": "стресовий, напружений",
+    "english": "stressful",
+    "phrases": [
+      "Moving is so stressful.",
+      "I had a stressful day.",
+      "Is your job stressful?",
+      "Weddings are fun, but stressful.",
+      "The last week was pretty stressful for everyone.",
+      "I find crowded stores stressful."
+    ]
+  },
+  {
+    "id": "6563",
+    "ukrainian": "нудний і одноманітний",
+    "english": "tedious",
+    "phrases": [
+      "This job is so tedious.",
+      "Copying the numbers by hand was tedious.",
+      "I listen to podcasts while I do tedious work.",
+      "It's a long, tedious process.",
+      "The first part of the book is tedious.",
+      "Can a computer do the tedious part?"
+    ]
+  },
+  {
+    "id": "6564",
+    "ukrainian": "гнучкий",
+    "english": "flexible",
+    "phrases": [
+      "My hours are flexible.",
+      "I'm flexible. Any day works for me.",
+      "You have to be flexible when you travel with kids.",
+      "We need a more flexible plan.",
+      "Yoga makes you more flexible.",
+      "My boss is pretty flexible about working from home."
+    ]
+  },
+  {
+    "id": "6565",
+    "ukrainian": "конкурентний; який любить змагатися",
+    "english": "competitive",
+    "phrases": [
+      "My brother is so competitive!",
+      "It's a very competitive market.",
+      "They offer a competitive salary.",
+      "I'm too competitive to play for fun.",
+      "Getting into this school is very competitive.",
+      "Board games make my family really competitive."
+    ]
+  },
+  {
+    "id": "6566",
+    "ukrainian": "фриланс; на фрилансі",
+    "english": "freelance",
+    "phrases": [
+      "I do freelance work on weekends.",
+      "She works freelance as a designer.",
+      "He quit his job to go freelance.",
+      "We hired a freelance photographer.",
+      "Freelance life isn't always easy.",
+      "Do you prefer freelance or full-time?"
+    ]
+  },
+  {
+    "id": "6567",
+    "ukrainian": "підробіток (своя справа після роботи)",
+    "english": "side hustle",
+    "phrases": [
+      "My side hustle is selling cakes.",
+      "Do you have a side hustle?",
+      "Her side hustle became her main job.",
+      "He drives a taxi as a side hustle.",
+      "Everyone at work has a side hustle.",
+      "I need a side hustle to pay for this trip."
+    ]
+  },
+  {
+    "id": "6568",
+    "ukrainian": "стартап",
+    "english": "startup",
+    "phrases": [
+      "He works at a small startup.",
+      "She sold her startup last year.",
+      "The startup has only four people.",
+      "I'd love to start my own startup.",
+      "Most startups fail in the first years.",
+      "The startup makes an app for dog owners."
+    ]
+  },
+  {
+    "id": "6569",
+    "ukrainian": "баланс між роботою та особистим життям",
+    "english": "work-life balance",
+    "phrases": [
+      "I need a better work-life balance.",
+      "The money is good, but there's no work-life balance.",
+      "Work-life balance matters to me.",
+      "How's the work-life balance at your company?",
+      "She left to have a better work-life balance.",
+      "Kids taught me about work-life balance."
+    ]
+  },
+  {
+    "id": "6570",
+    "ukrainian": "кандидат",
+    "english": "candidate",
+    "phrases": [
+      "We have three strong candidates.",
+      "She's the best candidate for the job.",
+      "The candidate didn't show up.",
+      "We're interviewing candidates all day.",
+      "Which candidate are you voting for?",
+      "He was the only candidate with experience."
+    ]
+  },
+  {
+    "id": "6571",
+    "ukrainian": "кваліфікований, який має підготовку",
+    "english": "qualified",
+    "phrases": [
+      "She's highly qualified.",
+      "I don't feel qualified to answer that.",
+      "We need a qualified electrician.",
+      "He's qualified for a much better job.",
+      "There aren't enough qualified nurses.",
+      "Am I qualified to give advice? Probably not."
+    ]
+  },
+  {
+    "id": "6572",
+    "ukrainian": "бонус, перевага (роботи)",
+    "english": "perk",
+    "phrases": [
+      "Free lunch is one of the perks.",
+      "The job has some nice perks.",
+      "What are the perks of being a pilot?",
+      "One perk of working from home is no commute.",
+      "The best perk is the free gym.",
+      "I came for the perks and stayed for the people."
+    ]
+  },
+  {
+    "id": "6573",
+    "ukrainian": "якому мало платять",
+    "english": "underpaid",
+    "phrases": [
+      "Nurses are underpaid.",
+      "I feel underpaid.",
+      "We were tired and underpaid.",
+      "She quit because she was underpaid.",
+      "Teachers are often underpaid here.",
+      "Don't stay in a job where you're underpaid."
+    ]
+  },
+  {
+    "id": "6574",
+    "ukrainian": "паперова робота, документи",
+    "english": "paperwork",
+    "phrases": [
+      "There's so much paperwork!",
+      "I hate doing paperwork.",
+      "The paperwork took longer than the job.",
+      "Did you finish the paperwork for the visa?",
+      "We need to fill out some paperwork first.",
+      "I'm drowning in paperwork."
+    ]
+  },
+  {
+    "id": "6575",
+    "ukrainian": "перенести (на інший час)",
+    "english": "reschedule",
+    "phrases": [
+      "Can we reschedule?",
+      "The meeting was rescheduled for Monday.",
+      "I need to reschedule my appointment.",
+      "Sorry, I have to reschedule again.",
+      "They rescheduled the game because of the rain.",
+      "Let's reschedule for next week."
+    ]
+  },
+  {
+    "id": "6576",
+    "ukrainian": "вигорання",
+    "english": "burnout",
+    "phrases": [
+      "I took a month off because of burnout.",
+      "Burnout is common among doctors.",
+      "Take breaks, or you'll end up with burnout.",
+      "She's recovering from burnout.",
+      "The first sign of burnout was that I stopped caring.",
+      "Long hours lead to burnout."
+    ]
+  }
+]

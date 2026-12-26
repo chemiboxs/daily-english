@@ -1,0 +1,1357 @@
+{
+  "id": "word-order",
+  "title": "Word order – who, what, where",
+  "group": "Basics",
+  "example": "My sister reads books at home.",
+  "keywords": "word order questions question words when why how whose always often never very much",
+  "badge": [
+    "who"
+  ],
+  "explanation": {
+    "gist": "In English the order is fixed: who, then the verb, then the rest.",
+    "path": [
+      {
+        "when": "First who, and then the verb",
+        "word": "my sister reads",
+        "example": "My sister reads."
+      },
+      {
+        "when": "Then what",
+        "word": "books",
+        "example": "My sister reads books."
+      },
+      {
+        "when": "Then where",
+        "word": "at home",
+        "example": "My sister reads books at home."
+      },
+      {
+        "when": "Then when",
+        "word": "in the evening",
+        "example": "My sister reads books at home in the evening."
+      }
+    ],
+    "uses": [
+      {
+        "title": "Always, often, never: before the verb",
+        "examples": [
+          "I always drink tea."
+        ]
+      },
+      {
+        "title": "But after am, is, are",
+        "examples": [
+          "She is never late."
+        ]
+      },
+      {
+        "title": "Very much: at the end",
+        "examples": [
+          "I like music very much."
+        ]
+      },
+      {
+        "title": "A question: the small verb before the person",
+        "examples": [
+          "Where do you live?"
+        ]
+      },
+      {
+        "title": "Who did it? Then no “did”",
+        "examples": [
+          "Who called you?"
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "Time can also stand first",
+        "text": "Today I am busy. On Sundays we visit Grandma."
+      },
+      {
+        "title": "Question words",
+        "text": "Who: a person. What: a thing. Where: a place. When: a time. Why: a reason. How: a way."
+      },
+      {
+        "title": "Inside a longer sentence",
+        "text": "The question has the normal order: I know where he lives."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I like very much music.",
+        "right": "I like music very much.",
+        "why": "“Very much” stands at the end."
+      },
+      {
+        "wrong": "He drinks always tea.",
+        "right": "He always drinks tea.",
+        "why": "“Always” stands before the verb."
+      },
+      {
+        "wrong": "Where you live?",
+        "right": "Where do you live?",
+        "why": "A question needs “do”, “does” or “did”."
+      },
+      {
+        "wrong": "Who did call you?",
+        "right": "Who called you?",
+        "why": "We ask who did it, so there is no “did”."
+      }
+    ],
+    "compare": {
+      "names": [
+        "Who called?",
+        "Who did you call?"
+      ],
+      "pairs": [
+        {
+          "own": "Who called you?",
+          "ownWhy": "We want to know who did it.",
+          "other": "Who did you call?",
+          "otherWhy": "You did it. We want to know the other person."
+        },
+        {
+          "own": "What happened?",
+          "ownWhy": "We ask about the thing that happened.",
+          "other": "What did you do?",
+          "otherWhy": "You did something. We ask what it was."
+        }
+      ]
+    },
+    "links": [
+      {
+        "topic": "present-simple",
+        "text": "do, does"
+      },
+      {
+        "topic": "past-simple",
+        "text": "did"
+      }
+    ]
+  },
+  "rules": {
+    "order": "First who, then the verb, then what.",
+    "place": "First what, then where.",
+    "often": "“Always”, “often” and “never” stand before the verb.",
+    "be": "“Always”, “often” and “never” stand after am, is or are.",
+    "much": "“Very much” and “very well” stand at the end, not before the thing.",
+    "very": "Before a word like “good” comes “very”, and after a verb “very much”.",
+    "yes": "Do, does, did, is or are comes first, and then the person.",
+    "q": "First the question word, then do, does, did, is or are, then the person.",
+    "who": "We ask who did it, so there is no “did”.",
+    "inside": "Inside a longer sentence the question has the normal order.",
+    "person": "It is about a person, so “who”.",
+    "thing": "It is about a thing, so “what”.",
+    "where": "It is about a place, so “where”.",
+    "when": "It is about a time, so “when”.",
+    "why": "It is about a reason, so “why”.",
+    "how": "We say “how old”, “how often” and “how long”.",
+    "times": "It is about how many times, so “how often”.",
+    "long": "It is about hours or days, so “how long”.",
+    "whose": "“Whose” asks whose thing it is. “Who's” means “who is”."
+  },
+  "sort": [
+    {
+      "title": "Where or when?",
+      "baskets": [
+        "Where",
+        "When"
+      ],
+      "hints": [
+        "It is a place.",
+        "It is a time."
+      ],
+      "items": [
+        {
+          "text": "at home",
+          "basket": 0
+        },
+        {
+          "text": "in the park",
+          "basket": 0
+        },
+        {
+          "text": "at school",
+          "basket": 0
+        },
+        {
+          "text": "in London",
+          "basket": 0
+        },
+        {
+          "text": "today",
+          "basket": 1
+        },
+        {
+          "text": "at six",
+          "basket": 1
+        },
+        {
+          "text": "in the morning",
+          "basket": 1
+        },
+        {
+          "text": "last week",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Who or what?",
+      "baskets": [
+        "Who",
+        "What"
+      ],
+      "hints": [
+        "It is about a person.",
+        "It is about a thing."
+      ],
+      "items": [
+        {
+          "text": "_ is your teacher?",
+          "basket": 0
+        },
+        {
+          "text": "_ called you?",
+          "basket": 0
+        },
+        {
+          "text": "_ lives here?",
+          "basket": 0
+        },
+        {
+          "text": "_ is that man?",
+          "basket": 0
+        },
+        {
+          "text": "_ is your name?",
+          "basket": 1
+        },
+        {
+          "text": "_ do you want for lunch?",
+          "basket": 1
+        },
+        {
+          "text": "_ color do you like?",
+          "basket": 1
+        },
+        {
+          "text": "_ time is it?",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Very or very much?",
+      "baskets": [
+        "very",
+        "very much"
+      ],
+      "hints": [
+        "It stands before a word like “good”.",
+        "It stands after a verb and its thing."
+      ],
+      "items": [
+        {
+          "text": "The soup is _ good.",
+          "basket": 0
+        },
+        {
+          "text": "She is _ tall.",
+          "basket": 0
+        },
+        {
+          "text": "I am _ tired.",
+          "basket": 0
+        },
+        {
+          "text": "It is _ late.",
+          "basket": 0
+        },
+        {
+          "text": "I like it _.",
+          "basket": 1
+        },
+        {
+          "text": "Thank you _.",
+          "basket": 1
+        },
+        {
+          "text": "We love her _.",
+          "basket": 1
+        },
+        {
+          "text": "They miss you _.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "_ are you from?",
+        "answer": "Where",
+        "rule": "where",
+        "wrong": [
+          {
+            "text": "When",
+            "rule": "where"
+          },
+          {
+            "text": "What",
+            "rule": "where"
+          }
+        ]
+      },
+      {
+        "text": "_ is your birthday? Is it in May?",
+        "answer": "When",
+        "rule": "when",
+        "wrong": [
+          {
+            "text": "Where",
+            "rule": "when"
+          },
+          {
+            "text": "Who",
+            "rule": "when"
+          }
+        ]
+      },
+      {
+        "text": "_ old are you?",
+        "answer": "How",
+        "rule": "how",
+        "wrong": [
+          {
+            "text": "What",
+            "rule": "how"
+          },
+          {
+            "text": "Who",
+            "rule": "how"
+          }
+        ]
+      },
+      {
+        "text": "In the morning I _.",
+        "answer": "always drink tea",
+        "rule": "often",
+        "wrong": [
+          {
+            "text": "drink always tea",
+            "rule": "often"
+          },
+          {
+            "text": "always tea drink",
+            "rule": "order"
+          }
+        ]
+      },
+      {
+        "text": "_ every day.",
+        "answer": "My sister reads",
+        "rule": "order",
+        "wrong": [
+          {
+            "text": "Reads my sister",
+            "rule": "order"
+          },
+          {
+            "text": "My sister she reads",
+            "rule": "order"
+          }
+        ]
+      },
+      {
+        "text": "_ is that girl? Is she your sister?",
+        "answer": "Who",
+        "rule": "person",
+        "wrong": [
+          {
+            "text": "What",
+            "rule": "person"
+          },
+          {
+            "text": "Where",
+            "rule": "person"
+          }
+        ]
+      },
+      {
+        "text": "I like _.",
+        "answer": "music very much",
+        "rule": "much",
+        "wrong": [
+          {
+            "text": "very much music",
+            "rule": "much"
+          },
+          {
+            "text": "music very",
+            "rule": "very"
+          }
+        ]
+      },
+      {
+        "text": "She _ late.",
+        "answer": "is never",
+        "rule": "be",
+        "wrong": [
+          {
+            "text": "never",
+            "rule": "be"
+          },
+          {
+            "text": "never does",
+            "rule": "be"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "Where _?",
+        "answer": "do you live",
+        "rule": "q",
+        "wrong": [
+          {
+            "text": "you live",
+            "rule": "q"
+          },
+          {
+            "text": "you do live",
+            "rule": "q"
+          }
+        ]
+      },
+      {
+        "text": "_ are you crying? Did something happen?",
+        "answer": "Why",
+        "rule": "why",
+        "wrong": [
+          {
+            "text": "Who",
+            "rule": "why"
+          },
+          {
+            "text": "What",
+            "rule": "why"
+          }
+        ]
+      },
+      {
+        "text": "What time _?",
+        "answer": "does the movie start",
+        "rule": "q",
+        "wrong": [
+          {
+            "text": "the movie starts",
+            "rule": "q"
+          },
+          {
+            "text": "starts the movie",
+            "rule": "q"
+          }
+        ]
+      },
+      {
+        "text": "We _ on Sundays.",
+        "answer": "often visit Grandma",
+        "rule": "often",
+        "wrong": [
+          {
+            "text": "visit often Grandma",
+            "rule": "often"
+          },
+          {
+            "text": "often Grandma visit",
+            "rule": "order"
+          }
+        ]
+      },
+      {
+        "text": "He put _.",
+        "answer": "the bag on the table",
+        "rule": "place",
+        "wrong": [
+          {
+            "text": "on the table the bag",
+            "rule": "place"
+          },
+          {
+            "text": "the bag the table on",
+            "rule": "place"
+          }
+        ]
+      },
+      {
+        "text": "_ called you last night?",
+        "answer": "Who",
+        "rule": "who",
+        "wrong": [
+          {
+            "text": "Who did",
+            "rule": "who"
+          },
+          {
+            "text": "Who was",
+            "rule": "who"
+          }
+        ]
+      },
+      {
+        "text": "How _?",
+        "answer": "do you go to school",
+        "rule": "q",
+        "wrong": [
+          {
+            "text": "you go to school",
+            "rule": "q"
+          },
+          {
+            "text": "go you to school",
+            "rule": "q"
+          }
+        ]
+      },
+      {
+        "text": "They _ at home at six.",
+        "answer": "are usually",
+        "rule": "be",
+        "wrong": [
+          {
+            "text": "usually",
+            "rule": "be"
+          },
+          {
+            "text": "do usually",
+            "rule": "be"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "What _ last night?",
+        "answer": "happened",
+        "rule": "who",
+        "wrong": [
+          {
+            "text": "did happen",
+            "rule": "who"
+          },
+          {
+            "text": "did happened",
+            "rule": "who"
+          }
+        ]
+      },
+      {
+        "text": "_ do you go to the gym? Twice a week?",
+        "answer": "How often",
+        "rule": "times",
+        "wrong": [
+          {
+            "text": "How much",
+            "rule": "times"
+          },
+          {
+            "text": "How long",
+            "rule": "times"
+          }
+        ]
+      },
+      {
+        "text": "_ does the trip take? Two hours?",
+        "answer": "How long",
+        "rule": "long",
+        "wrong": [
+          {
+            "text": "How often",
+            "rule": "long"
+          },
+          {
+            "text": "How many",
+            "rule": "long"
+          }
+        ]
+      },
+      {
+        "text": "I don't know _.",
+        "answer": "him very well",
+        "rule": "much",
+        "wrong": [
+          {
+            "text": "very well him",
+            "rule": "much"
+          },
+          {
+            "text": "very him well",
+            "rule": "much"
+          }
+        ]
+      },
+      {
+        "text": "Who _ this song?",
+        "answer": "wrote",
+        "rule": "who",
+        "wrong": [
+          {
+            "text": "did wrote",
+            "rule": "who"
+          },
+          {
+            "text": "did write",
+            "rule": "who"
+          }
+        ]
+      },
+      {
+        "text": "Who _ at the party?",
+        "answer": "did you meet",
+        "rule": "q",
+        "wrong": [
+          {
+            "text": "you met",
+            "rule": "q"
+          },
+          {
+            "text": "you did meet",
+            "rule": "q"
+          }
+        ]
+      },
+      {
+        "text": "She _ her keys.",
+        "answer": "always forgets",
+        "rule": "often",
+        "wrong": [
+          {
+            "text": "forgets always",
+            "rule": "often"
+          },
+          {
+            "text": "always is forget",
+            "rule": "often"
+          }
+        ]
+      },
+      {
+        "text": "_ bag is this? Is it Tom's?",
+        "answer": "Whose",
+        "rule": "whose",
+        "wrong": [
+          {
+            "text": "Who",
+            "rule": "whose"
+          },
+          {
+            "text": "Who's",
+            "rule": "whose"
+          }
+        ]
+      }
+    ]
+  ],
+  "change": [
+    [
+      {
+        "task": "question",
+        "from": "You live in London.",
+        "to": [
+          "Do you live in London?"
+        ],
+        "extra": [
+          "Are",
+          "lives"
+        ],
+        "rule": "yes"
+      },
+      {
+        "task": "question",
+        "from": "She likes cats.",
+        "to": [
+          "Does she like cats?"
+        ],
+        "extra": [
+          "Do",
+          "likes"
+        ],
+        "rule": "yes"
+      },
+      {
+        "task": "question",
+        "from": "They are at home.",
+        "to": [
+          "Are they at home?"
+        ],
+        "extra": [
+          "Do",
+          "is"
+        ],
+        "rule": "yes"
+      },
+      {
+        "task": "question",
+        "from": "Tom is your brother.",
+        "to": [
+          "Is Tom your brother?"
+        ],
+        "extra": [
+          "Does",
+          "are"
+        ],
+        "rule": "yes"
+      },
+      {
+        "task": "ask",
+        "from": "She lives in Paris.",
+        "about": "in Paris",
+        "to": [
+          "Where does she live?"
+        ],
+        "extra": [
+          "lives",
+          "is"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "ask",
+        "from": "They eat lunch at noon.",
+        "about": "at noon",
+        "to": [
+          "When do they eat lunch?",
+          "What time do they eat lunch?"
+        ],
+        "extra": [
+          "are",
+          "does"
+        ],
+        "rule": "q"
+      }
+    ],
+    [
+      {
+        "task": "ask",
+        "from": "He is reading a book.",
+        "about": "a book",
+        "to": [
+          "What is he reading?"
+        ],
+        "extra": [
+          "does",
+          "read"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "ask",
+        "from": "Anna broke the cup.",
+        "about": "Anna",
+        "to": [
+          "Who broke the cup?"
+        ],
+        "extra": [
+          "did",
+          "break"
+        ],
+        "rule": "who"
+      },
+      {
+        "task": "ask",
+        "from": "They went to Rome by train.",
+        "about": "by train",
+        "to": [
+          "How did they go to Rome?"
+        ],
+        "extra": [
+          "went",
+          "do"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "ask",
+        "from": "She is sad because she lost her cat.",
+        "about": "because she lost her cat",
+        "to": [
+          "Why is she sad?"
+        ],
+        "extra": [
+          "does",
+          "was"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "question",
+        "from": "You saw the movie.",
+        "to": [
+          "Did you see the movie?"
+        ],
+        "extra": [
+          "saw",
+          "Do"
+        ],
+        "rule": "yes"
+      },
+      {
+        "task": "ask",
+        "from": "Tom lives here.",
+        "about": "Tom",
+        "to": [
+          "Who lives here?"
+        ],
+        "extra": [
+          "does",
+          "live"
+        ],
+        "rule": "who"
+      }
+    ],
+    [
+      {
+        "task": "ask",
+        "from": "She works in a bank.",
+        "about": "in a bank",
+        "to": [
+          "Where does she work?"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "ask",
+        "from": "He bought a bike.",
+        "about": "a bike",
+        "to": [
+          "What did he buy?"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "ask",
+        "from": "Jack won the game.",
+        "about": "Jack",
+        "to": [
+          "Who won the game?",
+          "Who won?"
+        ],
+        "rule": "who"
+      },
+      {
+        "task": "ask",
+        "from": "They are going to Paris in May.",
+        "about": "in May",
+        "to": [
+          "When are they going to Paris?"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "ask",
+        "from": "She goes to the gym twice a week.",
+        "about": "twice a week",
+        "to": [
+          "How often does she go to the gym?",
+          "How many times a week does she go to the gym?"
+        ],
+        "rule": "times"
+      },
+      {
+        "task": "ask",
+        "from": "The trip takes two hours.",
+        "about": "two hours",
+        "to": [
+          "How long does the trip take?",
+          "How many hours does the trip take?",
+          "How much time does the trip take?",
+          "How long is the trip?"
+        ],
+        "rule": "long"
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "I like very much music.",
+        "wrong": "very much music",
+        "right": [
+          "music very much"
+        ],
+        "rule": "much"
+      },
+      {
+        "text": "Where you live?",
+        "wrong": "you live",
+        "right": [
+          "do you live"
+        ],
+        "rule": "q"
+      },
+      {
+        "text": "He drinks always tea.",
+        "wrong": "drinks always",
+        "right": [
+          "always drinks"
+        ],
+        "rule": "often"
+      },
+      {
+        "text": "My sister reads a book every day.",
+        "rule": "order"
+      },
+      {
+        "text": "How old you are?",
+        "wrong": "you are",
+        "right": [
+          "are you"
+        ],
+        "rule": "q"
+      },
+      {
+        "text": "What you want?",
+        "wrong": "you want",
+        "right": [
+          "do you want"
+        ],
+        "rule": "q"
+      }
+    ],
+    [
+      {
+        "text": "Who did call you last night?",
+        "wrong": "did call you",
+        "right": [
+          "called you",
+          "did you call",
+          "called"
+        ],
+        "rule": "who"
+      },
+      {
+        "text": "I know very well this city.",
+        "wrong": "very well this city",
+        "right": [
+          "this city very well"
+        ],
+        "rule": "much"
+      },
+      {
+        "text": "She often late.",
+        "wrong": "often",
+        "right": [
+          "is often"
+        ],
+        "rule": "be"
+      },
+      {
+        "text": "He always forgets his keys.",
+        "rule": "often"
+      },
+      {
+        "text": "When does start the movie?",
+        "wrong": "start the movie",
+        "right": [
+          "the movie start"
+        ],
+        "rule": "q"
+      },
+      {
+        "text": "What means this word?",
+        "wrong": "means this word",
+        "right": [
+          "does this word mean"
+        ],
+        "rule": "q"
+      }
+    ],
+    [
+      {
+        "text": "Why you didn't call me?",
+        "wrong": "you didn't",
+        "right": [
+          "didn't you"
+        ],
+        "rule": "q"
+      },
+      {
+        "text": "What did happen yesterday?",
+        "wrong": "did happen",
+        "right": [
+          "happened"
+        ],
+        "rule": "who"
+      },
+      {
+        "text": "How often do you see your parents?",
+        "rule": "times"
+      },
+      {
+        "text": "She speaks very well English.",
+        "wrong": "very well English",
+        "right": [
+          "English very well",
+          "very good English"
+        ],
+        "rule": "much"
+      },
+      {
+        "text": "Do you know where is the station?",
+        "wrong": "is the station",
+        "right": [
+          "the station is"
+        ],
+        "rule": "inside"
+      },
+      {
+        "text": "I don't know what is his name.",
+        "wrong": "is his name",
+        "right": [
+          "his name is"
+        ],
+        "rule": "inside"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "A new friend",
+        "options": [
+          "what",
+          "where",
+          "when",
+          "how"
+        ],
+        "lines": [
+          {
+            "text": "— Hi! _ is your name?",
+            "gaps": [
+              {
+                "answers": [
+                  "What"
+                ],
+                "rule": "thing"
+              }
+            ]
+          },
+          {
+            "text": "— Anna. And _ are you from?",
+            "gaps": [
+              {
+                "answers": [
+                  "where"
+                ],
+                "rule": "where"
+              }
+            ]
+          },
+          {
+            "text": "— I am from London. _ old are you?",
+            "gaps": [
+              {
+                "answers": [
+                  "How"
+                ],
+                "rule": "how"
+              }
+            ]
+          },
+          {
+            "text": "— I am ten. My birthday is in May. _ is your birthday?",
+            "gaps": [
+              {
+                "answers": [
+                  "When"
+                ],
+                "rule": "when"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "My day",
+        "options": [
+          "always",
+          "never",
+          "very",
+          "very much"
+        ],
+        "lines": [
+          {
+            "text": "I _ get up at seven, every day.",
+            "gaps": [
+              {
+                "answers": [
+                  "always"
+                ],
+                "rule": "often"
+              }
+            ]
+          },
+          {
+            "text": "I _ drink coffee, because I don't like it.",
+            "gaps": [
+              {
+                "answers": [
+                  "never"
+                ],
+                "rule": "often"
+              }
+            ]
+          },
+          {
+            "text": "But I like tea _.",
+            "gaps": [
+              {
+                "answers": [
+                  "very much"
+                ],
+                "rule": "very"
+              }
+            ]
+          },
+          {
+            "text": "My job is _ interesting.",
+            "gaps": [
+              {
+                "answers": [
+                  "very"
+                ],
+                "rule": "very"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "On the train",
+        "lines": [
+          {
+            "text": "— Where _?",
+            "gaps": [
+              {
+                "verb": "you / live",
+                "answers": [
+                  "do you live"
+                ],
+                "rule": "q"
+              }
+            ]
+          },
+          {
+            "text": "— In Rome. And where _?",
+            "gaps": [
+              {
+                "verb": "you / work",
+                "answers": [
+                  "do you work"
+                ],
+                "rule": "q"
+              }
+            ]
+          },
+          {
+            "text": "— In a school. _ children?",
+            "gaps": [
+              {
+                "verb": "you / like",
+                "answers": [
+                  "Do you like"
+                ],
+                "rule": "yes"
+              }
+            ]
+          },
+          {
+            "text": "— Yes! What time _ work?",
+            "gaps": [
+              {
+                "verb": "you / start",
+                "answers": [
+                  "do you start"
+                ],
+                "rule": "q"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Last night",
+        "lines": [
+          {
+            "text": "— Who _ you last night?",
+            "gaps": [
+              {
+                "verb": "call",
+                "answers": [
+                  "called"
+                ],
+                "rule": "who"
+              }
+            ]
+          },
+          {
+            "text": "— My sister. She _ me in the evening.",
+            "gaps": [
+              {
+                "verb": "always / call",
+                "answers": [
+                  "always calls"
+                ],
+                "rule": "often"
+              }
+            ]
+          },
+          {
+            "text": "— What _?",
+            "gaps": [
+              {
+                "verb": "she / want",
+                "answers": [
+                  "did she want"
+                ],
+                "rule": "q"
+              }
+            ]
+          },
+          {
+            "text": "— Nothing! She _ bored.",
+            "gaps": [
+              {
+                "verb": "often / be",
+                "answers": [
+                  "is often"
+                ],
+                "rule": "be"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "The broken window",
+        "options": [
+          "who",
+          "what",
+          "where",
+          "why"
+        ],
+        "lines": [
+          {
+            "text": "— _ broke the window?",
+            "gaps": [
+              {
+                "answers": [
+                  "Who"
+                ],
+                "rule": "person"
+              }
+            ]
+          },
+          {
+            "text": "— Tom! He was playing with a ball.",
+            "gaps": []
+          },
+          {
+            "text": "— _ is he now? In the kitchen?",
+            "gaps": [
+              {
+                "answers": [
+                  "Where"
+                ],
+                "rule": "where"
+              }
+            ]
+          },
+          {
+            "text": "— No, under the bed. He knows _ he did!",
+            "gaps": [
+              {
+                "answers": [
+                  "what"
+                ],
+                "rule": "thing"
+              }
+            ]
+          },
+          {
+            "text": "— _ is he hiding? I am not angry.",
+            "gaps": [
+              {
+                "answers": [
+                  "Why"
+                ],
+                "rule": "why"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Back from Paris",
+        "lines": [
+          {
+            "text": "— How _ to Paris last week?",
+            "gaps": [
+              {
+                "verb": "you / get",
+                "answers": [
+                  "did you get"
+                ],
+                "rule": "q"
+              }
+            ]
+          },
+          {
+            "text": "— By train. We _ by train.",
+            "gaps": [
+              {
+                "verb": "always / go",
+                "answers": [
+                  "always go"
+                ],
+                "rule": "often"
+              }
+            ]
+          },
+          {
+            "text": "— Who _ with you?",
+            "gaps": [
+              {
+                "verb": "go",
+                "answers": [
+                  "went"
+                ],
+                "rule": "who"
+              }
+            ]
+          },
+          {
+            "text": "— Tom. — What _ there?",
+            "gaps": [
+              {
+                "verb": "you / see",
+                "answers": [
+                  "did you see"
+                ],
+                "rule": "q"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

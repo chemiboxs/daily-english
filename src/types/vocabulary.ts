@@ -1,14 +1,37 @@
-export type Mode = 'words' | 'phrases' | 'irregular' | 'mixups';
+export type Mode = 'words' | 'phrases' | 'irregular' | 'mixups' | 'talk' | 'prepositions' | 'letters' | 'shadowing';
 
 export interface Word {
   id: string;
   ukrainian: string;
   english: string;
-  emoji?: string;
   alternatives?: string[];
   /** British variants of the word. They are accepted as answers and shown with a "(Br)" mark. */
   british?: string[];
   phrases?: string[];
+  /** Explanation in easy English, for the review that asks what the phrase means. */
+  meaning?: string;
+  /** What it could mean if it is taken word for word. */
+  wrongMeanings?: string[];
+}
+
+/** A letter with its name in Ukrainian letters. */
+export interface Letter extends Word {
+  tip?: string;
+  /** The recorded text, see `getLetterSpeech`. */
+  speech: string;
+}
+
+/** A part of a book for shadowing, in two versions. Each piece is a sentence, or half of a very long one. */
+export interface ShadowText {
+  id: string;
+  /** The title. */
+  english: string;
+  ukrainian: string;
+  /** The author, the book and the year. */
+  source: string;
+  easy: string[];
+  /** Word for word as in the book. */
+  original: string[];
 }
 
 export type VerbForm = 'base' | 'past' | 'participle';
@@ -43,10 +66,63 @@ export interface MixUp {
   words: MixUpWord[];
 }
 
+export interface PrepositionWord extends MixUpWord {
+  /** For the baskets, with "_" in place of the preposition: "_ Friday", "listen _". All words of a group have them, or none. */
+  short?: string[];
+}
+
+/** A true or false statement in correct English. */
+export interface Fact {
+  text: string;
+  isTrue: boolean;
+  /** What is true instead, for a false one. */
+  right?: string;
+}
+
+/** Prepositions that are learned together: "at", "on" and "in" for time. */
+export interface PrepositionGroup {
+  id: string;
+  /** The rule, in Ukrainian. */
+  tip: string;
+  words: PrepositionWord[];
+  facts: Fact[];
+}
+
+export interface TalkLine {
+  line: string;
+  reply: string;
+  ukrainian?: string;
+}
+
+/** An expression for a conversation: "Fair enough". */
+export interface Talk {
+  english: string;
+  ukrainian: string;
+  /** When to use it, in Ukrainian. */
+  tip?: string;
+  /** Explanation in easy English, and what it could mean if it is taken word for word. */
+  meaning: string;
+  wrongMeanings: string[];
+  /** A situation in which only one of the replies fits. */
+  choice: TalkLine & { situation: string; wrongReplies: string[] };
+  /** At least three. Every reply has the expression exactly once; the second one also has a translation. */
+  talks: TalkLine[];
+}
+
+/** Expressions that are learned together, because each of them is a wrong answer for the others. */
+export interface TalkSet {
+  id: string;
+  items: Talk[];
+}
+
 /** A row of the word list windows. */
 export interface ListEntry extends Word {
-  /** Title of the dictionary the entry comes from, shown in the "All" lists. */
-  source?: string;
+  /** Name of its list, for the search. */
+  list?: string;
+  /** For a word that only stands in example sentences: whose example each sentence is. */
+  examplesOf?: Record<string, { list: string; english: string }>;
   /** How to tell the words of a mix-up apart. */
   tip?: string;
+  /** The recorded text if it is not `english`: "kyiv" for "Kyiv". */
+  speech?: string;
 }

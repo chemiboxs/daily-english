@@ -1,0 +1,1310 @@
+{
+  "id": "used-to",
+  "title": "Used to – I used to play",
+  "group": "More",
+  "example": "I used to play tennis.",
+  "keywords": "used to past habit",
+  "badge": [
+    "used to"
+  ],
+  "explanation": {
+    "gist": "It was so for a long time in the past, and now it is different.",
+    "path": [
+      {
+        "when": "It was a habit, and it is over",
+        "word": "used to",
+        "example": "I used to play tennis."
+      },
+      {
+        "when": "It happened once",
+        "word": "Past Simple",
+        "example": "I played tennis yesterday."
+      },
+      {
+        "when": "It is a habit now",
+        "word": "usually",
+        "example": "I usually play tennis on Sundays."
+      }
+    ],
+    "uses": [
+      {
+        "title": "What we did often",
+        "examples": [
+          "We used to walk to school."
+        ]
+      },
+      {
+        "title": "What was true before",
+        "examples": [
+          "She used to have long hair."
+        ]
+      },
+      {
+        "title": "It was not true before, but it is now",
+        "examples": [
+          "I didn't use to like fish."
+        ]
+      }
+    ],
+    "forms": [
+      {
+        "subjects": [
+          "I",
+          "You",
+          "He",
+          "She",
+          "It",
+          "We",
+          "They"
+        ],
+        "positive": "_ [used to] {sleep} here.",
+        "negative": "_ [didn't use to] {sleep} here.",
+        "question": "[Did] _ [use to] {sleep} here?",
+        "answer": "Yes, _ did. / No, _ didn't."
+      }
+    ],
+    "notes": [
+      {
+        "title": "With and without -d",
+        "text": "“I used to”, but “I didn't use to” and “Did you use to”. “Did” has the past in it already."
+      },
+      {
+        "title": "I am used to it",
+        "text": "This is something else: it is normal for me."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I am used to play tennis, but now I swim.",
+        "right": "I used to play tennis, but now I swim.",
+        "why": "There is no “am” before “used to”."
+      },
+      {
+        "wrong": "She used to lived here.",
+        "right": "She used to live here.",
+        "why": "After “used to” the verb has no ending."
+      },
+      {
+        "wrong": "I didn't used to like fish.",
+        "right": "I didn't use to like fish.",
+        "why": "After “didn't” there is no -d."
+      }
+    ],
+    "compare": {
+      "names": [
+        "Used to",
+        "Past Simple"
+      ],
+      "pairs": [
+        {
+          "own": "I used to go to the gym.",
+          "ownWhy": "I went there often, but not now.",
+          "other": "I went to the gym yesterday.",
+          "otherWhy": "It was one time."
+        },
+        {
+          "own": "We used to live in Rome.",
+          "ownWhy": "It was so for a long time.",
+          "other": "We moved to London in 2015.",
+          "otherWhy": "It happened once."
+        }
+      ]
+    },
+    "links": [
+      {
+        "topic": "past-simple",
+        "text": "I played yesterday"
+      }
+    ]
+  },
+  "rules": {
+    "over": "It was so for a long time, and it is over, so “used to”.",
+    "once": "It happened once, so Past Simple.",
+    "now": "It is true now, so there is no “used to”.",
+    "base": "After “used to” the verb has no ending.",
+    "d": "In a positive sentence it is “used to”, with -d.",
+    "neg": "After “didn't” it is “use to”, without -d.",
+    "q": "First “did”, then the person, and then “use to” without -d.",
+    "be": "There is no am, is, are or was before “used to”.",
+    "who": "We ask who did it, so there is no “did”."
+  },
+  "sort": [
+    {
+      "title": "Before or now?",
+      "baskets": [
+        "Before",
+        "Now"
+      ],
+      "hints": [
+        "It is not true any more.",
+        "It is true now."
+      ],
+      "items": [
+        {
+          "text": "I used to have a dog.",
+          "basket": 0
+        },
+        {
+          "text": "She used to live here.",
+          "basket": 0
+        },
+        {
+          "text": "They used to be friends.",
+          "basket": 0
+        },
+        {
+          "text": "He used to play the guitar.",
+          "basket": 0
+        },
+        {
+          "text": "I have a cat.",
+          "basket": 1
+        },
+        {
+          "text": "She lives in Paris.",
+          "basket": 1
+        },
+        {
+          "text": "We usually walk to school.",
+          "basket": 1
+        },
+        {
+          "text": "He plays the piano.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Often or one time?",
+      "baskets": [
+        "Often",
+        "One time"
+      ],
+      "hints": [
+        "It was a habit.",
+        "It happened once."
+      ],
+      "items": [
+        {
+          "text": "I used to swim every day.",
+          "basket": 0
+        },
+        {
+          "text": "We used to eat there on Sundays.",
+          "basket": 0
+        },
+        {
+          "text": "He used to call me a lot.",
+          "basket": 0
+        },
+        {
+          "text": "She used to walk to work.",
+          "basket": 0
+        },
+        {
+          "text": "I swam in the sea yesterday.",
+          "basket": 1
+        },
+        {
+          "text": "We ate there last Sunday.",
+          "basket": 1
+        },
+        {
+          "text": "He called me an hour ago.",
+          "basket": 1
+        },
+        {
+          "text": "She walked home last night.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Used to or use to?",
+      "baskets": [
+        "used to",
+        "use to"
+      ],
+      "hints": [
+        "There is no “did”, so it has -d.",
+        "“Did” stands there, so there is no -d."
+      ],
+      "items": [
+        {
+          "text": "I _ be shy.",
+          "basket": 0
+        },
+        {
+          "text": "We _ play here.",
+          "basket": 0
+        },
+        {
+          "text": "She _ sing.",
+          "basket": 0
+        },
+        {
+          "text": "They _ have a boat.",
+          "basket": 0
+        },
+        {
+          "text": "I didn't _ like tea.",
+          "basket": 1
+        },
+        {
+          "text": "Did you _ live here?",
+          "basket": 1
+        },
+        {
+          "text": "He didn't _ read much.",
+          "basket": 1
+        },
+        {
+          "text": "Did she _ dance?",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "I _ play tennis, but now I swim.",
+        "answer": "used to",
+        "rule": "over",
+        "wrong": [
+          {
+            "text": "am used to",
+            "rule": "be"
+          },
+          {
+            "text": "use to",
+            "rule": "d"
+          }
+        ]
+      },
+      {
+        "text": "She used to _ long hair.",
+        "answer": "have",
+        "rule": "base",
+        "wrong": [
+          {
+            "text": "had",
+            "rule": "base"
+          },
+          {
+            "text": "has",
+            "rule": "base"
+          }
+        ]
+      },
+      {
+        "text": "We _ in Rome. Now we live in London.",
+        "answer": "used to live",
+        "rule": "over",
+        "wrong": [
+          {
+            "text": "used to lived",
+            "rule": "base"
+          },
+          {
+            "text": "are used to live",
+            "rule": "be"
+          }
+        ]
+      },
+      {
+        "text": "I didn't _ like coffee. Now I love it.",
+        "answer": "use to",
+        "rule": "neg",
+        "wrong": [
+          {
+            "text": "used to",
+            "rule": "neg"
+          },
+          {
+            "text": "uses to",
+            "rule": "neg"
+          }
+        ]
+      },
+      {
+        "text": "_ you use to have a pet?",
+        "answer": "Did",
+        "rule": "q",
+        "wrong": [
+          {
+            "text": "Do",
+            "rule": "q"
+          },
+          {
+            "text": "Were",
+            "rule": "q"
+          }
+        ]
+      },
+      {
+        "text": "I get up at seven every day. Today I _ up at seven too.",
+        "answer": "got",
+        "rule": "once",
+        "wrong": [
+          {
+            "text": "used to get",
+            "rule": "once"
+          },
+          {
+            "text": "use to get",
+            "rule": "once"
+          }
+        ]
+      },
+      {
+        "text": "They _ be friends, but now they don't talk.",
+        "answer": "used to",
+        "rule": "over",
+        "wrong": [
+          {
+            "text": "were used to",
+            "rule": "be"
+          },
+          {
+            "text": "use to",
+            "rule": "d"
+          }
+        ]
+      },
+      {
+        "text": "My dad _ his leg last year.",
+        "answer": "broke",
+        "rule": "once",
+        "wrong": [
+          {
+            "text": "used to break",
+            "rule": "once"
+          },
+          {
+            "text": "uses to break",
+            "rule": "once"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "There _ be a park here. Now there is a bank.",
+        "answer": "used to",
+        "rule": "over",
+        "wrong": [
+          {
+            "text": "use to",
+            "rule": "d"
+          },
+          {
+            "text": "was used to",
+            "rule": "be"
+          }
+        ]
+      },
+      {
+        "text": "How did you _ to school?",
+        "answer": "use to go",
+        "rule": "q",
+        "wrong": [
+          {
+            "text": "used to go",
+            "rule": "q"
+          },
+          {
+            "text": "used to went",
+            "rule": "q"
+          }
+        ]
+      },
+      {
+        "text": "I _ Tom yesterday.",
+        "answer": "met",
+        "rule": "once",
+        "wrong": [
+          {
+            "text": "used to meet",
+            "rule": "once"
+          },
+          {
+            "text": "use to meet",
+            "rule": "once"
+          }
+        ]
+      },
+      {
+        "text": "My grandma _ us stories when we were small.",
+        "answer": "used to tell",
+        "rule": "over",
+        "wrong": [
+          {
+            "text": "used to told",
+            "rule": "base"
+          },
+          {
+            "text": "is used to tell",
+            "rule": "be"
+          }
+        ]
+      },
+      {
+        "text": "She _ like vegetables, but now she does.",
+        "answer": "didn't use to",
+        "rule": "neg",
+        "wrong": [
+          {
+            "text": "didn't used to",
+            "rule": "neg"
+          },
+          {
+            "text": "doesn't use to",
+            "rule": "neg"
+          }
+        ]
+      },
+      {
+        "text": "We _ go to the beach every summer. We don't go now.",
+        "answer": "used to",
+        "rule": "over",
+        "wrong": [
+          {
+            "text": "usually",
+            "rule": "over"
+          },
+          {
+            "text": "are used to",
+            "rule": "be"
+          }
+        ]
+      },
+      {
+        "text": "I _ walk to work. I like it.",
+        "answer": "usually",
+        "rule": "now",
+        "wrong": [
+          {
+            "text": "used to",
+            "rule": "now"
+          },
+          {
+            "text": "use to",
+            "rule": "now"
+          }
+        ]
+      },
+      {
+        "text": "What _ to eat as a child?",
+        "answer": "did you use",
+        "rule": "q",
+        "wrong": [
+          {
+            "text": "you used",
+            "rule": "q"
+          },
+          {
+            "text": "did you used",
+            "rule": "q"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "People _ write letters. Now they send messages.",
+        "answer": "used to",
+        "rule": "over",
+        "wrong": [
+          {
+            "text": "use to",
+            "rule": "d"
+          },
+          {
+            "text": "are used to",
+            "rule": "be"
+          }
+        ]
+      },
+      {
+        "text": "Did your parents _ in a village?",
+        "answer": "use to live",
+        "rule": "q",
+        "wrong": [
+          {
+            "text": "used to live",
+            "rule": "q"
+          },
+          {
+            "text": "use to lived",
+            "rule": "base"
+          }
+        ]
+      },
+      {
+        "text": "I _ to Paris in 2018.",
+        "answer": "went",
+        "rule": "once",
+        "wrong": [
+          {
+            "text": "used to go",
+            "rule": "once"
+          },
+          {
+            "text": "was used to go",
+            "rule": "once"
+          }
+        ]
+      },
+      {
+        "text": "He _ very shy. Now he talks to everybody.",
+        "answer": "used to be",
+        "rule": "over",
+        "wrong": [
+          {
+            "text": "used to is",
+            "rule": "base"
+          },
+          {
+            "text": "was used to be",
+            "rule": "be"
+          }
+        ]
+      },
+      {
+        "text": "There _ a school here, but now there is one.",
+        "answer": "didn't use to be",
+        "rule": "neg",
+        "wrong": [
+          {
+            "text": "didn't used to be",
+            "rule": "neg"
+          },
+          {
+            "text": "wasn't used to be",
+            "rule": "be"
+          }
+        ]
+      },
+      {
+        "text": "Who _ you to school when you were small?",
+        "answer": "used to take",
+        "rule": "who",
+        "wrong": [
+          {
+            "text": "did use to take",
+            "rule": "who"
+          },
+          {
+            "text": "use to take",
+            "rule": "d"
+          }
+        ]
+      },
+      {
+        "text": "I _ a lot of books these days.",
+        "answer": "read",
+        "rule": "now",
+        "wrong": [
+          {
+            "text": "used to read",
+            "rule": "now"
+          },
+          {
+            "text": "am used to read",
+            "rule": "be"
+          }
+        ]
+      },
+      {
+        "text": "My sister _ the piano, but then she sold it.",
+        "answer": "used to play",
+        "rule": "over",
+        "wrong": [
+          {
+            "text": "is used to play",
+            "rule": "be"
+          },
+          {
+            "text": "used to plays",
+            "rule": "base"
+          }
+        ]
+      }
+    ]
+  ],
+  "change": [
+    [
+      {
+        "task": "negative",
+        "from": "I used to like tea.",
+        "to": [
+          "I didn't use to like tea."
+        ],
+        "extra": [
+          "don't",
+          "used"
+        ],
+        "rule": "neg"
+      },
+      {
+        "task": "question",
+        "from": "You used to live here.",
+        "to": [
+          "Did you use to live here?"
+        ],
+        "extra": [
+          "Do",
+          "used"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "negative",
+        "from": "She used to dance.",
+        "to": [
+          "She didn't use to dance."
+        ],
+        "extra": [
+          "doesn't",
+          "used"
+        ],
+        "rule": "neg"
+      },
+      {
+        "task": "question",
+        "from": "He used to be shy.",
+        "to": [
+          "Did he use to be shy?"
+        ],
+        "extra": [
+          "Was",
+          "used"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "question",
+        "from": "They used to have a dog.",
+        "to": [
+          "Did they use to have a dog?"
+        ],
+        "extra": [
+          "Were",
+          "used"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "negative",
+        "from": "We used to talk a lot.",
+        "to": [
+          "We didn't use to talk a lot."
+        ],
+        "extra": [
+          "weren't",
+          "used"
+        ],
+        "rule": "neg"
+      }
+    ],
+    [
+      {
+        "task": "ask",
+        "from": "They used to live in Rome.",
+        "about": "in Rome",
+        "to": [
+          "Where did they use to live?"
+        ],
+        "extra": [
+          "do",
+          "used"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "ask",
+        "from": "She used to play the guitar.",
+        "about": "the guitar",
+        "to": [
+          "What did she use to play?"
+        ],
+        "extra": [
+          "does",
+          "used"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "positive",
+        "from": "I didn't use to run.",
+        "to": [
+          "I used to run."
+        ],
+        "extra": [
+          "use",
+          "was"
+        ],
+        "rule": "d"
+      },
+      {
+        "task": "question",
+        "from": "Your dad used to have a boat.",
+        "to": [
+          "Did your dad use to have a boat?"
+        ],
+        "extra": [
+          "Was",
+          "used"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "negative",
+        "from": "Tom used to eat meat.",
+        "to": [
+          "Tom didn't use to eat meat."
+        ],
+        "extra": [
+          "wasn't",
+          "used"
+        ],
+        "rule": "neg"
+      },
+      {
+        "task": "ask",
+        "from": "He used to go there by bus.",
+        "about": "by bus",
+        "to": [
+          "How did he use to go there?"
+        ],
+        "extra": [
+          "was",
+          "used"
+        ],
+        "rule": "q"
+      }
+    ],
+    [
+      {
+        "task": "negative",
+        "from": "There used to be a store here.",
+        "to": [
+          "There didn't use to be a store here."
+        ],
+        "rule": "neg"
+      },
+      {
+        "task": "question",
+        "from": "Emma used to have short hair.",
+        "to": [
+          "Did Emma use to have short hair?"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "ask",
+        "from": "They used to meet at the café.",
+        "about": "at the café",
+        "to": [
+          "Where did they use to meet?"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "positive",
+        "from": "He didn't use to sing.",
+        "to": [
+          "He used to sing."
+        ],
+        "rule": "d"
+      },
+      {
+        "task": "ask",
+        "from": "She used to get up at five.",
+        "about": "at five",
+        "to": [
+          "When did she use to get up?",
+          "What time did she use to get up?"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "negative",
+        "from": "They used to be friends.",
+        "to": [
+          "They didn't use to be friends."
+        ],
+        "rule": "neg"
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "I am used to play tennis, but now I swim.",
+        "wrong": "am used",
+        "right": [
+          "used"
+        ],
+        "rule": "be"
+      },
+      {
+        "text": "She used to lived here.",
+        "wrong": "lived",
+        "right": [
+          "live"
+        ],
+        "rule": "base"
+      },
+      {
+        "text": "We use to have a garden, but we sold it.",
+        "wrong": "use",
+        "right": [
+          "used"
+        ],
+        "rule": "d"
+      },
+      {
+        "text": "He used to be shy.",
+        "rule": "over"
+      },
+      {
+        "text": "Did you used to live here?",
+        "wrong": "used",
+        "right": [
+          "use"
+        ],
+        "rule": "q"
+      },
+      {
+        "text": "They used to playing here.",
+        "wrong": "playing",
+        "right": [
+          "play"
+        ],
+        "rule": "base"
+      }
+    ],
+    [
+      {
+        "text": "I didn't used to like fish.",
+        "wrong": "used",
+        "right": [
+          "use"
+        ],
+        "rule": "neg"
+      },
+      {
+        "text": "I used to see Anna yesterday.",
+        "wrong": "used to see",
+        "right": [
+          "saw"
+        ],
+        "rule": "once"
+      },
+      {
+        "text": "There used to be a park here.",
+        "rule": "over"
+      },
+      {
+        "text": "She was used to sing in a band, but now she dances.",
+        "wrong": "was used",
+        "right": [
+          "used"
+        ],
+        "rule": "be"
+      },
+      {
+        "text": "Do you use to have long hair as a child?",
+        "wrong": "Do",
+        "right": [
+          "Did"
+        ],
+        "rule": "q"
+      },
+      {
+        "text": "My brother used to has a bike.",
+        "wrong": "has",
+        "right": [
+          "have"
+        ],
+        "rule": "base"
+      }
+    ],
+    [
+      {
+        "text": "I still used to play chess every day.",
+        "wrong": "still used to play",
+        "right": [
+          "still play",
+          "used to play",
+          "play"
+        ],
+        "rule": "now"
+      },
+      {
+        "text": "What did you used to eat as a child?",
+        "wrong": "used",
+        "right": [
+          "use"
+        ],
+        "rule": "q"
+      },
+      {
+        "text": "We used to go to Rome last May.",
+        "wrong": "used to go",
+        "right": [
+          "went"
+        ],
+        "rule": "once"
+      },
+      {
+        "text": "My grandparents didn't use to have a phone.",
+        "rule": "neg"
+      },
+      {
+        "text": "My uncle is used to be a pilot, but now he is a teacher.",
+        "wrong": "is used",
+        "right": [
+          "used"
+        ],
+        "rule": "be"
+      },
+      {
+        "text": "Where you used to live?",
+        "wrong": "you used",
+        "right": [
+          "did you use"
+        ],
+        "rule": "q"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "My grandpa",
+        "lines": [
+          {
+            "text": "My grandpa _ on a farm.",
+            "gaps": [
+              {
+                "verb": "used to / live",
+                "answers": [
+                  "used to live"
+                ],
+                "rule": "over"
+              }
+            ]
+          },
+          {
+            "text": "He _ ten cows.",
+            "gaps": [
+              {
+                "verb": "used to / have",
+                "answers": [
+                  "used to have"
+                ],
+                "rule": "over"
+              }
+            ]
+          },
+          {
+            "text": "He _ up at five every morning.",
+            "gaps": [
+              {
+                "verb": "used to / get",
+                "answers": [
+                  "used to get"
+                ],
+                "rule": "base"
+              }
+            ]
+          },
+          {
+            "text": "Now he _ until nine!",
+            "gaps": [
+              {
+                "verb": "sleep",
+                "answers": [
+                  "sleeps"
+                ],
+                "rule": "now"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Our street",
+        "lines": [
+          {
+            "text": "There _ a forest here.",
+            "gaps": [
+              {
+                "verb": "used to / be",
+                "answers": [
+                  "used to be"
+                ],
+                "rule": "over"
+              }
+            ]
+          },
+          {
+            "text": "Children _ in the trees.",
+            "gaps": [
+              {
+                "verb": "used to / play",
+                "answers": [
+                  "used to play"
+                ],
+                "rule": "over"
+              }
+            ]
+          },
+          {
+            "text": "We _ all our neighbors.",
+            "gaps": [
+              {
+                "verb": "used to / know",
+                "answers": [
+                  "used to know"
+                ],
+                "rule": "base"
+              }
+            ]
+          },
+          {
+            "text": "Now there _ hundreds of cars.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "are"
+                ],
+                "rule": "now"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "In London",
+        "lines": [
+          {
+            "text": "— Where _ before?",
+            "gaps": [
+              {
+                "verb": "you / use to / live",
+                "answers": [
+                  "did you use to live"
+                ],
+                "rule": "q"
+              }
+            ]
+          },
+          {
+            "text": "— In London. My mom _ there.",
+            "gaps": [
+              {
+                "verb": "used to / work",
+                "answers": [
+                  "used to work"
+                ],
+                "rule": "over"
+              }
+            ]
+          },
+          {
+            "text": "— _ the city?",
+            "gaps": [
+              {
+                "verb": "you / use to / like",
+                "answers": [
+                  "Did you use to like"
+                ],
+                "rule": "q"
+              }
+            ]
+          },
+          {
+            "text": "— Yes, but I _ the rain!",
+            "gaps": [
+              {
+                "verb": "not / use to / like",
+                "answers": [
+                  "didn't use to like"
+                ],
+                "rule": "neg"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Fish soup",
+        "lines": [
+          {
+            "text": "As a child, I _ fish.",
+            "gaps": [
+              {
+                "verb": "not / use to / like",
+                "answers": [
+                  "didn't use to like"
+                ],
+                "rule": "neg"
+              }
+            ]
+          },
+          {
+            "text": "I _ only bread and cheese.",
+            "gaps": [
+              {
+                "verb": "used to / eat",
+                "answers": [
+                  "used to eat"
+                ],
+                "rule": "over"
+              }
+            ]
+          },
+          {
+            "text": "Then one day my aunt _ fish soup.",
+            "gaps": [
+              {
+                "verb": "make",
+                "answers": [
+                  "made"
+                ],
+                "rule": "once"
+              }
+            ]
+          },
+          {
+            "text": "Now I _ fish every week!",
+            "gaps": [
+              {
+                "verb": "eat",
+                "answers": [
+                  "eat"
+                ],
+                "rule": "now"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "The old phone",
+        "lines": [
+          {
+            "text": "We _ one phone for the whole family.",
+            "gaps": [
+              {
+                "verb": "used to / have",
+                "answers": [
+                  "used to have"
+                ],
+                "rule": "over"
+              }
+            ]
+          },
+          {
+            "text": "It _ in the kitchen.",
+            "gaps": [
+              {
+                "verb": "used to / be",
+                "answers": [
+                  "used to be"
+                ],
+                "rule": "over"
+              }
+            ]
+          },
+          {
+            "text": "My sister _ for hours.",
+            "gaps": [
+              {
+                "verb": "used to / talk",
+                "answers": [
+                  "used to talk"
+                ],
+                "rule": "base"
+              }
+            ]
+          },
+          {
+            "text": "One day Dad _ it and bought three new ones.",
+            "gaps": [
+              {
+                "verb": "sell",
+                "answers": [
+                  "sold"
+                ],
+                "rule": "once"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A famous singer",
+        "lines": [
+          {
+            "text": "— What _ before you were famous?",
+            "gaps": [
+              {
+                "verb": "you / use to / do",
+                "answers": [
+                  "did you use to do"
+                ],
+                "rule": "q"
+              }
+            ]
+          },
+          {
+            "text": "— I _ pizzas in a café.",
+            "gaps": [
+              {
+                "verb": "used to / make",
+                "answers": [
+                  "used to make"
+                ],
+                "rule": "over"
+              }
+            ]
+          },
+          {
+            "text": "— And when _ your first song?",
+            "gaps": [
+              {
+                "verb": "you / write",
+                "answers": [
+                  "did you write"
+                ],
+                "rule": "once"
+              }
+            ]
+          },
+          {
+            "text": "— In 2015. Before that, I _ at all!",
+            "gaps": [
+              {
+                "verb": "not / use to / sing",
+                "answers": [
+                  "didn't use to sing"
+                ],
+                "rule": "neg"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

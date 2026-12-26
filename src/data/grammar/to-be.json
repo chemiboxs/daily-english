@@ -1,0 +1,1349 @@
+{
+  "id": "to-be",
+  "title": "To be – am, is, are",
+  "group": "Basics",
+  "example": "She is a doctor.",
+  "keywords": "to be verbs",
+  "badge": [
+    "am",
+    "is"
+  ],
+  "explanation": {
+    "gist": "Ukrainian often leaves this verb out. English needs it.",
+    "same": {
+      "ukrainian": "Вона лікарка.",
+      "english": "She [is] a doctor."
+    },
+    "uses": [
+      {
+        "title": "Who someone is",
+        "examples": [
+          "Tom is my friend."
+        ]
+      },
+      {
+        "title": "How someone is",
+        "examples": [
+          "I am tired."
+        ]
+      },
+      {
+        "title": "Where something is",
+        "examples": [
+          "The keys are on the table."
+        ]
+      },
+      {
+        "title": "Age, time and weather",
+        "examples": [
+          "I am thirty.",
+          "It is cold today."
+        ]
+      }
+    ],
+    "forms": [
+      {
+        "subjects": [
+          "I"
+        ],
+        "positive": "_ [am] here.",
+        "negative": "_ [am not] here.",
+        "question": "[Am] _ here?",
+        "answer": "Yes, _ am. / No, _ am not."
+      },
+      {
+        "subjects": [
+          "He",
+          "She",
+          "It"
+        ],
+        "positive": "_ [is] here.",
+        "negative": "_ [isn't] here.",
+        "question": "[Is] _ here?",
+        "answer": "Yes, _ is. / No, _ isn't."
+      },
+      {
+        "subjects": [
+          "You",
+          "We",
+          "They"
+        ],
+        "positive": "_ [are] here.",
+        "negative": "_ [aren't] here.",
+        "question": "[Are] _ here?",
+        "answer": "Yes, _ are. / No, _ aren't."
+      }
+    ],
+    "notes": [
+      {
+        "title": "Short forms",
+        "text": "I'm here. She's here. They're here."
+      },
+      {
+        "title": "Weather and time",
+        "text": "They need “it”: It is cold. It is six o'clock."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "She a doctor.",
+        "right": "She is a doctor.",
+        "why": "The sentence needs a verb."
+      },
+      {
+        "wrong": "Do you tired?",
+        "right": "Are you tired?",
+        "why": "“Tired” is not a verb, so “do” cannot help."
+      },
+      {
+        "wrong": "I am agree.",
+        "right": "I agree.",
+        "why": "“Agree” is a verb already."
+      },
+      {
+        "wrong": "I have thirty years.",
+        "right": "I am thirty.",
+        "why": "Age takes am, is or are."
+      }
+    ],
+    "compare": {
+      "with": "present-simple",
+      "pairs": [
+        {
+          "own": "Are you tired?",
+          "ownWhy": "“Tired” is not a verb, so the question begins with “are”.",
+          "other": "Do you work here?",
+          "otherWhy": "“Work” is a verb, so the question begins with “do”."
+        },
+        {
+          "own": "He isn't at home.",
+          "ownWhy": "There is no other verb, so “not” stands after “is”.",
+          "other": "He doesn't live here.",
+          "otherWhy": "“Live” is a verb, so it needs “doesn't”."
+        }
+      ]
+    },
+    "links": [
+      {
+        "topic": "past-simple",
+        "text": "was, were"
+      }
+    ]
+  },
+  "rules": {
+    "am": "“I” takes “am”.",
+    "is": "He, she, it and one thing take “is”.",
+    "are": "You, we, they and many things take “are”.",
+    "verb": "Ukrainian can leave the verb out. English cannot.",
+    "nodo": "There is no other verb here, so we need am, is or are, not “do”.",
+    "noty": "“Not” stands after am, is or are: is not, isn't.",
+    "q": "In a question am, is or are comes first.",
+    "wh": "First the question word, then am, is or are.",
+    "nobe": "There is another verb already, so no am, is or are.",
+    "people": "“People” means more than one person, so “are”.",
+    "hair": "“Hair” is one thing in English, so “is”.",
+    "age": "Age takes am, is or are: I am ten.",
+    "it": "Weather and time need “it”: It is cold.",
+    "s": "He, she and it take a verb with -s: lives.",
+    "dont": "There is another verb, so the negative needs “don't”."
+  },
+  "sort": [
+    {
+      "title": "Is or are?",
+      "baskets": [
+        "is",
+        "are"
+      ],
+      "hints": [
+        "He, she, it and one thing take “is”.",
+        "You, we, they and many things take “are”."
+      ],
+      "items": [
+        {
+          "text": "he",
+          "basket": 0
+        },
+        {
+          "text": "my sister",
+          "basket": 0
+        },
+        {
+          "text": "the cat",
+          "basket": 0
+        },
+        {
+          "text": "it",
+          "basket": 0
+        },
+        {
+          "text": "they",
+          "basket": 1
+        },
+        {
+          "text": "my parents",
+          "basket": 1
+        },
+        {
+          "text": "we",
+          "basket": 1
+        },
+        {
+          "text": "the books",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "“Is” or nothing?",
+      "baskets": [
+        "is",
+        "nothing"
+      ],
+      "hints": [
+        "There is no other verb, so the sentence needs “is”.",
+        "There is another verb already."
+      ],
+      "items": [
+        {
+          "text": "He _ hungry.",
+          "basket": 0
+        },
+        {
+          "text": "She _ at work.",
+          "basket": 0
+        },
+        {
+          "text": "My dad _ a driver.",
+          "basket": 0
+        },
+        {
+          "text": "It _ cold.",
+          "basket": 0
+        },
+        {
+          "text": "He _ likes tea.",
+          "basket": 1
+        },
+        {
+          "text": "She _ lives here.",
+          "basket": 1
+        },
+        {
+          "text": "My dad _ drives a bus.",
+          "basket": 1
+        },
+        {
+          "text": "It _ rains a lot.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "“Are” or “do”?",
+      "baskets": [
+        "Are",
+        "Do"
+      ],
+      "hints": [
+        "There is no other verb, so “are”.",
+        "There is another verb, so “do”."
+      ],
+      "items": [
+        {
+          "text": "_ you ready?",
+          "basket": 0
+        },
+        {
+          "text": "_ they at home?",
+          "basket": 0
+        },
+        {
+          "text": "_ you a student?",
+          "basket": 0
+        },
+        {
+          "text": "_ your hands cold?",
+          "basket": 0
+        },
+        {
+          "text": "_ you like tea?",
+          "basket": 1
+        },
+        {
+          "text": "_ they live here?",
+          "basket": 1
+        },
+        {
+          "text": "_ you speak English?",
+          "basket": 1
+        },
+        {
+          "text": "_ we need milk?",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "I _ a student.",
+        "answer": "am",
+        "rule": "am",
+        "wrong": [
+          {
+            "text": "is",
+            "rule": "am"
+          },
+          {
+            "text": "are",
+            "rule": "am"
+          }
+        ]
+      },
+      {
+        "text": "She _ my sister.",
+        "answer": "is",
+        "rule": "is",
+        "wrong": [
+          {
+            "text": "are",
+            "rule": "is"
+          },
+          {
+            "text": "nothing",
+            "rule": "verb"
+          }
+        ]
+      },
+      {
+        "text": "We _ at home.",
+        "answer": "are",
+        "rule": "are",
+        "wrong": [
+          {
+            "text": "is",
+            "rule": "are"
+          },
+          {
+            "text": "nothing",
+            "rule": "verb"
+          }
+        ]
+      },
+      {
+        "text": "My sister _ a doctor.",
+        "answer": "is",
+        "rule": "is",
+        "wrong": [
+          {
+            "text": "are",
+            "rule": "is"
+          },
+          {
+            "text": "nothing",
+            "rule": "verb"
+          }
+        ]
+      },
+      {
+        "text": "The cat _ on the sofa.",
+        "answer": "is",
+        "rule": "is",
+        "wrong": [
+          {
+            "text": "are",
+            "rule": "is"
+          },
+          {
+            "text": "nothing",
+            "rule": "verb"
+          }
+        ]
+      },
+      {
+        "text": "My friends _ very funny.",
+        "answer": "are",
+        "rule": "are",
+        "wrong": [
+          {
+            "text": "is",
+            "rule": "are"
+          },
+          {
+            "text": "nothing",
+            "rule": "verb"
+          }
+        ]
+      },
+      {
+        "text": "You _ right.",
+        "answer": "are",
+        "rule": "are",
+        "wrong": [
+          {
+            "text": "is",
+            "rule": "are"
+          },
+          {
+            "text": "nothing",
+            "rule": "verb"
+          }
+        ]
+      },
+      {
+        "text": "It _ cold today.",
+        "answer": "is",
+        "rule": "is",
+        "wrong": [
+          {
+            "text": "are",
+            "rule": "is"
+          },
+          {
+            "text": "nothing",
+            "rule": "verb"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "_ you tired?",
+        "answer": "Are",
+        "rule": "nodo",
+        "wrong": [
+          {
+            "text": "Do",
+            "rule": "nodo"
+          },
+          {
+            "text": "Is",
+            "rule": "are"
+          }
+        ]
+      },
+      {
+        "text": "He _ at work today.",
+        "answer": "isn't",
+        "rule": "noty",
+        "wrong": [
+          {
+            "text": "doesn't",
+            "rule": "nodo"
+          },
+          {
+            "text": "not",
+            "rule": "noty"
+          }
+        ]
+      },
+      {
+        "text": "I _ hungry.",
+        "answer": "am not",
+        "rule": "noty",
+        "wrong": [
+          {
+            "text": "don't",
+            "rule": "nodo"
+          },
+          {
+            "text": "isn't",
+            "rule": "am"
+          }
+        ]
+      },
+      {
+        "text": "_ your mom at home?",
+        "answer": "Is",
+        "rule": "q",
+        "wrong": [
+          {
+            "text": "Does",
+            "rule": "nodo"
+          },
+          {
+            "text": "Are",
+            "rule": "is"
+          }
+        ]
+      },
+      {
+        "text": "They _ ready yet.",
+        "answer": "aren't",
+        "rule": "noty",
+        "wrong": [
+          {
+            "text": "don't",
+            "rule": "nodo"
+          },
+          {
+            "text": "isn't",
+            "rule": "are"
+          }
+        ]
+      },
+      {
+        "text": "Where _ my glasses?",
+        "answer": "are",
+        "rule": "are",
+        "wrong": [
+          {
+            "text": "is",
+            "rule": "are"
+          },
+          {
+            "text": "do",
+            "rule": "nodo"
+          }
+        ]
+      },
+      {
+        "text": "_ I late?",
+        "answer": "Am",
+        "rule": "q",
+        "wrong": [
+          {
+            "text": "Do",
+            "rule": "nodo"
+          },
+          {
+            "text": "Is",
+            "rule": "am"
+          }
+        ]
+      },
+      {
+        "text": "How old _?",
+        "answer": "are you",
+        "rule": "wh",
+        "wrong": [
+          {
+            "text": "you are",
+            "rule": "wh"
+          },
+          {
+            "text": "do you",
+            "rule": "nodo"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "People here _ very kind.",
+        "answer": "are",
+        "rule": "people",
+        "wrong": [
+          {
+            "text": "is",
+            "rule": "people"
+          },
+          {
+            "text": "nothing",
+            "rule": "verb"
+          }
+        ]
+      },
+      {
+        "text": "I _ thirty years old.",
+        "answer": "am",
+        "rule": "age",
+        "wrong": [
+          {
+            "text": "have",
+            "rule": "age"
+          },
+          {
+            "text": "nothing",
+            "rule": "age"
+          }
+        ]
+      },
+      {
+        "text": "My brother _ football.",
+        "answer": "likes",
+        "rule": "nobe",
+        "wrong": [
+          {
+            "text": "is like",
+            "rule": "nobe"
+          },
+          {
+            "text": "is likes",
+            "rule": "nobe"
+          }
+        ]
+      },
+      {
+        "text": "My hair _ very long.",
+        "answer": "is",
+        "rule": "hair",
+        "wrong": [
+          {
+            "text": "are",
+            "rule": "hair"
+          },
+          {
+            "text": "nothing",
+            "rule": "verb"
+          }
+        ]
+      },
+      {
+        "text": "What time _?",
+        "answer": "is it",
+        "rule": "wh",
+        "wrong": [
+          {
+            "text": "it is",
+            "rule": "wh"
+          },
+          {
+            "text": "does it",
+            "rule": "nodo"
+          }
+        ]
+      },
+      {
+        "text": "Your keys _ here.",
+        "answer": "aren't",
+        "rule": "noty",
+        "wrong": [
+          {
+            "text": "isn't",
+            "rule": "are"
+          },
+          {
+            "text": "don't",
+            "rule": "nodo"
+          }
+        ]
+      },
+      {
+        "text": "Why _ so sad?",
+        "answer": "are you",
+        "rule": "wh",
+        "wrong": [
+          {
+            "text": "you are",
+            "rule": "wh"
+          },
+          {
+            "text": "do you",
+            "rule": "nodo"
+          }
+        ]
+      },
+      {
+        "text": "_ sunny today.",
+        "answer": "It is",
+        "rule": "it",
+        "wrong": [
+          {
+            "text": "Is",
+            "rule": "it"
+          },
+          {
+            "text": "There is",
+            "rule": "it"
+          }
+        ]
+      }
+    ]
+  ],
+  "change": [
+    [
+      {
+        "task": "negative",
+        "from": "I am busy.",
+        "to": [
+          "I am not busy."
+        ],
+        "extra": [
+          "don't",
+          "do"
+        ],
+        "rule": "noty"
+      },
+      {
+        "task": "negative",
+        "from": "She is at school.",
+        "to": [
+          "She isn't at school."
+        ],
+        "extra": [
+          "doesn't",
+          "not"
+        ],
+        "rule": "noty"
+      },
+      {
+        "task": "negative",
+        "from": "They are ready.",
+        "to": [
+          "They aren't ready."
+        ],
+        "extra": [
+          "don't",
+          "is"
+        ],
+        "rule": "noty"
+      },
+      {
+        "task": "negative",
+        "from": "We are late.",
+        "to": [
+          "We aren't late."
+        ],
+        "extra": [
+          "don't",
+          "not"
+        ],
+        "rule": "noty"
+      },
+      {
+        "task": "negative",
+        "from": "It is expensive.",
+        "to": [
+          "It isn't expensive."
+        ],
+        "extra": [
+          "doesn't",
+          "are"
+        ],
+        "rule": "noty"
+      },
+      {
+        "task": "negative",
+        "from": "The store is open.",
+        "to": [
+          "The store isn't open."
+        ],
+        "extra": [
+          "doesn't",
+          "not"
+        ],
+        "rule": "noty"
+      }
+    ],
+    [
+      {
+        "task": "question",
+        "from": "You are hungry.",
+        "to": [
+          "Are you hungry?"
+        ],
+        "extra": [
+          "Do",
+          "is"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "question",
+        "from": "He is at home.",
+        "to": [
+          "Is he at home?"
+        ],
+        "extra": [
+          "Does",
+          "are"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "question",
+        "from": "They are your cousins.",
+        "to": [
+          "Are they your cousins?"
+        ],
+        "extra": [
+          "Do",
+          "is"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "question",
+        "from": "The soup is hot.",
+        "to": [
+          "Is the soup hot?"
+        ],
+        "extra": [
+          "Does",
+          "are"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "question",
+        "from": "Your parents are at work.",
+        "to": [
+          "Are your parents at work?"
+        ],
+        "extra": [
+          "Do",
+          "Is"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "question",
+        "from": "It is far.",
+        "to": [
+          "Is it far?"
+        ],
+        "extra": [
+          "Does",
+          "are"
+        ],
+        "rule": "q"
+      }
+    ],
+    [
+      {
+        "task": "ask",
+        "from": "The bank is near the station.",
+        "about": "near the station",
+        "to": [
+          "Where is the bank?"
+        ],
+        "rule": "wh"
+      },
+      {
+        "task": "ask",
+        "from": "Your name is Emma.",
+        "about": "Emma",
+        "to": [
+          "What is your name?"
+        ],
+        "rule": "wh"
+      },
+      {
+        "task": "ask",
+        "from": "The movie is at seven.",
+        "about": "at seven",
+        "to": [
+          "When is the movie?",
+          "What time is the movie?"
+        ],
+        "rule": "wh"
+      },
+      {
+        "task": "negative",
+        "from": "My hands are cold.",
+        "to": [
+          "My hands aren't cold."
+        ],
+        "rule": "noty"
+      },
+      {
+        "task": "question",
+        "from": "Your brother is married.",
+        "to": [
+          "Is your brother married?"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "positive",
+        "from": "Are the kids asleep?",
+        "to": [
+          "The kids are asleep."
+        ],
+        "rule": "are"
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "I is ready.",
+        "wrong": "is",
+        "right": [
+          "am"
+        ],
+        "rule": "am"
+      },
+      {
+        "text": "They is my neighbors.",
+        "wrong": "is",
+        "right": [
+          "are"
+        ],
+        "rule": "are"
+      },
+      {
+        "text": "My brother are tall.",
+        "wrong": "brother are",
+        "right": [
+          "brother is",
+          "brothers are",
+          "is"
+        ],
+        "rule": "is"
+      },
+      {
+        "text": "We are happy.",
+        "rule": "are"
+      },
+      {
+        "text": "The dogs is in the yard.",
+        "wrong": "dogs is",
+        "right": [
+          "dogs are",
+          "dog is",
+          "are"
+        ],
+        "rule": "are"
+      },
+      {
+        "text": "You is very kind.",
+        "wrong": "is",
+        "right": [
+          "are"
+        ],
+        "rule": "are"
+      }
+    ],
+    [
+      {
+        "text": "Do you tired?",
+        "wrong": "Do",
+        "right": [
+          "Are"
+        ],
+        "rule": "nodo"
+      },
+      {
+        "text": "She doesn't at home.",
+        "wrong": "doesn't",
+        "right": [
+          "isn't"
+        ],
+        "rule": "nodo"
+      },
+      {
+        "text": "Is your friends here?",
+        "wrong": "Is your friends",
+        "right": [
+          "Are your friends",
+          "Is your friend",
+          "Are"
+        ],
+        "rule": "are"
+      },
+      {
+        "text": "He isn't busy today.",
+        "rule": "noty"
+      },
+      {
+        "text": "Does it cold outside?",
+        "wrong": "Does",
+        "right": [
+          "Is"
+        ],
+        "rule": "nodo"
+      },
+      {
+        "text": "I don't hungry.",
+        "wrong": "don't",
+        "right": [
+          "am not"
+        ],
+        "rule": "nodo"
+      }
+    ],
+    [
+      {
+        "text": "I am agree with you.",
+        "wrong": "am agree",
+        "right": [
+          "agree"
+        ],
+        "rule": "nobe"
+      },
+      {
+        "text": "My parents are work in a bank.",
+        "wrong": "are work",
+        "right": [
+          "work",
+          "are working"
+        ],
+        "rule": "nobe"
+      },
+      {
+        "text": "He is likes pizza.",
+        "wrong": "is likes",
+        "right": [
+          "likes"
+        ],
+        "rule": "nobe"
+      },
+      {
+        "text": "What time it is?",
+        "wrong": "it is",
+        "right": [
+          "is it"
+        ],
+        "rule": "wh"
+      },
+      {
+        "text": "My son has ten years.",
+        "wrong": "has ten years",
+        "right": [
+          "is ten",
+          "is ten years old",
+          "is 10",
+          "is 10 years old"
+        ],
+        "rule": "age"
+      },
+      {
+        "text": "My hair is wet.",
+        "rule": "hair"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "My family",
+        "lines": [
+          {
+            "text": "My name _ Tom.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "is"
+                ],
+                "rule": "is"
+              }
+            ]
+          },
+          {
+            "text": "My parents _ doctors.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "are"
+                ],
+                "rule": "are"
+              }
+            ]
+          },
+          {
+            "text": "I _ a student.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "am"
+                ],
+                "rule": "am"
+              }
+            ]
+          },
+          {
+            "text": "We _ from Ukraine.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "are"
+                ],
+                "rule": "are"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "In the kitchen",
+        "lines": [
+          {
+            "text": "The soup _ hot.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "is"
+                ],
+                "rule": "is"
+              }
+            ]
+          },
+          {
+            "text": "The plates _ on the table.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "are"
+                ],
+                "rule": "are"
+              }
+            ]
+          },
+          {
+            "text": "Dad _ hungry, and I _ hungry too.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "is"
+                ],
+                "rule": "is"
+              },
+              {
+                "verb": "be",
+                "answers": [
+                  "am"
+                ],
+                "rule": "am"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A phone call",
+        "lines": [
+          {
+            "text": "— Hi! _ at home?",
+            "gaps": [
+              {
+                "verb": "you / be",
+                "answers": [
+                  "Are you"
+                ],
+                "rule": "q"
+              }
+            ]
+          },
+          {
+            "text": "— No, I _ at home. I _ at work.",
+            "gaps": [
+              {
+                "verb": "not / be",
+                "answers": [
+                  "am not"
+                ],
+                "rule": "noty"
+              },
+              {
+                "verb": "be",
+                "answers": [
+                  "am"
+                ],
+                "rule": "am"
+              }
+            ]
+          },
+          {
+            "text": "— _ busy?",
+            "gaps": [
+              {
+                "verb": "you / be",
+                "answers": [
+                  "Are you"
+                ],
+                "rule": "q"
+              }
+            ]
+          },
+          {
+            "text": "— Yes, but it _ OK.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "is"
+                ],
+                "rule": "is"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Lost glasses",
+        "lines": [
+          {
+            "text": "— Where _ my glasses?",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "are"
+                ],
+                "rule": "are"
+              }
+            ]
+          },
+          {
+            "text": "— _ on the table?",
+            "gaps": [
+              {
+                "verb": "they / be",
+                "answers": [
+                  "Are they"
+                ],
+                "rule": "q"
+              }
+            ]
+          },
+          {
+            "text": "— No, they _ there.",
+            "gaps": [
+              {
+                "verb": "not / be",
+                "answers": [
+                  "aren't"
+                ],
+                "rule": "noty"
+              }
+            ]
+          },
+          {
+            "text": "— Look, they _ on your head!",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "are"
+                ],
+                "rule": "are"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A new student",
+        "lines": [
+          {
+            "text": "Emma _ new in our class.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "is"
+                ],
+                "rule": "is"
+              }
+            ]
+          },
+          {
+            "text": "She _ from Paris, but she _ in London now.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "is"
+                ],
+                "rule": "is"
+              },
+              {
+                "verb": "live",
+                "answers": [
+                  "lives",
+                  "is living"
+                ],
+                "rule": "s"
+              }
+            ]
+          },
+          {
+            "text": "She _ shy: she _ with everybody.",
+            "gaps": [
+              {
+                "verb": "not / be",
+                "answers": [
+                  "isn't"
+                ],
+                "rule": "noty"
+              },
+              {
+                "verb": "talk",
+                "answers": [
+                  "talks"
+                ],
+                "rule": "s"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "At the doctor",
+        "lines": [
+          {
+            "text": "— What _ the problem?",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "is"
+                ],
+                "rule": "wh"
+              }
+            ]
+          },
+          {
+            "text": "— My head _, and I _ very tired.",
+            "gaps": [
+              {
+                "verb": "hurt",
+                "answers": [
+                  "hurts",
+                  "is hurting"
+                ],
+                "rule": "s"
+              },
+              {
+                "verb": "be",
+                "answers": [
+                  "am"
+                ],
+                "rule": "am"
+              }
+            ]
+          },
+          {
+            "text": "— _ cold?",
+            "gaps": [
+              {
+                "verb": "you / be",
+                "answers": [
+                  "Are you"
+                ],
+                "rule": "q"
+              }
+            ]
+          },
+          {
+            "text": "— No, but I _ well.",
+            "gaps": [
+              {
+                "verb": "not / sleep",
+                "answers": [
+                  "don't sleep",
+                  "am not sleeping"
+                ],
+                "rule": "dont"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

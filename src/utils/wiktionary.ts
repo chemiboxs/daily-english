@@ -1,14 +1,15 @@
 /**
- * Explanations in simple English from Simple English Wiktionary. Free, without a key, and it may be called from any
- * site. Only the word itself is sent.
+ * Words are explained in simple English by Simple English Wiktionary. It has few phrases, so those come from the large
+ * English Wiktionary. Both are free, without a key, and may be called from any site. Only the word or phrase is sent.
  */
 const API = 'https://simple.wiktionary.org/w/api.php';
+const PHRASES_API = 'https://en.wiktionary.org/api/rest_v1/page/definition/';
 const TIMEOUT = 8000;
 const MAX_KINDS = 3;
 const MAX_SENSES = 3;
 
-/** The learner is a child, so these senses are left out. */
-const NOT_FOR_CHILDREN = /\b(vulgar|offensive|slang|taboo|swear|sex\w*|penis|vagina|breasts?|drugs?|prostitut\w*|genital\w*)\b/i;
+/** Vulgar and similar senses are left out. */
+const UNSUITABLE = /\b(vulgar|offensive|slang|taboo|swear|sex\w*|penis|vagina|breasts?|drugs?|prostitut\w*|genital\w*)\b/i;
 const GRAMMAR_NOTE =
   /^(\((?:usually |often |sometimes )?(?:countable|uncountable|transitive|intransitive|plural|singular|linking verb|[ ,;&/]|and|or|usually)+\)\s*)+/i;
 const SPECIALIST = /^\([^)]*\b(?:nautical|computing|military|physics|mathematics|law|medicine|archaic|obsolete|dated)\b/i;
@@ -23,8 +24,13 @@ export interface Explanation {
   senses: { text: string; example?: string }[];
 }
 
-export const getWiktionaryUrl = (word: string): string =>
-  `https://simple.wiktionary.org/wiki/${encodeURIComponent(word)}`;
+export const WIKTIONARIES = { word: 'Simple English Wiktionary', phrase: 'Wiktionary' };
+
+/** `explanations` is empty if the dictionary does not have the word. */
+interface Found {
+  explanations: Explanation[];
+  url: string;
+}
 
 const getText = (element: Element): string => (element.textContent ?? '').replace(/\s+/g, ' ').trim();
 
@@ -49,7 +55,7 @@ export const parseExplanations = (html: string): Explanation[] => {
     const senses = [...element.children]
       .map(parseSense)
       .filter(
-        ({ full, example = '' }) => full && !SPECIALIST.test(full) && !NOT_FOR_CHILDREN.test(`${full} ${example}`)
+        ({ full, example = '' }) => full && !SPECIALIST.test(full) && !UNSUITABLE.test(`${full} ${example}`)
       )
       .map(({ full, example }) => ({ text: full.replace(GRAMMAR_NOTE, ''), example }))
       .filter(({ text }) => !FORM_OF.test(text))
@@ -60,10 +66,11 @@ export const parseExplanations = (html: string): Explanation[] => {
   return explanations.slice(0, MAX_KINDS);
 };
 
-const loaded = new Map<string, Explanation[]>();
+const loaded = new Map<string, Found>();
+const load = (url: string) => fetch(url, { signal: AbortSignal.timeout(TIMEOUT), referrerPolicy: 'no-referrer' });
 
-/** An empty list means that the dictionary does not have the word. Throws if it cannot be reached. */
-export const loadExplanations = async (word: string): Promise<Explanation[]> => {
+/** Throws if the dictionary cannot be reached. */
+export const loadExplanations = async (word: string): Promise<Found> => {
   const known = loaded.get(word);
   if (known) return known;
   const query = new URLSearchParams({
@@ -77,11 +84,75 @@ export const loadExplanations = async (word: string): Promise<Explanation[]> => 
     formatversion: '2',
     origin: '*',
   });
-  const response = await fetch(`${API}?${query}`, { signal: AbortSignal.timeout(TIMEOUT), referrerPolicy: 'no-referrer' });
+  const response = await load(`${API}?${query}`);
   if (!response.ok) throw new Error(`Wiktionary answered ${response.status}`);
   const answer = (await response.json()) as { parse?: { text?: string }; error?: { code?: string } };
   if (answer.error && answer.error.code !== 'missingtitle') throw new Error(`Wiktionary: ${answer.error.code}`);
-  const explanations = parseExplanations(answer.parse?.text ?? '');
-  loaded.set(word, explanations);
-  return explanations;
+  const found = {
+    explanations: parseExplanations(answer.parse?.text ?? ''),
+    url: `https://simple.wiktionary.org/wiki/${encodeURIComponent(word)}`,
+  };
+  loaded.set(word, found);
+  return found;
+};
+
+/** The names a phrase can have in the dictionary: "make up your mind" is "make up one's mind" there. */
+export const getPhraseNames = (phrase: string): string[] => {
+  const general = phrase.replace(/\b(?:yourself|myself)\b/g, 'oneself').replace(/\b(?:your|my)\b/g, "one's");
+  const shorter = [phrase, general].map(name => name.replace(/^(?:be|have|get|not|an?|the|do) /, ''));
+  const names = [
+    phrase,
+    general,
+    // One word alone would mean something else: "get home" is not "home"
+    ...shorter.filter(name => name.includes(' ')),
+    general.replace(/\bone's\b/, "someone's"),
+    general.replace(/\b(?:someone|something) /, ''),
+  ];
+  return [...new Set(names)];
+};
+
+/** "Used other than figuratively or idiomatically": says nothing about the phrase. */
+const NO_MEANING = /^used other than/i;
+
+const getPlainText = (html: string): string => {
+  const { body } = new DOMParser().parseFromString(html, 'text/html');
+  body.querySelectorAll('style, sup').forEach(element => element.remove());
+  return getText(body);
+};
+
+interface Definitions {
+  en?: { partOfSpeech: string; definitions: { definition: string; examples?: string[] }[] }[];
+}
+
+/** Like loadExplanations, for a phrase. */
+export const loadPhraseExplanations = async (phrase: string): Promise<Found> => {
+  const key = `phrase: ${phrase}`;
+  const known = loaded.get(key);
+  if (known) return known;
+  let found: Found = { explanations: [], url: '' };
+  for (const name of getPhraseNames(phrase)) {
+    const page = encodeURIComponent(name.replace(/ /g, '_'));
+    const response = await load(PHRASES_API + page);
+    if (response.status === 404) continue;
+    if (!response.ok) throw new Error(`Wiktionary answered ${response.status}`);
+    const explanations = (((await response.json()) as Definitions).en ?? [])
+      .map(({ partOfSpeech, definitions }) => ({
+        kind: partOfSpeech,
+        senses: definitions
+          .map(({ definition, examples = [] }) => ({
+            text: getPlainText(definition),
+            // Many are quotes from books: the shortest is the easiest
+            example: examples.map(getPlainText).filter(Boolean).sort((a, b) => a.length - b.length)[0],
+          }))
+          .filter(({ text, example = '' }) => text && !NO_MEANING.test(text) && !UNSUITABLE.test(`${text} ${example}`))
+          .slice(0, MAX_SENSES),
+      }))
+      .filter(({ senses }) => senses.length > 0)
+      .slice(0, MAX_KINDS);
+    if (explanations.length === 0) continue;
+    found = { explanations, url: `https://en.wiktionary.org/wiki/${page}` };
+    break;
+  }
+  loaded.set(key, found);
+  return found;
 };

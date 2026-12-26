@@ -1,0 +1,234 @@
+[
+  {
+    "id": "6305",
+    "items": [
+      {
+        "english": "There's something wrong with",
+        "ukrainian": "щось не так із",
+        "meaning": "It doesn't work as it should.",
+        "wrongMeanings": [
+          "Someone made a bad joke.",
+          "I don't agree with it."
+        ],
+        "choice": {
+          "situation": "You bought headphones yesterday, but you hear nothing in one ear.",
+          "line": "Hello. How can I help you?",
+          "reply": "There's something wrong with these headphones.",
+          "wrongReplies": [
+            "Can I get a refund for this nice day?",
+            "Can I exchange it for your help?"
+          ]
+        },
+        "talks": [
+          {
+            "line": "Is your computer OK?",
+            "reply": "No, there's something wrong with the screen."
+          },
+          {
+            "line": "Why are you back so soon?",
+            "reply": "There's something wrong with this lamp.",
+            "ukrainian": "Щось не так із цією лампою."
+          },
+          {
+            "line": "Did you order a taxi?",
+            "reply": "Not yet. There's something wrong with my phone."
+          },
+          {
+            "line": "Why is it so cold in here?",
+            "reply": "There's something wrong with the heating."
+          }
+        ]
+      },
+      {
+        "english": "Can I get a refund",
+        "ukrainian": "чи можна повернути гроші?",
+        "meaning": "I want to return it and get my money back.",
+        "wrongMeanings": [
+          "Can I borrow some money?",
+          "Can I pay by card?"
+        ],
+        "choice": {
+          "situation": "The toaster you bought doesn't work, and you don't want another one.",
+          "line": "Would you like a new toaster?",
+          "reply": "No, thank you. Can I get a refund?",
+          "wrongReplies": [
+            "Yes, please. Can I exchange it?",
+            "There's something wrong with your question."
+          ]
+        },
+        "talks": [
+          {
+            "line": "What can I do for you?",
+            "reply": "These shoes are broken. Can I get a refund?"
+          },
+          {
+            "line": "We can repair it for you.",
+            "reply": "No, thanks. Can I get a refund?",
+            "ukrainian": "Ні, дякую. Чи можна повернути гроші?"
+          },
+          {
+            "line": "The concert is canceled.",
+            "reply": "Oh no. Can I get a refund?"
+          },
+          {
+            "line": "Do you have the receipt?",
+            "reply": "Yes, here it is. Can I get a refund?"
+          }
+        ]
+      },
+      {
+        "english": "Can I exchange it",
+        "ukrainian": "чи можна це обміняти?",
+        "meaning": "I want to give it back and get another one.",
+        "wrongMeanings": [
+          "Can I keep it?",
+          "Can I pay later?"
+        ],
+        "choice": {
+          "situation": "The sweater you bought is too small. You want the same one, but bigger.",
+          "line": "Is there a problem with the sweater?",
+          "reply": "It's too small. Can I exchange it for a bigger one?",
+          "wrongReplies": [
+            "It's perfect. Can I get a refund?",
+            "There's something wrong with my arms."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Do you like your new bag?",
+            "reply": "Not really. Can I exchange it?"
+          },
+          {
+            "line": "This shirt was a present, right?",
+            "reply": "Yes, but it's too big. Can I exchange it?",
+            "ukrainian": "Так, але вона завелика. Чи можна її обміняти?"
+          },
+          {
+            "line": "We don't give refunds, sorry.",
+            "reply": "OK. Can I exchange it for something else?"
+          },
+          {
+            "line": "Is the book in English?",
+            "reply": "No, it's in French. Can I exchange it?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6306",
+    "items": [
+      {
+        "english": "I'm just looking",
+        "ukrainian": "я просто дивлюся",
+        "meaning": "I don't need help. I may not buy anything.",
+        "wrongMeanings": [
+          "I am searching for a lost thing.",
+          "I am a fair person."
+        ],
+        "choice": {
+          "situation": "You are in a clothes store. You don't want to buy anything yet.",
+          "line": "Can I help you find something?",
+          "reply": "No, thanks. I'm just looking.",
+          "wrongReplies": [
+            "Yes, I'll take it. What is it?",
+            "Do you have this in a different store?"
+          ]
+        },
+        "talks": [
+          {
+            "line": "Are you looking for something special?",
+            "reply": "Thanks, I'm just looking."
+          },
+          {
+            "line": "Do you need any help?",
+            "reply": "No, I'm just looking, thank you.",
+            "ukrainian": "Ні, я просто дивлюся, дякую."
+          },
+          {
+            "line": "Would you like to try it on?",
+            "reply": "Not now. I'm just looking."
+          },
+          {
+            "line": "What size do you need?",
+            "reply": "Oh, I'm just looking."
+          }
+        ]
+      },
+      {
+        "english": "Do you have this in",
+        "ukrainian": "чи є це у вас у (іншому розмірі, кольорі)",
+        "meaning": "I like it, but I need another size or color.",
+        "wrongMeanings": [
+          "Is this inside the box?",
+          "Is this thing yours?"
+        ],
+        "choice": {
+          "situation": "You like a T-shirt, but you wear a bigger size.",
+          "line": "That T-shirt looks good on you!",
+          "reply": "Thanks, but it's tight. Do you have this in a large?",
+          "wrongReplies": [
+            "Thanks, it's perfect. I'll take it.",
+            "I'm just looking at your nice shoes."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Do you like the jacket?",
+            "reply": "Yes. Do you have this in black?"
+          },
+          {
+            "line": "Those boots are very popular.",
+            "reply": "Do you have this in a smaller size?",
+            "ukrainian": "Чи є це у вас у меншому розмірі?"
+          },
+          {
+            "line": "How is the dress?",
+            "reply": "It's lovely. Do you have this in blue?"
+          },
+          {
+            "line": "Can I help you?",
+            "reply": "Yes, please. Do you have this in size ten?"
+          }
+        ]
+      },
+      {
+        "english": "I'll take it",
+        "ukrainian": "я це беру",
+        "meaning": "I want to buy it.",
+        "wrongMeanings": [
+          "I will steal it.",
+          "I will carry it for you."
+        ],
+        "choice": {
+          "situation": "You try on a coat. It fits, and the price is good. You want to buy it.",
+          "line": "So, how is the coat?",
+          "reply": "It's perfect. I'll take it.",
+          "wrongReplies": [
+            "It's too big. Do you have this in a small?",
+            "I don't need a coat. I'm just looking."
+          ]
+        },
+        "talks": [
+          {
+            "line": "This lamp is half price today.",
+            "reply": "Really? I'll take it!"
+          },
+          {
+            "line": "It's the last one we have.",
+            "reply": "Then I'll take it.",
+            "ukrainian": "Тоді я це беру."
+          },
+          {
+            "line": "The room is eighty dollars a night.",
+            "reply": "That's fine. I'll take it."
+          },
+          {
+            "line": "Does the hat fit?",
+            "reply": "Yes, it does. I'll take it."
+          }
+        ]
+      }
+    ]
+  }
+]

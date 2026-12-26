@@ -1,0 +1,1127 @@
+{
+  "id": "pronouns",
+  "title": "Pronouns – I, me, my, mine",
+  "group": "Basics",
+  "example": "This is my bag. It is mine.",
+  "keywords": "pronouns possessive this that these those he him his she her hers whose",
+  "badge": [
+    "me",
+    "my"
+  ],
+  "explanation": {
+    "gist": "The word changes with its place: I see him, and he sees me.",
+    "same": {
+      "ukrainian": "Вона любить свого собаку.",
+      "english": "She loves [her] dog."
+    },
+    "path": [
+      {
+        "when": "Who does it? Before the verb",
+        "word": "I",
+        "example": "I know her."
+      },
+      {
+        "when": "After a verb, or after “with” and “for”",
+        "word": "me",
+        "example": "She knows me."
+      },
+      {
+        "when": "Whose is it? Before a thing",
+        "word": "my",
+        "example": "This is my bag."
+      },
+      {
+        "when": "Whose is it? No thing after it",
+        "word": "mine",
+        "example": "This bag is mine."
+      }
+    ],
+    "uses": [
+      {
+        "title": "This: one thing here",
+        "examples": [
+          "This is my room."
+        ]
+      },
+      {
+        "title": "These: more things here",
+        "examples": [
+          "These are my shoes."
+        ]
+      },
+      {
+        "title": "That and those: over there",
+        "examples": [
+          "That is our house.",
+          "Those are my friends."
+        ]
+      },
+      {
+        "title": "A name: add 's",
+        "examples": [
+          "This is Tom's bike."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "All the forms",
+        "text": "I, me, my, mine. You, you, your, yours. He, him, his, his. She, her, her, hers. We, us, our, ours. They, them, their, theirs."
+      },
+      {
+        "title": "Its",
+        "text": "“Its” is for things and animals: The cat is washing its ears. “It's” means “it is”."
+      },
+      {
+        "title": "Your own things",
+        "text": "English says whose they are: I brush my teeth. He washes his hands."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Him is my friend.",
+        "right": "He is my friend.",
+        "why": "Before the verb it is “he”."
+      },
+      {
+        "wrong": "This is mine bag.",
+        "right": "This is my bag.",
+        "why": "Before a thing it is “my”."
+      },
+      {
+        "wrong": "This shoes are new.",
+        "right": "These shoes are new.",
+        "why": "More than one thing takes “these”."
+      },
+      {
+        "wrong": "I brush the teeth.",
+        "right": "I brush my teeth.",
+        "why": "English says whose teeth they are."
+      }
+    ],
+    "compare": {
+      "names": [
+        "My",
+        "Mine"
+      ],
+      "pairs": [
+        {
+          "own": "This is my coat.",
+          "ownWhy": "The thing stands after it.",
+          "other": "This coat is mine.",
+          "otherWhy": "No thing stands after it."
+        },
+        {
+          "own": "Is it your phone?",
+          "ownWhy": "The thing stands after it.",
+          "other": "Is this phone yours?",
+          "otherWhy": "No thing stands after it."
+        }
+      ]
+    },
+    "links": [
+      {
+        "topic": "to-be",
+        "text": "I am, he is, they are"
+      }
+    ]
+  },
+  "rules": {
+    "subj": "Before the verb, for who does it: I, he, she, we, they.",
+    "obj": "After a verb or a word like “with”: me, him, her, us, them.",
+    "poss": "Before a thing: my, your, his, her, our, their.",
+    "alone": "No thing stands after it, so “mine”, “yours”, “hers”, “ours” or “theirs”.",
+    "this": "One thing takes “this” or “that”.",
+    "these": "More than one thing takes “these” or “those”.",
+    "name": "To say whose it is, we add 's to the name: Tom's bike.",
+    "own": "“His” is for a man, “her” is for a woman, and “their” is for more people.",
+    "its": "“Its” shows whose it is. “It's” means “it is”."
+  },
+  "sort": [
+    {
+      "title": "I or me?",
+      "baskets": [
+        "I",
+        "me"
+      ],
+      "hints": [
+        "It stands before the verb.",
+        "It stands after a verb or a word like “with”."
+      ],
+      "items": [
+        {
+          "text": "_ like tea.",
+          "basket": 0
+        },
+        {
+          "text": "_ am at home.",
+          "basket": 0
+        },
+        {
+          "text": "_ have a cat.",
+          "basket": 0
+        },
+        {
+          "text": "_ can swim.",
+          "basket": 0
+        },
+        {
+          "text": "Call _ later.",
+          "basket": 1
+        },
+        {
+          "text": "Help _, please.",
+          "basket": 1
+        },
+        {
+          "text": "He knows _.",
+          "basket": 1
+        },
+        {
+          "text": "Come with _.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "My or mine?",
+      "baskets": [
+        "my",
+        "mine"
+      ],
+      "hints": [
+        "A thing stands after it.",
+        "No thing stands after it."
+      ],
+      "items": [
+        {
+          "text": "I like _ room.",
+          "basket": 0
+        },
+        {
+          "text": "Where is _ phone?",
+          "basket": 0
+        },
+        {
+          "text": "This is _ sister.",
+          "basket": 0
+        },
+        {
+          "text": "I love _ job.",
+          "basket": 0
+        },
+        {
+          "text": "This seat is _.",
+          "basket": 1
+        },
+        {
+          "text": "The red one is _.",
+          "basket": 1
+        },
+        {
+          "text": "Is this pen _?",
+          "basket": 1
+        },
+        {
+          "text": "That bag is _.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "This or these?",
+      "baskets": [
+        "this",
+        "these"
+      ],
+      "hints": [
+        "It is one thing.",
+        "It is more than one thing."
+      ],
+      "items": [
+        {
+          "text": "Take _ bag.",
+          "basket": 0
+        },
+        {
+          "text": "I like _ song.",
+          "basket": 0
+        },
+        {
+          "text": "Look at _ picture.",
+          "basket": 0
+        },
+        {
+          "text": "Read _ book.",
+          "basket": 0
+        },
+        {
+          "text": "Take _ bags.",
+          "basket": 1
+        },
+        {
+          "text": "I like _ songs.",
+          "basket": 1
+        },
+        {
+          "text": "Look at _ pictures.",
+          "basket": 1
+        },
+        {
+          "text": "Are _ shoes new?",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "_ is my best friend.",
+        "answer": "He",
+        "rule": "subj",
+        "wrong": [
+          {
+            "text": "Him",
+            "rule": "subj"
+          },
+          {
+            "text": "His",
+            "rule": "subj"
+          }
+        ]
+      },
+      {
+        "text": "I see _ every day.",
+        "answer": "her",
+        "rule": "obj",
+        "wrong": [
+          {
+            "text": "she",
+            "rule": "obj"
+          },
+          {
+            "text": "hers",
+            "rule": "obj"
+          }
+        ]
+      },
+      {
+        "text": "This is _ house.",
+        "answer": "our",
+        "rule": "poss",
+        "wrong": [
+          {
+            "text": "us",
+            "rule": "poss"
+          },
+          {
+            "text": "ours",
+            "rule": "poss"
+          }
+        ]
+      },
+      {
+        "text": "_ live in London.",
+        "answer": "They",
+        "rule": "subj",
+        "wrong": [
+          {
+            "text": "Them",
+            "rule": "subj"
+          },
+          {
+            "text": "Their",
+            "rule": "subj"
+          }
+        ]
+      },
+      {
+        "text": "Can you help _?",
+        "answer": "me",
+        "rule": "obj",
+        "wrong": [
+          {
+            "text": "I",
+            "rule": "obj"
+          },
+          {
+            "text": "my",
+            "rule": "obj"
+          }
+        ]
+      },
+      {
+        "text": "_ are my shoes.",
+        "answer": "These",
+        "rule": "these",
+        "wrong": [
+          {
+            "text": "This",
+            "rule": "these"
+          },
+          {
+            "text": "That",
+            "rule": "these"
+          }
+        ]
+      },
+      {
+        "text": "This is _ bike.",
+        "answer": "Tom's",
+        "rule": "name",
+        "wrong": [
+          {
+            "text": "Tom",
+            "rule": "name"
+          },
+          {
+            "text": "of Tom",
+            "rule": "name"
+          }
+        ]
+      },
+      {
+        "text": "Is this _ phone?",
+        "answer": "your",
+        "rule": "poss",
+        "wrong": [
+          {
+            "text": "you",
+            "rule": "poss"
+          },
+          {
+            "text": "yours",
+            "rule": "poss"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "This bag isn't _.",
+        "answer": "mine",
+        "rule": "alone",
+        "wrong": [
+          {
+            "text": "my",
+            "rule": "alone"
+          },
+          {
+            "text": "me",
+            "rule": "alone"
+          }
+        ]
+      },
+      {
+        "text": "Anna has a dog. She loves _ dog.",
+        "answer": "her",
+        "rule": "own",
+        "wrong": [
+          {
+            "text": "his",
+            "rule": "own"
+          },
+          {
+            "text": "hers",
+            "rule": "poss"
+          }
+        ]
+      },
+      {
+        "text": "We are going to the park. Come with _!",
+        "answer": "us",
+        "rule": "obj",
+        "wrong": [
+          {
+            "text": "we",
+            "rule": "obj"
+          },
+          {
+            "text": "our",
+            "rule": "obj"
+          }
+        ]
+      },
+      {
+        "text": "The cat is washing _ ears.",
+        "answer": "its",
+        "rule": "its",
+        "wrong": [
+          {
+            "text": "it's",
+            "rule": "its"
+          },
+          {
+            "text": "it",
+            "rule": "its"
+          }
+        ]
+      },
+      {
+        "text": "_ trees over there are very old.",
+        "answer": "Those",
+        "rule": "these",
+        "wrong": [
+          {
+            "text": "That",
+            "rule": "these"
+          },
+          {
+            "text": "This",
+            "rule": "these"
+          }
+        ]
+      },
+      {
+        "text": "Tom brushes _ teeth twice a day.",
+        "answer": "his",
+        "rule": "own",
+        "wrong": [
+          {
+            "text": "her",
+            "rule": "own"
+          },
+          {
+            "text": "him",
+            "rule": "poss"
+          }
+        ]
+      },
+      {
+        "text": "We have a blue car. The red car is _.",
+        "answer": "theirs",
+        "rule": "alone",
+        "wrong": [
+          {
+            "text": "their",
+            "rule": "alone"
+          },
+          {
+            "text": "them",
+            "rule": "alone"
+          }
+        ]
+      },
+      {
+        "text": "My sister and I were late, so Mom called _.",
+        "answer": "us",
+        "rule": "obj",
+        "wrong": [
+          {
+            "text": "we",
+            "rule": "obj"
+          },
+          {
+            "text": "our",
+            "rule": "obj"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "My phone is old, but _ is new.",
+        "answer": "yours",
+        "rule": "alone",
+        "wrong": [
+          {
+            "text": "your",
+            "rule": "alone"
+          },
+          {
+            "text": "you",
+            "rule": "alone"
+          }
+        ]
+      },
+      {
+        "text": "_ car is very fast.",
+        "answer": "My brother's",
+        "rule": "name",
+        "wrong": [
+          {
+            "text": "My brother",
+            "rule": "name"
+          },
+          {
+            "text": "My brothers",
+            "rule": "name"
+          }
+        ]
+      },
+      {
+        "text": "My parents sold _ house.",
+        "answer": "their",
+        "rule": "own",
+        "wrong": [
+          {
+            "text": "his",
+            "rule": "own"
+          },
+          {
+            "text": "theirs",
+            "rule": "poss"
+          }
+        ]
+      },
+      {
+        "text": "I know that girl, but I don't know _ name.",
+        "answer": "her",
+        "rule": "own",
+        "wrong": [
+          {
+            "text": "she",
+            "rule": "poss"
+          },
+          {
+            "text": "his",
+            "rule": "own"
+          }
+        ]
+      },
+      {
+        "text": "Look at the dog! _ playing with a ball.",
+        "answer": "It's",
+        "rule": "its",
+        "wrong": [
+          {
+            "text": "Its",
+            "rule": "its"
+          },
+          {
+            "text": "It",
+            "rule": "its"
+          }
+        ]
+      },
+      {
+        "text": "Which coat is _?",
+        "answer": "hers",
+        "rule": "alone",
+        "wrong": [
+          {
+            "text": "her",
+            "rule": "alone"
+          },
+          {
+            "text": "she",
+            "rule": "alone"
+          }
+        ]
+      },
+      {
+        "text": "_ was a great day!",
+        "answer": "That",
+        "rule": "this",
+        "wrong": [
+          {
+            "text": "Those",
+            "rule": "this"
+          },
+          {
+            "text": "These",
+            "rule": "this"
+          }
+        ]
+      },
+      {
+        "text": "Everybody likes Jack. _ is very kind.",
+        "answer": "He",
+        "rule": "subj",
+        "wrong": [
+          {
+            "text": "His",
+            "rule": "subj"
+          },
+          {
+            "text": "Him",
+            "rule": "subj"
+          }
+        ]
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "Him is my teacher.",
+        "wrong": "Him",
+        "right": [
+          "He"
+        ],
+        "rule": "subj"
+      },
+      {
+        "text": "I love she.",
+        "wrong": "she",
+        "right": [
+          "her"
+        ],
+        "rule": "obj"
+      },
+      {
+        "text": "This is mine bag.",
+        "wrong": "mine",
+        "right": [
+          "my"
+        ],
+        "rule": "poss"
+      },
+      {
+        "text": "These are my friends.",
+        "rule": "these"
+      },
+      {
+        "text": "This shoes are new.",
+        "wrong": "This",
+        "right": [
+          "These",
+          "Those"
+        ],
+        "rule": "these"
+      },
+      {
+        "text": "This book is my.",
+        "wrong": "my",
+        "right": [
+          "mine"
+        ],
+        "rule": "alone"
+      }
+    ],
+    [
+      {
+        "text": "It is the car of Tom.",
+        "wrong": "the car of Tom",
+        "right": [
+          "Tom's car"
+        ],
+        "rule": "name"
+      },
+      {
+        "text": "Can you call I later?",
+        "wrong": "I",
+        "right": [
+          "me"
+        ],
+        "rule": "obj"
+      },
+      {
+        "text": "The dog is eating it's food.",
+        "wrong": "it's",
+        "right": [
+          "its",
+          "his",
+          "her"
+        ],
+        "rule": "its"
+      },
+      {
+        "text": "Anna is washing her hair.",
+        "rule": "own"
+      },
+      {
+        "text": "They car is blue.",
+        "wrong": "They",
+        "right": [
+          "Their",
+          "The"
+        ],
+        "rule": "poss"
+      },
+      {
+        "text": "That are my books.",
+        "wrong": "That",
+        "right": [
+          "Those",
+          "These",
+          "They"
+        ],
+        "rule": "these"
+      }
+    ],
+    [
+      {
+        "text": "Is this pen your?",
+        "wrong": "your",
+        "right": [
+          "yours"
+        ],
+        "rule": "alone"
+      },
+      {
+        "text": "My sister lost his keys, and now she can't get in.",
+        "wrong": "his",
+        "right": [
+          "her"
+        ],
+        "rule": "own"
+      },
+      {
+        "text": "Anna and me are good friends.",
+        "wrong": "me",
+        "right": [
+          "I"
+        ],
+        "rule": "subj"
+      },
+      {
+        "text": "Our house is smaller than theirs.",
+        "rule": "alone"
+      },
+      {
+        "text": "I know they very well.",
+        "wrong": "they",
+        "right": [
+          "them"
+        ],
+        "rule": "obj"
+      },
+      {
+        "text": "My sister name is Emma.",
+        "wrong": "sister",
+        "right": [
+          "sister's"
+        ],
+        "rule": "name"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "My brother",
+        "options": [
+          "he",
+          "him",
+          "his"
+        ],
+        "lines": [
+          {
+            "text": "I have a brother. _ is ten.",
+            "gaps": [
+              {
+                "answers": [
+                  "He"
+                ],
+                "rule": "subj"
+              }
+            ]
+          },
+          {
+            "text": "I play with _ every day.",
+            "gaps": [
+              {
+                "answers": [
+                  "him"
+                ],
+                "rule": "obj"
+              }
+            ]
+          },
+          {
+            "text": "_ room is next to my room.",
+            "gaps": [
+              {
+                "answers": [
+                  "His"
+                ],
+                "rule": "poss"
+              }
+            ]
+          },
+          {
+            "text": "I love _ very much!",
+            "gaps": [
+              {
+                "answers": [
+                  "him"
+                ],
+                "rule": "obj"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "At the store",
+        "options": [
+          "this",
+          "these"
+        ],
+        "lines": [
+          {
+            "text": "Mom, look at _ shoes!",
+            "gaps": [
+              {
+                "answers": [
+                  "these"
+                ],
+                "rule": "these"
+              }
+            ]
+          },
+          {
+            "text": "And _ hat is nice too.",
+            "gaps": [
+              {
+                "answers": [
+                  "this"
+                ],
+                "rule": "this"
+              }
+            ]
+          },
+          {
+            "text": "Do you like _ color?",
+            "gaps": [
+              {
+                "answers": [
+                  "this"
+                ],
+                "rule": "this"
+              }
+            ]
+          },
+          {
+            "text": "I want _ red socks!",
+            "gaps": [
+              {
+                "answers": [
+                  "these"
+                ],
+                "rule": "these"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Whose bag is it?",
+        "options": [
+          "my",
+          "mine",
+          "your",
+          "yours"
+        ],
+        "lines": [
+          {
+            "text": "— Excuse me, you forgot something! Is this _ bag?",
+            "gaps": [
+              {
+                "answers": [
+                  "your"
+                ],
+                "rule": "poss"
+              }
+            ]
+          },
+          {
+            "text": "— No, _ bag is blue.",
+            "gaps": [
+              {
+                "answers": [
+                  "my"
+                ],
+                "rule": "poss"
+              }
+            ]
+          },
+          {
+            "text": "— And the small one? Is it _?",
+            "gaps": [
+              {
+                "answers": [
+                  "yours"
+                ],
+                "rule": "alone"
+              }
+            ]
+          },
+          {
+            "text": "— Yes, it is _. Thank you!",
+            "gaps": [
+              {
+                "answers": [
+                  "mine"
+                ],
+                "rule": "alone"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "At the sea",
+        "options": [
+          "we",
+          "us",
+          "they",
+          "them",
+          "their"
+        ],
+        "lines": [
+          {
+            "text": "My sister and I went to the sea. _ had a great time.",
+            "gaps": [
+              {
+                "answers": [
+                  "We"
+                ],
+                "rule": "subj"
+              }
+            ]
+          },
+          {
+            "text": "Tom and Anna came with _, and _ brought _ dog.",
+            "gaps": [
+              {
+                "answers": [
+                  "us"
+                ],
+                "rule": "obj"
+              },
+              {
+                "answers": [
+                  "they"
+                ],
+                "rule": "subj"
+              },
+              {
+                "answers": [
+                  "their"
+                ],
+                "rule": "own"
+              }
+            ]
+          },
+          {
+            "text": "We like _ very much.",
+            "gaps": [
+              {
+                "answers": [
+                  "them"
+                ],
+                "rule": "obj"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Our cat",
+        "options": [
+          "it",
+          "its",
+          "it's"
+        ],
+        "lines": [
+          {
+            "text": "This is our cat. _ black and white.",
+            "gaps": [
+              {
+                "answers": [
+                  "It's"
+                ],
+                "rule": "its"
+              }
+            ]
+          },
+          {
+            "text": "_ name is Max.",
+            "gaps": [
+              {
+                "answers": [
+                  "Its"
+                ],
+                "rule": "its"
+              }
+            ]
+          },
+          {
+            "text": "We found _ in the park.",
+            "gaps": [
+              {
+                "answers": [
+                  "it"
+                ],
+                "rule": "obj"
+              }
+            ]
+          },
+          {
+            "text": "And _ always hungry!",
+            "gaps": [
+              {
+                "answers": [
+                  "it's"
+                ],
+                "rule": "its"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Before we go home",
+        "options": [
+          "mine",
+          "his",
+          "him",
+          "theirs"
+        ],
+        "lines": [
+          {
+            "text": "— The black coat is _. I bought it last week.",
+            "gaps": [
+              {
+                "answers": [
+                  "mine"
+                ],
+                "rule": "alone"
+              }
+            ]
+          },
+          {
+            "text": "— And the big one is Jack's. Please give it to _.",
+            "gaps": [
+              {
+                "answers": [
+                  "him"
+                ],
+                "rule": "obj"
+              }
+            ]
+          },
+          {
+            "text": "— Is this _ hat too?",
+            "gaps": [
+              {
+                "answers": [
+                  "his"
+                ],
+                "rule": "poss"
+              }
+            ]
+          },
+          {
+            "text": "— No, my parents left it here. It is _.",
+            "gaps": [
+              {
+                "answers": [
+                  "theirs"
+                ],
+                "rule": "alone"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

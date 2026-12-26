@@ -1,0 +1,1417 @@
+{
+  "id": "polite-questions",
+  "title": "Polite questions – Could you tell me…?",
+  "group": "More",
+  "example": "Could you tell me where the station is?",
+  "keywords": "indirect questions do you know if whether polite could you",
+  "badge": [
+    "Could you?"
+  ],
+  "explanation": {
+    "gist": "We begin with some polite words, and then the question looks like a usual sentence.",
+    "same": {
+      "ukrainian": "Скажіть, будь ласка, де вокзал?",
+      "english": "Could you tell me where the station [is]?"
+    },
+    "path": [
+      {
+        "when": "There is a question word",
+        "word": "where, when, how",
+        "example": "Do you know when the shop opens?"
+      },
+      {
+        "when": "The answer is yes or no",
+        "word": "if",
+        "example": "Could you tell me if this bus goes to the airport?"
+      }
+    ],
+    "uses": [
+      {
+        "title": "We ask a stranger",
+        "examples": [
+          "Excuse me, could you tell me what time it is?"
+        ]
+      },
+      {
+        "title": "We are not sure that the person knows",
+        "examples": [
+          "Do you know where Emma lives?"
+        ]
+      },
+      {
+        "title": "We say what we don't know",
+        "examples": [
+          "I don't know why he is angry.",
+          "I wonder if she likes me."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "The order",
+        "text": "First the person or thing, then the verb: where he is, not where is he."
+      },
+      {
+        "title": "No “do”",
+        "text": "“Do”, “does” and “did” go away, and the verb changes: where she lives, when it started."
+      },
+      {
+        "title": "If or whether",
+        "text": "Both are right: I don't know if he is here. I don't know whether he is here."
+      },
+      {
+        "title": "The question mark",
+        "text": "It stands there only if the first words are a question: Do you know…? But: I don't know where it is."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Could you tell me where is the station?",
+        "right": "Could you tell me where the station is?",
+        "why": "First the station, then “is”."
+      },
+      {
+        "wrong": "Do you know where does she live?",
+        "right": "Do you know where she lives?",
+        "why": "There is no “does”, so the verb has -s."
+      },
+      {
+        "wrong": "Do you know does he speak English?",
+        "right": "Do you know if he speaks English?",
+        "why": "The answer is yes or no, so “if”."
+      }
+    ],
+    "compare": {
+      "names": [
+        "Polite",
+        "Direct"
+      ],
+      "pairs": [
+        {
+          "own": "Could you tell me how much this costs?",
+          "ownWhy": "Polite words come first, so there is no “does”.",
+          "other": "How much does this cost?",
+          "otherWhy": "It is a usual question, so “does”."
+        },
+        {
+          "own": "Do you know where Tom is?",
+          "ownWhy": "First Tom, then “is”.",
+          "other": "Where is Tom?",
+          "otherWhy": "First “is”, then Tom."
+        }
+      ]
+    },
+    "links": [
+      {
+        "topic": "reported-speech",
+        "text": "She asked where I lived"
+      },
+      {
+        "topic": "word-order",
+        "text": "The order of words"
+      }
+    ]
+  },
+  "rules": {
+    "order": "After polite words the order is usual: first the person or thing, then the verb.",
+    "nodo": "After polite words there is no “do”, “does” or “did”.",
+    "if": "The answer is yes or no, so “if” joins the two parts.",
+    "ends": "There is no “does”, so the verb itself has -s with he, she or it.",
+    "polite": "“Could you…?” is a polite way to ask. After it the verb has no ending and no “to”.",
+    "past": "There is no “did”, so the verb itself is in the past."
+  },
+  "sort": [
+    {
+      "title": "Polite or direct?",
+      "baskets": [
+        "Polite",
+        "Direct"
+      ],
+      "hints": [
+        "Some polite words come first.",
+        "The question begins at once."
+      ],
+      "items": [
+        {
+          "text": "Could you tell me your name?",
+          "basket": 0
+        },
+        {
+          "text": "Do you know what time it is?",
+          "basket": 0
+        },
+        {
+          "text": "Could you tell me where Tom is?",
+          "basket": 0
+        },
+        {
+          "text": "Do you know when it starts?",
+          "basket": 0
+        },
+        {
+          "text": "What is your name?",
+          "basket": 1
+        },
+        {
+          "text": "What time is it?",
+          "basket": 1
+        },
+        {
+          "text": "Where is Tom?",
+          "basket": 1
+        },
+        {
+          "text": "When does it start?",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Which order is right?",
+      "baskets": [
+        "After “Do you know”",
+        "A question of its own"
+      ],
+      "hints": [
+        "First the person, then the verb.",
+        "The verb or “does” stands before the person."
+      ],
+      "items": [
+        {
+          "text": "… where he is?",
+          "basket": 0
+        },
+        {
+          "text": "… what she wants?",
+          "basket": 0
+        },
+        {
+          "text": "… when they left?",
+          "basket": 0
+        },
+        {
+          "text": "… how old it is?",
+          "basket": 0
+        },
+        {
+          "text": "… where is he?",
+          "basket": 1
+        },
+        {
+          "text": "… what does she want?",
+          "basket": 1
+        },
+        {
+          "text": "… when did they leave?",
+          "basket": 1
+        },
+        {
+          "text": "… how old is it?",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "If or where?",
+      "baskets": [
+        "if",
+        "where"
+      ],
+      "hints": [
+        "The answer is yes or no.",
+        "The answer is a place."
+      ],
+      "items": [
+        {
+          "text": "Do you know _ he is married?",
+          "basket": 0
+        },
+        {
+          "text": "Could you tell me _ it is free?",
+          "basket": 0
+        },
+        {
+          "text": "I wonder _ she likes fish.",
+          "basket": 0
+        },
+        {
+          "text": "Do you know _ the shop is open?",
+          "basket": 0
+        },
+        {
+          "text": "Do you know _ he lives?",
+          "basket": 1
+        },
+        {
+          "text": "Could you tell me _ the exit is?",
+          "basket": 1
+        },
+        {
+          "text": "I wonder _ my keys are.",
+          "basket": 1
+        },
+        {
+          "text": "Do you know _ I can buy milk?",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "Could you tell me where _?",
+        "answer": "the bank is",
+        "rule": "order",
+        "wrong": [
+          {
+            "text": "is the bank",
+            "rule": "order"
+          },
+          {
+            "text": "the bank",
+            "rule": "order"
+          },
+          {
+            "text": "does the bank",
+            "rule": "nodo"
+          }
+        ]
+      },
+      {
+        "text": "Do you know what time _?",
+        "answer": "it is",
+        "rule": "order",
+        "wrong": [
+          {
+            "text": "is it",
+            "rule": "order"
+          },
+          {
+            "text": "does it",
+            "rule": "nodo"
+          },
+          {
+            "text": "it does",
+            "rule": "nodo"
+          }
+        ]
+      },
+      {
+        "text": "Do you know where _?",
+        "answer": "she lives",
+        "rule": "nodo",
+        "wrong": [
+          {
+            "text": "does she live",
+            "rule": "nodo"
+          },
+          {
+            "text": "she live",
+            "rule": "ends"
+          },
+          {
+            "text": "lives she",
+            "rule": "order"
+          }
+        ]
+      },
+      {
+        "text": "Could you _ me, please?",
+        "answer": "help",
+        "rule": "polite",
+        "wrong": [
+          {
+            "text": "to help",
+            "rule": "polite"
+          },
+          {
+            "text": "helping",
+            "rule": "polite"
+          },
+          {
+            "text": "helps",
+            "rule": "polite"
+          }
+        ]
+      },
+      {
+        "text": "Do you know who _?",
+        "answer": "that man is",
+        "rule": "order",
+        "wrong": [
+          {
+            "text": "is that man",
+            "rule": "order"
+          },
+          {
+            "text": "that man",
+            "rule": "order"
+          },
+          {
+            "text": "does that man",
+            "rule": "nodo"
+          }
+        ]
+      },
+      {
+        "text": "Could you tell me _ this seat is free?",
+        "answer": "if",
+        "rule": "if",
+        "wrong": [
+          {
+            "text": "that",
+            "rule": "if"
+          },
+          {
+            "text": "what",
+            "rule": "if"
+          },
+          {
+            "text": "nothing",
+            "rule": "if"
+          }
+        ]
+      },
+      {
+        "text": "I don't know where _.",
+        "answer": "my phone is",
+        "rule": "order",
+        "wrong": [
+          {
+            "text": "is my phone",
+            "rule": "order"
+          },
+          {
+            "text": "my phone",
+            "rule": "order"
+          },
+          {
+            "text": "does my phone",
+            "rule": "nodo"
+          }
+        ]
+      },
+      {
+        "text": "Do you know when the train _?",
+        "answer": "leaves",
+        "rule": "ends",
+        "wrong": [
+          {
+            "text": "leave",
+            "rule": "ends"
+          },
+          {
+            "text": "does leave",
+            "rule": "nodo"
+          },
+          {
+            "text": "does it leave",
+            "rule": "nodo"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "Do you know _ he speaks English?",
+        "answer": "if",
+        "rule": "if",
+        "wrong": [
+          {
+            "text": "does",
+            "rule": "if"
+          },
+          {
+            "text": "that",
+            "rule": "if"
+          },
+          {
+            "text": "nothing",
+            "rule": "if"
+          }
+        ]
+      },
+      {
+        "text": "Could you tell me how much _?",
+        "answer": "this costs",
+        "rule": "nodo",
+        "wrong": [
+          {
+            "text": "does this cost",
+            "rule": "nodo"
+          },
+          {
+            "text": "costs this",
+            "rule": "order"
+          },
+          {
+            "text": "this cost",
+            "rule": "ends"
+          }
+        ]
+      },
+      {
+        "text": "Do you know why _?",
+        "answer": "she is crying",
+        "rule": "order",
+        "wrong": [
+          {
+            "text": "is she crying",
+            "rule": "order"
+          },
+          {
+            "text": "she crying",
+            "rule": "order"
+          },
+          {
+            "text": "does she cry",
+            "rule": "nodo"
+          }
+        ]
+      },
+      {
+        "text": "Do you know when _ yesterday?",
+        "answer": "they left",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "did they leave",
+            "rule": "nodo"
+          },
+          {
+            "text": "they leave",
+            "rule": "past"
+          },
+          {
+            "text": "left they",
+            "rule": "order"
+          }
+        ]
+      },
+      {
+        "text": "I don't know what _.",
+        "answer": "he wants",
+        "rule": "nodo",
+        "wrong": [
+          {
+            "text": "does he want",
+            "rule": "nodo"
+          },
+          {
+            "text": "he want",
+            "rule": "ends"
+          },
+          {
+            "text": "wants he",
+            "rule": "order"
+          }
+        ]
+      },
+      {
+        "text": "Could you tell me where I _ a ticket?",
+        "answer": "can buy",
+        "rule": "order",
+        "wrong": [
+          {
+            "text": "can to buy",
+            "rule": "order"
+          },
+          {
+            "text": "do buy",
+            "rule": "nodo"
+          },
+          {
+            "text": "buying",
+            "rule": "order"
+          }
+        ]
+      },
+      {
+        "text": "Do you know how old _?",
+        "answer": "this house is",
+        "rule": "order",
+        "wrong": [
+          {
+            "text": "is this house",
+            "rule": "order"
+          },
+          {
+            "text": "this house",
+            "rule": "order"
+          },
+          {
+            "text": "does this house",
+            "rule": "nodo"
+          }
+        ]
+      },
+      {
+        "text": "I wonder _ it will rain.",
+        "answer": "if",
+        "rule": "if",
+        "wrong": [
+          {
+            "text": "that",
+            "rule": "if"
+          },
+          {
+            "text": "will",
+            "rule": "if"
+          },
+          {
+            "text": "what",
+            "rule": "if"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "Do you know _ she has a car?",
+        "answer": "whether",
+        "rule": "if",
+        "wrong": [
+          {
+            "text": "has",
+            "rule": "if"
+          },
+          {
+            "text": "that",
+            "rule": "if"
+          },
+          {
+            "text": "does",
+            "rule": "if"
+          }
+        ]
+      },
+      {
+        "text": "Could you tell me what this word _?",
+        "answer": "means",
+        "rule": "ends",
+        "wrong": [
+          {
+            "text": "mean",
+            "rule": "ends"
+          },
+          {
+            "text": "does mean",
+            "rule": "nodo"
+          },
+          {
+            "text": "is mean",
+            "rule": "order"
+          }
+        ]
+      },
+      {
+        "text": "Do you remember where _ the car?",
+        "answer": "we parked",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "did we park",
+            "rule": "nodo"
+          },
+          {
+            "text": "we park",
+            "rule": "past"
+          },
+          {
+            "text": "parked we",
+            "rule": "order"
+          }
+        ]
+      },
+      {
+        "text": "Would you mind telling me how old _?",
+        "answer": "you are",
+        "rule": "order",
+        "wrong": [
+          {
+            "text": "are you",
+            "rule": "order"
+          },
+          {
+            "text": "do you",
+            "rule": "nodo"
+          },
+          {
+            "text": "you do",
+            "rule": "nodo"
+          }
+        ]
+      },
+      {
+        "text": "I have no idea why _ so late.",
+        "answer": "he came",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "did he come",
+            "rule": "nodo"
+          },
+          {
+            "text": "came he",
+            "rule": "order"
+          },
+          {
+            "text": "did he came",
+            "rule": "nodo"
+          }
+        ]
+      },
+      {
+        "text": "Could you tell me how long _?",
+        "answer": "the film is",
+        "rule": "order",
+        "wrong": [
+          {
+            "text": "is the film",
+            "rule": "order"
+          },
+          {
+            "text": "does the film",
+            "rule": "nodo"
+          },
+          {
+            "text": "the film does",
+            "rule": "nodo"
+          }
+        ]
+      },
+      {
+        "text": "Do you know if the museum _ on Sundays?",
+        "answer": "opens",
+        "rule": "ends",
+        "wrong": [
+          {
+            "text": "open",
+            "rule": "ends"
+          },
+          {
+            "text": "does open",
+            "rule": "nodo"
+          },
+          {
+            "text": "is open it",
+            "rule": "order"
+          }
+        ]
+      },
+      {
+        "text": "I'd like to know what _ yesterday.",
+        "answer": "happened",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "did happen",
+            "rule": "nodo"
+          },
+          {
+            "text": "happens",
+            "rule": "past"
+          },
+          {
+            "text": "did it happen",
+            "rule": "nodo"
+          }
+        ]
+      }
+    ]
+  ],
+  "change": [
+    [
+      {
+        "task": "start",
+        "from": "Do you know: where is Tom?",
+        "about": "Do you know",
+        "to": [
+          "Do you know where Tom is?"
+        ],
+        "extra": [
+          "does",
+          "if"
+        ],
+        "rule": "order"
+      },
+      {
+        "task": "start",
+        "from": "Could you tell me: what time is it?",
+        "about": "Could you tell me",
+        "to": [
+          "Could you tell me what time it is?"
+        ],
+        "extra": [
+          "does",
+          "if"
+        ],
+        "rule": "order"
+      },
+      {
+        "task": "start",
+        "from": "Do you know: where does she live?",
+        "about": "Do you know",
+        "to": [
+          "Do you know where she lives?"
+        ],
+        "extra": [
+          "does",
+          "live"
+        ],
+        "rule": "nodo"
+      },
+      {
+        "task": "start",
+        "from": "Could you tell me: is this seat free?",
+        "about": "Could you tell me",
+        "to": [
+          "Could you tell me if this seat is free?"
+        ],
+        "extra": [
+          "does",
+          "that"
+        ],
+        "rule": "if"
+      },
+      {
+        "task": "start",
+        "from": "Do you know: who is that girl?",
+        "about": "Do you know",
+        "to": [
+          "Do you know who that girl is?"
+        ],
+        "extra": [
+          "does",
+          "if"
+        ],
+        "rule": "order"
+      },
+      {
+        "task": "start",
+        "from": "Could you tell me: how much is this bag?",
+        "about": "Could you tell me",
+        "to": [
+          "Could you tell me how much this bag is?"
+        ],
+        "extra": [
+          "does",
+          "if"
+        ],
+        "rule": "order"
+      }
+    ],
+    [
+      {
+        "task": "start",
+        "from": "Do you know: when does the shop open?",
+        "about": "Do you know",
+        "to": [
+          "Do you know when the shop opens?"
+        ],
+        "extra": [
+          "does",
+          "open"
+        ],
+        "rule": "ends"
+      },
+      {
+        "task": "start",
+        "from": "Could you tell me: does this bus go to the airport?",
+        "about": "Could you tell me",
+        "to": [
+          "Could you tell me if this bus goes to the airport?"
+        ],
+        "extra": [
+          "does",
+          "go"
+        ],
+        "rule": "if"
+      },
+      {
+        "task": "start",
+        "from": "Do you know: why is he angry?",
+        "about": "Do you know",
+        "to": [
+          "Do you know why he is angry?"
+        ],
+        "extra": [
+          "does",
+          "if"
+        ],
+        "rule": "order"
+      },
+      {
+        "task": "start",
+        "from": "I don't know: what does he want?",
+        "about": "I don't know",
+        "to": [
+          "I don't know what he wants."
+        ],
+        "extra": [
+          "does",
+          "want"
+        ],
+        "rule": "nodo"
+      },
+      {
+        "task": "start",
+        "from": "Do you know: where did they go?",
+        "about": "Do you know",
+        "to": [
+          "Do you know where they went?"
+        ],
+        "extra": [
+          "did",
+          "go"
+        ],
+        "rule": "past"
+      },
+      {
+        "task": "start",
+        "from": "Could you tell me: where can I buy water?",
+        "about": "Could you tell me",
+        "to": [
+          "Could you tell me where I can buy water?"
+        ],
+        "extra": [
+          "do",
+          "if"
+        ],
+        "rule": "order"
+      }
+    ],
+    [
+      {
+        "task": "start",
+        "from": "Do you know: is she at home?",
+        "about": "Do you know",
+        "to": [
+          "Do you know if she is at home?",
+          "Do you know whether she is at home?"
+        ],
+        "rule": "if"
+      },
+      {
+        "task": "start",
+        "from": "Could you tell me: what does this word mean?",
+        "about": "Could you tell me",
+        "to": [
+          "Could you tell me what this word means?"
+        ],
+        "rule": "nodo"
+      },
+      {
+        "task": "start",
+        "from": "I wonder: where is my bag?",
+        "about": "I wonder",
+        "to": [
+          "I wonder where my bag is."
+        ],
+        "rule": "order"
+      },
+      {
+        "task": "start",
+        "from": "Do you know: when did the film start?",
+        "about": "Do you know",
+        "to": [
+          "Do you know when the film started?"
+        ],
+        "rule": "past"
+      },
+      {
+        "task": "start",
+        "from": "Could you tell me: does he work here?",
+        "about": "Could you tell me",
+        "to": [
+          "Could you tell me if he works here?",
+          "Could you tell me whether he works here?"
+        ],
+        "rule": "if"
+      },
+      {
+        "task": "start",
+        "from": "I don't know: how old is she?",
+        "about": "I don't know",
+        "to": [
+          "I don't know how old she is."
+        ],
+        "rule": "order"
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "Could you tell me where is the station?",
+        "wrong": "is the station",
+        "right": [
+          "the station is"
+        ],
+        "rule": "order"
+      },
+      {
+        "text": "Do you know where does she live?",
+        "wrong": "does she live",
+        "right": [
+          "she lives"
+        ],
+        "rule": "nodo"
+      },
+      {
+        "text": "Do you know what time it is?",
+        "rule": "order"
+      },
+      {
+        "text": "Could you to help me?",
+        "wrong": "to help",
+        "right": [
+          "help"
+        ],
+        "rule": "polite"
+      },
+      {
+        "text": "Do you know who is that man?",
+        "wrong": "is that man",
+        "right": [
+          "that man is"
+        ],
+        "rule": "order"
+      },
+      {
+        "text": "I don't know where is my phone.",
+        "wrong": "is my phone",
+        "right": [
+          "my phone is"
+        ],
+        "rule": "order"
+      }
+    ],
+    [
+      {
+        "text": "Do you know does he speak English?",
+        "wrong": "does he speak",
+        "right": [
+          "if he speaks",
+          "whether he speaks"
+        ],
+        "rule": "if"
+      },
+      {
+        "text": "Could you tell me how much this costs?",
+        "rule": "nodo"
+      },
+      {
+        "text": "Do you know when the train leave?",
+        "wrong": "leave",
+        "right": [
+          "leaves"
+        ],
+        "rule": "ends"
+      },
+      {
+        "text": "Do you know where did they go?",
+        "wrong": "did they go",
+        "right": [
+          "they went"
+        ],
+        "rule": "past"
+      },
+      {
+        "text": "I don't know why is she sad.",
+        "wrong": "is she",
+        "right": [
+          "she is"
+        ],
+        "rule": "order"
+      },
+      {
+        "text": "Could you tell me where can I sit?",
+        "wrong": "can I",
+        "right": [
+          "I can"
+        ],
+        "rule": "order"
+      }
+    ],
+    [
+      {
+        "text": "I wonder what does it mean.",
+        "wrong": "does it mean",
+        "right": [
+          "it means"
+        ],
+        "rule": "nodo"
+      },
+      {
+        "text": "Do you remember when did we meet?",
+        "wrong": "did we meet",
+        "right": [
+          "we met"
+        ],
+        "rule": "past"
+      },
+      {
+        "text": "I have no idea where he is.",
+        "rule": "order"
+      },
+      {
+        "text": "Could you tell me it is far?",
+        "wrong": "it is",
+        "right": [
+          "if it is",
+          "whether it is"
+        ],
+        "rule": "if"
+      },
+      {
+        "text": "Do you know how old is this tree?",
+        "wrong": "is this tree",
+        "right": [
+          "this tree is"
+        ],
+        "rule": "order"
+      },
+      {
+        "text": "Do you know if the shop open today?",
+        "wrong": "open",
+        "right": [
+          "opens",
+          "is open"
+        ],
+        "rule": "ends"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "A tourist",
+        "lines": [
+          {
+            "text": "— Excuse me, could you tell me where the museum _?",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "is"
+                ],
+                "rule": "order"
+              }
+            ]
+          },
+          {
+            "text": "— Yes, it is over there. Do you know when it _?",
+            "gaps": [
+              {
+                "verb": "open",
+                "answers": [
+                  "opens"
+                ],
+                "rule": "ends"
+              }
+            ]
+          },
+          {
+            "text": "— At ten. Could you tell me how much a ticket _?",
+            "gaps": [
+              {
+                "verb": "cost",
+                "answers": [
+                  "costs"
+                ],
+                "rule": "ends"
+              }
+            ]
+          },
+          {
+            "text": "— Five dollars. Could you _ me the way?",
+            "gaps": [
+              {
+                "verb": "show",
+                "answers": [
+                  "show"
+                ],
+                "rule": "polite"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The new girl",
+        "lines": [
+          {
+            "text": "— Do you know who that girl _?",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "is"
+                ],
+                "rule": "order"
+              }
+            ]
+          },
+          {
+            "text": "— That is Anna. I don't know where she _.",
+            "gaps": [
+              {
+                "verb": "live",
+                "answers": [
+                  "lives"
+                ],
+                "rule": "ends"
+              }
+            ]
+          },
+          {
+            "text": "— Do you know if she _ English?",
+            "gaps": [
+              {
+                "verb": "speak",
+                "answers": [
+                  "speaks"
+                ],
+                "rule": "ends"
+              }
+            ]
+          },
+          {
+            "text": "— Yes, she does. Could you _ her to our party?",
+            "gaps": [
+              {
+                "verb": "invite",
+                "answers": [
+                  "invite"
+                ],
+                "rule": "polite"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Where is the cat?",
+        "lines": [
+          {
+            "text": "— Do you know where the cat _ now?",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "is"
+                ],
+                "rule": "order"
+              }
+            ]
+          },
+          {
+            "text": "— No. I don't know when she _ out last night.",
+            "gaps": [
+              {
+                "verb": "go",
+                "answers": [
+                  "went"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "— I wonder _ she is hungry.",
+            "gaps": [
+              {
+                "verb": "if / that",
+                "answers": [
+                  "if",
+                  "whether"
+                ],
+                "rule": "if"
+              }
+            ]
+          },
+          {
+            "text": "— Look, she is on the roof! I wonder how she _ up there yesterday.",
+            "gaps": [
+              {
+                "verb": "get",
+                "answers": [
+                  "got"
+                ],
+                "rule": "past"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "At the hotel",
+        "lines": [
+          {
+            "text": "— Could you tell me what time breakfast _?",
+            "gaps": [
+              {
+                "verb": "start",
+                "answers": [
+                  "starts"
+                ],
+                "rule": "ends"
+              }
+            ]
+          },
+          {
+            "text": "— At seven. Do you know how long you _ staying?",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "are"
+                ],
+                "rule": "order"
+              }
+            ]
+          },
+          {
+            "text": "— Three nights. Could you tell me _ there is a pool?",
+            "gaps": [
+              {
+                "verb": "if / that",
+                "answers": [
+                  "if",
+                  "whether"
+                ],
+                "rule": "if"
+              }
+            ]
+          },
+          {
+            "text": "— Yes. Could you _ your name here, please?",
+            "gaps": [
+              {
+                "verb": "write",
+                "answers": [
+                  "write"
+                ],
+                "rule": "polite"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "The lost wallet",
+        "lines": [
+          {
+            "text": "— Do you remember where you _ your wallet yesterday?",
+            "gaps": [
+              {
+                "verb": "leave",
+                "answers": [
+                  "left"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "— No. I have no idea what _ to it last night.",
+            "gaps": [
+              {
+                "verb": "happen",
+                "answers": [
+                  "happened"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "— Do you know _ there was any money in it?",
+            "gaps": [
+              {
+                "verb": "if / that",
+                "answers": [
+                  "if",
+                  "whether"
+                ],
+                "rule": "if"
+              }
+            ]
+          },
+          {
+            "text": "— Yes, a little. Could you _ me look for it?",
+            "gaps": [
+              {
+                "verb": "help",
+                "answers": [
+                  "help"
+                ],
+                "rule": "polite"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A phone call",
+        "lines": [
+          {
+            "text": "— Hello. Could you tell me who _ speaking?",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "is"
+                ],
+                "rule": "order"
+              }
+            ]
+          },
+          {
+            "text": "— It is Jack. I wonder _ Emma is at home.",
+            "gaps": [
+              {
+                "verb": "if / that",
+                "answers": [
+                  "if",
+                  "whether"
+                ],
+                "rule": "if"
+              }
+            ]
+          },
+          {
+            "text": "— She is out. I don't know when she _ this morning.",
+            "gaps": [
+              {
+                "verb": "leave",
+                "answers": [
+                  "left"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "— Do you know where she usually _ lunch?",
+            "gaps": [
+              {
+                "verb": "have",
+                "answers": [
+                  "has"
+                ],
+                "rule": "ends"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

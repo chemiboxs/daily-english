@@ -1,4 +1,5 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
+import { useBackToClose } from '../hooks/useBackToClose';
 
 interface ModalProps {
   /** Id of the element that names the window for screen readers. */
@@ -19,7 +20,7 @@ const PLACEMENTS = {
   right: { overlay: 'justify-end', panel: 'side-panel md:max-w-[480px]' },
 };
 
-/** Dialog window: closes on Escape and backdrop click, keeps focus inside and gives it back when closed. */
+/** Dialog window: closes on Escape, Back and backdrop click, keeps focus inside and gives it back when closed. */
 export const Modal: React.FC<ModalProps> = ({ labelledBy, onClose, placement = 'center', children }) => {
   const overlayRef = useRef<HTMLDivElement>(null);
   const panelRef = useRef<HTMLDivElement>(null);
@@ -28,9 +29,12 @@ export const Modal: React.FC<ModalProps> = ({ labelledBy, onClose, placement = '
     onCloseRef.current = onClose;
   });
 
+  useBackToClose(onClose);
+  // Before a field of the window takes the focus
+  const [previouslyFocused] = useState(() => document.activeElement);
+
   useEffect(() => {
-    const previouslyFocused = document.activeElement;
-    panelRef.current?.focus();
+    if (!panelRef.current?.contains(document.activeElement)) panelRef.current?.focus({ preventScroll: true });
 
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
@@ -53,9 +57,10 @@ export const Modal: React.FC<ModalProps> = ({ labelledBy, onClose, placement = '
     document.addEventListener('keydown', handleKeyDown);
     return () => {
       document.removeEventListener('keydown', handleKeyDown);
-      if (previouslyFocused instanceof HTMLElement) previouslyFocused.focus();
+      // The page under the window stays where it was
+      if (previouslyFocused instanceof HTMLElement) previouslyFocused.focus({ preventScroll: true });
     };
-  }, []);
+  }, [previouslyFocused]);
 
   return (
     <div

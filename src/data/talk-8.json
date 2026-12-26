@@ -1,0 +1,237 @@
+[
+  {
+    "id": "6313",
+    "items": [
+      {
+        "english": "Can I get",
+        "ukrainian": "можна мені",
+        "tip": "Так замовляють у США. Ввічливо, якщо додати “please”.",
+        "meaning": "I'd like to order this.",
+        "wrongMeanings": [
+          "May I go in?",
+          "Can I buy a house?"
+        ],
+        "choice": {
+          "situation": "You are in a café, and you want a coffee.",
+          "line": "Hi! What would you like?",
+          "reply": "Can I get a coffee, please?",
+          "wrongReplies": [
+            "Is it to go? Yes, I'm a coffee.",
+            "Can we get the check? I just came in."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Are you ready to order?",
+            "reply": "Yes. Can I get the soup, please?"
+          },
+          {
+            "line": "Anything to drink?",
+            "reply": "Can I get some water?",
+            "ukrainian": "Можна мені води?"
+          },
+          {
+            "line": "Next, please!",
+            "reply": "Hi. Can I get two tickets?"
+          },
+          {
+            "line": "Would you like something else?",
+            "reply": "Can I get another fork, please?"
+          }
+        ]
+      },
+      {
+        "english": "to go",
+        "ukrainian": "із собою (навинос)",
+        "tip": "У США питають “For here or to go?”, у Британії — “Eat in or take away?”",
+        "meaning": "I'll take it with me and eat it somewhere else.",
+        "wrongMeanings": [
+          "It is time to leave.",
+          "I'm going there by car."
+        ],
+        "choice": {
+          "situation": "You buy a coffee, but you want to drink it in the park.",
+          "line": "For here or to go?",
+          "reply": "To go, please.",
+          "wrongReplies": [
+            "Can we get the check? I'm in the park.",
+            "Can I get a table for the coffee?"
+          ]
+        },
+        "talks": [
+          {
+            "line": "Will you eat here?",
+            "reply": "No, I'd like it to go."
+          },
+          {
+            "line": "Would you like a box for the pizza?",
+            "reply": "Yes, please. I'll take the rest to go.",
+            "ukrainian": "Так, будь ласка. Решту я візьму із собою."
+          },
+          {
+            "line": "Two teas?",
+            "reply": "Yes, both to go, please."
+          },
+          {
+            "line": "Do you want to sit down?",
+            "reply": "No, I'm in a hurry. Can you make it to go?"
+          }
+        ]
+      },
+      {
+        "english": "Can we get the check",
+        "ukrainian": "можна рахунок?",
+        "tip": "У Британії кажуть “the bill”.",
+        "meaning": "We want to pay now.",
+        "wrongMeanings": [
+          "We want to check the food.",
+          "Can we see the menu?"
+        ],
+        "choice": {
+          "situation": "You and your friend have finished your lunch. You want to pay.",
+          "line": "Would you like anything else?",
+          "reply": "No, thanks. Can we get the check?",
+          "wrongReplies": [
+            "Yes. Can I get the restaurant?",
+            "No, thanks. The table is to go."
+          ]
+        },
+        "talks": [
+          {
+            "line": "How was everything?",
+            "reply": "Great, thank you! Can we get the check?"
+          },
+          {
+            "line": "Would you like some dessert?",
+            "reply": "No, we're full. Can we get the check, please?",
+            "ukrainian": "Ні, ми наїлися. Можна рахунок, будь ласка?"
+          },
+          {
+            "line": "Can I bring you more coffee?",
+            "reply": "No, thank you. Can we get the check?"
+          },
+          {
+            "line": "Is there anything else you need?",
+            "reply": "Can we get the check? We're in a hurry."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6314",
+    "items": [
+      {
+        "english": "A table for",
+        "ukrainian": "столик на (стільки людей)",
+        "meaning": "We are this many people, and we want to eat here.",
+        "wrongMeanings": [
+          "We need new furniture.",
+          "The table is a present."
+        ],
+        "choice": {
+          "situation": "You come to a restaurant with a friend.",
+          "line": "Good evening! How many people?",
+          "reply": "A table for two, please.",
+          "wrongReplies": [
+            "It's on me. We are two.",
+            "I'm full. Two of us are here."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Hello! Do you have a reservation?",
+            "reply": "No. A table for four, please."
+          },
+          {
+            "line": "Welcome! How can I help you?",
+            "reply": "A table for three, please. By the window, if you can.",
+            "ukrainian": "Столик на трьох, будь ласка. Біля вікна, якщо можна."
+          },
+          {
+            "line": "Are you waiting for someone?",
+            "reply": "Yes. A table for six, please."
+          },
+          {
+            "line": "Is it just you today?",
+            "reply": "Yes. A table for one, please."
+          }
+        ]
+      },
+      {
+        "english": "I'm full",
+        "ukrainian": "я наївся",
+        "meaning": "I've eaten enough.",
+        "wrongMeanings": [
+          "I'm very busy.",
+          "There are no free seats."
+        ],
+        "choice": {
+          "situation": "You've had a big dinner. Your grandma wants to give you more.",
+          "line": "Have some more potatoes!",
+          "reply": "No, thank you. I'm full.",
+          "wrongReplies": [
+            "It's on me, Grandma!",
+            "A table for one, please, Grandma."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Do you want dessert?",
+            "reply": "I can't. I'm full."
+          },
+          {
+            "line": "You didn't finish your pizza.",
+            "reply": "I'm full. Do you want it?",
+            "ukrainian": "Я наївся. Хочеш її?"
+          },
+          {
+            "line": "One more pancake?",
+            "reply": "No way, I'm full!"
+          },
+          {
+            "line": "Are you still hungry?",
+            "reply": "No, I'm full, thanks."
+          }
+        ]
+      },
+      {
+        "english": "It's on me",
+        "ukrainian": "я пригощаю",
+        "meaning": "I'll pay for you.",
+        "wrongMeanings": [
+          "It's my fault.",
+          "I'm wearing it."
+        ],
+        "choice": {
+          "situation": "You had coffee with a friend. You want to pay for both of you.",
+          "line": "How much do I owe you for the coffee?",
+          "reply": "Nothing. It's on me.",
+          "wrongReplies": [
+            "Nothing. I'm full of coffee.",
+            "A table for two dollars."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Let me get my wallet.",
+            "reply": "No, no. It's on me."
+          },
+          {
+            "line": "Lunch was great. Let's split the bill.",
+            "reply": "Don't worry, it's on me today.",
+            "ukrainian": "Не хвилюйся, сьогодні я пригощаю."
+          },
+          {
+            "line": "I can't afford this place.",
+            "reply": "It's on me. It's your birthday!"
+          },
+          {
+            "line": "Who's paying?",
+            "reply": "It's on me this time."
+          }
+        ]
+      }
+    ]
+  }
+]

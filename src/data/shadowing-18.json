@@ -1,0 +1,29 @@
+[
+  {
+    "id": "18",
+    "ukrainian": "Випий мене",
+    "english": "Drink me",
+    "source": "Lewis Carroll, “Alice’s Adventures in Wonderland” (1865)",
+    "easy": [
+      "Alice went back to the table.",
+      "Now there was a little bottle on it.",
+      "“It was not here before,” said Alice.",
+      "On the bottle were the words “Drink me” in big letters.",
+      "But Alice was a clever girl.",
+      "“First I must check that it is not poison,” she said.",
+      "She did not see the word “poison” on the bottle, so she tried it.",
+      "It was very nice.",
+      "It tasted like cherry cake, pineapple, turkey and hot toast with butter.",
+      "Very soon the bottle was empty."
+    ],
+    "original": [
+      "this time she found a little bottle on it, (“which certainly was not here before,” said Alice,)",
+      "and round the neck of the bottle was a paper label, with the words “DRINK ME,” beautifully printed on it in large letters.",
+      "It was all very well to say “Drink me,” but the wise little Alice was not going to do that in a hurry.",
+      "“No, I’ll look first,” she said, “and see whether it’s marked ‘poison’ or not”;",
+      "However, this bottle was not marked “poison,” so Alice ventured to taste it,",
+      "and finding it very nice, (it had, in fact, a sort of mixed flavour of cherry-tart, custard, pine-apple, roast turkey, toffee, and hot buttered toast,)",
+      "she very soon finished it off."
+    ]
+  }
+]

@@ -1,3 +1,4 @@
+import type { StudyLevel } from './levels';
 import type { Mode } from './types/vocabulary';
 
 interface Stage {
@@ -5,15 +6,18 @@ interface Stage {
   mode: Mode;
   /** Label of its lists without the number: "vocabulary" for "vocabulary 7". */
   label: string;
+  /** Of all its lists, or of each list by its number. */
+  level: StudyLevel | Record<number, StudyLevel>;
   topics: Record<number, string>;
 }
 
-/** Topic names of the lists, by number. */
+/** Topic names and levels of the lists, by number. */
 export const STAGES: Stage[] = [
   {
     name: 'First words',
     mode: 'words',
     label: 'vocabulary',
+    level: 'Start',
     topics: {
       1: 'Family, numbers, colors',
       2: 'Home and school basics',
@@ -26,6 +30,7 @@ export const STAGES: Stage[] = [
     name: 'Everyday life',
     mode: 'words',
     label: 'vocabulary',
+    level: 'A1',
     topics: {
       6: 'Clothes and weather',
       7: 'At home',
@@ -38,6 +43,7 @@ export const STAGES: Stage[] = [
     name: 'Wider world',
     mode: 'words',
     label: 'vocabulary',
+    level: 'A2',
     topics: {
       11: 'Animals and actions',
       12: 'Nature and trips',
@@ -50,6 +56,7 @@ export const STAGES: Stage[] = [
     name: 'More detail',
     mode: 'words',
     label: 'vocabulary',
+    level: 'A2',
     topics: {
       16: 'Things around the house',
       17: 'Travel and the world',
@@ -61,6 +68,7 @@ export const STAGES: Stage[] = [
     name: 'Harder words',
     mode: 'words',
     label: 'vocabulary',
+    level: 'B1',
     topics: {
       20: 'Thinking and learning',
       21: 'Events and feelings',
@@ -69,19 +77,45 @@ export const STAGES: Stage[] = [
     },
   },
   {
-    name: 'Games and phones',
+    name: 'Work, travel, society',
     mode: 'words',
     label: 'vocabulary',
+    level: 'B1',
     topics: {
-      24: 'Games',
+      27: 'Work and money',
+      28: 'Trips, shops, renting',
+      29: 'Health and medicine',
+      30: 'Character and opinions',
+      31: 'News and society',
+    },
+  },
+  {
+    name: 'People, money, media',
+    mode: 'words',
+    label: 'vocabulary',
+    level: 'B2',
+    topics: {
+      32: 'Character and feelings',
+      33: 'Career and money',
+      34: 'Society and media',
+    },
+  },
+  {
+    name: 'Video games and phones',
+    mode: 'words',
+    label: 'vocabulary',
+    level: { 24: 'B1', 25: 'A2', 26: 'B1' },
+    topics: {
+      24: 'Video games',
       25: 'Phones and internet',
-      26: 'More games and phones',
+      26: 'More video games and phones',
     },
   },
   {
     name: 'Words that go together (collocations)',
     mode: 'phrases',
     label: 'collocations',
+    level: { 1: 'A1', 2: 'A2', 3: 'A2', 4: 'A2', 5: 'A2', 6: 'B1', 7: 'B1' },
     topics: {
       1: 'Every day',
       2: 'School and learning',
@@ -93,30 +127,198 @@ export const STAGES: Stage[] = [
     },
   },
   {
-    name: 'Phrasal verbs',
+    name: 'Everyday talk',
+    mode: 'talk',
+    label: 'talk',
+    level: { 1: 'B1', 2: 'B1', 3: 'B1', 4: 'B1', 5: 'B1', 6: 'A2', 7: 'A2', 8: 'A2', 9: 'A2', 10: 'B1', 11: 'B2', 12: 'B2', 13: 'B2', 14: 'B2' },
+    topics: {
+      1: 'Quick replies',
+      2: 'At the doctor’s',
+      3: 'At a job interview',
+      4: 'In a store',
+      5: 'What I think',
+      6: 'Small talk',
+      7: 'Reactions',
+      8: 'At a restaurant',
+      9: 'Hotel and city',
+      10: 'Messages at work',
+      11: 'In a meeting',
+      12: 'Disagreeing politely',
+      13: 'Saying no, complaining',
+      14: 'Support a friend',
+    },
+  },
+  {
+    name: 'Phrasal Verbs',
     mode: 'phrases',
     label: 'phrasal verbs',
+    level: { 1: 'A2', 2: 'A2', 3: 'B1', 4: 'B1', 5: 'B2' },
     topics: {
       1: 'At home',
       2: 'People and places',
       3: 'Plans and problems',
+      4: 'Work, friends, trouble',
+      5: 'Promises, limits, decisions',
+    },
+  },
+  {
+    name: 'Little phrases',
+    mode: 'phrases',
+    label: 'idioms',
+    level: { 1: 'A2', 2: 'B1', 7: 'B1', 8: 'B1' },
+    topics: {
+      1: 'Little phrases',
+      2: 'More little phrases',
+      7: 'Everyday connectors',
+      8: 'Relaxed speech',
     },
   },
   {
     name: 'Idioms',
     mode: 'phrases',
     label: 'idioms',
+    level: { 3: 'B1', 4: 'B1', 5: 'B1', 6: 'B1', 9: 'B2' },
     topics: {
-      1: 'Little phrases',
-      2: 'More little phrases',
       3: 'Funny pictures',
       4: 'People and problems',
+      5: 'Advice and opinions',
+      6: 'In conversation',
+      9: 'Decisions and warnings',
     },
   },
   {
-    name: 'Irregular verbs',
+    name: 'Time and place',
+    mode: 'prepositions',
+    label: 'prepositions',
+    level: { 1: 'A1', 2: 'A2', 3: 'A1', 4: 'A1', 5: 'A2' },
+    topics: {
+      1: 'Time: at, on, in',
+      2: 'Longer time: for, since, until',
+      3: 'Place: at, on, in',
+      4: 'Position: under, behind, between',
+      5: 'Movement: into, through, across',
+    },
+  },
+  {
+    name: 'Words that need a preposition',
+    mode: 'prepositions',
+    label: 'prepositions',
+    level: { 6: 'B1', 7: 'B1', 8: 'A2' },
+    topics: {
+      6: 'After verbs: listen to, wait for',
+      7: 'After adjectives: good at, afraid of',
+      8: 'Fixed phrases: by bus, on time',
+    },
+  },
+  {
+    name: 'The Wizard of Oz',
+    mode: 'shadowing',
+    label: 'shadowing',
+    level: 'A2',
+    topics: {
+      1: 'Dorothy’s home',
+      2: 'The gray prairie',
+      3: 'Toto',
+      4: 'A storm is coming',
+      5: 'Run to the cellar!',
+      6: 'The house flies away',
+      7: 'Toto and the hole',
+      8: 'A long night',
+      9: 'A beautiful country',
+      10: 'Four strange people',
+    },
+  },
+  {
+    name: 'Alice in Wonderland',
+    mode: 'shadowing',
+    label: 'shadowing',
+    level: 'A2',
+    topics: {
+      11: 'The White Rabbit',
+      12: 'Down the rabbit hole',
+      13: 'A very deep well',
+      14: 'Through the Earth',
+      15: 'Do cats eat bats?',
+      16: 'The long hall',
+      17: 'The little golden key',
+      18: 'Drink me',
+      19: 'Eat me',
+      20: 'Goodbye, feet!',
+    },
+  },
+  {
+    name: 'The Wind in the Willows',
+    mode: 'shadowing',
+    label: 'shadowing',
+    level: 'A2',
+    topics: {
+      31: 'Spring cleaning',
+      32: 'The river',
+      33: 'The Water Rat',
+      34: 'In the boat',
+      35: 'The picnic basket',
+      36: 'The Wild Wood',
+      37: 'Mole wants to row',
+      38: 'Toad and the car',
+      39: 'Alone in the forest',
+      40: 'Badger’s house',
+    },
+  },
+  {
+    name: 'Fairy Tales',
+    mode: 'shadowing',
+    label: 'shadowing',
+    level: 'A2',
+    topics: {
+      51: 'The house of straw',
+      52: 'The house of bricks',
+      53: 'At six o’clock',
+      54: 'The apple tree',
+      55: 'Down the chimney',
+      56: 'The magic beans',
+      57: 'Up to the sky',
+      58: 'In the oven',
+      59: 'The golden eggs',
+      60: 'The golden harp',
+    },
+  },
+  {
+    name: 'Tom Sawyer',
+    mode: 'shadowing',
+    label: 'shadowing',
+    level: 'A2',
+    topics: {
+      61: 'Where is Tom?',
+      62: 'Look behind you!',
+      63: 'The long fence',
+      64: 'Is this work?',
+      65: 'The whole apple',
+      66: 'Monday morning',
+      67: 'The new girl',
+      68: 'Morning on the island',
+      69: 'Lost in the cave',
+      70: 'A light far away',
+    },
+  },
+  {
+    name: 'Alphabet',
+    mode: 'letters',
+    label: 'alphabet',
+    level: 'Start',
+    topics: {
+      1: 'A, E, I, O, U, Y, R',
+      2: 'G, J, H, K, C, Q',
+      3: 'B, P, D, T, V, W',
+      4: 'F, S, X, Z, M, N, L',
+      5: 'Look like Ukrainian ones',
+      6: 'All letters',
+    },
+  },
+  {
+    name: 'Irregular Verbs',
     mode: 'irregular',
     label: 'verbs',
+    level: { 1: 'A2', 2: 'A2', 3: 'B1', 4: 'B1' },
     topics: {
       1: 'Most common verbs',
       2: 'Everyday verbs',
@@ -128,6 +330,7 @@ export const STAGES: Stage[] = [
     name: 'Hear the difference',
     mode: 'mixups',
     label: 'mix-ups',
+    level: { 1: 'A1', 2: 'A1', 3: 'A1', 11: 'A2', 12: 'A2' },
     topics: {
       1: 'Short and long sounds',
       2: 'Bad or bed?',
@@ -140,6 +343,7 @@ export const STAGES: Stage[] = [
     name: 'See the difference',
     mode: 'mixups',
     label: 'mix-ups',
+    level: { 4: 'A2', 5: 'A2', 6: 'A2', 13: 'B1' },
     topics: {
       4: 'Look-alikes',
       5: 'Little look-alikes',
@@ -151,6 +355,7 @@ export const STAGES: Stage[] = [
     name: 'Same sound',
     mode: 'mixups',
     label: 'mix-ups',
+    level: { 7: 'A2', 8: 'A2', 14: 'B1', 15: 'B1' },
     topics: {
       7: 'Sun or son?',
       8: 'Their or there?',
@@ -162,6 +367,7 @@ export const STAGES: Stage[] = [
     name: 'Which one do I say?',
     mode: 'mixups',
     label: 'mix-ups',
+    level: { 9: 'A2', 10: 'A2', 16: 'A2', 17: 'B1', 18: 'B1' },
     topics: {
       9: 'Say or tell?',
       10: 'Borrow or lend?',
@@ -170,4 +376,8 @@ export const STAGES: Stage[] = [
       18: 'Hope or wish?',
     },
   },
+  // Not published yet, see scripts/withheld.mjs
+  ...Object.values(import.meta.glob<Omit<Stage, 'level'>[]>('./withheld/topics.json', { eager: true, import: 'default' }))
+    .flat()
+    .map((stage): Stage => ({ ...stage, level: 'A2' })),
 ];

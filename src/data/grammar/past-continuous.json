@@ -1,0 +1,500 @@
+{
+  "id": "past-continuous",
+  "title": "Past Continuous",
+  "group": "Tenses",
+  "part": "Past",
+  "example": "I was working at six.",
+  "keywords": "tenses verbs",
+  "explanation": {
+    "gist": "For an action that was in progress at a moment in the past.",
+    "line": { "span": [16, 50] },
+    "uses": [
+      { "title": "At a moment in the past", "examples": ["At eight I was having dinner."] },
+      { "title": "A longer action, when something happened", "examples": ["I was sleeping when you called."] },
+      { "title": "Two longer actions at the same time", "examples": ["I was cooking while he was reading."] },
+      { "title": "How a story begins", "examples": ["It was raining, and people were running home."] }
+    ],
+    "forms": [
+      {
+        "subjects": ["I", "He", "She", "It"],
+        "positive": "_ [was] {working} at six.",
+        "negative": "_ [wasn't] {working} at six.",
+        "question": "[Was] _ {working} at six?",
+        "answer": "Yes, _ was. / No, _ wasn't."
+      },
+      {
+        "subjects": ["You", "We", "They"],
+        "positive": "_ [were] {working} at six.",
+        "negative": "_ [weren't] {working} at six.",
+        "question": "[Were] _ {working} at six?",
+        "answer": "Yes, _ were. / No, _ weren't."
+      }
+    ],
+    "notes": [
+      { "title": "Spelling", "text": "As in Present Continuous. Make: making. Sit: sitting. Lie: lying." },
+      {
+        "title": "When and while",
+        "text": "“While” usually stands before the longer action, and “when” often before the short one: While I was reading, he came. I was reading when he came."
+      },
+      { "title": "Verbs without -ing", "text": "Know, want, like and need are not actions. They usually stay in Past Simple: I knew." }
+    ],
+    "signals": ["at six yesterday", "at that moment", "while", "when", "all evening"],
+    "mistakes": [
+      { "wrong": "They was talking.", "right": "They were talking.", "why": "You, we and they need “were”." },
+      { "wrong": "I sleeping when you called.", "right": "I was sleeping when you called.", "why": "The verb with -ing needs “was” or “were”." },
+      { "wrong": "Did you sleeping at ten?", "right": "Were you sleeping at ten?", "why": "The question begins with “was” or “were”." },
+      { "wrong": "I was wanting to call you.", "right": "I wanted to call you.", "why": "“Want” is not an action." }
+    ],
+    "compare": {
+      "with": "past-simple",
+      "pairs": [
+        {
+          "own": "When Dad came, we were eating.",
+          "ownWhy": "We began before he came.",
+          "other": "When Dad came, we ate.",
+          "otherWhy": "He came first. Then we ate."
+        },
+        {
+          "own": "I was reading a book last night.",
+          "ownWhy": "Maybe I did not finish it.",
+          "other": "I read a book last night.",
+          "otherWhy": "I read it to the end."
+        }
+      ]
+    }
+  },
+  "rules": {
+    "be": "The verb with -ing needs “was” or “were” before it.",
+    "was": "I, he, she, it was. You, we, they were.",
+    "ing": "After “was” or “were” the verb takes -ing.",
+    "spell": "Have: having. Sit: sitting. Lie: lying.",
+    "not": "“Not” stands after “was” or “were”.",
+    "q": "In a question “was” or “were” stands before the person.",
+    "nodid": "No “did” here. “Was” or “were” is enough.",
+    "wh": "First the question word, then “was” or “were”, then the person.",
+    "past": "It is about the past, so a past form is needed.",
+    "moment": "It was in progress at that moment, so Past Continuous fits.",
+    "same": "Two longer actions at the same time: Past Continuous fits.",
+    "short": "It is a short action in the middle of a longer one, so Past Simple fits.",
+    "row": "One action comes after another, so Past Simple fits.",
+    "done": "It is finished, so Past Simple fits.",
+    "state": "It is not an action that takes time, so it takes no -ing."
+  },
+  "sort": [
+    {
+      "title": "Was or were?",
+      "baskets": ["was", "were"],
+      "hints": ["I, he, she and it take “was”.", "You, we and they take “were”."],
+      "items": [
+        { "text": "I", "basket": 0 },
+        { "text": "it", "basket": 0 },
+        { "text": "Anna", "basket": 0 },
+        { "text": "the dog", "basket": 0 },
+        { "text": "we", "basket": 1 },
+        { "text": "they", "basket": 1 },
+        { "text": "you", "basket": 1 },
+        { "text": "my friends", "basket": 1 }
+      ]
+    },
+    {
+      "title": "A longer action, or a short one?",
+      "baskets": ["Longer, in progress", "Short, it happened"],
+      "hints": ["There is “was” or “were” and a verb with -ing.", "It happened in one moment."],
+      "items": [
+        { "text": "I was sleeping", "basket": 0 },
+        { "text": "we were having dinner", "basket": 0 },
+        { "text": "she was driving home", "basket": 0 },
+        { "text": "they were playing outside", "basket": 0 },
+        { "text": "the phone rang", "basket": 1 },
+        { "text": "the lights went out", "basket": 1 },
+        { "text": "a dog ran across the road", "basket": 1 },
+        { "text": "it started to rain", "basket": 1 }
+      ]
+    },
+    {
+      "title": "Which one fits?",
+      "baskets": ["I read", "I was reading"],
+      "hints": ["It was finished.", "It was in progress when something else happened."],
+      "items": [
+        { "text": "_ three books last month.", "basket": 0 },
+        { "text": "_ the letter twice, and then I answered it.", "basket": 0 },
+        { "text": "_ your message and called you at once.", "basket": 0 },
+        { "text": "_ that book in 2019.", "basket": 0 },
+        { "text": "_ when you called.", "basket": 1 },
+        { "text": "When Mom came in, _ in bed.", "basket": 1 },
+        { "text": "When the lights went out, _ in bed.", "basket": 1 },
+        { "text": "At that moment _ your letter.", "basket": 1 }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "I _ at six yesterday.",
+        "answer": "was working",
+        "rule": "was",
+        "wrong": [
+          { "text": "were working", "rule": "was" },
+          { "text": "was work", "rule": "ing" }
+        ]
+      },
+      {
+        "text": "They _ when I came in.",
+        "answer": "were talking",
+        "rule": "was",
+        "wrong": [
+          { "text": "was talking", "rule": "was" },
+          { "text": "talking", "rule": "be" }
+        ]
+      },
+      {
+        "text": "At noon we _ lunch.",
+        "answer": "were having",
+        "rule": "spell",
+        "wrong": [
+          { "text": "were haveing", "rule": "spell" },
+          { "text": "having", "rule": "be" }
+        ]
+      },
+      {
+        "text": "The baby _ all night.",
+        "answer": "was crying",
+        "rule": "was",
+        "wrong": [
+          { "text": "were crying", "rule": "was" },
+          { "text": "crying", "rule": "be" }
+        ]
+      },
+      {
+        "text": "It _ when we left.",
+        "answer": "was snowing",
+        "rule": "be",
+        "wrong": [
+          { "text": "is snowing", "rule": "past" },
+          { "text": "snowing", "rule": "be" }
+        ]
+      },
+      {
+        "text": "You _ too fast!",
+        "answer": "were driving",
+        "rule": "ing",
+        "wrong": [
+          { "text": "was driving", "rule": "was" },
+          { "text": "were drive", "rule": "ing" }
+        ]
+      },
+      {
+        "text": "She _ on the sofa when I came.",
+        "answer": "was lying",
+        "rule": "spell",
+        "wrong": [
+          { "text": "was lieing", "rule": "spell" },
+          { "text": "lying", "rule": "be" }
+        ]
+      },
+      {
+        "text": "My friends _ for me at the station.",
+        "answer": "were waiting",
+        "rule": "was",
+        "wrong": [
+          { "text": "was waiting", "rule": "was" },
+          { "text": "were wait", "rule": "ing" }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "At ten I _. I was reading.",
+        "answer": "wasn't sleeping",
+        "rule": "not",
+        "wrong": [
+          { "text": "didn't sleeping", "rule": "nodid" },
+          { "text": "not sleeping", "rule": "not" }
+        ]
+      },
+      { "text": "_ you listening to me?", "answer": "Were", "rule": "q", "wrong": [ { "text": "Did", "rule": "nodid" }, { "text": "Was", "rule": "was" } ] },
+      {
+        "text": "What _ at five yesterday?",
+        "answer": "were you doing",
+        "rule": "q",
+        "wrong": [
+          { "text": "you were doing", "rule": "q" },
+          { "text": "did you doing", "rule": "nodid" }
+        ]
+      },
+      {
+        "text": "We _ loudly, but she heard us.",
+        "answer": "weren't talking",
+        "rule": "not",
+        "wrong": [
+          { "text": "wasn't talking", "rule": "was" },
+          { "text": "didn't talking", "rule": "nodid" }
+        ]
+      },
+      {
+        "text": "_ it raining this morning?",
+        "answer": "Was",
+        "rule": "q",
+        "wrong": [
+          { "text": "Were", "rule": "was" },
+          { "text": "Did", "rule": "nodid" }
+        ]
+      },
+      {
+        "text": "He _ for anybody. He was just sitting there.",
+        "answer": "wasn't waiting",
+        "rule": "not",
+        "wrong": [
+          { "text": "not waiting", "rule": "not" },
+          { "text": "didn't waiting", "rule": "nodid" }
+        ]
+      },
+      {
+        "text": "I _ the answer at that moment.",
+        "answer": "didn't know",
+        "rule": "state",
+        "wrong": [
+          { "text": "wasn't knowing", "rule": "state" },
+          { "text": "not knowing", "rule": "state" }
+        ]
+      },
+      {
+        "text": "Why _?",
+        "answer": "were they laughing",
+        "rule": "q",
+        "wrong": [
+          { "text": "they were laughing", "rule": "q" },
+          { "text": "did they laughing", "rule": "nodid" }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "I was cooking when I _ my hand.",
+        "answer": "burned",
+        "rule": "short",
+        "wrong": [
+          { "text": "was burning", "rule": "short" },
+          { "text": "burn", "rule": "past" }
+        ]
+      },
+      {
+        "text": "While Dad _ the car, I was cleaning the house.",
+        "answer": "was washing",
+        "rule": "same",
+        "wrong": [
+          { "text": "washes", "rule": "past" },
+          { "text": "washing", "rule": "be" }
+        ]
+      },
+      {
+        "text": "He _ out his keys, opened the door and went in.",
+        "answer": "took",
+        "rule": "row",
+        "wrong": [
+          { "text": "was taking", "rule": "row" },
+          { "text": "takes", "rule": "past" }
+        ]
+      },
+      {
+        "text": "She _ a red dress when I saw her.",
+        "answer": "was wearing",
+        "rule": "moment",
+        "wrong": [
+          { "text": "wears", "rule": "past" },
+          { "text": "wearing", "rule": "be" }
+        ]
+      },
+      {
+        "text": "The lights went out while we _ TV.",
+        "answer": "were watching",
+        "rule": "moment",
+        "wrong": [
+          { "text": "watch", "rule": "past" },
+          { "text": "was watching", "rule": "was" }
+        ]
+      },
+      {
+        "text": "The movie ended, and then we _ home.",
+        "answer": "went",
+        "rule": "row",
+        "wrong": [
+          { "text": "were going", "rule": "row" },
+          { "text": "go", "rule": "past" }
+        ]
+      },
+      {
+        "text": "_ when I called you?",
+        "answer": "Were you sleeping",
+        "rule": "moment",
+        "wrong": [
+          { "text": "Did you sleeping", "rule": "nodid" },
+          { "text": "Are you sleeping", "rule": "past" }
+        ]
+      },
+      {
+        "text": "I _ you at the party. You were dancing.",
+        "answer": "saw",
+        "rule": "state",
+        "wrong": [
+          { "text": "was seeing", "rule": "state" },
+          { "text": "see", "rule": "past" }
+        ]
+      }
+    ]
+  ],
+  "change": [
+    [
+      { "task": "negative", "from": "I was sleeping.", "to": ["I wasn't sleeping."], "extra": ["didn't", "sleep"], "rule": "not" },
+      { "task": "negative", "from": "They were talking.", "to": ["They weren't talking."], "extra": ["didn't", "talk"], "rule": "nodid" },
+      { "task": "negative", "from": "It was raining.", "to": ["It wasn't raining."], "extra": ["didn't", "rain"], "rule": "not" },
+      { "task": "negative", "from": "We were running.", "to": ["We weren't running."], "extra": ["didn't", "run"], "rule": "nodid" },
+      { "task": "negative", "from": "He was driving fast.", "to": ["He wasn't driving fast."], "extra": ["didn't", "drive"], "rule": "not" },
+      { "task": "negative", "from": "The dogs were barking.", "to": ["The dogs weren't barking."], "extra": ["didn't", "wasn't"], "rule": "was" }
+    ],
+    [
+      { "task": "question", "from": "You were waiting for me.", "to": ["Were you waiting for me?"], "extra": ["Did", "wait"], "rule": "q" },
+      { "task": "question", "from": "She was singing a song.", "to": ["Was she singing a song?"], "extra": ["Did", "sing"], "rule": "nodid" },
+      { "task": "question", "from": "They were having dinner.", "to": ["Were they having dinner?"], "extra": ["Did", "have"], "rule": "q" },
+      { "task": "question", "from": "The baby was crying.", "to": ["Was the baby crying?"], "extra": ["Did", "cry"], "rule": "nodid" },
+      { "task": "question", "from": "It was getting dark.", "to": ["Was it getting dark?"], "extra": ["Did", "get"], "rule": "q" },
+      { "task": "question", "from": "The boys were playing outside.", "to": ["Were the boys playing outside?"], "extra": ["Did", "play"], "rule": "q" }
+    ],
+    [
+      { "task": "ask", "from": "He was reading a letter.", "about": "a letter", "to": ["What was he reading?"], "rule": "wh" },
+      { "task": "ask", "from": "They were going to the station.", "about": "to the station", "to": ["Where were they going?"], "rule": "wh" },
+      { "task": "ask", "from": "She was laughing because it was funny.", "about": "because it was funny", "to": ["Why was she laughing?"], "rule": "wh" },
+      { "task": "positive", "from": "Was Tom wearing a hat?", "to": ["Tom was wearing a hat."], "rule": "was" },
+      { "task": "negative", "from": "We were sitting near the window.", "to": ["We weren't sitting near the window."], "rule": "not" },
+      { "task": "question", "from": "The kids were sleeping at nine.", "to": ["Were the kids sleeping at nine?"], "rule": "q" }
+    ]
+  ],
+  "fix": [
+    [
+      { "text": "They was having lunch.", "wrong": "was", "right": ["were"], "rule": "was" },
+      { "text": "I were reading in bed.", "wrong": "were", "right": ["was"], "rule": "was" },
+      { "text": "She was sing in the shower.", "wrong": "sing", "right": ["singing"], "rule": "ing" },
+      { "text": "We were siting in the yard.", "wrong": "siting", "right": ["sitting"], "rule": "spell" },
+      { "text": "The boys was running home.", "wrong": "was", "right": ["were"], "rule": "was" },
+      { "text": "He was write an email.", "wrong": "write", "right": ["writing"], "rule": "ing" }
+    ],
+    [
+      { "text": "Did you sleeping at ten?", "wrong": "Did you sleeping", "right": ["Were you sleeping", "Did you sleep", "Were"], "rule": "nodid" },
+      { "text": "It is raining when I woke up.", "wrong": "is", "right": ["was"], "rule": "past" },
+      { "text": "What were you do at six?", "wrong": "were you do", "right": ["were you doing", "did you do", "doing"], "rule": "ing" },
+      { "text": "The cat was lying on my bed.", "rule": "was" },
+      { "text": "They didn't listening to him.", "wrong": "didn't listening", "right": ["weren't listening", "didn't listen", "weren't"], "rule": "nodid" },
+      { "text": "Where did she going?", "wrong": "did she going", "right": ["was she going", "did she go", "was"], "rule": "nodid" }
+    ],
+    [
+      { "text": "I was losing my keys yesterday.", "wrong": "was losing", "right": ["lost"], "rule": "done" },
+      { "text": "I was wanting some tea.", "wrong": "was wanting", "right": ["wanted"], "rule": "state" },
+      { "text": "While we walk home, it started to rain.", "wrong": "walk", "right": ["were walking", "walked"], "rule": "moment" },
+      { "text": "She was reading while he was cooking.", "rule": "same" },
+      { "text": "He was taking his hat, said goodbye and left.", "wrong": "was taking", "right": ["took"], "rule": "row" },
+      { "text": "I was sleeping when the phone was waking me.", "wrong": "was waking", "right": ["woke"], "rule": "short" }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "At eight o'clock",
+        "lines": [
+          { "text": "At eight o'clock it _.", "gaps": [ { "verb": "rain", "answers": ["was raining"], "rule": "be" } ] },
+          { "text": "Mom _ a book.", "gaps": [ { "verb": "read", "answers": ["was reading"], "rule": "was" } ] },
+          { "text": "My brothers _ a game.", "gaps": [ { "verb": "play", "answers": ["were playing"], "rule": "was" } ] },
+          { "text": "I _ on the floor with the cat.", "gaps": [ { "verb": "lie", "answers": ["was lying"], "rule": "spell" } ] }
+        ]
+      },
+      {
+        "title": "On the beach",
+        "lines": [
+          { "text": "When we came to the beach, the sun _.", "gaps": [ { "verb": "shine", "answers": ["was shining"], "rule": "be" } ] },
+          { "text": "Some people _ in the sea.", "gaps": [ { "verb": "swim", "answers": ["were swimming"], "rule": "was" } ] },
+          { "text": "A boy _ in the sand.", "gaps": [ { "verb": "sit", "answers": ["was sitting"], "rule": "spell" } ] },
+          { "text": "Two girls _ cold lemonade.", "gaps": [ { "verb": "drink", "answers": ["were drinking"], "rule": "was" } ] }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Nobody answered",
+        "lines": [
+          { "text": "— I called you at six. What _?", "gaps": [ { "verb": "you / do", "answers": ["were you doing"], "rule": "q" } ] },
+          { "text": "— I _ a shower.", "gaps": [ { "verb": "take", "answers": ["was taking"], "rule": "be" } ] },
+          { "text": "— And Jack? _?", "gaps": [ { "verb": "he / sleep", "answers": ["Was he sleeping"], "rule": "q" } ] },
+          {
+            "text": "— No, he _. He _ in the yard.",
+            "gaps": [
+              { "verb": "not / sleep", "answers": ["wasn't sleeping"], "rule": "not" },
+              { "verb": "work", "answers": ["was working"], "rule": "be" }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A winter morning",
+        "lines": [
+          { "text": "— _ when you left?", "gaps": [ { "verb": "it / snow", "answers": ["Was it snowing"], "rule": "q" } ] },
+          {
+            "text": "— No, it _. The sun _.",
+            "gaps": [
+              { "verb": "not / snow", "answers": ["wasn't snowing"], "rule": "not" },
+              { "verb": "shine", "answers": ["was shining"], "rule": "be" }
+            ]
+          },
+          { "text": "— What _ at that moment?", "gaps": [ { "verb": "the children / do", "answers": ["were the children doing"], "rule": "q" } ] },
+          { "text": "— They _ a snowman.", "gaps": [ { "verb": "make", "answers": ["were making"], "rule": "was" } ] }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "The storm",
+        "lines": [
+          {
+            "text": "Yesterday we _ home when a storm _.",
+            "gaps": [
+              { "verb": "walk", "answers": ["were walking"], "rule": "moment" },
+              { "verb": "begin", "answers": ["began"], "rule": "short" }
+            ]
+          },
+          {
+            "text": "While we _, a tree _ on the road.",
+            "gaps": [
+              { "verb": "run", "answers": ["were running", "ran"], "rule": "moment" },
+              { "verb": "fall", "answers": ["fell"], "rule": "short" }
+            ]
+          },
+          { "text": "Then we _ a taxi and got home.", "gaps": [ { "verb": "take", "answers": ["took"], "rule": "row" } ] }
+        ]
+      },
+      {
+        "title": "The cat and the fish",
+        "lines": [
+          {
+            "text": "We _ dinner when our cat _ onto the table.",
+            "gaps": [
+              { "verb": "have", "answers": ["were having"], "rule": "moment" },
+              { "verb": "jump", "answers": ["jumped"], "rule": "short" }
+            ]
+          },
+          {
+            "text": "It _ a fish and _ away.",
+            "gaps": [
+              { "verb": "take", "answers": ["took"], "rule": "row" },
+              { "verb": "run", "answers": ["ran"], "rule": "row" }
+            ]
+          },
+          {
+            "text": "While Dad _ for the cat, it _ under the sofa.",
+            "gaps": [
+              { "verb": "look", "answers": ["was looking", "looked"], "rule": "same" },
+              { "verb": "sit", "answers": ["was sitting", "sat"], "rule": "same" }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

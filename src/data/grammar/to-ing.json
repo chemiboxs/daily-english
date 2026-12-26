@@ -1,0 +1,1105 @@
+{
+  "id": "to-ing",
+  "title": "To or -ing – want to go, enjoy going",
+  "group": "More",
+  "example": "I want to go. I enjoy going there.",
+  "keywords": "gerund infinitive two verbs want enjoy stop finish",
+  "badge": [
+    "to",
+    "-ing"
+  ],
+  "explanation": {
+    "gist": "Some verbs take “to” before the next verb, and some take -ing.",
+    "path": [
+      {
+        "when": "After want, need, decide, hope, learn",
+        "word": "to",
+        "example": "I want to go home."
+      },
+      {
+        "when": "After enjoy, finish, stop, mind, keep",
+        "word": "-ing",
+        "example": "I enjoy swimming."
+      },
+      {
+        "when": "After for, of, at, without",
+        "word": "-ing",
+        "example": "She is good at cooking."
+      },
+      {
+        "when": "After can, must, should",
+        "word": "nothing",
+        "example": "I can swim."
+      }
+    ],
+    "uses": [
+      {
+        "title": "Like, love, start: both are right",
+        "examples": [
+          "I like to read.",
+          "I like reading."
+        ]
+      },
+      {
+        "title": "Why? With “to”",
+        "examples": [
+          "I went to the store to buy milk."
+        ]
+      },
+      {
+        "title": "Would like: with “to”",
+        "examples": [
+          "I would like to order."
+        ]
+      },
+      {
+        "title": "You want it, and someone else does it",
+        "examples": [
+          "Mom wants me to help her."
+        ]
+      },
+      {
+        "title": "Go: sports and fun",
+        "examples": [
+          "We go swimming on Sundays."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "Let and make",
+        "text": "After them there is no “to”: Let me help you. It made me cry."
+      },
+      {
+        "title": "Not",
+        "text": "It stands before “to”: She promised not to be late."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I want go home.",
+        "right": "I want to go home.",
+        "why": "After “want” comes “to”."
+      },
+      {
+        "wrong": "I enjoy to swim.",
+        "right": "I enjoy swimming.",
+        "why": "After “enjoy” comes -ing."
+      },
+      {
+        "wrong": "I came for learn English.",
+        "right": "I came to learn English.",
+        "why": "“To” says why."
+      },
+      {
+        "wrong": "Mom wants that I help her.",
+        "right": "Mom wants me to help her.",
+        "why": "After “want” there is no “that”."
+      }
+    ],
+    "compare": {
+      "names": [
+        "Stop to",
+        "Stop with -ing"
+      ],
+      "pairs": [
+        {
+          "own": "He stopped to drink some water.",
+          "ownWhy": "He stood still, because he wanted water.",
+          "other": "He stopped drinking coffee.",
+          "otherWhy": "He does not drink it any more."
+        }
+      ]
+    },
+    "links": [
+      {
+        "topic": "modals",
+        "text": "can swim, must go"
+      }
+    ]
+  },
+  "rules": {
+    "to": "After want, need, decide, hope, learn, forget and promise comes “to”.",
+    "ing": "After enjoy, finish, stop, mind and keep comes -ing.",
+    "prep": "After a word like “for”, “of”, “at” or “without” comes -ing.",
+    "why": "It says why, so “to”, without “for”.",
+    "plain": "After can, must, should, let and make there is no “to” and no ending.",
+    "like": "After “would like” comes “to”.",
+    "go": "For sports and fun we say “go” with -ing.",
+    "person": "We say “want someone to do it”, without “that”.",
+    "base": "After “to” the verb has no ending."
+  },
+  "sort": [
+    {
+      "title": "To go or going?",
+      "baskets": [
+        "to go",
+        "going"
+      ],
+      "hints": [
+        "After want, need, decide and hope comes “to”.",
+        "After enjoy, keep, mind and “of” comes -ing."
+      ],
+      "items": [
+        {
+          "text": "I want _ home.",
+          "basket": 0
+        },
+        {
+          "text": "We need _ now.",
+          "basket": 0
+        },
+        {
+          "text": "They decided _ by bus.",
+          "basket": 0
+        },
+        {
+          "text": "She hopes _ to Rome.",
+          "basket": 0
+        },
+        {
+          "text": "I enjoy _ to the beach.",
+          "basket": 1
+        },
+        {
+          "text": "He keeps _ there.",
+          "basket": 1
+        },
+        {
+          "text": "Do you mind _ alone?",
+          "basket": 1
+        },
+        {
+          "text": "She is tired of _ there.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "With “to” or without?",
+      "baskets": [
+        "to",
+        "nothing"
+      ],
+      "hints": [
+        "Want, learn, would like and forget need “to”.",
+        "After can, must, let and should there is no “to”."
+      ],
+      "items": [
+        {
+          "text": "I want _ sleep.",
+          "basket": 0
+        },
+        {
+          "text": "He learned _ drive.",
+          "basket": 0
+        },
+        {
+          "text": "I would like _ pay.",
+          "basket": 0
+        },
+        {
+          "text": "She forgot _ call.",
+          "basket": 0
+        },
+        {
+          "text": "You can _ stay.",
+          "basket": 1
+        },
+        {
+          "text": "We must _ go.",
+          "basket": 1
+        },
+        {
+          "text": "Let me _ help.",
+          "basket": 1
+        },
+        {
+          "text": "You should _ rest.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "To cook or cooking?",
+      "baskets": [
+        "to cook",
+        "cooking"
+      ],
+      "hints": [
+        "After decide, would like and promise, or to say why.",
+        "After finish and mind, or after “at” and “for”."
+      ],
+      "items": [
+        {
+          "text": "We decided _ at home.",
+          "basket": 0
+        },
+        {
+          "text": "I would like _ today.",
+          "basket": 0
+        },
+        {
+          "text": "He went home _ dinner.",
+          "basket": 0
+        },
+        {
+          "text": "She promised _ dinner.",
+          "basket": 0
+        },
+        {
+          "text": "She is good at _.",
+          "basket": 1
+        },
+        {
+          "text": "He finished _ at six.",
+          "basket": 1
+        },
+        {
+          "text": "Thanks for _ dinner.",
+          "basket": 1
+        },
+        {
+          "text": "I don't mind _.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "I want _ home.",
+        "answer": "to go",
+        "rule": "to",
+        "wrong": [
+          {
+            "text": "go",
+            "rule": "to"
+          },
+          {
+            "text": "going",
+            "rule": "to"
+          }
+        ]
+      },
+      {
+        "text": "I enjoy _ books.",
+        "answer": "reading",
+        "rule": "ing",
+        "wrong": [
+          {
+            "text": "to read",
+            "rule": "ing"
+          },
+          {
+            "text": "read",
+            "rule": "ing"
+          }
+        ]
+      },
+      {
+        "text": "We need _ milk.",
+        "answer": "to buy",
+        "rule": "to",
+        "wrong": [
+          {
+            "text": "buy",
+            "rule": "to"
+          },
+          {
+            "text": "buying",
+            "rule": "to"
+          }
+        ]
+      },
+      {
+        "text": "She can _ fast.",
+        "answer": "run",
+        "rule": "plain",
+        "wrong": [
+          {
+            "text": "to run",
+            "rule": "plain"
+          },
+          {
+            "text": "running",
+            "rule": "plain"
+          }
+        ]
+      },
+      {
+        "text": "They decided _ at home.",
+        "answer": "to stay",
+        "rule": "to",
+        "wrong": [
+          {
+            "text": "staying",
+            "rule": "to"
+          },
+          {
+            "text": "stay",
+            "rule": "to"
+          }
+        ]
+      },
+      {
+        "text": "He finished _ his homework.",
+        "answer": "doing",
+        "rule": "ing",
+        "wrong": [
+          {
+            "text": "to do",
+            "rule": "ing"
+          },
+          {
+            "text": "do",
+            "rule": "ing"
+          }
+        ]
+      },
+      {
+        "text": "I would like _ a cake.",
+        "answer": "to order",
+        "rule": "like",
+        "wrong": [
+          {
+            "text": "order",
+            "rule": "like"
+          },
+          {
+            "text": "ordering",
+            "rule": "like"
+          }
+        ]
+      },
+      {
+        "text": "We go _ every Saturday.",
+        "answer": "swimming",
+        "rule": "go",
+        "wrong": [
+          {
+            "text": "to swimming",
+            "rule": "go"
+          },
+          {
+            "text": "swims",
+            "rule": "go"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "Stop _! I can't sleep.",
+        "answer": "talking",
+        "rule": "ing",
+        "wrong": [
+          {
+            "text": "to talk",
+            "rule": "ing"
+          },
+          {
+            "text": "talk",
+            "rule": "ing"
+          }
+        ]
+      },
+      {
+        "text": "She is good at _.",
+        "answer": "dancing",
+        "rule": "prep",
+        "wrong": [
+          {
+            "text": "danced",
+            "rule": "prep"
+          },
+          {
+            "text": "to dance",
+            "rule": "prep"
+          }
+        ]
+      },
+      {
+        "text": "I went to the store _ bread.",
+        "answer": "to buy",
+        "rule": "why",
+        "wrong": [
+          {
+            "text": "for buy",
+            "rule": "why"
+          },
+          {
+            "text": "for buying",
+            "rule": "why"
+          }
+        ]
+      },
+      {
+        "text": "Don't forget _ the door.",
+        "answer": "to close",
+        "rule": "to",
+        "wrong": [
+          {
+            "text": "closing",
+            "rule": "to"
+          },
+          {
+            "text": "close",
+            "rule": "to"
+          }
+        ]
+      },
+      {
+        "text": "He is learning _ a car.",
+        "answer": "to drive",
+        "rule": "to",
+        "wrong": [
+          {
+            "text": "drive",
+            "rule": "to"
+          },
+          {
+            "text": "to driving",
+            "rule": "base"
+          }
+        ]
+      },
+      {
+        "text": "Thank you for _ me.",
+        "answer": "helping",
+        "rule": "prep",
+        "wrong": [
+          {
+            "text": "help",
+            "rule": "prep"
+          },
+          {
+            "text": "to help",
+            "rule": "prep"
+          }
+        ]
+      },
+      {
+        "text": "Mom wants _ my room.",
+        "answer": "me to clean",
+        "rule": "person",
+        "wrong": [
+          {
+            "text": "that I clean",
+            "rule": "person"
+          },
+          {
+            "text": "I to clean",
+            "rule": "person"
+          }
+        ]
+      },
+      {
+        "text": "Do you mind _ the window?",
+        "answer": "opening",
+        "rule": "ing",
+        "wrong": [
+          {
+            "text": "to open",
+            "rule": "ing"
+          },
+          {
+            "text": "open",
+            "rule": "ing"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "He left without _ goodbye.",
+        "answer": "saying",
+        "rule": "prep",
+        "wrong": [
+          {
+            "text": "say",
+            "rule": "prep"
+          },
+          {
+            "text": "to say",
+            "rule": "prep"
+          }
+        ]
+      },
+      {
+        "text": "My parents let me _ a dog.",
+        "answer": "have",
+        "rule": "plain",
+        "wrong": [
+          {
+            "text": "to have",
+            "rule": "plain"
+          },
+          {
+            "text": "having",
+            "rule": "plain"
+          }
+        ]
+      },
+      {
+        "text": "She promised _ late.",
+        "answer": "not to be",
+        "rule": "to",
+        "wrong": [
+          {
+            "text": "not being",
+            "rule": "to"
+          },
+          {
+            "text": "don't be",
+            "rule": "to"
+          }
+        ]
+      },
+      {
+        "text": "It keeps _. I need an umbrella.",
+        "answer": "raining",
+        "rule": "ing",
+        "wrong": [
+          {
+            "text": "to rain",
+            "rule": "ing"
+          },
+          {
+            "text": "rain",
+            "rule": "ing"
+          }
+        ]
+      },
+      {
+        "text": "He called _ me about the party.",
+        "answer": "to tell",
+        "rule": "why",
+        "wrong": [
+          {
+            "text": "for tell",
+            "rule": "why"
+          },
+          {
+            "text": "for telling",
+            "rule": "why"
+          }
+        ]
+      },
+      {
+        "text": "The teacher wants us _ quiet.",
+        "answer": "to be",
+        "rule": "person",
+        "wrong": [
+          {
+            "text": "be",
+            "rule": "person"
+          },
+          {
+            "text": "that we are",
+            "rule": "person"
+          }
+        ]
+      },
+      {
+        "text": "I am tired of _ early.",
+        "answer": "getting up",
+        "rule": "prep",
+        "wrong": [
+          {
+            "text": "get up",
+            "rule": "prep"
+          },
+          {
+            "text": "to get up",
+            "rule": "prep"
+          }
+        ]
+      },
+      {
+        "text": "That movie made me _.",
+        "answer": "cry",
+        "rule": "plain",
+        "wrong": [
+          {
+            "text": "to cry",
+            "rule": "plain"
+          },
+          {
+            "text": "crying",
+            "rule": "plain"
+          }
+        ]
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "I want go home.",
+        "wrong": "go",
+        "right": [
+          "to go"
+        ],
+        "rule": "to"
+      },
+      {
+        "text": "She enjoys to cook.",
+        "wrong": "to cook",
+        "right": [
+          "cooking"
+        ],
+        "rule": "ing"
+      },
+      {
+        "text": "You must to stay here.",
+        "wrong": "must to stay",
+        "right": [
+          "must stay",
+          "have to stay",
+          "stay"
+        ],
+        "rule": "plain"
+      },
+      {
+        "text": "I would like to pay.",
+        "rule": "like"
+      },
+      {
+        "text": "He needs buy a ticket.",
+        "wrong": "buy",
+        "right": [
+          "to buy"
+        ],
+        "rule": "to"
+      },
+      {
+        "text": "We finished to eat at six.",
+        "wrong": "to eat",
+        "right": [
+          "eating"
+        ],
+        "rule": "ing"
+      }
+    ],
+    [
+      {
+        "text": "I came here for learn English.",
+        "wrong": "for learn",
+        "right": [
+          "to learn"
+        ],
+        "rule": "why"
+      },
+      {
+        "text": "Thanks for help me.",
+        "wrong": "help",
+        "right": [
+          "helping"
+        ],
+        "rule": "prep"
+      },
+      {
+        "text": "They hope to win.",
+        "rule": "to"
+      },
+      {
+        "text": "He wants to goes home.",
+        "wrong": "goes",
+        "right": [
+          "go"
+        ],
+        "rule": "base"
+      },
+      {
+        "text": "We decided staying at home.",
+        "wrong": "staying",
+        "right": [
+          "to stay"
+        ],
+        "rule": "to"
+      },
+      {
+        "text": "I am good at draw.",
+        "wrong": "draw",
+        "right": [
+          "drawing"
+        ],
+        "rule": "prep"
+      }
+    ],
+    [
+      {
+        "text": "Mom wants that I call her.",
+        "wrong": "that I call",
+        "right": [
+          "me to call"
+        ],
+        "rule": "person"
+      },
+      {
+        "text": "She left without to say goodbye.",
+        "wrong": "to say",
+        "right": [
+          "saying"
+        ],
+        "rule": "prep"
+      },
+      {
+        "text": "Let me to help you.",
+        "wrong": "to help",
+        "right": [
+          "help"
+        ],
+        "rule": "plain"
+      },
+      {
+        "text": "He keeps losing his keys.",
+        "rule": "ing"
+      },
+      {
+        "text": "I would like go to the beach.",
+        "wrong": "go",
+        "right": [
+          "to go"
+        ],
+        "rule": "like"
+      },
+      {
+        "text": "On Sundays they go to fishing.",
+        "wrong": "to fishing",
+        "right": [
+          "fishing"
+        ],
+        "rule": "go"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "A free day",
+        "lines": [
+          {
+            "text": "Today I want _ at home.",
+            "gaps": [
+              {
+                "verb": "stay",
+                "answers": [
+                  "to stay"
+                ],
+                "rule": "to"
+              }
+            ]
+          },
+          {
+            "text": "I need _.",
+            "gaps": [
+              {
+                "verb": "rest",
+                "answers": [
+                  "to rest"
+                ],
+                "rule": "to"
+              }
+            ]
+          },
+          {
+            "text": "I enjoy _ on the sofa.",
+            "gaps": [
+              {
+                "verb": "read",
+                "answers": [
+                  "reading"
+                ],
+                "rule": "ing"
+              }
+            ]
+          },
+          {
+            "text": "Later I can _ Tom.",
+            "gaps": [
+              {
+                "verb": "call",
+                "answers": [
+                  "call"
+                ],
+                "rule": "plain"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Dinner",
+        "lines": [
+          {
+            "text": "Dad decided _ dinner.",
+            "gaps": [
+              {
+                "verb": "cook",
+                "answers": [
+                  "to cook"
+                ],
+                "rule": "to"
+              }
+            ]
+          },
+          {
+            "text": "He finished _ at seven.",
+            "gaps": [
+              {
+                "verb": "cook",
+                "answers": [
+                  "cooking"
+                ],
+                "rule": "ing"
+              }
+            ]
+          },
+          {
+            "text": "We wanted _ at once.",
+            "gaps": [
+              {
+                "verb": "eat",
+                "answers": [
+                  "to eat"
+                ],
+                "rule": "to"
+              }
+            ]
+          },
+          {
+            "text": "“First you must _ your hands!” said Mom.",
+            "gaps": [
+              {
+                "verb": "wash",
+                "answers": [
+                  "wash"
+                ],
+                "rule": "plain"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Swimming",
+        "lines": [
+          {
+            "text": "Emma is learning _.",
+            "gaps": [
+              {
+                "verb": "swim",
+                "answers": [
+                  "to swim"
+                ],
+                "rule": "to"
+              }
+            ]
+          },
+          {
+            "text": "She is not good at _ yet.",
+            "gaps": [
+              {
+                "verb": "dive",
+                "answers": [
+                  "diving"
+                ],
+                "rule": "prep"
+              }
+            ]
+          },
+          {
+            "text": "But she keeps _.",
+            "gaps": [
+              {
+                "verb": "try",
+                "answers": [
+                  "trying"
+                ],
+                "rule": "ing"
+              }
+            ]
+          },
+          {
+            "text": "She hopes _ a race one day.",
+            "gaps": [
+              {
+                "verb": "win",
+                "answers": [
+                  "to win"
+                ],
+                "rule": "to"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Going out",
+        "lines": [
+          {
+            "text": "— Would you like _ to the movies?",
+            "gaps": [
+              {
+                "verb": "go",
+                "answers": [
+                  "to go"
+                ],
+                "rule": "like"
+              }
+            ]
+          },
+          {
+            "text": "— Yes, but I promised _ Mom first.",
+            "gaps": [
+              {
+                "verb": "help",
+                "answers": [
+                  "to help"
+                ],
+                "rule": "to"
+              }
+            ]
+          },
+          {
+            "text": "— That's fine. I don't mind _.",
+            "gaps": [
+              {
+                "verb": "wait",
+                "answers": [
+                  "waiting"
+                ],
+                "rule": "ing"
+              }
+            ]
+          },
+          {
+            "text": "— Great! Thanks for _ me!",
+            "gaps": [
+              {
+                "verb": "ask",
+                "answers": [
+                  "asking"
+                ],
+                "rule": "prep"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A new job",
+        "lines": [
+          {
+            "text": "I went to London _ a job.",
+            "gaps": [
+              {
+                "verb": "find",
+                "answers": [
+                  "to find"
+                ],
+                "rule": "why"
+              }
+            ]
+          },
+          {
+            "text": "My parents wanted me _ at home.",
+            "gaps": [
+              {
+                "verb": "stay",
+                "answers": [
+                  "to stay"
+                ],
+                "rule": "person"
+              }
+            ]
+          },
+          {
+            "text": "But I was tired of _ in a small town.",
+            "gaps": [
+              {
+                "verb": "live",
+                "answers": [
+                  "living"
+                ],
+                "rule": "prep"
+              }
+            ]
+          },
+          {
+            "text": "Now I enjoy _ in a big office.",
+            "gaps": [
+              {
+                "verb": "work",
+                "answers": [
+                  "working"
+                ],
+                "rule": "ing"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The night train",
+        "lines": [
+          {
+            "text": "We stopped at a café _ some food.",
+            "gaps": [
+              {
+                "verb": "buy",
+                "answers": [
+                  "to buy"
+                ],
+                "rule": "why"
+              }
+            ]
+          },
+          {
+            "text": "Then we ran _ the train.",
+            "gaps": [
+              {
+                "verb": "catch",
+                "answers": [
+                  "to catch"
+                ],
+                "rule": "why"
+              }
+            ]
+          },
+          {
+            "text": "The driver saw us and let us _ in.",
+            "gaps": [
+              {
+                "verb": "get",
+                "answers": [
+                  "get"
+                ],
+                "rule": "plain"
+              }
+            ]
+          },
+          {
+            "text": "We thanked him for _.",
+            "gaps": [
+              {
+                "verb": "wait",
+                "answers": [
+                  "waiting"
+                ],
+                "rule": "prep"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

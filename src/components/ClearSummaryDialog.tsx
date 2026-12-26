@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import { clearHistory } from '../progress/history';
-import { clearListTimes } from '../progress/listTime';
-import { hasPin, isRightPin, savePin } from '../progress/parentPin';
+import { hasPin, isRightPin, savePin } from '../progress/summaryPin';
 import { Button } from './Button';
 import { ConfirmDialog } from './ConfirmDialog';
 import { Modal } from './Modal';
@@ -16,7 +15,7 @@ const PinInput: React.FC<{ id: string; label: string; value: string; onChange: (
     <label htmlFor={id} className="mb-1.5 block font-bold">
       {label}
     </label>
-    {/* Not a password field: the browser would offer to save it, and then fill it in for the child */}
+    {/* Not a password field: the browser would offer to save it, and then fill it in by itself */}
     <input
       id={id}
       type="text"
@@ -31,7 +30,7 @@ const PinInput: React.FC<{ id: string; label: string; value: string; onChange: (
   </div>
 );
 
-/** For a parent, opened by the address with "?clear-summary". The first time it asks to choose a PIN. */
+/** Opened by the address with "?clear-summary". The first time it asks to choose a PIN. */
 export const ClearSummaryDialog: React.FC<{ onClose: () => void }> = ({ onClose }) => {
   const [isNew] = useState(() => !hasPin());
   const [pin, setPin] = useState('');
@@ -54,12 +53,11 @@ export const ClearSummaryDialog: React.FC<{ onClose: () => void }> = ({ onClose 
   if (step === 'confirm') {
     return (
       <ConfirmDialog
-        title="Clear the weekly summary?"
-        message="All its weeks and times on this device will be deleted. This cannot be undone. Learned words and “Tricky words” stay."
+        title="Clear the summary?"
+        message="All its weeks on this device will be deleted. This cannot be undone. Learned words and “Tricky words” stay."
         confirmLabel="Clear"
         onConfirm={() => {
           clearHistory();
-          clearListTimes();
           setStep('done');
         }}
         onCancel={onClose}
@@ -79,7 +77,7 @@ export const ClearSummaryDialog: React.FC<{ onClose: () => void }> = ({ onClose 
         }}
       >
         <h2 id="pin-title" className="text-[21px] font-bold">
-          {step === 'done' ? 'Weekly summary cleared' : isNew ? 'Choose a parent PIN' : 'Parent PIN'}
+          {step === 'done' ? 'Summary cleared' : isNew ? 'Choose a PIN' : 'PIN'}
         </h2>
         {step === 'done' ? (
           <p className="mt-2 text-muted">Counting starts again today.</p>
@@ -87,8 +85,8 @@ export const ClearSummaryDialog: React.FC<{ onClose: () => void }> = ({ onClose 
           <>
             <p className="mt-2 text-muted">
               {isNew
-                ? 'It will be needed to clear the weekly summary on this device. Do not use the PIN of your phone or bank card.'
-                : 'Enter it to clear the weekly summary.'}
+                ? 'It will be needed to clear the summary on this device. Do not use the PIN of your phone or bank card.'
+                : 'Enter it to clear the summary.'}
             </p>
             <PinInput id="pin" label={isNew ? 'New PIN, 4 digits' : 'PIN'} value={pin} onChange={setPin} />
             {isNew && <PinInput id="pin-again" label="The same PIN again" value={repeated} onChange={setRepeated} />}

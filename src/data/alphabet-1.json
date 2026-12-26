@@ -1,0 +1,43 @@
+[
+  {
+    "id": "A",
+    "ukrainian": "«ей»",
+    "english": "A",
+    "tip": "Не «а»: так звучить назва літери R."
+  },
+  {
+    "id": "E",
+    "ukrainian": "«і»",
+    "english": "E",
+    "tip": "Не «е», а довге «і»."
+  },
+  {
+    "id": "I",
+    "ukrainian": "«ай»",
+    "english": "I",
+    "tip": "Не «і», а «ай»."
+  },
+  {
+    "id": "O",
+    "ukrainian": "«оу»",
+    "english": "O"
+  },
+  {
+    "id": "U",
+    "ukrainian": "«ю»",
+    "english": "U",
+    "tip": "Не «у», а «ю»."
+  },
+  {
+    "id": "Y",
+    "ukrainian": "«вай»",
+    "english": "Y",
+    "tip": "Не «у», а «вай»."
+  },
+  {
+    "id": "R",
+    "ukrainian": "«ар»",
+    "english": "R",
+    "tip": "Не «ер», а «ар»."
+  }
+]

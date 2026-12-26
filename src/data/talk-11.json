@@ -1,0 +1,235 @@
+[
+  {
+    "id": "6801",
+    "items": [
+      {
+        "english": "Can I jump in",
+        "ukrainian": "можна я додам / втручуся?",
+        "tip": "Ввічливий спосіб перебити, коли говорять інші.",
+        "meaning": "I'd like to say something now.",
+        "wrongMeanings": [
+          "May I come into the room?",
+          "Do you want me to jump?"
+        ],
+        "choice": {
+          "situation": "Your colleagues are discussing a project. You know something important about it.",
+          "line": "So we still don't know the price.",
+          "reply": "Can I jump in? I talked to them this morning.",
+          "wrongReplies": [
+            "Where were we? I have never heard of the price.",
+            "Let's move on to lunch. I know the price, but it's a secret."
+          ]
+        },
+        "talks": [
+          {
+            "line": "I think we should wait until May.",
+            "reply": "Can I jump in here? May is too late."
+          },
+          {
+            "line": "And that's why the app is slow.",
+            "reply": "Sorry, can I jump in for a second?",
+            "ukrainian": "Вибач, можна я втручуся на секунду?"
+          },
+          {
+            "line": "Nobody knows who has the keys.",
+            "reply": "Can I jump in? They're on my desk."
+          },
+          {
+            "line": "Any questions so far?",
+            "reply": "Not a question, but can I jump in with an idea?"
+          }
+        ]
+      },
+      {
+        "english": "Where were we",
+        "ukrainian": "на чому ми зупинилися?",
+        "meaning": "What were we talking about before the break?",
+        "wrongMeanings": [
+          "What city did we visit?",
+          "Who were those people?"
+        ],
+        "choice": {
+          "situation": "Your phone rang during a meeting. Now you want to continue.",
+          "line": "Is everything OK?",
+          "reply": "Yes, sorry about that. Where were we?",
+          "wrongReplies": [
+            "Yes, sorry. Can I jump in the car?",
+            "Yes. I was at home, and you were at work."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Sorry, I had to take that call.",
+            "reply": "No problem. Where were we?"
+          },
+          {
+            "line": "OK, everybody has coffee now.",
+            "reply": "Great. So, where were we?",
+            "ukrainian": "Чудово. То на чому ми зупинилися?"
+          },
+          {
+            "line": "The kids are asleep at last.",
+            "reply": "Finally! Where were we?"
+          },
+          {
+            "line": "Sorry for the interruption.",
+            "reply": "It's fine. Where were we? Oh yes, the budget."
+          }
+        ]
+      },
+      {
+        "english": "Let's move on to",
+        "ukrainian": "перейдімо до",
+        "meaning": "Let's talk about the next thing.",
+        "wrongMeanings": [
+          "Let's move to a new house.",
+          "Let's walk faster."
+        ],
+        "choice": {
+          "situation": "You lead a meeting. The first topic is finished.",
+          "line": "I think we all agree on the date.",
+          "reply": "Good. Let's move on to the budget.",
+          "wrongReplies": [
+            "Good. Where were we? Let's talk about the date again.",
+            "Good. Can I jump in? I don't agree with myself."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Is that everything about the website?",
+            "reply": "Yes. Let's move on to the next point."
+          },
+          {
+            "line": "We've talked about this for an hour.",
+            "reply": "You're right. Let's move on to something else.",
+            "ukrainian": "Твоя правда. Перейдімо до чогось іншого."
+          },
+          {
+            "line": "I have no more questions.",
+            "reply": "Perfect. Let's move on to the photos."
+          },
+          {
+            "line": "So the date is clear.",
+            "reply": "Yes, let's move on to the guest list."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6802",
+    "items": [
+      {
+        "english": "What's your take on",
+        "ukrainian": "що ти думаєш про",
+        "meaning": "What is your opinion about it?",
+        "wrongMeanings": [
+          "What did you take from there?",
+          "How much do you earn?"
+        ],
+        "choice": {
+          "situation": "You want to know what a colleague thinks about the new logo.",
+          "line": "I've just seen the new logo.",
+          "reply": "And? What's your take on it?",
+          "wrongReplies": [
+            "And? Correct me if I'm wrong, but you haven't seen it.",
+            "And? Good call! I haven't asked you anything."
+          ]
+        },
+        "talks": [
+          {
+            "line": "I read the article you sent me.",
+            "reply": "Nice! What's your take on it?"
+          },
+          {
+            "line": "Everyone is talking about the new rules.",
+            "reply": "I know. What's your take on them?",
+            "ukrainian": "Знаю. Що ти про них думаєш?"
+          },
+          {
+            "line": "I finally saw that film.",
+            "reply": "What's your take on the ending?"
+          },
+          {
+            "line": "The team wants to work from home.",
+            "reply": "And what's your take on that?"
+          }
+        ]
+      },
+      {
+        "english": "Correct me if I'm wrong",
+        "ukrainian": "виправ мене, якщо я помиляюся",
+        "meaning": "I think this is true, but I'm not completely sure.",
+        "wrongMeanings": [
+          "Please check my homework.",
+          "I'm always wrong."
+        ],
+        "choice": {
+          "situation": "You think the meeting is on Tuesday, but you aren't sure.",
+          "line": "When is the meeting?",
+          "reply": "Correct me if I'm wrong, but I think it's on Tuesday.",
+          "wrongReplies": [
+            "What's your take on Tuesdays? I love them.",
+            "I'm completely sure that I don't know."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Who wrote this song?",
+            "reply": "Correct me if I'm wrong, but I think it was Tom."
+          },
+          {
+            "line": "We have plenty of time.",
+            "reply": "Correct me if I'm wrong, but doesn't the train leave at six?",
+            "ukrainian": "Виправ мене, якщо я помиляюся, але хіба поїзд не о шостій?"
+          },
+          {
+            "line": "Let's invite Emma for a steak.",
+            "reply": "Correct me if I'm wrong, but isn't she a vegetarian?"
+          },
+          {
+            "line": "How long have you two been married?",
+            "reply": "Ten years. Correct me if I'm wrong, honey!"
+          }
+        ]
+      },
+      {
+        "english": "Good call",
+        "ukrainian": "слушне рішення",
+        "meaning": "That was a good decision.",
+        "wrongMeanings": [
+          "You have a nice voice.",
+          "The phone works well."
+        ],
+        "choice": {
+          "situation": "It's going to rain. Your colleague has moved the picnic to Sunday.",
+          "line": "I moved the picnic to Sunday because of the rain.",
+          "reply": "Good call. Sunday will be sunny.",
+          "wrongReplies": [
+            "Correct me if I'm wrong, but rain is dry.",
+            "What's your take on it? I don't want to know."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Let's leave early, before the traffic.",
+            "reply": "Good call."
+          },
+          {
+            "line": "I brought an umbrella, just in case.",
+            "reply": "Good call! It's starting to rain.",
+            "ukrainian": "Слушне рішення! Починається дощ."
+          },
+          {
+            "line": "I told them we need one more week.",
+            "reply": "Good call. We really do."
+          },
+          {
+            "line": "I didn't buy it in the end.",
+            "reply": "Good call. It was overpriced."
+          }
+        ]
+      }
+    ]
+  }
+]

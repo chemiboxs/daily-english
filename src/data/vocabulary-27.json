@@ -1,0 +1,629 @@
+[
+  {
+    "id": "6001",
+    "ukrainian": "подавати заявку (на роботу, навчання)",
+    "english": "apply",
+    "phrases": [
+      "I want to apply for this job.",
+      "She applied to three schools.",
+      "You can apply online.",
+      "How many people applied?",
+      "He is applying for a summer job.",
+      "Apply before Friday, or it will be too late."
+    ]
+  },
+  {
+    "id": "6002",
+    "ukrainian": "співбесіда; інтерв'ю",
+    "english": "interview",
+    "phrases": [
+      "I have a job interview tomorrow.",
+      "The interview lasted an hour.",
+      "Were you nervous at the interview?",
+      "She wore a blue suit to the interview.",
+      "I read an interview with my favorite singer.",
+      "The interview went really well!"
+    ]
+  },
+  {
+    "id": "6003",
+    "ukrainian": "зарплата (місячна чи річна)",
+    "english": "salary",
+    "phrases": [
+      "Is the salary good?",
+      "His salary went up this year.",
+      "She spends half of her salary on food.",
+      "They offered me a higher salary.",
+      "I like the job, but the salary is low.",
+      "We get our salary at the end of the month."
+    ]
+  },
+  {
+    "id": "6004",
+    "ukrainian": "збори, нарада",
+    "english": "meeting",
+    "phrases": [
+      "The meeting starts at ten.",
+      "I was late for the meeting.",
+      "We have a meeting every Monday.",
+      "The meeting was long and boring.",
+      "Can we talk after the meeting?",
+      "Dad is in a meeting right now."
+    ]
+  },
+  {
+    "id": "6005",
+    "ukrainian": "крайній термін",
+    "english": "deadline",
+    "phrases": [
+      "The deadline is on Friday.",
+      "We finished one day before the deadline.",
+      "I work better when I have a deadline.",
+      "Don't miss the deadline!",
+      "Can you give me a new deadline?",
+      "The deadline is too soon."
+    ]
+  },
+  {
+    "id": "6006",
+    "ukrainian": "працівник (якого найняли)",
+    "english": "employee",
+    "phrases": [
+      "The company has fifty employees.",
+      "She is our best employee.",
+      "Every employee has a key.",
+      "New employees get a free lunch.",
+      "The store is looking for two employees.",
+      "He was the first employee here."
+    ]
+  },
+  {
+    "id": "6007",
+    "ukrainian": "роботодавець",
+    "english": "employer",
+    "phrases": [
+      "My employer pays for the course.",
+      "A good employer listens to people.",
+      "Who is your employer?",
+      "The hospital is the biggest employer in our town.",
+      "She asked her employer for a day off.",
+      "His last employer said nice things about him."
+    ]
+  },
+  {
+    "id": "6008",
+    "ukrainian": "кар'єра",
+    "english": "career",
+    "phrases": [
+      "She started her career as a teacher.",
+      "He had a long career in music.",
+      "I am thinking about my future career.",
+      "Soccer was his whole career.",
+      "It was the best game of her career.",
+      "You can change your career at any age."
+    ]
+  },
+  {
+    "id": "6009",
+    "ukrainian": "персонал, працівники",
+    "english": "staff",
+    "phrases": [
+      "The hotel staff are very friendly.",
+      "The café has a staff of five.",
+      "Ask a member of staff.",
+      "This door is for staff only.",
+      "The staff wear green shirts.",
+      "We need more staff in summer."
+    ]
+  },
+  {
+    "id": "6010",
+    "ukrainian": "на повний робочий день",
+    "english": "full-time",
+    "phrases": [
+      "She has a full-time job.",
+      "I can't work full-time because I study.",
+      "He works full-time at a bank.",
+      "Being a parent is a full-time job!",
+      "They are looking for a full-time cook.",
+      "After school she wants to work full-time."
+    ]
+  },
+  {
+    "id": "6011",
+    "ukrainian": "на неповний робочий день",
+    "english": "part-time",
+    "phrases": [
+      "I have a part-time job at a bakery.",
+      "She works part-time, three days a week.",
+      "Many students work part-time.",
+      "We need a part-time driver.",
+      "My grandma still works part-time.",
+      "Is the job full-time or part-time?"
+    ]
+  },
+  {
+    "id": "6012",
+    "ukrainian": "договір, контракт",
+    "english": "contract",
+    "phrases": [
+      "Read the contract before you sign it.",
+      "I signed a contract for one year.",
+      "The contract is ten pages long.",
+      "His contract ends in May.",
+      "We don't have a contract yet.",
+      "The player got a new contract."
+    ]
+  },
+  {
+    "id": "6013",
+    "ukrainian": "наймати на роботу",
+    "english": "hire",
+    "phrases": [
+      "They hired a new cook.",
+      "We want to hire two drivers.",
+      "She was hired last month.",
+      "The café is hiring people for the summer.",
+      "Why should we hire you?",
+      "He hired his best friend."
+    ]
+  },
+  {
+    "id": "6014",
+    "ukrainian": "підвищення (на роботі)",
+    "english": "promotion",
+    "phrases": [
+      "She got a promotion last week.",
+      "He worked hard for this promotion.",
+      "Congratulations on your promotion!",
+      "A promotion means more money and more work.",
+      "I asked my boss for a promotion.",
+      "After her promotion she got her own office."
+    ]
+  },
+  {
+    "id": "6015",
+    "ukrainian": "навчання (для роботи); тренування",
+    "english": "training",
+    "phrases": [
+      "The job starts with two weeks of training.",
+      "All drivers need special training.",
+      "I have soccer training on Tuesdays.",
+      "The training was hard but useful.",
+      "She missed training because she was sick.",
+      "We get free training at work."
+    ]
+  },
+  {
+    "id": "6016",
+    "ukrainian": "диплом, вчений ступінь; градус",
+    "english": "degree",
+    "phrases": [
+      "She has a degree in history.",
+      "It takes four years to get a degree.",
+      "You need a degree to be a doctor.",
+      "It's thirty degrees outside!",
+      "He got his degree in Paris.",
+      "The water is only ten degrees."
+    ]
+  },
+  {
+    "id": "6017",
+    "ukrainian": "курс (навчання)",
+    "english": "course",
+    "phrases": [
+      "I am taking an English course.",
+      "The course lasts six weeks.",
+      "She did a cooking course last summer.",
+      "How much is the course?",
+      "There are ten people on my course.",
+      "This course is for beginners."
+    ]
+  },
+  {
+    "id": "6018",
+    "ukrainian": "сертифікат, свідоцтво",
+    "english": "certificate",
+    "phrases": [
+      "You get a certificate at the end.",
+      "The certificate is on the wall.",
+      "I need a copy of my birth certificate.",
+      "He showed me his swimming certificate.",
+      "I lost my certificate.",
+      "Everyone who finished got a certificate."
+    ]
+  },
+  {
+    "id": "6019",
+    "ukrainian": "закінчувати (університет)",
+    "english": "graduate",
+    "phrases": [
+      "She graduated last year.",
+      "When did you graduate?",
+      "He wants to travel after he graduates.",
+      "My brother graduates in June.",
+      "I graduated from a small college.",
+      "We cried when our son graduated."
+    ]
+  },
+  {
+    "id": "6020",
+    "ukrainian": "досягати успіху",
+    "english": "succeed",
+    "phrases": [
+      "If you work hard, you will succeed.",
+      "She tried five times and finally succeeded.",
+      "We want every student to succeed.",
+      "Our plan succeeded!",
+      "He succeeded in fixing the old radio.",
+      "You can't always succeed the first time."
+    ]
+  },
+  {
+    "id": "6021",
+    "ukrainian": "звіт, доповідь; повідомляти",
+    "english": "report",
+    "phrases": [
+      "I have to write a report.",
+      "The report is on your desk.",
+      "She reported the problem to her boss.",
+      "We gave a report about sharks.",
+      "Did you report the accident?",
+      "The weather report says it will snow."
+    ]
+  },
+  {
+    "id": "6022",
+    "ukrainian": "презентація, виступ",
+    "english": "presentation",
+    "phrases": [
+      "My presentation is about whales.",
+      "She gave a great presentation.",
+      "I was so nervous before my presentation.",
+      "The presentation has ten pictures.",
+      "Can you help me with my presentation?",
+      "After the presentation we asked questions."
+    ]
+  },
+  {
+    "id": "6023",
+    "ukrainian": "відповідальний",
+    "english": "responsible",
+    "phrases": [
+      "Who is responsible for this mess?",
+      "She is responsible for the money.",
+      "Tom is a very responsible boy.",
+      "I feel responsible for my little sister.",
+      "He is old and responsible enough to stay home alone.",
+      "Dogs need responsible owners."
+    ]
+  },
+  {
+    "id": "6024",
+    "ukrainian": "відповідальність",
+    "english": "responsibility",
+    "phrases": [
+      "A pet is a big responsibility.",
+      "It's my responsibility to lock the door.",
+      "She took responsibility for the mistake.",
+      "He doesn't like responsibility.",
+      "Parents have a lot of responsibility.",
+      "The garden is your responsibility now."
+    ]
+  },
+  {
+    "id": "6025",
+    "ukrainian": "організовувати; упорядковувати",
+    "english": "organize",
+    "phrases": [
+      "We are organizing a party for Emma.",
+      "Who organized this trip?",
+      "I need to organize my desk.",
+      "She is good at organizing things.",
+      "Our school organizes a race every spring.",
+      "He organized his books by color."
+    ]
+  },
+  {
+    "id": "6026",
+    "ukrainian": "розклад, графік",
+    "english": "schedule",
+    "phrases": [
+      "What is your schedule for today?",
+      "My schedule is full this week.",
+      "The bus schedule is on the wall.",
+      "We are behind schedule.",
+      "She has a busy schedule.",
+      "Let me check my schedule."
+    ]
+  },
+  {
+    "id": "6027",
+    "ukrainian": "зміна (на роботі)",
+    "english": "shift",
+    "phrases": [
+      "My shift starts at six.",
+      "She works the night shift.",
+      "After a long shift he was tired.",
+      "Can you take my shift on Sunday?",
+      "We work in three shifts.",
+      "The early shift ends at two."
+    ]
+  },
+  {
+    "id": "6028",
+    "ukrainian": "командна робота",
+    "english": "teamwork",
+    "phrases": [
+      "Good teamwork makes the job easier.",
+      "We won because of our teamwork.",
+      "Teamwork is important in a kitchen.",
+      "The game teaches children teamwork.",
+      "That was great teamwork!",
+      "You can't build a house without teamwork."
+    ]
+  },
+  {
+    "id": "6029",
+    "ukrainian": "відділ",
+    "english": "department",
+    "phrases": [
+      "She works in the sales department.",
+      "Which department are you in?",
+      "The toy department is on the third floor.",
+      "Our department has six people.",
+      "He is the head of the department.",
+      "The fire department came quickly."
+    ]
+  },
+  {
+    "id": "6030",
+    "ukrainian": "збільшувати(ся), зростати",
+    "english": "increase",
+    "phrases": [
+      "The price increased last week.",
+      "They want to increase my salary.",
+      "The number of students is increasing.",
+      "Exercise increases your energy.",
+      "The rain increased during the night.",
+      "We increased the speed."
+    ]
+  },
+  {
+    "id": "6031",
+    "ukrainian": "зменшувати, скорочувати",
+    "english": "reduce",
+    "phrases": [
+      "We need to reduce the noise.",
+      "They reduced the price of the coat.",
+      "Try to reduce sugar in your food.",
+      "The medicine reduces pain.",
+      "A bike helps you reduce costs.",
+      "The driver reduced his speed."
+    ]
+  },
+  {
+    "id": "6032",
+    "ukrainian": "бюджет",
+    "english": "budget",
+    "phrases": [
+      "We have a small budget for the trip.",
+      "I made a budget for this month.",
+      "The movie had a huge budget.",
+      "That hotel is over our budget.",
+      "A budget helps you save money.",
+      "What is your budget for a new phone?"
+    ]
+  },
+  {
+    "id": "6033",
+    "ukrainian": "дозволити собі (купити)",
+    "english": "afford",
+    "phrases": [
+      "I can't afford a new car.",
+      "Can we afford this trip?",
+      "We can afford a small house.",
+      "She couldn't afford the ticket.",
+      "They can't afford to eat out every week.",
+      "One day I will be able to afford a boat."
+    ]
+  },
+  {
+    "id": "6034",
+    "ukrainian": "позика, кредит",
+    "english": "loan",
+    "phrases": [
+      "He took out a loan to buy a car.",
+      "The bank gave us a loan.",
+      "I have to pay back the loan.",
+      "The loan is for five years.",
+      "She got a loan from her parents.",
+      "We bought the house with a loan."
+    ]
+  },
+  {
+    "id": "6035",
+    "ukrainian": "податок",
+    "english": "tax",
+    "phrases": [
+      "Everybody has to pay tax.",
+      "The price includes tax.",
+      "The tax on this car is high.",
+      "Our taxes pay for schools and roads.",
+      "How much tax do you pay?",
+      "He doesn't understand his tax form."
+    ]
+  },
+  {
+    "id": "6036",
+    "ukrainian": "готівка",
+    "english": "cash",
+    "phrases": [
+      "Do you have any cash?",
+      "I paid in cash.",
+      "The café only takes cash.",
+      "I need to get some cash from the machine.",
+      "There is no cash in my wallet.",
+      "Cash or card?"
+    ]
+  },
+  {
+    "id": "6037",
+    "ukrainian": "оцінка (у школі); клас (рік навчання)",
+    "english": "grade",
+    "phrases": [
+      "I got a good grade in math.",
+      "My sister is in third grade.",
+      "Her grades are getting better.",
+      "What grade are you in?",
+      "He was worried about his grades.",
+      "The teacher gave me a low grade."
+    ]
+  },
+  {
+    "id": "6038",
+    "ukrainian": "дослідження",
+    "english": "research",
+    "phrases": [
+      "She does research on bears.",
+      "The research took five years.",
+      "I did some research before I bought the bike.",
+      "New research shows that naps are good for you.",
+      "He is doing research for his book.",
+      "Their research helps sick people."
+    ]
+  },
+  {
+    "id": "6039",
+    "ukrainian": "волонтер; працювати волонтером",
+    "english": "volunteer",
+    "phrases": [
+      "She is a volunteer at the animal shelter.",
+      "We need volunteers for the race.",
+      "I volunteer on Saturdays.",
+      "The volunteers cleaned the beach.",
+      "He volunteered to cook dinner.",
+      "Many volunteers helped after the storm."
+    ]
+  },
+  {
+    "id": "6040",
+    "ukrainian": "бізнес",
+    "english": "business",
+    "phrases": [
+      "My aunt has her own business.",
+      "He started a business at eighteen.",
+      "Business is good this year.",
+      "It's a small family business.",
+      "She is in London on business.",
+      "They sell bikes, and business is growing."
+    ]
+  },
+  {
+    "id": "6041",
+    "ukrainian": "безробітний",
+    "english": "unemployed",
+    "phrases": [
+      "He has been unemployed for a year.",
+      "She was unemployed, but now she has a job.",
+      "The town helps unemployed people.",
+      "It's hard to be unemployed.",
+      "My brother is unemployed at the moment.",
+      "The center has free courses for unemployed people."
+    ]
+  },
+  {
+    "id": "6042",
+    "ukrainian": "виходити на пенсію",
+    "english": "retire",
+    "phrases": [
+      "My grandpa retired last year.",
+      "She wants to retire at sixty.",
+      "When are you going to retire?",
+      "After he retired, he learned to paint.",
+      "The old player is retiring this summer.",
+      "They retired and moved to the sea."
+    ]
+  },
+  {
+    "id": "6043",
+    "ukrainian": "лекція",
+    "english": "lecture",
+    "phrases": [
+      "The lecture starts at nine.",
+      "I fell asleep during the lecture.",
+      "She gave a lecture about stars.",
+      "The lecture was really interesting.",
+      "We have two lectures on Monday.",
+      "I missed the first lecture."
+    ]
+  },
+  {
+    "id": "6044",
+    "ukrainian": "резюме",
+    "english": "resume",
+    "british": [
+      "CV"
+    ],
+    "phrases": [
+      "Please send us your resume.",
+      "My resume is one page long.",
+      "I need to update my resume.",
+      "She put her summer job on her resume.",
+      "Can you look at my resume?",
+      "His resume is really impressive."
+    ]
+  },
+  {
+    "id": "6045",
+    "ukrainian": "понаднормова робота",
+    "english": "overtime",
+    "phrases": [
+      "I worked overtime last week.",
+      "Do they pay for overtime?",
+      "We did a lot of overtime before the deadline.",
+      "I don't want to work overtime again.",
+      "He gets extra money for overtime.",
+      "No overtime today. Let's go home!"
+    ]
+  },
+  {
+    "id": "6046",
+    "ukrainian": "вихідний, вільний день",
+    "english": "day off",
+    "phrases": [
+      "Tomorrow is my day off.",
+      "I need a day off.",
+      "She took a day off to see the doctor.",
+      "What did you do on your day off?",
+      "I have two days off this week.",
+      "On my day off I sleep until ten."
+    ]
+  },
+  {
+    "id": "6047",
+    "ukrainian": "дорога на роботу; їздити на роботу",
+    "english": "commute",
+    "phrases": [
+      "My commute takes an hour.",
+      "I read during my commute.",
+      "She commutes by train.",
+      "How long is your commute?",
+      "I hate my morning commute.",
+      "He moved to have a shorter commute."
+    ]
+  },
+  {
+    "id": "6048",
+    "ukrainian": "стажування",
+    "english": "internship",
+    "phrases": [
+      "She has a summer internship at a hospital.",
+      "The internship is paid.",
+      "I'm looking for an internship.",
+      "His internship turned into a real job.",
+      "I learned a lot during my internship.",
+      "The internship lasts three months."
+    ]
+  }
+]

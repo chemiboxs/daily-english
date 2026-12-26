@@ -29,6 +29,9 @@ pnpm-debug.log*
 # Test output
 coverage
 
+# Texts that are not published yet, see scripts/withheld.mjs
+src/withheld
+
 # Voice recorder: downloaded model and trial recordings
 scripts/voices/model
 scripts/voices/preview

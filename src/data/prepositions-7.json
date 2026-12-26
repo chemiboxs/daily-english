@@ -1,0 +1,187 @@
+[
+  {
+    "id": "5422",
+    "tip": "Good at, bad at. Afraid of, proud of, full of, tired of. Interested in.",
+    "words": [
+      {
+        "english": "at",
+        "ukrainian": "good at — вправний у; bad at — слабкий у",
+        "phrases": [
+          "She is good at math.",
+          "I'm bad at every subject except art.",
+          "My sister is very good at drawing animals.",
+          "I'm not very good at football, but I love it.",
+          "She's really good at keeping secrets."
+        ],
+        "short": [
+          "good _ math",
+          "bad _ singing",
+          "great _ chess"
+        ]
+      },
+      {
+        "english": "of",
+        "ukrainian": "afraid of — боїться; full of — повний",
+        "phrases": [
+          "I'm afraid of the dark.",
+          "I'm so proud of you!",
+          "My bag is full of books.",
+          "I'm scared of high places.",
+          "I never get tired of pizza."
+        ],
+        "short": [
+          "afraid _ spiders",
+          "full _ water",
+          "proud _ you"
+        ]
+      },
+      {
+        "english": "in",
+        "ukrainian": "interested in — цікавиться",
+        "phrases": [
+          "I'm interested in space.",
+          "Are you interested in music?",
+          "He isn't interested in sports.",
+          "She became interested in animals when she was five."
+        ],
+        "short": [
+          "interested _ space",
+          "interested _ music",
+          "interested _ history"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "Some people are afraid of spiders.",
+        "isTrue": true
+      },
+      {
+        "text": "Fish are good at flying.",
+        "isTrue": false,
+        "right": "Fish are good at swimming."
+      },
+      {
+        "text": "The sea is full of milk.",
+        "isTrue": false,
+        "right": "The sea is full of water."
+      }
+    ]
+  },
+  {
+    "id": "5423",
+    "tip": "Angry with, happy with, careful with. Late for, ready for, famous for. Different from.",
+    "words": [
+      {
+        "english": "with",
+        "ukrainian": "angry with — сердитий на; careful with — обережний з",
+        "phrases": [
+          "Are you angry with me?",
+          "Be careful with my phone!",
+          "I'm happy with my decision.",
+          "Please don't be angry with me.",
+          "I'm really happy with my results."
+        ],
+        "short": [
+          "angry _ me",
+          "careful _ the glass",
+          "happy _ my results"
+        ]
+      },
+      {
+        "english": "for",
+        "ukrainian": "late for — спізнюється на; ready for — готовий до",
+        "phrases": [
+          "Don't be late for school.",
+          "Are you ready for a challenge?",
+          "This town is famous for its chocolate.",
+          "This cream is good for your skin.",
+          "Everything is ready for the party."
+        ],
+        "short": [
+          "late _ school",
+          "famous _ its chocolate",
+          "ready _ the test"
+        ]
+      },
+      {
+        "english": "from",
+        "ukrainian": "different from — відрізняється від",
+        "phrases": [
+          "My room is different from yours.",
+          "Your answer is different from mine.",
+          "This picture is different from the others.",
+          "My new school is very different from the old one."
+        ],
+        "short": [
+          "different _ yours",
+          "different _ mine",
+          "different _ the others"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "Vegetables are good for you.",
+        "isTrue": true
+      },
+      {
+        "text": "Ukraine is famous for its kangaroos.",
+        "isTrue": false,
+        "right": "Australia is famous for its kangaroos."
+      },
+      {
+        "text": "Summer is different from winter.",
+        "isTrue": true
+      }
+    ]
+  },
+  {
+    "id": "5424",
+    "tip": "Kind to, nice to, married to, allergic to. Full of, scared of, tired of.",
+    "words": [
+      {
+        "english": "to",
+        "ukrainian": "kind to — добрий до; allergic to — має алергію на",
+        "phrases": [
+          "Be nice to your sister.",
+          "He was very kind to me.",
+          "I'm allergic to cats.",
+          "She is married to a doctor."
+        ],
+        "short": [
+          "nice _ everyone",
+          "allergic _ cats",
+          "kind _ animals"
+        ]
+      },
+      {
+        "english": "of",
+        "ukrainian": "full of — повний; scared of — боїться",
+        "phrases": [
+          "My shoes are full of water.",
+          "What are you afraid of?",
+          "Are you scared of the dentist?",
+          "My pockets are full of coins.",
+          "The brush is full of cat hair."
+        ],
+        "short": [
+          "tired _ waiting",
+          "full _ snow",
+          "scared _ the dark"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "Some people are allergic to milk.",
+        "isTrue": true
+      },
+      {
+        "text": "Kind people are not nice to others.",
+        "isTrue": false,
+        "right": "Kind people are nice to others."
+      }
+    ]
+  }
+]

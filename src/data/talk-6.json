@@ -1,0 +1,235 @@
+[
+  {
+    "id": "6309",
+    "items": [
+      {
+        "english": "How's it going",
+        "ukrainian": "як справи?",
+        "tip": "Неформальне вітання. Звичайна відповідь: “Good, and you?”",
+        "meaning": "Hi! How are you?",
+        "wrongMeanings": [
+          "Where are you going?",
+          "How does this machine work?"
+        ],
+        "choice": {
+          "situation": "You meet a friend on the street and want to say hello.",
+          "line": "Hey, Emma!",
+          "reply": "Hi, Tom! How's it going?",
+          "wrongReplies": [
+            "Hi, Tom! Take care, see you!",
+            "Long time no see! We met this morning."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Hello!",
+            "reply": "Hey! How's it going?"
+          },
+          {
+            "line": "Hi, I'm back from work.",
+            "reply": "Hi! How's it going?",
+            "ukrainian": "Привіт! Як справи?"
+          },
+          {
+            "line": "Good morning!",
+            "reply": "Morning! How's it going?"
+          },
+          {
+            "line": "Hey, it's Jack. Can you talk?",
+            "reply": "Hey, Jack! Sure. How's it going?"
+          }
+        ]
+      },
+      {
+        "english": "Long time no see",
+        "ukrainian": "давно не бачилися",
+        "meaning": "We haven't met for a long time.",
+        "wrongMeanings": [
+          "I can't see very well.",
+          "The film was too long."
+        ],
+        "choice": {
+          "situation": "You meet an old friend. You last met a year ago.",
+          "line": "Anna? Is that you?",
+          "reply": "Yes! Long time no see!",
+          "wrongReplies": [
+            "Yes! We had lunch yesterday. Take care!",
+            "How's it going? I don't know you."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Hey, remember me?",
+            "reply": "Of course! Long time no see!"
+          },
+          {
+            "line": "Look who's here!",
+            "reply": "Wow, long time no see!",
+            "ukrainian": "Ого, давно не бачилися!"
+          },
+          {
+            "line": "I haven't seen you since school!",
+            "reply": "I know! Long time no see."
+          },
+          {
+            "line": "Hi! I moved back to town last week.",
+            "reply": "Really? Long time no see!"
+          }
+        ]
+      },
+      {
+        "english": "Take care",
+        "ukrainian": "бувай, бережи себе",
+        "meaning": "Goodbye, and I hope you'll be well.",
+        "wrongMeanings": [
+          "Be careful with this box.",
+          "Look after my cat."
+        ],
+        "choice": {
+          "situation": "Your friend is leaving after a visit.",
+          "line": "OK, I have to go. Bye!",
+          "reply": "Bye! Take care!",
+          "wrongReplies": [
+            "How's it going? Come in!",
+            "Long time no see! Sit down."
+          ]
+        },
+        "talks": [
+          {
+            "line": "See you next month!",
+            "reply": "See you! Take care."
+          },
+          {
+            "line": "It was nice talking to you.",
+            "reply": "You too. Take care!",
+            "ukrainian": "Мені теж було приємно. Бувай!"
+          },
+          {
+            "line": "My train is here. Bye!",
+            "reply": "Bye, take care!"
+          },
+          {
+            "line": "I'm going home to rest.",
+            "reply": "OK. Take care, and get well soon!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6310",
+    "items": [
+      {
+        "english": "What have you been up to",
+        "ukrainian": "чим займаєшся останнім часом?",
+        "meaning": "Tell me what you have done lately.",
+        "wrongMeanings": [
+          "How tall are you now?",
+          "Why did you climb up there?"
+        ],
+        "choice": {
+          "situation": "You haven't talked to your friend for a month. You want to hear the news.",
+          "line": "It's so good to hear your voice!",
+          "reply": "You too! What have you been up to?",
+          "wrongReplies": [
+            "You too! Say hi to me!",
+            "Not much of a voice, sorry."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Hey, I haven't seen you in weeks!",
+            "reply": "I know! What have you been up to?"
+          },
+          {
+            "line": "I'm finally on vacation.",
+            "reply": "Nice! What have you been up to?",
+            "ukrainian": "Чудово! Чим займаєшся останнім часом?"
+          },
+          {
+            "line": "Hi, stranger!",
+            "reply": "Hey! What have you been up to?"
+          },
+          {
+            "line": "Sorry I didn't call. I was busy.",
+            "reply": "No worries. What have you been up to?"
+          }
+        ]
+      },
+      {
+        "english": "Not much",
+        "ukrainian": "та нічого особливого",
+        "meaning": "Nothing special is happening.",
+        "wrongMeanings": [
+          "I don't like it.",
+          "It isn't expensive."
+        ],
+        "choice": {
+          "situation": "A friend asks what you are doing. You are just sitting at home.",
+          "line": "Hey, what are you doing?",
+          "reply": "Not much. Just watching TV.",
+          "wrongReplies": [
+            "Say hi to the TV!",
+            "What have you been up to? I'm asleep."
+          ]
+        },
+        "talks": [
+          {
+            "line": "What's new?",
+            "reply": "Not much. What about you?"
+          },
+          {
+            "line": "What did you do this weekend?",
+            "reply": "Not much. I just stayed home.",
+            "ukrainian": "Та нічого особливого. Просто сидів удома."
+          },
+          {
+            "line": "What are your plans for tonight?",
+            "reply": "Not much. Do you want to come over?"
+          },
+          {
+            "line": "So, what's happening at work?",
+            "reply": "Not much, really."
+          }
+        ]
+      },
+      {
+        "english": "Say hi to",
+        "ukrainian": "передавай привіт",
+        "meaning": "Tell this person hello from me.",
+        "wrongMeanings": [
+          "Say hello to me.",
+          "Ask this person to come."
+        ],
+        "choice": {
+          "situation": "Your friend is going to visit his mom. You know her and like her.",
+          "line": "I'm going to my mom's for dinner.",
+          "reply": "Nice! Say hi to her for me.",
+          "wrongReplies": [
+            "Not much. I had dinner.",
+            "What have you been up to, Mom?"
+          ]
+        },
+        "talks": [
+          {
+            "line": "I'm meeting Emma tonight.",
+            "reply": "Say hi to her!"
+          },
+          {
+            "line": "I have to go. The kids are waiting.",
+            "reply": "OK! Say hi to them from me.",
+            "ukrainian": "Добре! Передавай їм від мене привіт."
+          },
+          {
+            "line": "We're flying to my parents' tomorrow.",
+            "reply": "Have fun, and say hi to your dad!"
+          },
+          {
+            "line": "Tom is here with me.",
+            "reply": "Oh, say hi to Tom!"
+          }
+        ]
+      }
+    ]
+  }
+]

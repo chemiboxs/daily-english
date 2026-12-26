@@ -1,0 +1,1395 @@
+{
+  "id": "future-plans",
+  "title": "Plans and timetables",
+  "group": "Tenses",
+  "part": "Future",
+  "example": "I am meeting Tom tonight. The train leaves at six.",
+  "keywords": "future present continuous arrangements present simple schedule verbs",
+  "explanation": {
+    "gist": "Present Continuous is for a plan with a time or a person. Present Simple is for a timetable.",
+    "path": [
+      {
+        "when": "I agreed on it with somebody, or it is in my calendar",
+        "word": "am meeting",
+        "example": "I am meeting Tom tonight."
+      },
+      {
+        "when": "It is in a timetable, the same for everybody",
+        "word": "leaves",
+        "example": "The train leaves at six."
+      }
+    ],
+    "line": {
+      "dots": [
+        84
+      ]
+    },
+    "uses": [
+      {
+        "title": "A plan with other people",
+        "examples": [
+          "We are having dinner with Anna tomorrow."
+        ]
+      },
+      {
+        "title": "A trip",
+        "examples": [
+          "We are flying to Rome on Friday."
+        ]
+      },
+      {
+        "title": "Trains, buses and planes",
+        "examples": [
+          "The last bus leaves at eleven."
+        ]
+      },
+      {
+        "title": "Lessons, movies and shops",
+        "examples": [
+          "The movie starts at eight."
+        ]
+      }
+    ],
+    "forms": [
+      {
+        "subjects": [
+          "I"
+        ],
+        "positive": "_ [am] {meeting} Tom tonight.",
+        "negative": "_ [am not] {meeting} Tom tonight.",
+        "question": "[Am] _ {meeting} Tom tonight?",
+        "answer": "Yes, _ am. / No, _ am not."
+      },
+      {
+        "subjects": [
+          "He",
+          "She"
+        ],
+        "positive": "_ [is] {meeting} Tom tonight.",
+        "negative": "_ [isn't] {meeting} Tom tonight.",
+        "question": "[Is] _ {meeting} Tom tonight?",
+        "answer": "Yes, _ is. / No, _ isn't."
+      },
+      {
+        "subjects": [
+          "You",
+          "We",
+          "They"
+        ],
+        "positive": "_ [are] {meeting} Tom tonight.",
+        "negative": "_ [aren't] {meeting} Tom tonight.",
+        "question": "[Are] _ {meeting} Tom tonight?",
+        "answer": "Yes, _ are. / No, _ aren't."
+      },
+      {
+        "subjects": [
+          "It"
+        ],
+        "positive": "_ {leaves} at six.",
+        "negative": "_ [doesn't] {leave} at six.",
+        "question": "[Does] _ {leave} at six?",
+        "answer": "Yes, _ does. / No, _ doesn't."
+      }
+    ],
+    "notes": [
+      {
+        "title": "Say when",
+        "text": "Add a time: tonight, on Friday, next week. Without it the sentence is about now."
+      },
+      {
+        "title": "Going to",
+        "text": "“I am going to meet Tom” is right too: I want to do it. “I am meeting Tom” tells more: he knows about it."
+      },
+      {
+        "title": "Your own plans",
+        "text": "Present Simple is for timetables, not for your plans: I am flying on Friday. My plane takes off at nine."
+      }
+    ],
+    "signals": [
+      "tonight",
+      "tomorrow",
+      "on Friday",
+      "next week",
+      "at six"
+    ],
+    "mistakes": [
+      {
+        "wrong": "I meet Tom tonight.",
+        "right": "I am meeting Tom tonight.",
+        "why": "It is your own plan, not a timetable."
+      },
+      {
+        "wrong": "We flying to Rome on Friday.",
+        "right": "We are flying to Rome on Friday.",
+        "why": "The verb with -ing needs am, is or are."
+      },
+      {
+        "wrong": "The train leave at six.",
+        "right": "The train leaves at six.",
+        "why": "One train takes -s."
+      },
+      {
+        "wrong": "Do you coming tomorrow?",
+        "right": "Are you coming tomorrow?",
+        "why": "The question begins with am, is or are."
+      }
+    ],
+    "compare": {
+      "with": "future",
+      "pairs": [
+        {
+          "own": "I am meeting Tom at six.",
+          "ownWhy": "We agreed on the time.",
+          "other": "I am going to call Tom.",
+          "otherWhy": "I want to do it, but he does not know."
+        },
+        {
+          "own": "The train leaves at six.",
+          "ownWhy": "It is in the timetable.",
+          "other": "I think the train will be late.",
+          "otherWhy": "It is only what I think."
+        }
+      ]
+    }
+  },
+  "rules": {
+    "plan": "It is somebody's own plan, so Present Continuous fits.",
+    "table": "It is in a timetable, so Present Simple fits.",
+    "be": "The verb with -ing needs am, is or are before it.",
+    "form": "I am, he is, you and they are.",
+    "ing": "After am, is or are the verb takes -ing.",
+    "s": "One train, bus or lesson takes -s: it leaves, it doesn't leave.",
+    "many": "With more than one there is no -s: the shops open.",
+    "not": "“Not” stands after am, is or are.",
+    "q": "In a question am, is or are stands before the person.",
+    "nodo": "No “do” or “does” with -ing. Am, is or are is enough.",
+    "does": "In a timetable the question takes “do” or “does”.",
+    "base": "After “do” and “does” the verb has no ending.",
+    "past": "It is about the future, so a past form does not fit."
+  },
+  "sort": [
+    {
+      "title": "A plan, or a timetable?",
+      "baskets": [
+        "A plan",
+        "A timetable"
+      ],
+      "hints": [
+        "People agreed on it.",
+        "It is the same for everybody."
+      ],
+      "items": [
+        {
+          "text": "I am meeting Tom tonight",
+          "basket": 0
+        },
+        {
+          "text": "we are having a party",
+          "basket": 0
+        },
+        {
+          "text": "she is flying to Rome on Friday",
+          "basket": 0
+        },
+        {
+          "text": "they are coming for dinner",
+          "basket": 0
+        },
+        {
+          "text": "the train leaves at six",
+          "basket": 1
+        },
+        {
+          "text": "the movie starts at eight",
+          "basket": 1
+        },
+        {
+          "text": "the museum opens at ten",
+          "basket": 1
+        },
+        {
+          "text": "the first lesson begins at nine",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Now, or later?",
+      "baskets": [
+        "Now",
+        "Later"
+      ],
+      "hints": [
+        "It is in progress at this moment.",
+        "There is a time in the future."
+      ],
+      "items": [
+        {
+          "text": "Be quiet, the baby is sleeping.",
+          "basket": 0
+        },
+        {
+          "text": "Look, it is snowing!",
+          "basket": 0
+        },
+        {
+          "text": "Tom can't talk. He is taking a shower.",
+          "basket": 0
+        },
+        {
+          "text": "Wait, I am putting on my shoes.",
+          "basket": 0
+        },
+        {
+          "text": "I am working on Saturday.",
+          "basket": 1
+        },
+        {
+          "text": "We are seeing a movie tonight.",
+          "basket": 1
+        },
+        {
+          "text": "Anna is coming next week.",
+          "basket": 1
+        },
+        {
+          "text": "They are getting married in June.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Which one fits?",
+      "baskets": [
+        "arrives",
+        "is coming"
+      ],
+      "hints": [
+        "It is in the timetable.",
+        "It is somebody's own plan."
+      ],
+      "items": [
+        {
+          "text": "The train from Paris _ at noon.",
+          "basket": 0
+        },
+        {
+          "text": "The last bus _ at eleven.",
+          "basket": 0
+        },
+        {
+          "text": "Our plane _ at ten in the evening.",
+          "basket": 0
+        },
+        {
+          "text": "The first boat _ at six in the morning.",
+          "basket": 0
+        },
+        {
+          "text": "My aunt _ to see us on Friday.",
+          "basket": 1
+        },
+        {
+          "text": "Tom _ to my party.",
+          "basket": 1
+        },
+        {
+          "text": "Emma _ with me tomorrow.",
+          "basket": 1
+        },
+        {
+          "text": "Grandma _ for dinner tonight.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "I _ Tom at six tonight.",
+        "answer": "am meeting",
+        "rule": "be",
+        "wrong": [
+          {
+            "text": "meeting",
+            "rule": "be"
+          },
+          {
+            "text": "am meet",
+            "rule": "ing"
+          }
+        ]
+      },
+      {
+        "text": "The train _ at six tomorrow.",
+        "answer": "leaves",
+        "rule": "s",
+        "wrong": [
+          {
+            "text": "leave",
+            "rule": "s"
+          },
+          {
+            "text": "leaving",
+            "rule": "be"
+          }
+        ]
+      },
+      {
+        "text": "We _ to Rome on Friday.",
+        "answer": "are flying",
+        "rule": "form",
+        "wrong": [
+          {
+            "text": "is flying",
+            "rule": "form"
+          },
+          {
+            "text": "flying",
+            "rule": "be"
+          }
+        ]
+      },
+      {
+        "text": "She _ dinner with us tonight.",
+        "answer": "is having",
+        "rule": "ing",
+        "wrong": [
+          {
+            "text": "is have",
+            "rule": "ing"
+          },
+          {
+            "text": "having",
+            "rule": "be"
+          }
+        ]
+      },
+      {
+        "text": "The movie _ at eight.",
+        "answer": "starts",
+        "rule": "table",
+        "wrong": [
+          {
+            "text": "start",
+            "rule": "s"
+          },
+          {
+            "text": "starting",
+            "rule": "be"
+          }
+        ]
+      },
+      {
+        "text": "They _ a party on Saturday.",
+        "answer": "are having",
+        "rule": "form",
+        "wrong": [
+          {
+            "text": "is having",
+            "rule": "form"
+          },
+          {
+            "text": "are have",
+            "rule": "ing"
+          }
+        ]
+      },
+      {
+        "text": "My lessons _ at nine on Monday.",
+        "answer": "start",
+        "rule": "many",
+        "wrong": [
+          {
+            "text": "starts",
+            "rule": "many"
+          },
+          {
+            "text": "starting",
+            "rule": "be"
+          }
+        ]
+      },
+      {
+        "text": "Anna _ to see us tomorrow.",
+        "answer": "is coming",
+        "rule": "be",
+        "wrong": [
+          {
+            "text": "coming",
+            "rule": "be"
+          },
+          {
+            "text": "are coming",
+            "rule": "form"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "_ you coming to the party tomorrow?",
+        "answer": "Are",
+        "rule": "q",
+        "wrong": [
+          {
+            "text": "Do",
+            "rule": "nodo"
+          },
+          {
+            "text": "Is",
+            "rule": "form"
+          }
+        ]
+      },
+      {
+        "text": "What time _ the bus leave?",
+        "answer": "does",
+        "rule": "does",
+        "wrong": [
+          {
+            "text": "is",
+            "rule": "does"
+          },
+          {
+            "text": "do",
+            "rule": "s"
+          }
+        ]
+      },
+      {
+        "text": "I _ tomorrow. It is my day off.",
+        "answer": "am not working",
+        "rule": "not",
+        "wrong": [
+          {
+            "text": "not working",
+            "rule": "not"
+          },
+          {
+            "text": "don't working",
+            "rule": "nodo"
+          }
+        ]
+      },
+      {
+        "text": "The bank _ on Sunday.",
+        "answer": "doesn't open",
+        "rule": "s",
+        "wrong": [
+          {
+            "text": "don't open",
+            "rule": "s"
+          },
+          {
+            "text": "doesn't opens",
+            "rule": "base"
+          }
+        ]
+      },
+      {
+        "text": "When _ us?",
+        "answer": "are you visiting",
+        "rule": "q",
+        "wrong": [
+          {
+            "text": "you are visiting",
+            "rule": "q"
+          },
+          {
+            "text": "do you visiting",
+            "rule": "nodo"
+          }
+        ]
+      },
+      {
+        "text": "_ the first lesson start at eight?",
+        "answer": "Does",
+        "rule": "does",
+        "wrong": [
+          {
+            "text": "Is",
+            "rule": "does"
+          },
+          {
+            "text": "Do",
+            "rule": "s"
+          }
+        ]
+      },
+      {
+        "text": "Jack _ with us on Friday. He has to work.",
+        "answer": "isn't coming",
+        "rule": "not",
+        "wrong": [
+          {
+            "text": "not coming",
+            "rule": "not"
+          },
+          {
+            "text": "doesn't coming",
+            "rule": "nodo"
+          }
+        ]
+      },
+      {
+        "text": "Where _ for dinner tonight?",
+        "answer": "are we going",
+        "rule": "q",
+        "wrong": [
+          {
+            "text": "we are going",
+            "rule": "q"
+          },
+          {
+            "text": "do we going",
+            "rule": "nodo"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "I _ my grandma this weekend. She is waiting for me.",
+        "answer": "am visiting",
+        "rule": "plan",
+        "wrong": [
+          {
+            "text": "visit",
+            "rule": "plan"
+          },
+          {
+            "text": "visiting",
+            "rule": "be"
+          }
+        ]
+      },
+      {
+        "text": "Look at the timetable: the next bus _ at noon.",
+        "answer": "arrives",
+        "rule": "table",
+        "wrong": [
+          {
+            "text": "arrive",
+            "rule": "s"
+          },
+          {
+            "text": "arriving",
+            "rule": "be"
+          }
+        ]
+      },
+      {
+        "text": "Sorry, I can't come. I _ my aunt tonight.",
+        "answer": "am helping",
+        "rule": "plan",
+        "wrong": [
+          {
+            "text": "help",
+            "rule": "plan"
+          },
+          {
+            "text": "helping",
+            "rule": "be"
+          }
+        ]
+      },
+      {
+        "text": "What _ this evening? Do you want to see a movie?",
+        "answer": "are you doing",
+        "rule": "plan",
+        "wrong": [
+          {
+            "text": "do you do",
+            "rule": "plan"
+          },
+          {
+            "text": "you are doing",
+            "rule": "q"
+          }
+        ]
+      },
+      {
+        "text": "Hurry up! The concert _ in ten minutes.",
+        "answer": "starts",
+        "rule": "table",
+        "wrong": [
+          {
+            "text": "start",
+            "rule": "s"
+          },
+          {
+            "text": "started",
+            "rule": "past"
+          }
+        ]
+      },
+      {
+        "text": "We _ next Saturday. We already have a new house.",
+        "answer": "are moving",
+        "rule": "plan",
+        "wrong": [
+          {
+            "text": "moving",
+            "rule": "be"
+          },
+          {
+            "text": "moved",
+            "rule": "past"
+          }
+        ]
+      },
+      {
+        "text": "When _ tomorrow? I want to buy a ticket.",
+        "answer": "does the first train leave",
+        "rule": "does",
+        "wrong": [
+          {
+            "text": "is the first train leave",
+            "rule": "does"
+          },
+          {
+            "text": "does the first train leaves",
+            "rule": "base"
+          }
+        ]
+      },
+      {
+        "text": "They _ in June. Everybody is coming to the wedding.",
+        "answer": "are getting married",
+        "rule": "plan",
+        "wrong": [
+          {
+            "text": "getting married",
+            "rule": "be"
+          },
+          {
+            "text": "got married",
+            "rule": "past"
+          }
+        ]
+      }
+    ]
+  ],
+  "change": [
+    [
+      {
+        "task": "negative",
+        "from": "I am working tomorrow.",
+        "to": [
+          "I am not working tomorrow."
+        ],
+        "extra": [
+          "don't",
+          "work"
+        ],
+        "rule": "not"
+      },
+      {
+        "task": "negative",
+        "from": "They are coming tonight.",
+        "to": [
+          "They aren't coming tonight."
+        ],
+        "extra": [
+          "don't",
+          "come"
+        ],
+        "rule": "nodo"
+      },
+      {
+        "task": "negative",
+        "from": "The bus leaves at ten.",
+        "to": [
+          "The bus doesn't leave at ten."
+        ],
+        "extra": [
+          "isn't",
+          "leaves"
+        ],
+        "rule": "base"
+      },
+      {
+        "task": "negative",
+        "from": "We are flying on Monday.",
+        "to": [
+          "We aren't flying on Monday."
+        ],
+        "extra": [
+          "don't",
+          "fly"
+        ],
+        "rule": "not"
+      },
+      {
+        "task": "negative",
+        "from": "The shops open at nine.",
+        "to": [
+          "The shops don't open at nine."
+        ],
+        "extra": [
+          "aren't",
+          "opens"
+        ],
+        "rule": "many"
+      },
+      {
+        "task": "negative",
+        "from": "She is having a party.",
+        "to": [
+          "She isn't having a party."
+        ],
+        "extra": [
+          "doesn't",
+          "have"
+        ],
+        "rule": "nodo"
+      }
+    ],
+    [
+      {
+        "task": "question",
+        "from": "You are meeting Anna tonight.",
+        "to": [
+          "Are you meeting Anna tonight?"
+        ],
+        "extra": [
+          "Do",
+          "meet"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "question",
+        "from": "The train leaves at noon.",
+        "to": [
+          "Does the train leave at noon?"
+        ],
+        "extra": [
+          "Is",
+          "leaves"
+        ],
+        "rule": "does"
+      },
+      {
+        "task": "question",
+        "from": "He is coming with us.",
+        "to": [
+          "Is he coming with us?"
+        ],
+        "extra": [
+          "Does",
+          "come"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "question",
+        "from": "The lessons start on Monday.",
+        "to": [
+          "Do the lessons start on Monday?"
+        ],
+        "extra": [
+          "Are",
+          "starts"
+        ],
+        "rule": "does"
+      },
+      {
+        "task": "question",
+        "from": "They are moving next week.",
+        "to": [
+          "Are they moving next week?"
+        ],
+        "extra": [
+          "Do",
+          "move"
+        ],
+        "rule": "nodo"
+      },
+      {
+        "task": "question",
+        "from": "The movie ends at ten.",
+        "to": [
+          "Does the movie end at ten?"
+        ],
+        "extra": [
+          "Is",
+          "ends"
+        ],
+        "rule": "base"
+      }
+    ],
+    [
+      {
+        "task": "ask",
+        "from": "They are flying to Paris on Friday.",
+        "about": "to Paris",
+        "to": [
+          "Where are they flying on Friday?",
+          "Where are they flying to on Friday?"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "ask",
+        "from": "The bus leaves at nine.",
+        "about": "at nine",
+        "to": [
+          "What time does the bus leave?",
+          "When does the bus leave?"
+        ],
+        "rule": "does"
+      },
+      {
+        "task": "ask",
+        "from": "She is meeting Jack tomorrow.",
+        "about": "Jack",
+        "to": [
+          "Who is she meeting tomorrow?",
+          "Whom is she meeting tomorrow?"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "positive",
+        "from": "Is Tom staying with us tonight?",
+        "to": [
+          "Tom is staying with us tonight."
+        ],
+        "rule": "be"
+      },
+      {
+        "task": "negative",
+        "from": "The bank opens on Sunday.",
+        "to": [
+          "The bank doesn't open on Sunday."
+        ],
+        "rule": "base"
+      },
+      {
+        "task": "question",
+        "from": "You are having lunch with Emma.",
+        "to": [
+          "Are you having lunch with Emma?"
+        ],
+        "rule": "q"
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "I meeting Anna tonight.",
+        "wrong": "meeting",
+        "right": [
+          "am meeting"
+        ],
+        "rule": "be"
+      },
+      {
+        "text": "The train leave at six.",
+        "wrong": "leave",
+        "right": [
+          "leaves"
+        ],
+        "rule": "s"
+      },
+      {
+        "text": "We are fly to London on Friday.",
+        "wrong": "fly",
+        "right": [
+          "flying"
+        ],
+        "rule": "ing"
+      },
+      {
+        "text": "They is coming tomorrow.",
+        "wrong": "is",
+        "right": [
+          "are"
+        ],
+        "rule": "form"
+      },
+      {
+        "text": "My lessons starts at nine tomorrow.",
+        "wrong": "starts",
+        "right": [
+          "start"
+        ],
+        "rule": "many"
+      },
+      {
+        "text": "She is have a party on Saturday.",
+        "wrong": "have",
+        "right": [
+          "having"
+        ],
+        "rule": "ing"
+      }
+    ],
+    [
+      {
+        "text": "Does the movie starts at eight?",
+        "wrong": "starts",
+        "right": [
+          "start"
+        ],
+        "rule": "base"
+      },
+      {
+        "text": "Do you coming with us tomorrow?",
+        "wrong": "Do",
+        "right": [
+          "Are"
+        ],
+        "rule": "nodo"
+      },
+      {
+        "text": "I don't working on Monday.",
+        "wrong": "don't working",
+        "right": [
+          "am not working",
+          "don't work",
+          "am not"
+        ],
+        "rule": "nodo"
+      },
+      {
+        "text": "We are having dinner with Tom tonight.",
+        "rule": "plan"
+      },
+      {
+        "text": "When do you flying to Rome?",
+        "wrong": "do you flying",
+        "right": [
+          "are you flying",
+          "do you fly",
+          "are"
+        ],
+        "rule": "nodo"
+      },
+      {
+        "text": "The shop don't open on Sunday.",
+        "wrong": "shop don't",
+        "right": [
+          "shop doesn't",
+          "shops don't",
+          "doesn't"
+        ],
+        "rule": "s"
+      }
+    ],
+    [
+      {
+        "text": "I can't come. I meet my aunt tonight.",
+        "wrong": "meet",
+        "right": [
+          "am meeting",
+          "am going to meet"
+        ],
+        "rule": "plan"
+      },
+      {
+        "text": "What do you do this evening?",
+        "wrong": "do you do",
+        "right": [
+          "are you doing",
+          "are you going to do"
+        ],
+        "rule": "plan"
+      },
+      {
+        "text": "The first bus leaves at five tomorrow.",
+        "rule": "table"
+      },
+      {
+        "text": "They visit us next weekend.",
+        "wrong": "visit",
+        "right": [
+          "are visiting",
+          "are going to visit"
+        ],
+        "rule": "plan"
+      },
+      {
+        "text": "Hurry up! The movie started in five minutes.",
+        "wrong": "started",
+        "right": [
+          "starts",
+          "is starting",
+          "will start",
+          "is going to start"
+        ],
+        "rule": "past"
+      },
+      {
+        "text": "Is your plane land at noon?",
+        "wrong": "Is your plane land",
+        "right": [
+          "Does your plane land",
+          "Is your plane landing",
+          "Does"
+        ],
+        "rule": "does"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "A busy week",
+        "lines": [
+          {
+            "text": "Here are my plans. On Monday I _ Tom.",
+            "gaps": [
+              {
+                "verb": "meet",
+                "answers": [
+                  "am meeting",
+                  "am going to meet"
+                ],
+                "rule": "plan"
+              }
+            ]
+          },
+          {
+            "text": "On Wednesday we _ dinner with Grandma.",
+            "gaps": [
+              {
+                "verb": "have",
+                "answers": [
+                  "are having",
+                  "are going to have"
+                ],
+                "rule": "ing"
+              }
+            ]
+          },
+          {
+            "text": "On Friday my sister _ to see us.",
+            "gaps": [
+              {
+                "verb": "come",
+                "answers": [
+                  "is coming",
+                  "is going to come"
+                ],
+                "rule": "be"
+              }
+            ]
+          },
+          {
+            "text": "And on Sunday I _ nothing at all!",
+            "gaps": [
+              {
+                "verb": "do",
+                "answers": [
+                  "am doing",
+                  "am going to do"
+                ],
+                "rule": "plan"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "At the station",
+        "lines": [
+          {
+            "text": "The train to London _ at ten.",
+            "gaps": [
+              {
+                "verb": "leave",
+                "answers": [
+                  "leaves"
+                ],
+                "rule": "s"
+              }
+            ]
+          },
+          {
+            "text": "It _ in London at noon.",
+            "gaps": [
+              {
+                "verb": "arrive",
+                "answers": [
+                  "arrives"
+                ],
+                "rule": "s"
+              }
+            ]
+          },
+          {
+            "text": "The museums there _ at nine.",
+            "gaps": [
+              {
+                "verb": "open",
+                "answers": [
+                  "open"
+                ],
+                "rule": "many"
+              }
+            ]
+          },
+          {
+            "text": "The last train home _ at eight.",
+            "gaps": [
+              {
+                "verb": "go",
+                "answers": [
+                  "goes"
+                ],
+                "rule": "table"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Are you free tonight?",
+        "lines": [
+          {
+            "text": "— What _ tonight?",
+            "gaps": [
+              {
+                "verb": "you / do",
+                "answers": [
+                  "are you doing",
+                  "are you going to do"
+                ],
+                "rule": "q"
+              }
+            ]
+          },
+          {
+            "text": "— I _ Anna. We _ a movie.",
+            "gaps": [
+              {
+                "verb": "meet",
+                "answers": [
+                  "am meeting",
+                  "am going to meet"
+                ],
+                "rule": "plan"
+              },
+              {
+                "verb": "see",
+                "answers": [
+                  "are seeing",
+                  "are going to see"
+                ],
+                "rule": "plan"
+              }
+            ]
+          },
+          {
+            "text": "— What time _?",
+            "gaps": [
+              {
+                "verb": "the movie / start",
+                "answers": [
+                  "does the movie start"
+                ],
+                "rule": "does"
+              }
+            ]
+          },
+          {
+            "text": "— At eight. And it _ before ten.",
+            "gaps": [
+              {
+                "verb": "not / end",
+                "answers": [
+                  "doesn't end"
+                ],
+                "rule": "base"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A trip to Rome",
+        "lines": [
+          {
+            "text": "— When _ to Rome?",
+            "gaps": [
+              {
+                "verb": "you / fly",
+                "answers": [
+                  "are you flying",
+                  "are you going to fly"
+                ],
+                "rule": "q"
+              }
+            ]
+          },
+          {
+            "text": "— On Friday. The plane _ at nine.",
+            "gaps": [
+              {
+                "verb": "take off",
+                "answers": [
+                  "takes off"
+                ],
+                "rule": "s"
+              }
+            ]
+          },
+          {
+            "text": "— _ with you?",
+            "gaps": [
+              {
+                "verb": "Jack / go",
+                "answers": [
+                  "Is Jack going",
+                  "Is Jack going to go"
+                ],
+                "rule": "q"
+              }
+            ]
+          },
+          {
+            "text": "— No, he _. He _ his parents.",
+            "gaps": [
+              {
+                "verb": "not / come",
+                "answers": [
+                  "isn't coming",
+                  "isn't going to come"
+                ],
+                "rule": "not"
+              },
+              {
+                "verb": "visit",
+                "answers": [
+                  "is visiting",
+                  "is going to visit"
+                ],
+                "rule": "plan"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A day at the beach",
+        "lines": [
+          {
+            "text": "Next Saturday we _ to the beach with friends.",
+            "gaps": [
+              {
+                "verb": "go",
+                "answers": [
+                  "are going",
+                  "are going to go"
+                ],
+                "rule": "plan"
+              }
+            ]
+          },
+          {
+            "text": "The first bus _ at eight, so we must get up early.",
+            "gaps": [
+              {
+                "verb": "leave",
+                "answers": [
+                  "leaves"
+                ],
+                "rule": "table"
+              }
+            ]
+          },
+          {
+            "text": "Jack _ with us because he has to work.",
+            "gaps": [
+              {
+                "verb": "not / come",
+                "answers": [
+                  "isn't coming",
+                  "isn't going to come"
+                ],
+                "rule": "not"
+              }
+            ]
+          },
+          {
+            "text": "The last bus home _ at ten.",
+            "gaps": [
+              {
+                "verb": "go",
+                "answers": [
+                  "goes"
+                ],
+                "rule": "table"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Emma's birthday",
+        "lines": [
+          {
+            "text": "Emma _ a party tonight. She called everybody yesterday.",
+            "gaps": [
+              {
+                "verb": "have",
+                "answers": [
+                  "is having",
+                  "is going to have"
+                ],
+                "rule": "plan"
+              }
+            ]
+          },
+          {
+            "text": "I _ her a book.",
+            "gaps": [
+              {
+                "verb": "give",
+                "answers": [
+                  "am giving",
+                  "am going to give"
+                ],
+                "rule": "plan"
+              }
+            ]
+          },
+          {
+            "text": "The bookstore _ at six, so I have to hurry.",
+            "gaps": [
+              {
+                "verb": "close",
+                "answers": [
+                  "closes"
+                ],
+                "rule": "table"
+              }
+            ]
+          },
+          {
+            "text": "Tom _ me there by car.",
+            "gaps": [
+              {
+                "verb": "take",
+                "answers": [
+                  "is taking",
+                  "is going to take"
+                ],
+                "rule": "plan"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

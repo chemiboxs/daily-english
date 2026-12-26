@@ -1,24 +1,33 @@
-import React, { useContext, useEffect, useState } from 'react';
+import React, { useContext, useState } from 'react';
 import { EntryContext } from '../context/EntryContext';
 import { useFitText } from '../hooks/useFitText';
+import { useListenHint } from '../hooks/useShakeHint';
+import { useSound } from '../hooks/useSound';
 import useSpeech from '../hooks/useSpeech';
 import { Question, QuestionStep, createQuestions } from '../mixUps';
 import { markHelped } from '../progress/difficult';
 import { recordWrong } from '../progress/history';
+import { usePending } from '../progress/pending';
+import { stepsKey, useSteps } from '../progress/savedRound';
 import { PracticeActions } from '../progress/usePractice';
 import { MixUp } from '../types/vocabulary';
-import { matchesAnswer } from '../utils/answer';
+import { describeWrong, matchesAnswer } from '../utils/answer';
+import { RESULT_SOUNDS } from '../utils/sounds';
+import { AnswerOptions } from './AnswerOptions';
 import { Button } from './Button';
+import { GroupLearned, useGroupRounds } from './GroupLearned';
 import { InputField } from './InputField';
 import { LookupHint } from './LookupWords';
 import { MixUpMeet } from './MixUpMeet';
+import { PracticeControls } from './PracticeControls';
 import { SentenceText } from './SentenceText';
 import { SpeakButton } from './SpeakButton';
+import { StepList } from './StepList';
 
 type Step = 'meet' | QuestionStep;
 
 const STEPS: { step: Step; label: string }[] = [
-  { step: 'meet', label: 'Meet' },
+  { step: 'meet', label: 'Look' },
   { step: 'choose', label: 'Choose' },
   { step: 'listen', label: 'Listen' },
   { step: 'write', label: 'Write' },
@@ -30,63 +39,59 @@ interface MixUpAppProps {
   isReview: boolean;
 }
 
-const UNANSWERED = { value: '', picked: '', result: null as null | 'correct' | 'wrong' | 'shown', hint: '' };
-
 const MixUpRound: React.FC<MixUpAppProps> = ({ group, practice, isReview }) => {
-  const { canSpeak: canListen, speak } = useSpeech();
+  const { canSpeak: canListen } = useSpeech();
   const [questions] = useState(() => createQuestions(group));
   // Empty until the learner has met the words. A review starts with the questions
-  const [queue, setQueue] = useState<Question[]>(() => (isReview ? questions.forReview(canListen) : []));
-  const [answer, setAnswer] = useState(UNANSWERED);
-  const [isMissed, setIsMissed] = useState(false);
+  const { queue, setQueue, answer, setAnswer, isMissed, isShown, setMissed } = useSteps<Question>(
+    isReview ? undefined : stepsKey('mixups', group.id),
+    group,
+    () => (isReview ? questions.forReview(canListen) : [])
+  );
 
   const question = queue[0] as Question | undefined;
   const { value, picked, result, hint } = answer;
   const isAnswered = result !== null;
   const spoken = question && (group.listen === 'sentence' ? question.phrase : question.word.speech ?? question.word.english);
+  const flagsRef = useListenHint(question?.step === 'listen' && !isAnswered, [spoken || undefined], `${question?.phrase} ${queue.length}`);
   const boxRef = useFitText<HTMLDivElement>(`${question?.phrase} ${question?.step} ${result}`);
 
-  const listen = () => spoken && speak(spoken, { lang: 'en-US', rate: 0.9 });
-  useEffect(() => {
-    // Not when a review opens by itself, for example when the laptop wakes up on another day
-    const isAfterTap = navigator.userActivation?.isActive ?? true;
-    if (question?.step === 'listen' && isAfterTap) listen();
-    // Only once for each question
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [question]);
-
-  const finish = (hasMissed: boolean) => {
-    if (isReview && hasMissed) return practice.postponeCurrent();
+  const finish = () => {
+    if (isReview && isMissed) return practice.postponeCurrent(isShown);
     // A new group is learned even with mistakes, because missed words come up again until they are right
-    if (!isReview && hasMissed) markHelped('mixups', group.id);
+    if (!isReview && isShown) markHelped('mixups', group.id);
     practice.learnCurrent();
   };
 
   const entry = useContext(EntryContext);
-  const settle = (change: Partial<typeof UNANSWERED>) => {
+  const play = useSound();
+  const settle = (change: Partial<typeof answer>) => {
     setAnswer({ ...answer, ...change });
+    if (change.result) play(RESULT_SOUNDS[change.result]);
     if (change.result === 'wrong' && entry) recordWrong(entry);
-    if (change.result === 'wrong' || change.result === 'shown') setIsMissed(true);
+    if (change.result === 'wrong' || change.result === 'shown') setMissed(change.result === 'shown');
   };
+
+  // The last answer counts even without "Next"
+  const save = usePending(result === 'correct' && queue.length === 1 ? finish : undefined);
 
   const next = () => {
     if (!question) return;
+    play('next');
     const rest = queue.slice(1);
     // A missed word comes up again at the end of the same step, if possible in another sentence
     if (result !== 'correct') {
       const later = rest.findIndex(({ step }) => step !== question.step);
       rest.splice(later === -1 ? rest.length : later, 0, questions.create(question.step, question.word));
     }
-    if (rest.length === 0) finish(isMissed);
-    else {
-      setAnswer(UNANSWERED);
-      setQueue(rest);
-    }
+    if (rest.length === 0) save();
+    else setQueue(rest);
   };
 
   const check = () => {
     if (!question || isAnswered) return next();
     if (matchesAnswer(value, [question.word.english])) return settle({ result: 'correct', hint: '' });
+    if (value.trim() !== '') play('wrong');
     if (value.trim() !== '' && entry) recordWrong(entry);
     const other = group.words.find(({ english }) => matchesAnswer(value, [english]));
     setAnswer({
@@ -95,58 +100,34 @@ const MixUpRound: React.FC<MixUpAppProps> = ({ group, practice, isReview }) => {
         ? `“${other.english}” is “${other.ukrainian}”. Try again.`
         : value.trim() === ''
           ? 'Type the word in English first.'
-          : 'Not quite. Check the spelling and try again.',
+          : describeWrong(value, 'Not quite. Check the spelling and try again.'),
     });
   };
 
   const skipListening = () => {
     const rest = queue.filter(({ step }) => step !== 'listen');
-    setAnswer(UNANSWERED);
     if (rest.length > 0) setQueue(rest);
-    else finish(isMissed);
+    else finish();
   };
 
   const shownSteps = STEPS.filter(
     ({ step }) => (step !== 'meet' || !isReview) && (step !== 'choose' || !isReview) && (step !== 'listen' || (canListen && group.listen))
   );
   const currentStep: Step = question?.step ?? 'meet';
-  const skipButton = practice.skipCurrent && (
-    <button
-      type="button"
-      onClick={practice.skipCurrent}
-      disabled={!practice.canSkip}
-      title={practice.canSkip ? undefined : 'This is the last one left'}
-      className="text-button"
-    >
-      Skip for now
-    </button>
+  const listButtons = (
+    <PracticeControls canPutOff={practice.canPutOff} onPutOff={practice.putOffCurrent} onKnow={practice.knowCurrent} />
   );
 
   return (
     <>
-      <ol className="mt-4 flex gap-1.5" aria-label="Steps">
-        {shownSteps.map(({ step, label }) => {
-          const isCurrent = step === currentStep;
-          return (
-            <li
-              key={step}
-              aria-current={isCurrent ? 'step' : undefined}
-              className={`flex-1 border-t-4 pt-1 text-[15px] font-bold ${
-                isCurrent ? 'border-accent text-ink' : 'border-line text-muted'
-              }`}
-            >
-              {label}
-            </li>
-          );
-        })}
-      </ol>
+      <StepList steps={shownSteps} current={currentStep} />
 
       {!question ? (
         <>
           <MixUpMeet group={group} />
-          <div className="mt-5 flex items-center gap-2">
-            <Button onClick={() => setQueue(questions.forLearning(canListen))}>Practice them</Button>
-            {skipButton}
+          <div className="mt-5 flex flex-wrap items-center gap-2">
+            <Button takesEnter onClick={() => setQueue(questions.forLearning(canListen))}>Next: Choose</Button>
+            {listButtons}
           </div>
         </>
       ) : (
@@ -164,16 +145,20 @@ const MixUpRound: React.FC<MixUpAppProps> = ({ group, practice, isReview }) => {
                 {question.word.ukrainian}
               </h1>
             ) : (
-              <h1 className="mb-3 text-[calc(19px*var(--fit))] font-bold">
-                {question.step === 'choose'
-                  ? 'Which word fits?'
-                  : group.listen === 'sentence'
-                    ? 'Which word is in the sentence?'
-                    : 'Which word do you hear?'}
-              </h1>
-            )}
-            {question.step === 'listen' && spoken && (
-              <SpeakButton text={spoken} label="Listen again" className="-ml-1 mb-1 h-14 w-14 bg-accent/10" />
+              <div className="mb-3 flex items-center justify-between gap-2">
+                <h1 className="text-[calc(19px*var(--fit))] font-bold">
+                  {question.step === 'choose'
+                    ? 'Which word fits?'
+                    : group.listen === 'sentence'
+                      ? 'Which word is in the sentence?'
+                      : 'Which word do you hear?'}
+                </h1>
+                {question.step === 'listen' && spoken && (
+                  <span ref={flagsRef} className="shrink-0">
+                    <SpeakButton text={spoken} label="Listen" isLarge className="-mr-2" />
+                  </span>
+                )}
+              </div>
             )}
             {(question.step !== 'listen' || isAnswered) && (
               <p className="text-[calc(21px*var(--fit))] leading-normal [text-wrap:pretty] md:text-[calc(24px*var(--fit))]">
@@ -201,31 +186,15 @@ const MixUpRound: React.FC<MixUpAppProps> = ({ group, practice, isReview }) => {
               action={isAnswered ? 'Next' : 'Check'}
             />
           ) : (
-            <div role="group" aria-label="Answers" className="flex gap-2">
-              {group.words.map(({ english }) => {
-                const isRight = isAnswered && english === question.word.english;
-                const isWrong = picked === english && !isRight;
-                return (
-                  <button
-                    key={english}
-                    type="button"
-                    disabled={isAnswered}
-                    onClick={() =>
-                      settle({ picked: english, result: english === question.word.english ? 'correct' : 'wrong' })
-                    }
-                    className={`h-16 min-w-0 flex-1 rounded-2xl border-2 px-1 text-[19px] font-bold md:text-[21px] ${
-                      isRight
-                        ? 'border-ok-ink bg-ok text-ok-ink'
-                        : isWrong
-                          ? 'border-warn-ink bg-warn text-warn-ink'
-                          : 'border-edge bg-field enabled:hover:border-accent disabled:opacity-60'
-                    }`}
-                  >
-                    {english}
-                  </button>
-                );
-              })}
-            </div>
+            <AnswerOptions
+              layout={group.words.length > 3 ? 'grid' : 'row'}
+              options={group.words.map(({ english }) => english)}
+              answer={question.word.english}
+              picked={picked}
+              onPick={english =>
+                settle({ picked: english, result: english === question.word.english ? 'correct' : 'wrong' })
+              }
+            />
           )}
 
           <div role="status" className="h-[104px] overflow-y-auto px-0.5 pt-2.5 font-semibold leading-snug">
@@ -248,7 +217,7 @@ const MixUpRound: React.FC<MixUpAppProps> = ({ group, practice, isReview }) => {
                 </Button>
               )
             ) : (
-              <div className="-ml-3 flex">
+              <div className="-ml-3 flex flex-wrap">
                 {question.step === 'write' && (
                   <button
                     type="button"
@@ -264,7 +233,7 @@ const MixUpRound: React.FC<MixUpAppProps> = ({ group, practice, isReview }) => {
                     Can’t listen now
                   </button>
                 )}
-                {skipButton}
+                {listButtons}
               </div>
             )}
           </div>
@@ -277,25 +246,16 @@ const MixUpRound: React.FC<MixUpAppProps> = ({ group, practice, isReview }) => {
 
 /** Practice of words that are easy to confuse: meet them, choose, listen, and write at the end. */
 export const MixUpApp: React.FC<MixUpAppProps> = ({ practice, ...props }) => {
-  // The same group can come up twice in a row, and then it has to start afresh
-  const [round, setRound] = useState(0);
   const canListen = useSpeech().canSpeak;
-  const startNext = (action: () => void) => () => {
-    setRound(round + 1);
-    action();
-  };
+  const { round, learned, goOn, actions } = useGroupRounds('mixups', props.group.id, props.group.words.map(({ english }) => english), props.isReview, practice);
+  if (learned) return <GroupLearned names={learned} noun="group" onNext={goOn} />;
 
   return (
     <MixUpRound
       // Voices load a moment after the page. A review that has already begun without them starts again with listening
       key={`${props.group.id} ${round} ${props.isReview && canListen}`}
       {...props}
-      practice={{
-        canSkip: practice.canSkip,
-        learnCurrent: startNext(practice.learnCurrent),
-        postponeCurrent: startNext(practice.postponeCurrent),
-        skipCurrent: practice.skipCurrent && startNext(practice.skipCurrent),
-      }}
+      practice={actions}
     />
   );
 };

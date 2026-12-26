@@ -1,0 +1,1122 @@
+{
+  "id": "too-enough",
+  "title": "Too and enough – too big, big enough",
+  "group": "More",
+  "example": "It is too small. It is not big enough.",
+  "keywords": "too enough very so such too much too many",
+  "badge": [
+    "too"
+  ],
+  "explanation": {
+    "gist": "“Too” means more than is good. “Enough” means as much as we need.",
+    "path": [
+      {
+        "when": "It is more than is good",
+        "word": "too",
+        "example": "The soup is too hot. I can't eat it."
+      },
+      {
+        "when": "More than is good, and a thing after it",
+        "word": "too much, too many",
+        "example": "There is too much sugar in my tea."
+      },
+      {
+        "when": "It is as much as we need",
+        "word": "enough",
+        "example": "We have enough chairs."
+      },
+      {
+        "when": "It is strong, but no problem",
+        "word": "very",
+        "example": "The soup is very hot, but I like it."
+      }
+    ],
+    "uses": [
+      {
+        "title": "Enough: after a word like “big”",
+        "examples": [
+          "The box is big enough."
+        ]
+      },
+      {
+        "title": "Enough: before a thing",
+        "examples": [
+          "We have enough milk."
+        ]
+      },
+      {
+        "title": "With “to” and a verb",
+        "examples": [
+          "I am too tired to cook."
+        ]
+      },
+      {
+        "title": "So and such",
+        "examples": [
+          "The cake is so good!",
+          "It is such a good cake!"
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "Too much or too many",
+        "text": "It is as in “how much” and “how many”: too much sugar, too many cookies."
+      },
+      {
+        "title": "Too at the end",
+        "text": "There it means “also”: I like it too."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "The box is enough big.",
+        "right": "The box is big enough.",
+        "why": "“Enough” stands after a word like “big”."
+      },
+      {
+        "wrong": "There are too much people.",
+        "right": "There are too many people.",
+        "why": "You can count people."
+      },
+      {
+        "wrong": "She is too much tired.",
+        "right": "She is too tired.",
+        "why": "Before a word like “tired” there is no “much”."
+      },
+      {
+        "wrong": "It is too hot for drink.",
+        "right": "It is too hot to drink.",
+        "why": "Before a verb comes “to”."
+      }
+    ],
+    "compare": {
+      "names": [
+        "Too",
+        "Very"
+      ],
+      "pairs": [
+        {
+          "own": "The bag is too heavy.",
+          "ownWhy": "I cannot carry it.",
+          "other": "The bag is very heavy.",
+          "otherWhy": "It is hard, but I can carry it."
+        },
+        {
+          "own": "It is too late.",
+          "ownWhy": "The store is closed.",
+          "other": "It is very late.",
+          "otherWhy": "But the store is open."
+        }
+      ]
+    },
+    "links": [
+      {
+        "topic": "quantity",
+        "text": "how much, how many"
+      }
+    ]
+  },
+  "rules": {
+    "too": "It is more than is good, so “too”.",
+    "very": "It is strong, but it is no problem, so “very”.",
+    "much": "You cannot count it, so “too much”.",
+    "many": "You can count it, so “too many”.",
+    "adj": "Before a word like “big” stands only “too”, without “much”.",
+    "after": "“Enough” stands after a word like “big”.",
+    "before": "“Enough” stands before a thing.",
+    "to": "Before a verb comes “to”: too tired to cook.",
+    "so": "“So” stands before a word like “good” without a thing after it.",
+    "such": "A thing stands after it, so “such”: such a good cake, such nice people.",
+    "less": "It is less than we need, so “not” and “enough”."
+  },
+  "sort": [
+    {
+      "title": "Too much or too many?",
+      "baskets": [
+        "Too much",
+        "Too many"
+      ],
+      "hints": [
+        "You cannot count it.",
+        "You can count it."
+      ],
+      "items": [
+        {
+          "text": "_ sugar",
+          "basket": 0
+        },
+        {
+          "text": "_ noise",
+          "basket": 0
+        },
+        {
+          "text": "_ water",
+          "basket": 0
+        },
+        {
+          "text": "_ work",
+          "basket": 0
+        },
+        {
+          "text": "_ cookies",
+          "basket": 1
+        },
+        {
+          "text": "_ cars",
+          "basket": 1
+        },
+        {
+          "text": "_ people",
+          "basket": 1
+        },
+        {
+          "text": "_ questions",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Where does “enough” stand?",
+      "baskets": [
+        "enough …",
+        "… enough"
+      ],
+      "hints": [
+        "It is a thing: enough milk.",
+        "It is a word like “big”: big enough."
+      ],
+      "items": [
+        {
+          "text": "milk",
+          "basket": 0
+        },
+        {
+          "text": "chairs",
+          "basket": 0
+        },
+        {
+          "text": "time",
+          "basket": 0
+        },
+        {
+          "text": "money",
+          "basket": 0
+        },
+        {
+          "text": "big",
+          "basket": 1
+        },
+        {
+          "text": "old",
+          "basket": 1
+        },
+        {
+          "text": "warm",
+          "basket": 1
+        },
+        {
+          "text": "fast",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "So or such?",
+      "baskets": [
+        "so",
+        "such"
+      ],
+      "hints": [
+        "No thing stands after it.",
+        "A thing stands after it."
+      ],
+      "items": [
+        {
+          "text": "The cake is _ good!",
+          "basket": 0
+        },
+        {
+          "text": "You are _ kind!",
+          "basket": 0
+        },
+        {
+          "text": "It was _ funny!",
+          "basket": 0
+        },
+        {
+          "text": "I am _ tired!",
+          "basket": 0
+        },
+        {
+          "text": "It is _ a good cake!",
+          "basket": 1
+        },
+        {
+          "text": "You are _ a kind friend!",
+          "basket": 1
+        },
+        {
+          "text": "It was _ a funny movie!",
+          "basket": 1
+        },
+        {
+          "text": "They are _ nice people!",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "This bag is _ heavy. I can't carry it.",
+        "answer": "too",
+        "rule": "too",
+        "wrong": [
+          {
+            "text": "enough",
+            "rule": "after"
+          },
+          {
+            "text": "too much",
+            "rule": "adj"
+          }
+        ]
+      },
+      {
+        "text": "There is _ salt in the soup. I can't eat it.",
+        "answer": "too much",
+        "rule": "much",
+        "wrong": [
+          {
+            "text": "too many",
+            "rule": "much"
+          },
+          {
+            "text": "too",
+            "rule": "much"
+          }
+        ]
+      },
+      {
+        "text": "There are _ cars here. I can't cross the street.",
+        "answer": "too many",
+        "rule": "many",
+        "wrong": [
+          {
+            "text": "too much",
+            "rule": "many"
+          },
+          {
+            "text": "too",
+            "rule": "many"
+          }
+        ]
+      },
+      {
+        "text": "We have _ for everybody.",
+        "answer": "enough chairs",
+        "rule": "before",
+        "wrong": [
+          {
+            "text": "chairs enough",
+            "rule": "before"
+          },
+          {
+            "text": "enough of chairs",
+            "rule": "before"
+          }
+        ]
+      },
+      {
+        "text": "Emma is only ten. She isn't _ to drive.",
+        "answer": "old enough",
+        "rule": "after",
+        "wrong": [
+          {
+            "text": "enough old",
+            "rule": "after"
+          },
+          {
+            "text": "enough",
+            "rule": "after"
+          }
+        ]
+      },
+      {
+        "text": "The water is warm _ to swim.",
+        "answer": "enough",
+        "rule": "after",
+        "wrong": [
+          {
+            "text": "too",
+            "rule": "after"
+          },
+          {
+            "text": "much",
+            "rule": "after"
+          }
+        ]
+      },
+      {
+        "text": "It is _ to go out now. Go to bed!",
+        "answer": "too late",
+        "rule": "adj",
+        "wrong": [
+          {
+            "text": "late too",
+            "rule": "adj"
+          },
+          {
+            "text": "too much late",
+            "rule": "adj"
+          }
+        ]
+      },
+      {
+        "text": "The movie was _ good. I loved it!",
+        "answer": "very",
+        "rule": "very",
+        "wrong": [
+          {
+            "text": "enough",
+            "rule": "after"
+          },
+          {
+            "text": "too much",
+            "rule": "adj"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "I am _ to cook tonight. Let's order pizza.",
+        "answer": "too tired",
+        "rule": "adj",
+        "wrong": [
+          {
+            "text": "too much tired",
+            "rule": "adj"
+          },
+          {
+            "text": "tired too",
+            "rule": "adj"
+          }
+        ]
+      },
+      {
+        "text": "This coat is too small for me. It isn't _.",
+        "answer": "big enough",
+        "rule": "less",
+        "wrong": [
+          {
+            "text": "enough big",
+            "rule": "after"
+          },
+          {
+            "text": "too big",
+            "rule": "less"
+          }
+        ]
+      },
+      {
+        "text": "Do we have _?",
+        "answer": "enough milk",
+        "rule": "before",
+        "wrong": [
+          {
+            "text": "milk enough",
+            "rule": "before"
+          },
+          {
+            "text": "enough of milk",
+            "rule": "before"
+          }
+        ]
+      },
+      {
+        "text": "You eat _ cookies.",
+        "answer": "too many",
+        "rule": "many",
+        "wrong": [
+          {
+            "text": "too much",
+            "rule": "many"
+          },
+          {
+            "text": "too",
+            "rule": "many"
+          }
+        ]
+      },
+      {
+        "text": "This is _ good cake!",
+        "answer": "such a",
+        "rule": "such",
+        "wrong": [
+          {
+            "text": "so",
+            "rule": "such"
+          },
+          {
+            "text": "such",
+            "rule": "such"
+          }
+        ]
+      },
+      {
+        "text": "The cake is _ good! Can I have some more?",
+        "answer": "so",
+        "rule": "so",
+        "wrong": [
+          {
+            "text": "such",
+            "rule": "so"
+          },
+          {
+            "text": "such a",
+            "rule": "so"
+          }
+        ]
+      },
+      {
+        "text": "The box was too heavy _.",
+        "answer": "to lift",
+        "rule": "to",
+        "wrong": [
+          {
+            "text": "for lift",
+            "rule": "to"
+          },
+          {
+            "text": "lifting",
+            "rule": "to"
+          }
+        ]
+      },
+      {
+        "text": "It is _ cold today, but I like it.",
+        "answer": "very",
+        "rule": "very",
+        "wrong": [
+          {
+            "text": "enough",
+            "rule": "after"
+          },
+          {
+            "text": "too much",
+            "rule": "adj"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "He speaks _. I can't understand him.",
+        "answer": "too fast",
+        "rule": "too",
+        "wrong": [
+          {
+            "text": "too much fast",
+            "rule": "adj"
+          },
+          {
+            "text": "fast enough",
+            "rule": "too"
+          }
+        ]
+      },
+      {
+        "text": "They are _ nice people!",
+        "answer": "such",
+        "rule": "such",
+        "wrong": [
+          {
+            "text": "so",
+            "rule": "such"
+          },
+          {
+            "text": "such a",
+            "rule": "such"
+          }
+        ]
+      },
+      {
+        "text": "I don't have _ to buy it.",
+        "answer": "enough money",
+        "rule": "before",
+        "wrong": [
+          {
+            "text": "money enough",
+            "rule": "before"
+          },
+          {
+            "text": "enough of money",
+            "rule": "before"
+          }
+        ]
+      },
+      {
+        "text": "There was _ noise, so we left.",
+        "answer": "too much",
+        "rule": "much",
+        "wrong": [
+          {
+            "text": "too many",
+            "rule": "much"
+          },
+          {
+            "text": "so many",
+            "rule": "much"
+          }
+        ]
+      },
+      {
+        "text": "The tea is _ to drink. Wait a minute.",
+        "answer": "too hot",
+        "rule": "too",
+        "wrong": [
+          {
+            "text": "hot enough",
+            "rule": "too"
+          },
+          {
+            "text": "too much hot",
+            "rule": "adj"
+          }
+        ]
+      },
+      {
+        "text": "Is the room big enough _ in?",
+        "answer": "to dance",
+        "rule": "to",
+        "wrong": [
+          {
+            "text": "for dance",
+            "rule": "to"
+          },
+          {
+            "text": "dancing",
+            "rule": "to"
+          }
+        ]
+      },
+      {
+        "text": "It was _ that we stayed home.",
+        "answer": "so cold",
+        "rule": "so",
+        "wrong": [
+          {
+            "text": "such cold",
+            "rule": "so"
+          },
+          {
+            "text": "such a cold",
+            "rule": "so"
+          }
+        ]
+      },
+      {
+        "text": "We had _ great time!",
+        "answer": "such a",
+        "rule": "such",
+        "wrong": [
+          {
+            "text": "so",
+            "rule": "such"
+          },
+          {
+            "text": "so a",
+            "rule": "such"
+          }
+        ]
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "The water is enough warm.",
+        "wrong": "enough warm",
+        "right": [
+          "warm enough"
+        ],
+        "rule": "after"
+      },
+      {
+        "text": "There are too much people here.",
+        "wrong": "much",
+        "right": [
+          "many"
+        ],
+        "rule": "many"
+      },
+      {
+        "text": "I am too much tired.",
+        "wrong": "too much",
+        "right": [
+          "too"
+        ],
+        "rule": "adj"
+      },
+      {
+        "text": "We have enough time.",
+        "rule": "before"
+      },
+      {
+        "text": "You put too many salt in the soup.",
+        "wrong": "many",
+        "right": [
+          "much"
+        ],
+        "rule": "much"
+      },
+      {
+        "text": "The bag is too heavy for carry.",
+        "wrong": "for carry",
+        "right": [
+          "to carry"
+        ],
+        "rule": "to"
+      }
+    ],
+    [
+      {
+        "text": "She isn't enough old to drive.",
+        "wrong": "enough old",
+        "right": [
+          "old enough"
+        ],
+        "rule": "after"
+      },
+      {
+        "text": "It is so good book!",
+        "wrong": "so",
+        "right": [
+          "such a",
+          "a very",
+          "a really",
+          "a"
+        ],
+        "rule": "such"
+      },
+      {
+        "text": "We don't have milk enough.",
+        "wrong": "milk enough",
+        "right": [
+          "enough milk"
+        ],
+        "rule": "before"
+      },
+      {
+        "text": "The box is too big to carry.",
+        "rule": "to"
+      },
+      {
+        "text": "Your dog is such cute!",
+        "wrong": "such",
+        "right": [
+          "so",
+          "very",
+          "really"
+        ],
+        "rule": "so"
+      },
+      {
+        "text": "It is too cold for swim.",
+        "wrong": "for swim",
+        "right": [
+          "to swim",
+          "for swimming"
+        ],
+        "rule": "to"
+      }
+    ],
+    [
+      {
+        "text": "They are so nice people!",
+        "wrong": "so",
+        "right": [
+          "such",
+          "very",
+          "really"
+        ],
+        "rule": "such"
+      },
+      {
+        "text": "He ran enough fast to win.",
+        "wrong": "enough fast",
+        "right": [
+          "fast enough"
+        ],
+        "rule": "after"
+      },
+      {
+        "text": "I can't hear you. There is too many noise.",
+        "wrong": "many",
+        "right": [
+          "much"
+        ],
+        "rule": "much"
+      },
+      {
+        "text": "It was such a long day!",
+        "rule": "such"
+      },
+      {
+        "text": "I ate too much cookies.",
+        "wrong": "much",
+        "right": [
+          "many"
+        ],
+        "rule": "many"
+      },
+      {
+        "text": "He is too much shy to sing.",
+        "wrong": "too much",
+        "right": [
+          "too"
+        ],
+        "rule": "adj"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "The soup",
+        "options": [
+          "too",
+          "too much",
+          "enough"
+        ],
+        "lines": [
+          {
+            "text": "I can't eat this soup. It is _ hot.",
+            "gaps": [
+              {
+                "answers": [
+                  "too"
+                ],
+                "rule": "too"
+              }
+            ]
+          },
+          {
+            "text": "And there is _ salt in it!",
+            "gaps": [
+              {
+                "answers": [
+                  "too much"
+                ],
+                "rule": "much"
+              }
+            ]
+          },
+          {
+            "text": "There isn't _ bread for everybody.",
+            "gaps": [
+              {
+                "answers": [
+                  "enough"
+                ],
+                "rule": "less"
+              }
+            ]
+          },
+          {
+            "text": "But the cake needs no sugar. It is sweet _.",
+            "gaps": [
+              {
+                "answers": [
+                  "enough"
+                ],
+                "rule": "after"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "New shoes",
+        "options": [
+          "too",
+          "very",
+          "enough"
+        ],
+        "lines": [
+          {
+            "text": "— These shoes are _ small. I can't walk!",
+            "gaps": [
+              {
+                "answers": [
+                  "too"
+                ],
+                "rule": "too"
+              }
+            ]
+          },
+          {
+            "text": "— Are the black ones big _?",
+            "gaps": [
+              {
+                "answers": [
+                  "enough"
+                ],
+                "rule": "after"
+              }
+            ]
+          },
+          {
+            "text": "— Yes, and they are _ nice! I love them.",
+            "gaps": [
+              {
+                "answers": [
+                  "very"
+                ],
+                "rule": "very"
+              }
+            ]
+          },
+          {
+            "text": "— Oh no, we don't have _ money.",
+            "gaps": [
+              {
+                "answers": [
+                  "enough"
+                ],
+                "rule": "less"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Moving day",
+        "options": [
+          "too",
+          "too much",
+          "too many",
+          "enough"
+        ],
+        "lines": [
+          {
+            "text": "I have _ books. The box won't close!",
+            "gaps": [
+              {
+                "answers": [
+                  "too many"
+                ],
+                "rule": "many"
+              }
+            ]
+          },
+          {
+            "text": "It is _ heavy to carry.",
+            "gaps": [
+              {
+                "answers": [
+                  "too"
+                ],
+                "rule": "too"
+              }
+            ]
+          },
+          {
+            "text": "We need ten more boxes. We don't have _.",
+            "gaps": [
+              {
+                "answers": [
+                  "enough"
+                ],
+                "rule": "less"
+              }
+            ]
+          },
+          {
+            "text": "This is _ work for one person!",
+            "gaps": [
+              {
+                "answers": [
+                  "too much"
+                ],
+                "rule": "much"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A great trip",
+        "options": [
+          "so",
+          "such",
+          "such a"
+        ],
+        "lines": [
+          {
+            "text": "We had _ great time in Rome!",
+            "gaps": [
+              {
+                "answers": [
+                  "such a"
+                ],
+                "rule": "such"
+              }
+            ]
+          },
+          {
+            "text": "The food was _ good.",
+            "gaps": [
+              {
+                "answers": [
+                  "so"
+                ],
+                "rule": "so"
+              }
+            ]
+          },
+          {
+            "text": "We met _ nice people.",
+            "gaps": [
+              {
+                "answers": [
+                  "such"
+                ],
+                "rule": "such"
+              }
+            ]
+          },
+          {
+            "text": "It was _ hot that we ate ice cream every day.",
+            "gaps": [
+              {
+                "answers": [
+                  "so"
+                ],
+                "rule": "so"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "In the car",
+        "options": [
+          "too",
+          "very",
+          "enough",
+          "too much",
+          "too many"
+        ],
+        "lines": [
+          {
+            "text": "— You are driving _ fast! Slow down!",
+            "gaps": [
+              {
+                "answers": [
+                  "too"
+                ],
+                "rule": "too"
+              }
+            ]
+          },
+          {
+            "text": "— We don't have _ time to drive slowly. The plane leaves at six!",
+            "gaps": [
+              {
+                "answers": [
+                  "enough"
+                ],
+                "rule": "less"
+              }
+            ]
+          },
+          {
+            "text": "— There are _ cars on the road. We are not moving.",
+            "gaps": [
+              {
+                "answers": [
+                  "too many"
+                ],
+                "rule": "many"
+              }
+            ]
+          },
+          {
+            "text": "— Don't worry. I am a _ good driver.",
+            "gaps": [
+              {
+                "answers": [
+                  "very"
+                ],
+                "rule": "very"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "My kitchen",
+        "options": [
+          "so",
+          "such",
+          "too",
+          "enough"
+        ],
+        "lines": [
+          {
+            "text": "My kitchen is _ small for two people.",
+            "gaps": [
+              {
+                "answers": [
+                  "too"
+                ],
+                "rule": "too"
+              }
+            ]
+          },
+          {
+            "text": "There isn't _ room for a table.",
+            "gaps": [
+              {
+                "answers": [
+                  "enough"
+                ],
+                "rule": "less"
+              }
+            ]
+          },
+          {
+            "text": "But the window is _ big that I can see the whole park!",
+            "gaps": [
+              {
+                "answers": [
+                  "so"
+                ],
+                "rule": "so"
+              }
+            ]
+          },
+          {
+            "text": "And the walls have _ nice colors!",
+            "gaps": [
+              {
+                "answers": [
+                  "such"
+                ],
+                "rule": "such"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

@@ -31,15 +31,15 @@ export const WordCard: React.FC<WordCardProps> = ({ word, sentences, sentenceMod
       </h1>
       <ul className="mt-4 flex flex-col gap-2.5 text-[calc(20px*var(--fit))] leading-normal md:mt-5 md:text-[calc(24px*var(--fit))] short:mt-2 short:gap-1.5">
         {sentences.map((sentence, index) => (
-          <li key={sentence.phrase} className="flex items-start gap-2.5">
-            <SpeakButton
-              text={sentence.phrase}
-              label={`Listen to sentence ${index + 1}`}
-              className="-mb-2 -ml-2.5 -mt-[7px] md:-mt-1"
-            />
+          <li key={sentence.phrase} className="flex items-start justify-between gap-2.5">
             <p className="min-w-0 [text-wrap:pretty]">
               <SentenceText parts={sentence.parts} mode={sentenceMode} answer={answer} />
             </p>
+            <SpeakButton
+              text={sentence.phrase}
+              label={`Listen to sentence ${index + 1}`}
+              className="-mb-2 -mr-1.5 -mt-[7px] md:-mt-1"
+            />
           </li>
         ))}
       </ul>

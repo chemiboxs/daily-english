@@ -1,16 +1,20 @@
 import { getRecordingName } from './recordingName';
 
+export type Accent = 'us' | 'uk';
+
 export interface RecordedVoice {
   /** Saved as the chosen voice, like the address of a device voice. */
   uri: string;
   /** Folder in public/voices. */
   folder: string;
   label: string;
+  accent: Accent;
 }
 
 /** Voices recorded in advance with Kokoro-82M (Apache 2.0). They sound the same on every device. */
 export const RECORDED_VOICES: RecordedVoice[] = [
-  { uri: 'recorded:heart', folder: 'heart', label: 'Heart (American)' },
+  { uri: 'recorded:heart', folder: 'heart', label: 'Heart (American)', accent: 'us' },
+  { uri: 'recorded:emma', folder: 'emma', label: 'Emma (British)', accent: 'uk' },
 ];
 
 /** For everyone who has not chosen a voice in Settings. */

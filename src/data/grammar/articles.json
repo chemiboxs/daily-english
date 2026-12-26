@@ -1,0 +1,1095 @@
+{
+  "id": "articles",
+  "title": "Articles – a, an, the",
+  "group": "Basics",
+  "example": "I saw a cat. The cat was black.",
+  "keywords": "articles",
+  "badge": [
+    "a",
+    "the"
+  ],
+  "explanation": {
+    "gist": "Before a thing we usually say “a”, “an” or “the”. Ukrainian has no such words.",
+    "path": [
+      {
+        "when": "One of many, or new in the story",
+        "word": "a, an",
+        "example": "I saw a cat."
+      },
+      {
+        "when": "We know which one",
+        "word": "the",
+        "example": "The cat was black."
+      },
+      {
+        "when": "Things in general: many of them, or something you cannot count",
+        "word": "nothing",
+        "example": "Cats like milk."
+      }
+    ],
+    "uses": [
+      {
+        "title": "Jobs take a or an",
+        "examples": [
+          "She is a nurse."
+        ]
+      },
+      {
+        "title": "“The”, if there is only one",
+        "examples": [
+          "The moon is bright tonight."
+        ]
+      },
+      {
+        "title": "Always with “the”",
+        "examples": [
+          "I read in the evening."
+        ]
+      },
+      {
+        "title": "Always without an article",
+        "examples": [
+          "We have lunch at home.",
+          "He goes to work by bus."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "A or an",
+        "text": "The sound decides, not the letter: an apple, an hour, but a uniform."
+      },
+      {
+        "title": "Names",
+        "text": "People, cities and most countries take no article: Tom, London, Ukraine."
+      },
+      {
+        "title": "My, your, this",
+        "text": "They stand in the place of an article: my book, this book."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "She is doctor.",
+        "right": "She is a doctor.",
+        "why": "Jobs take a or an."
+      },
+      {
+        "wrong": "I like the music.",
+        "right": "I like music.",
+        "why": "It is about music in general."
+      },
+      {
+        "wrong": "Sun is hot.",
+        "right": "The sun is hot.",
+        "why": "There is only one sun."
+      },
+      {
+        "wrong": "This is a my book.",
+        "right": "This is my book.",
+        "why": "“My” stands in the place of the article."
+      }
+    ],
+    "compare": {
+      "names": [
+        "A, an",
+        "The"
+      ],
+      "pairs": [
+        {
+          "own": "Can you give me a pen?",
+          "ownWhy": "Any pen is fine.",
+          "other": "Can you give me the pen?",
+          "otherWhy": "We both know which pen."
+        },
+        {
+          "own": "There is a dog in the yard.",
+          "ownWhy": "I do not know this dog.",
+          "other": "The dog is in the yard.",
+          "otherWhy": "It is our dog."
+        }
+      ]
+    }
+  },
+  "rules": {
+    "a": "The next word begins with a consonant sound, so “a”.",
+    "an": "The next word begins with a vowel sound, so “an”.",
+    "sound": "The sound decides, not the letter: an hour, a uniform.",
+    "alone": "One thing cannot stand alone: it needs a, an or the.",
+    "one": "It is one of many, or new in the story, so a or an.",
+    "known": "We know which one, so “the”.",
+    "only": "There is only one, so “the”.",
+    "best": "There is only one best or biggest, so “the”.",
+    "job": "Jobs take a or an.",
+    "plural": "A and an are only for one thing, not for many.",
+    "general": "Things in general take no article.",
+    "uncount": "You cannot count it, so no a or an.",
+    "fixed": "We say it without an article: at home, by bus, have lunch.",
+    "fixedthe": "We always say it with “the”: in the morning.",
+    "names": "Names of people and cities take no article.",
+    "my": "After “my” or “your” no article is needed."
+  },
+  "sort": [
+    {
+      "title": "A or an?",
+      "baskets": [
+        "a",
+        "an"
+      ],
+      "hints": [
+        "It begins with a consonant sound. “Uniform” begins like “you”.",
+        "It begins with a vowel sound. “Hour” sounds like “our”."
+      ],
+      "items": [
+        {
+          "text": "_ book",
+          "basket": 0
+        },
+        {
+          "text": "_ car",
+          "basket": 0
+        },
+        {
+          "text": "_ uniform",
+          "basket": 0
+        },
+        {
+          "text": "_ house",
+          "basket": 0
+        },
+        {
+          "text": "_ apple",
+          "basket": 1
+        },
+        {
+          "text": "_ egg",
+          "basket": 1
+        },
+        {
+          "text": "_ hour",
+          "basket": 1
+        },
+        {
+          "text": "_ old dog",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Can you count it?",
+      "baskets": [
+        "One, two, three…",
+        "You can't count it"
+      ],
+      "hints": [
+        "You can count it, so it can take a or an.",
+        "You cannot count it, so it takes no a or an."
+      ],
+      "items": [
+        {
+          "text": "friend",
+          "basket": 0
+        },
+        {
+          "text": "chair",
+          "basket": 0
+        },
+        {
+          "text": "idea",
+          "basket": 0
+        },
+        {
+          "text": "song",
+          "basket": 0
+        },
+        {
+          "text": "water",
+          "basket": 1
+        },
+        {
+          "text": "music",
+          "basket": 1
+        },
+        {
+          "text": "bread",
+          "basket": 1
+        },
+        {
+          "text": "money",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "“The” or nothing?",
+      "baskets": [
+        "the",
+        "nothing"
+      ],
+      "hints": [
+        "There is only one, or we always say it with “the”.",
+        "We say it without an article."
+      ],
+      "items": [
+        {
+          "text": "_ sun",
+          "basket": 0
+        },
+        {
+          "text": "in _ morning",
+          "basket": 0
+        },
+        {
+          "text": "_ best player",
+          "basket": 0
+        },
+        {
+          "text": "_ capital of Ukraine",
+          "basket": 0
+        },
+        {
+          "text": "at _ home",
+          "basket": 1
+        },
+        {
+          "text": "by _ car",
+          "basket": 1
+        },
+        {
+          "text": "have _ breakfast",
+          "basket": 1
+        },
+        {
+          "text": "play _ football",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "I have _ apple.",
+        "answer": "an",
+        "rule": "an",
+        "wrong": [
+          {
+            "text": "a",
+            "rule": "an"
+          },
+          {
+            "text": "nothing",
+            "rule": "alone"
+          }
+        ]
+      },
+      {
+        "text": "She has _ dog.",
+        "answer": "a",
+        "rule": "a",
+        "wrong": [
+          {
+            "text": "an",
+            "rule": "a"
+          },
+          {
+            "text": "nothing",
+            "rule": "alone"
+          }
+        ]
+      },
+      {
+        "text": "I eat _ egg every morning.",
+        "answer": "an",
+        "rule": "an",
+        "wrong": [
+          {
+            "text": "a",
+            "rule": "an"
+          },
+          {
+            "text": "nothing",
+            "rule": "alone"
+          }
+        ]
+      },
+      {
+        "text": "He is _ student.",
+        "answer": "a",
+        "rule": "a",
+        "wrong": [
+          {
+            "text": "an",
+            "rule": "a"
+          },
+          {
+            "text": "nothing",
+            "rule": "job"
+          }
+        ]
+      },
+      {
+        "text": "We live in _ old house.",
+        "answer": "an",
+        "rule": "an",
+        "wrong": [
+          {
+            "text": "a",
+            "rule": "an"
+          },
+          {
+            "text": "nothing",
+            "rule": "alone"
+          }
+        ]
+      },
+      {
+        "text": "This is _ good book.",
+        "answer": "a",
+        "rule": "a",
+        "wrong": [
+          {
+            "text": "an",
+            "rule": "a"
+          },
+          {
+            "text": "nothing",
+            "rule": "alone"
+          }
+        ]
+      },
+      {
+        "text": "We waited for _ hour.",
+        "answer": "an",
+        "rule": "sound",
+        "wrong": [
+          {
+            "text": "a",
+            "rule": "sound"
+          },
+          {
+            "text": "nothing",
+            "rule": "alone"
+          }
+        ]
+      },
+      {
+        "text": "My mom is _ engineer.",
+        "answer": "an",
+        "rule": "an",
+        "wrong": [
+          {
+            "text": "a",
+            "rule": "an"
+          },
+          {
+            "text": "nothing",
+            "rule": "job"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "I bought a bike. _ bike is red.",
+        "answer": "The",
+        "rule": "known",
+        "wrong": [
+          {
+            "text": "A",
+            "rule": "known"
+          },
+          {
+            "text": "An",
+            "rule": "known"
+          },
+          {
+            "text": "nothing",
+            "rule": "alone"
+          }
+        ]
+      },
+      {
+        "text": "There is _ cat in our yard. I don't know it.",
+        "answer": "a",
+        "rule": "one",
+        "wrong": [
+          {
+            "text": "the",
+            "rule": "one"
+          },
+          {
+            "text": "an",
+            "rule": "a"
+          },
+          {
+            "text": "nothing",
+            "rule": "alone"
+          }
+        ]
+      },
+      {
+        "text": "Can you close _ door, please?",
+        "answer": "the",
+        "rule": "known",
+        "wrong": [
+          {
+            "text": "a",
+            "rule": "known"
+          },
+          {
+            "text": "nothing",
+            "rule": "alone"
+          }
+        ]
+      },
+      {
+        "text": "_ sun is very hot today.",
+        "answer": "The",
+        "rule": "only",
+        "wrong": [
+          {
+            "text": "A",
+            "rule": "only"
+          },
+          {
+            "text": "nothing",
+            "rule": "only"
+          }
+        ]
+      },
+      {
+        "text": "I saw a movie yesterday. _ movie was boring.",
+        "answer": "The",
+        "rule": "known",
+        "wrong": [
+          {
+            "text": "A",
+            "rule": "known"
+          },
+          {
+            "text": "nothing",
+            "rule": "alone"
+          }
+        ]
+      },
+      {
+        "text": "Do you have _ pen? Any pen is fine.",
+        "answer": "a",
+        "rule": "one",
+        "wrong": [
+          {
+            "text": "the",
+            "rule": "one"
+          },
+          {
+            "text": "nothing",
+            "rule": "alone"
+          }
+        ]
+      },
+      {
+        "text": "Where is _ milk? It was in the fridge.",
+        "answer": "the",
+        "rule": "known",
+        "wrong": [
+          {
+            "text": "a",
+            "rule": "uncount"
+          },
+          {
+            "text": "nothing",
+            "rule": "known"
+          }
+        ]
+      },
+      {
+        "text": "She is _ best student in our class.",
+        "answer": "the",
+        "rule": "best",
+        "wrong": [
+          {
+            "text": "a",
+            "rule": "best"
+          },
+          {
+            "text": "nothing",
+            "rule": "best"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "She loves _ music.",
+        "answer": "nothing",
+        "rule": "general",
+        "wrong": [
+          {
+            "text": "a",
+            "rule": "uncount"
+          },
+          {
+            "text": "the",
+            "rule": "general"
+          }
+        ]
+      },
+      {
+        "text": "We had _ lunch at home.",
+        "answer": "nothing",
+        "rule": "fixed",
+        "wrong": [
+          {
+            "text": "a",
+            "rule": "fixed"
+          },
+          {
+            "text": "the",
+            "rule": "fixed"
+          }
+        ]
+      },
+      {
+        "text": "I drink coffee in _ morning.",
+        "answer": "the",
+        "rule": "fixedthe",
+        "wrong": [
+          {
+            "text": "a",
+            "rule": "fixedthe"
+          },
+          {
+            "text": "nothing",
+            "rule": "fixedthe"
+          }
+        ]
+      },
+      {
+        "text": "I like _ dogs. They are smart.",
+        "answer": "nothing",
+        "rule": "general",
+        "wrong": [
+          {
+            "text": "a",
+            "rule": "plural"
+          },
+          {
+            "text": "the",
+            "rule": "general"
+          }
+        ]
+      },
+      {
+        "text": "They live in _ London.",
+        "answer": "nothing",
+        "rule": "names",
+        "wrong": [
+          {
+            "text": "a",
+            "rule": "names"
+          },
+          {
+            "text": "the",
+            "rule": "names"
+          }
+        ]
+      },
+      {
+        "text": "I go to work by _ bus.",
+        "answer": "nothing",
+        "rule": "fixed",
+        "wrong": [
+          {
+            "text": "a",
+            "rule": "fixed"
+          },
+          {
+            "text": "the",
+            "rule": "fixed"
+          }
+        ]
+      },
+      {
+        "text": "This is _ my sister.",
+        "answer": "nothing",
+        "rule": "my",
+        "wrong": [
+          {
+            "text": "a",
+            "rule": "my"
+          },
+          {
+            "text": "the",
+            "rule": "my"
+          }
+        ]
+      },
+      {
+        "text": "Paris is _ capital of France.",
+        "answer": "the",
+        "rule": "only",
+        "wrong": [
+          {
+            "text": "a",
+            "rule": "only"
+          },
+          {
+            "text": "nothing",
+            "rule": "only"
+          }
+        ]
+      }
+    ]
+  ],
+  "find": [
+    [
+      {
+        "text": "I have cat and a dog.",
+        "word": "a",
+        "before": "cat",
+        "rule": "alone"
+      },
+      {
+        "text": "My mom is doctor.",
+        "word": "a",
+        "before": "doctor",
+        "rule": "job"
+      },
+      {
+        "text": "She bought new phone.",
+        "word": "a",
+        "before": "new",
+        "rule": "alone"
+      },
+      {
+        "text": "He is reading book.",
+        "word": "a",
+        "before": "book",
+        "rule": "alone"
+      },
+      {
+        "text": "I need umbrella.",
+        "word": "an",
+        "before": "umbrella",
+        "rule": "an"
+      },
+      {
+        "text": "There is big tree in the yard.",
+        "word": "a",
+        "before": "big",
+        "rule": "alone"
+      }
+    ],
+    [
+      {
+        "text": "Sun is shining today.",
+        "word": "The",
+        "before": "Sun",
+        "rule": "only"
+      },
+      {
+        "text": "Please open window.",
+        "word": "the",
+        "before": "window",
+        "rule": "known"
+      },
+      {
+        "text": "We have a cat. Cat is black.",
+        "word": "The",
+        "before": "Cat",
+        "rule": "known"
+      },
+      {
+        "text": "Can I have glass of water?",
+        "word": "a",
+        "before": "glass",
+        "rule": "one"
+      },
+      {
+        "text": "I like music.",
+        "rule": "general"
+      },
+      {
+        "text": "She is best singer in our school.",
+        "word": "the",
+        "before": "best",
+        "rule": "best"
+      }
+    ],
+    [
+      {
+        "text": "We had lunch at home.",
+        "rule": "fixed"
+      },
+      {
+        "text": "I get up early in morning.",
+        "word": "the",
+        "before": "morning",
+        "rule": "fixedthe"
+      },
+      {
+        "text": "He goes to work by bus.",
+        "rule": "fixed"
+      },
+      {
+        "text": "My brother wants to be engineer.",
+        "word": "an",
+        "before": "engineer",
+        "rule": "job"
+      },
+      {
+        "text": "London is capital of England.",
+        "word": "the",
+        "before": "capital",
+        "rule": "only"
+      },
+      {
+        "text": "I saw a dog and a cat. Dog was very big.",
+        "word": "The",
+        "before": "Dog",
+        "rule": "known"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "My room",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "nothing"
+        ],
+        "lines": [
+          {
+            "text": "I have _ small room.",
+            "gaps": [
+              {
+                "answers": [
+                  "a"
+                ],
+                "rule": "one"
+              }
+            ]
+          },
+          {
+            "text": "There is _ old table in it.",
+            "gaps": [
+              {
+                "answers": [
+                  "an"
+                ],
+                "rule": "an"
+              }
+            ]
+          },
+          {
+            "text": "There is _ lamp on the table.",
+            "gaps": [
+              {
+                "answers": [
+                  "a"
+                ],
+                "rule": "one"
+              }
+            ]
+          },
+          {
+            "text": "I also have _ orange cat.",
+            "gaps": [
+              {
+                "answers": [
+                  "an"
+                ],
+                "rule": "an"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "My family",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "nothing"
+        ],
+        "lines": [
+          {
+            "text": "My dad is _ teacher.",
+            "gaps": [
+              {
+                "answers": [
+                  "a"
+                ],
+                "rule": "job"
+              }
+            ]
+          },
+          {
+            "text": "My mom is _ artist.",
+            "gaps": [
+              {
+                "answers": [
+                  "an"
+                ],
+                "rule": "job"
+              }
+            ]
+          },
+          {
+            "text": "We have _ dog and _ old cat.",
+            "gaps": [
+              {
+                "answers": [
+                  "a"
+                ],
+                "rule": "one"
+              },
+              {
+                "answers": [
+                  "an"
+                ],
+                "rule": "an"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "At the zoo",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "nothing"
+        ],
+        "lines": [
+          {
+            "text": "We saw _ elephant and _ lion.",
+            "gaps": [
+              {
+                "answers": [
+                  "an"
+                ],
+                "rule": "an"
+              },
+              {
+                "answers": [
+                  "a"
+                ],
+                "rule": "one"
+              }
+            ]
+          },
+          {
+            "text": "_ lion was asleep.",
+            "gaps": [
+              {
+                "answers": [
+                  "The"
+                ],
+                "rule": "known"
+              }
+            ]
+          },
+          {
+            "text": "_ elephant was eating.",
+            "gaps": [
+              {
+                "answers": [
+                  "The"
+                ],
+                "rule": "known"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Two bikes",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "nothing"
+        ],
+        "lines": [
+          {
+            "text": "I got _ bike for my birthday.",
+            "gaps": [
+              {
+                "answers": [
+                  "a"
+                ],
+                "rule": "one"
+              }
+            ]
+          },
+          {
+            "text": "_ bike is blue and very fast.",
+            "gaps": [
+              {
+                "answers": [
+                  "The"
+                ],
+                "rule": "known"
+              }
+            ]
+          },
+          {
+            "text": "My friend has _ old bike.",
+            "gaps": [
+              {
+                "answers": [
+                  "an"
+                ],
+                "rule": "an"
+              }
+            ]
+          },
+          {
+            "text": "_ old bike is slow, but he loves it.",
+            "gaps": [
+              {
+                "answers": [
+                  "The"
+                ],
+                "rule": "known"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Our trip",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "nothing"
+        ],
+        "lines": [
+          {
+            "text": "Last summer we went to _ Rome.",
+            "gaps": [
+              {
+                "answers": [
+                  "nothing"
+                ],
+                "rule": "names"
+              }
+            ]
+          },
+          {
+            "text": "We went there by _ train.",
+            "gaps": [
+              {
+                "answers": [
+                  "nothing"
+                ],
+                "rule": "fixed"
+              }
+            ]
+          },
+          {
+            "text": "It was _ best trip of the year.",
+            "gaps": [
+              {
+                "answers": [
+                  "the"
+                ],
+                "rule": "best"
+              }
+            ]
+          },
+          {
+            "text": "In _ evening we had _ dinner outside.",
+            "gaps": [
+              {
+                "answers": [
+                  "the"
+                ],
+                "rule": "fixedthe"
+              },
+              {
+                "answers": [
+                  "nothing"
+                ],
+                "rule": "fixed"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "My friend Emma",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "nothing"
+        ],
+        "lines": [
+          {
+            "text": "Emma is _ nurse.",
+            "gaps": [
+              {
+                "answers": [
+                  "a"
+                ],
+                "rule": "job"
+              }
+            ]
+          },
+          {
+            "text": "She works in _ biggest hospital in London.",
+            "gaps": [
+              {
+                "answers": [
+                  "the"
+                ],
+                "rule": "best"
+              }
+            ]
+          },
+          {
+            "text": "She has _ piano at home.",
+            "gaps": [
+              {
+                "answers": [
+                  "a"
+                ],
+                "rule": "one"
+              }
+            ]
+          },
+          {
+            "text": "_ piano is very old, but Emma loves _ music.",
+            "gaps": [
+              {
+                "answers": [
+                  "The"
+                ],
+                "rule": "known"
+              },
+              {
+                "answers": [
+                  "nothing"
+                ],
+                "rule": "general"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

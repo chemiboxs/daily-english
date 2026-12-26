@@ -1,0 +1,1251 @@
+{
+  "id": "if-when",
+  "title": "If and when – if it rains",
+  "group": "More",
+  "example": "If it rains, we will stay home.",
+  "keywords": "if when conditional until before after as soon as",
+  "badge": [
+    "if"
+  ],
+  "explanation": {
+    "gist": "After “if” and “when” the verb stays in the present, even if we talk about tomorrow.",
+    "same": {
+      "ukrainian": "Якщо піде дощ, ми залишимося вдома.",
+      "english": "If it [rains], we will stay home."
+    },
+    "path": [
+      {
+        "when": "Maybe it will happen",
+        "word": "if",
+        "example": "If I see Tom, I will tell him."
+      },
+      {
+        "when": "It will happen, I am sure",
+        "word": "when",
+        "example": "When I get home, I will call you."
+      },
+      {
+        "when": "It is always true",
+        "word": "if, when",
+        "example": "When I am tired, I drink tea."
+      }
+    ],
+    "uses": [
+      {
+        "title": "Before, after, until: the same",
+        "examples": [
+          "Wait here until I come back."
+        ]
+      },
+      {
+        "title": "With an order",
+        "examples": [
+          "If you are tired, go to bed."
+        ]
+      },
+      {
+        "title": "In the other order",
+        "examples": [
+          "We will stay home if it rains."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "The comma",
+        "text": "It stands there only if the sentence begins with “if” or “when”."
+      },
+      {
+        "title": "Will",
+        "text": "It stands in the other half: If we hurry, we will catch the bus."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "If it will rain, we will stay home.",
+        "right": "If it rains, we will stay home.",
+        "why": "After “if” there is no “will”."
+      },
+      {
+        "wrong": "When I will get home, I will call you.",
+        "right": "When I get home, I will call you.",
+        "why": "After “when” there is no “will”."
+      },
+      {
+        "wrong": "If I grow up, I will be a doctor.",
+        "right": "When I grow up, I will be a doctor.",
+        "why": "It will surely happen, so “when”."
+      }
+    ],
+    "compare": {
+      "names": [
+        "If",
+        "When"
+      ],
+      "pairs": [
+        {
+          "own": "If Anna calls, tell her the news.",
+          "ownWhy": "Maybe she will call, and maybe not.",
+          "other": "When Anna calls, tell her the news.",
+          "otherWhy": "She will call. I am sure."
+        }
+      ]
+    },
+    "links": [
+      {
+        "topic": "future",
+        "text": "I will call you"
+      }
+    ]
+  },
+  "rules": {
+    "now": "After “if” and “when” the verb is in the present, without “will”.",
+    "will": "The other half is about the future, so “will”.",
+    "true": "It is always true, so both halves are in the present.",
+    "s": "He, she and it take -s after “if” and “when” too.",
+    "if": "Maybe it will happen, and maybe not, so “if”.",
+    "when": "It will surely happen, so “when”.",
+    "until": "After “before”, “after”, “until” and “as soon as” there is no “will” either.",
+    "order": "The other half can be an order: a verb without “you”.",
+    "neg": "After “if” we say don't, doesn't, isn't or aren't, not “won't”.",
+    "base": "After “doesn't” the verb has no -s."
+  },
+  "sort": [
+    {
+      "title": "If or when?",
+      "baskets": [
+        "if",
+        "when"
+      ],
+      "hints": [
+        "Maybe it will happen, and maybe not.",
+        "It happens for sure."
+      ],
+      "items": [
+        {
+          "text": "You will win _ you are lucky.",
+          "basket": 0
+        },
+        {
+          "text": "We will play outside tomorrow _ it doesn't rain.",
+          "basket": 0
+        },
+        {
+          "text": "You will miss the bus _ you don't hurry.",
+          "basket": 0
+        },
+        {
+          "text": "You will be sick _ you eat all that cake.",
+          "basket": 0
+        },
+        {
+          "text": "I will be a doctor _ I grow up.",
+          "basket": 1
+        },
+        {
+          "text": "It gets dark _ the sun goes down.",
+          "basket": 1
+        },
+        {
+          "text": "We eat cake _ it is my birthday.",
+          "basket": 1
+        },
+        {
+          "text": "I brush my teeth _ I get up.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Always, or in the future?",
+      "baskets": [
+        "Always",
+        "Future"
+      ],
+      "hints": [
+        "Both halves are in the present.",
+        "There is “will” in one half."
+      ],
+      "items": [
+        {
+          "text": "If you mix red and blue, you get purple.",
+          "basket": 0
+        },
+        {
+          "text": "When I am tired, I drink tea.",
+          "basket": 0
+        },
+        {
+          "text": "If water gets very cold, it turns into ice.",
+          "basket": 0
+        },
+        {
+          "text": "Plants die if they get no water.",
+          "basket": 0
+        },
+        {
+          "text": "If I have time, I will call you.",
+          "basket": 1
+        },
+        {
+          "text": "When she comes, we will eat.",
+          "basket": 1
+        },
+        {
+          "text": "If we hurry, we will catch the bus.",
+          "basket": 1
+        },
+        {
+          "text": "I will cook if you are hungry.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Is or will be?",
+      "baskets": [
+        "is",
+        "will be"
+      ],
+      "hints": [
+        "It stands after “if”, “when” or “until”.",
+        "It stands in the other half, about the future."
+      ],
+      "items": [
+        {
+          "text": "If it _ cold, I will stay in.",
+          "basket": 0
+        },
+        {
+          "text": "When dinner _ ready, I will call you.",
+          "basket": 0
+        },
+        {
+          "text": "Wait until the light _ green.",
+          "basket": 0
+        },
+        {
+          "text": "If the store _ closed, we will come back.",
+          "basket": 0
+        },
+        {
+          "text": "If we hurry, we _ on time.",
+          "basket": 1
+        },
+        {
+          "text": "When you see it, you _ happy.",
+          "basket": 1
+        },
+        {
+          "text": "If you don't eat now, you _ hungry.",
+          "basket": 1
+        },
+        {
+          "text": "It _ dark when we get home tonight.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "If it _, we will stay home.",
+        "answer": "rains",
+        "rule": "now",
+        "wrong": [
+          {
+            "text": "will rain",
+            "rule": "now"
+          },
+          {
+            "text": "rain",
+            "rule": "s"
+          }
+        ]
+      },
+      {
+        "text": "If we hurry, we _ the bus.",
+        "answer": "will catch",
+        "rule": "will",
+        "wrong": [
+          {
+            "text": "caught",
+            "rule": "will"
+          },
+          {
+            "text": "catching",
+            "rule": "will"
+          }
+        ]
+      },
+      {
+        "text": "When I _ home, I will call you.",
+        "answer": "get",
+        "rule": "now",
+        "wrong": [
+          {
+            "text": "will get",
+            "rule": "now"
+          },
+          {
+            "text": "got",
+            "rule": "now"
+          }
+        ]
+      },
+      {
+        "text": "If she _, tell her the news.",
+        "answer": "calls",
+        "rule": "now",
+        "wrong": [
+          {
+            "text": "will call",
+            "rule": "now"
+          },
+          {
+            "text": "call",
+            "rule": "s"
+          }
+        ]
+      },
+      {
+        "text": "I will be a doctor _ I grow up.",
+        "answer": "when",
+        "rule": "when",
+        "wrong": [
+          {
+            "text": "if",
+            "rule": "when"
+          },
+          {
+            "text": "that",
+            "rule": "when"
+          }
+        ]
+      },
+      {
+        "text": "If you _ hungry, take an apple.",
+        "answer": "are",
+        "rule": "now",
+        "wrong": [
+          {
+            "text": "will be",
+            "rule": "now"
+          },
+          {
+            "text": "be",
+            "rule": "now"
+          }
+        ]
+      },
+      {
+        "text": "If you mix blue and yellow, you _ green.",
+        "answer": "get",
+        "rule": "true",
+        "wrong": [
+          {
+            "text": "got",
+            "rule": "true"
+          },
+          {
+            "text": "getting",
+            "rule": "true"
+          }
+        ]
+      },
+      {
+        "text": "If I see Tom, I _ him.",
+        "answer": "will tell",
+        "rule": "will",
+        "wrong": [
+          {
+            "text": "told",
+            "rule": "will"
+          },
+          {
+            "text": "telling",
+            "rule": "will"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "What will you do if he _ late?",
+        "answer": "is",
+        "rule": "now",
+        "wrong": [
+          {
+            "text": "will be",
+            "rule": "now"
+          },
+          {
+            "text": "be",
+            "rule": "now"
+          }
+        ]
+      },
+      {
+        "text": "If it _ rain, we will go to the beach.",
+        "answer": "doesn't",
+        "rule": "neg",
+        "wrong": [
+          {
+            "text": "won't",
+            "rule": "neg"
+          },
+          {
+            "text": "don't",
+            "rule": "s"
+          }
+        ]
+      },
+      {
+        "text": "_ I have time tomorrow, I will help you. But I am not sure.",
+        "answer": "If",
+        "rule": "if",
+        "wrong": [
+          {
+            "text": "When",
+            "rule": "if"
+          },
+          {
+            "text": "That",
+            "rule": "if"
+          }
+        ]
+      },
+      {
+        "text": "Wait here until I _ back.",
+        "answer": "come",
+        "rule": "until",
+        "wrong": [
+          {
+            "text": "will come",
+            "rule": "until"
+          },
+          {
+            "text": "came",
+            "rule": "until"
+          }
+        ]
+      },
+      {
+        "text": "When the movie _, we will go home.",
+        "answer": "ends",
+        "rule": "now",
+        "wrong": [
+          {
+            "text": "will end",
+            "rule": "now"
+          },
+          {
+            "text": "end",
+            "rule": "s"
+          }
+        ]
+      },
+      {
+        "text": "You will be sick if you _ all that candy.",
+        "answer": "eat",
+        "rule": "now",
+        "wrong": [
+          {
+            "text": "will eat",
+            "rule": "now"
+          },
+          {
+            "text": "eating",
+            "rule": "now"
+          }
+        ]
+      },
+      {
+        "text": "If you don't hurry, you _ the train.",
+        "answer": "will miss",
+        "rule": "will",
+        "wrong": [
+          {
+            "text": "missed",
+            "rule": "will"
+          },
+          {
+            "text": "missing",
+            "rule": "will"
+          }
+        ]
+      },
+      {
+        "text": "When it is cold, I _ a hat.",
+        "answer": "wear",
+        "rule": "true",
+        "wrong": [
+          {
+            "text": "wearing",
+            "rule": "true"
+          },
+          {
+            "text": "wears",
+            "rule": "true"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "I will call you before I _.",
+        "answer": "leave",
+        "rule": "until",
+        "wrong": [
+          {
+            "text": "will leave",
+            "rule": "until"
+          },
+          {
+            "text": "left",
+            "rule": "until"
+          }
+        ]
+      },
+      {
+        "text": "If Emma _ feel better, she will see a doctor.",
+        "answer": "doesn't",
+        "rule": "neg",
+        "wrong": [
+          {
+            "text": "won't",
+            "rule": "neg"
+          },
+          {
+            "text": "don't",
+            "rule": "s"
+          }
+        ]
+      },
+      {
+        "text": "What _ if we are late?",
+        "answer": "will happen",
+        "rule": "will",
+        "wrong": [
+          {
+            "text": "happened",
+            "rule": "will"
+          },
+          {
+            "text": "happening",
+            "rule": "will"
+          }
+        ]
+      },
+      {
+        "text": "If anyone _, say I am busy.",
+        "answer": "calls",
+        "rule": "now",
+        "wrong": [
+          {
+            "text": "will call",
+            "rule": "now"
+          },
+          {
+            "text": "call",
+            "rule": "s"
+          }
+        ]
+      },
+      {
+        "text": "As soon as he _, we will eat.",
+        "answer": "comes",
+        "rule": "until",
+        "wrong": [
+          {
+            "text": "will come",
+            "rule": "until"
+          },
+          {
+            "text": "come",
+            "rule": "s"
+          }
+        ]
+      },
+      {
+        "text": "If you feel cold, _ the window.",
+        "answer": "close",
+        "rule": "order",
+        "wrong": [
+          {
+            "text": "closed",
+            "rule": "order"
+          },
+          {
+            "text": "closing",
+            "rule": "order"
+          }
+        ]
+      },
+      {
+        "text": "After we _ dinner, we will watch a movie.",
+        "answer": "have",
+        "rule": "until",
+        "wrong": [
+          {
+            "text": "will have",
+            "rule": "until"
+          },
+          {
+            "text": "had",
+            "rule": "until"
+          }
+        ]
+      },
+      {
+        "text": "I won't go _ you don't come with me.",
+        "answer": "if",
+        "rule": "if",
+        "wrong": [
+          {
+            "text": "when",
+            "rule": "if"
+          },
+          {
+            "text": "that",
+            "rule": "if"
+          }
+        ]
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "If it will rain, we will stay home.",
+        "wrong": "will rain",
+        "right": [
+          "rains"
+        ],
+        "rule": "now"
+      },
+      {
+        "text": "When I will be old, I will live by the sea.",
+        "wrong": "will be",
+        "right": [
+          "am",
+          "get"
+        ],
+        "rule": "now"
+      },
+      {
+        "text": "If she call, tell me.",
+        "wrong": "call",
+        "right": [
+          "calls"
+        ],
+        "rule": "s"
+      },
+      {
+        "text": "If you are hungry, eat something.",
+        "rule": "order"
+      },
+      {
+        "text": "If I grow up, I will be a pilot.",
+        "wrong": "If",
+        "right": [
+          "When"
+        ],
+        "rule": "when"
+      },
+      {
+        "text": "If we hurry, we caught the bus.",
+        "wrong": "caught",
+        "right": [
+          "will catch",
+          "can catch",
+          "might catch",
+          "may catch",
+          "could catch"
+        ],
+        "rule": "will"
+      }
+    ],
+    [
+      {
+        "text": "If it won't rain, we will go out.",
+        "wrong": "won't",
+        "right": [
+          "doesn't"
+        ],
+        "rule": "neg"
+      },
+      {
+        "text": "We will eat when Dad will come.",
+        "wrong": "will come",
+        "right": [
+          "comes"
+        ],
+        "rule": "now"
+      },
+      {
+        "text": "If he have time, he will help us.",
+        "wrong": "have",
+        "right": [
+          "has"
+        ],
+        "rule": "s"
+      },
+      {
+        "text": "Wait until the rain will stop.",
+        "wrong": "will stop",
+        "right": [
+          "stops",
+          "has stopped"
+        ],
+        "rule": "until"
+      },
+      {
+        "text": "If you mix red and white, you get pink.",
+        "rule": "true"
+      },
+      {
+        "text": "What will you do if it will snow?",
+        "wrong": "will snow",
+        "right": [
+          "snows"
+        ],
+        "rule": "now"
+      }
+    ],
+    [
+      {
+        "text": "I will text you as soon as I will arrive.",
+        "wrong": "will arrive",
+        "right": [
+          "arrive"
+        ],
+        "rule": "until"
+      },
+      {
+        "text": "If he doesn't calls, I will call him.",
+        "wrong": "calls",
+        "right": [
+          "call"
+        ],
+        "rule": "base"
+      },
+      {
+        "text": "When I finish this book, I will give it to you.",
+        "rule": "now"
+      },
+      {
+        "text": "If the train will be late, we will wait.",
+        "wrong": "will be",
+        "right": [
+          "is"
+        ],
+        "rule": "now"
+      },
+      {
+        "text": "Brush your teeth before you will go to bed.",
+        "wrong": "will go",
+        "right": [
+          "go"
+        ],
+        "rule": "until"
+      },
+      {
+        "text": "You will miss the bus when you don't hurry.",
+        "wrong": "when",
+        "right": [
+          "if"
+        ],
+        "rule": "if"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "Tomorrow",
+        "lines": [
+          {
+            "text": "If the weather _ good, we will go to the park.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "is"
+                ],
+                "rule": "now"
+              }
+            ]
+          },
+          {
+            "text": "When we _ there, we will play with a ball.",
+            "gaps": [
+              {
+                "verb": "get",
+                "answers": [
+                  "get"
+                ],
+                "rule": "now"
+              }
+            ]
+          },
+          {
+            "text": "If it _, we will go to a café.",
+            "gaps": [
+              {
+                "verb": "rain",
+                "answers": [
+                  "rains"
+                ],
+                "rule": "now"
+              }
+            ]
+          },
+          {
+            "text": "Tomorrow _ a nice day!",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "will be"
+                ],
+                "rule": "will"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "My plans",
+        "lines": [
+          {
+            "text": "When I _ school, I will travel.",
+            "gaps": [
+              {
+                "verb": "finish",
+                "answers": [
+                  "finish"
+                ],
+                "rule": "now"
+              }
+            ]
+          },
+          {
+            "text": "If I _ enough money, I will go to Rome.",
+            "gaps": [
+              {
+                "verb": "have",
+                "answers": [
+                  "have"
+                ],
+                "rule": "now"
+              }
+            ]
+          },
+          {
+            "text": "When I _ there, I will eat pizza every day.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "am"
+                ],
+                "rule": "now"
+              }
+            ]
+          },
+          {
+            "text": "I _ you a postcard!",
+            "gaps": [
+              {
+                "verb": "send",
+                "answers": [
+                  "will send"
+                ],
+                "rule": "will"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "At the bus stop",
+        "lines": [
+          {
+            "text": "— If the bus _ soon, I am calling a taxi.",
+            "gaps": [
+              {
+                "verb": "not / come",
+                "answers": [
+                  "doesn't come"
+                ],
+                "rule": "neg"
+              }
+            ]
+          },
+          {
+            "text": "— Relax. If you _ a taxi, you will pay thirty dollars.",
+            "gaps": [
+              {
+                "verb": "call",
+                "answers": [
+                  "call"
+                ],
+                "rule": "now"
+              }
+            ]
+          },
+          {
+            "text": "— And if I wait, I _ late for work!",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "will be"
+                ],
+                "rule": "will"
+              }
+            ]
+          },
+          {
+            "text": "— Text your boss. She _ angry if you tell her now.",
+            "gaps": [
+              {
+                "verb": "not / be",
+                "answers": [
+                  "won't be"
+                ],
+                "rule": "will"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "The party",
+        "lines": [
+          {
+            "text": "— If Jack _, I will be happy.",
+            "gaps": [
+              {
+                "verb": "come",
+                "answers": [
+                  "comes"
+                ],
+                "rule": "now"
+              }
+            ]
+          },
+          {
+            "text": "— What will you do if he _?",
+            "gaps": [
+              {
+                "verb": "not / come",
+                "answers": [
+                  "doesn't come"
+                ],
+                "rule": "neg"
+              }
+            ]
+          },
+          {
+            "text": "— Then I _ him a piece of cake.",
+            "gaps": [
+              {
+                "verb": "bring",
+                "answers": [
+                  "will bring"
+                ],
+                "rule": "will"
+              }
+            ]
+          },
+          {
+            "text": "— Call me when you _ home.",
+            "gaps": [
+              {
+                "verb": "get",
+                "answers": [
+                  "get"
+                ],
+                "rule": "now"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The baby",
+        "lines": [
+          {
+            "text": "When the baby _, we talk quietly.",
+            "gaps": [
+              {
+                "verb": "sleep",
+                "answers": [
+                  "sleeps",
+                  "is sleeping"
+                ],
+                "rule": "true"
+              }
+            ]
+          },
+          {
+            "text": "If she _ up, she cries.",
+            "gaps": [
+              {
+                "verb": "wake",
+                "answers": [
+                  "wakes"
+                ],
+                "rule": "s"
+              }
+            ]
+          },
+          {
+            "text": "When she _ hungry, Dad gives her some milk.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "is"
+                ],
+                "rule": "true"
+              }
+            ]
+          },
+          {
+            "text": "And when she _, everybody is happy!",
+            "gaps": [
+              {
+                "verb": "smile",
+                "answers": [
+                  "smiles"
+                ],
+                "rule": "s"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Weekend plans",
+        "lines": [
+          {
+            "text": "— Are you coming on Saturday? — If I _ to work, yes.",
+            "gaps": [
+              {
+                "verb": "not / have",
+                "answers": [
+                  "don't have"
+                ],
+                "rule": "neg"
+              }
+            ]
+          },
+          {
+            "text": "— OK. Text me when you _.",
+            "gaps": [
+              {
+                "verb": "know",
+                "answers": [
+                  "know"
+                ],
+                "rule": "now"
+              }
+            ]
+          },
+          {
+            "text": "— Sure. If it _, can we stay in and watch a movie?",
+            "gaps": [
+              {
+                "verb": "rain",
+                "answers": [
+                  "rains"
+                ],
+                "rule": "s"
+              }
+            ]
+          },
+          {
+            "text": "— Of course. I _ pizza if you bring the drinks.",
+            "gaps": [
+              {
+                "verb": "make",
+                "answers": [
+                  "will make"
+                ],
+                "rule": "will"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "The last bus",
+        "lines": [
+          {
+            "text": "— If we _ now, we will miss the last bus.",
+            "gaps": [
+              {
+                "verb": "not / leave",
+                "answers": [
+                  "don't leave"
+                ],
+                "rule": "neg"
+              }
+            ]
+          },
+          {
+            "text": "— I will come as soon as I _ my keys.",
+            "gaps": [
+              {
+                "verb": "find",
+                "answers": [
+                  "find"
+                ],
+                "rule": "until"
+              }
+            ]
+          },
+          {
+            "text": "— What _ if we miss it?",
+            "gaps": [
+              {
+                "verb": "happen",
+                "answers": [
+                  "will happen",
+                  "happens"
+                ],
+                "rule": "will"
+              }
+            ]
+          },
+          {
+            "text": "— If that _, we will walk home!",
+            "gaps": [
+              {
+                "verb": "happen",
+                "answers": [
+                  "happens"
+                ],
+                "rule": "now"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A letter from Grandma",
+        "lines": [
+          {
+            "text": "When you _ this letter, I will be in Paris.",
+            "gaps": [
+              {
+                "verb": "read",
+                "answers": [
+                  "read"
+                ],
+                "rule": "now"
+              }
+            ]
+          },
+          {
+            "text": "Water my flowers if it _.",
+            "gaps": [
+              {
+                "verb": "not / rain",
+                "answers": [
+                  "doesn't rain"
+                ],
+                "rule": "neg"
+              }
+            ]
+          },
+          {
+            "text": "Feed the cat before you _ to bed.",
+            "gaps": [
+              {
+                "verb": "go",
+                "answers": [
+                  "go"
+                ],
+                "rule": "until"
+              }
+            ]
+          },
+          {
+            "text": "If you _ good, I will bring you a present!",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "are"
+                ],
+                "rule": "now"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Leaving the house",
+        "lines": [
+          {
+            "text": "— I will call you as soon as I _.",
+            "gaps": [
+              {
+                "verb": "land",
+                "answers": [
+                  "land"
+                ],
+                "rule": "until"
+              }
+            ]
+          },
+          {
+            "text": "— And don't forget to eat before you _.",
+            "gaps": [
+              {
+                "verb": "fly",
+                "answers": [
+                  "fly"
+                ],
+                "rule": "until"
+              }
+            ]
+          },
+          {
+            "text": "— Mom, if you _ worrying, I will miss my flight!",
+            "gaps": [
+              {
+                "verb": "not / stop",
+                "answers": [
+                  "don't stop"
+                ],
+                "rule": "neg"
+              }
+            ]
+          },
+          {
+            "text": "— Fine, fine. If anything _, call me!",
+            "gaps": [
+              {
+                "verb": "happen",
+                "answers": [
+                  "happens"
+                ],
+                "rule": "s"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

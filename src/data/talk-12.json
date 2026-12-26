@@ -1,0 +1,235 @@
+[
+  {
+    "id": "6803",
+    "items": [
+      {
+        "english": "I'm not convinced",
+        "ukrainian": "мене це не переконало",
+        "meaning": "I still don't think it's true or good.",
+        "wrongMeanings": [
+          "I'm not in prison.",
+          "I didn't win."
+        ],
+        "choice": {
+          "situation": "A friend says that this expensive phone is worth the money. You have doubts.",
+          "line": "It's worth every dollar!",
+          "reply": "I'm not convinced. It looks the same as my old one.",
+          "wrongReplies": [
+            "I can live with that. I don't like it at all.",
+            "That's not what I meant. I said nothing."
+          ]
+        },
+        "talks": [
+          {
+            "line": "This diet works for everyone.",
+            "reply": "I'm not convinced. Is there any proof?"
+          },
+          {
+            "line": "The new plan will save us money.",
+            "reply": "I'm not convinced it will.",
+            "ukrainian": "Я не переконаний, що так буде."
+          },
+          {
+            "line": "So, do you believe him?",
+            "reply": "Honestly? I'm not convinced."
+          },
+          {
+            "line": "Trust me, the shortcut is faster.",
+            "reply": "I'm not convinced, but let's try it."
+          }
+        ]
+      },
+      {
+        "english": "I can live with that",
+        "ukrainian": "мене це влаштовує",
+        "meaning": "It isn't perfect for me, but I accept it.",
+        "wrongMeanings": [
+          "I can live in that house.",
+          "I want to live forever."
+        ],
+        "choice": {
+          "situation": "You wanted to pay two hundred dollars. The seller says two hundred and ten. It's OK for you.",
+          "line": "I can't go lower than two hundred and ten.",
+          "reply": "I can live with that. Let's do it.",
+          "wrongReplies": [
+            "I'm not convinced. Here is all my money.",
+            "That's not what I meant. I said the same."
+          ]
+        },
+        "talks": [
+          {
+            "line": "We can meet at eight, but not later.",
+            "reply": "Eight is early, but I can live with that."
+          },
+          {
+            "line": "The blue one is sold out. Is gray OK?",
+            "reply": "Yeah, I can live with that.",
+            "ukrainian": "Так, мене це влаштовує."
+          },
+          {
+            "line": "You cook, and I'll wash the dishes.",
+            "reply": "I can live with that."
+          },
+          {
+            "line": "The room is small, but it's quiet.",
+            "reply": "I can live with that. I need to sleep."
+          }
+        ]
+      },
+      {
+        "english": "That's not what I meant",
+        "ukrainian": "я не це мав на увазі",
+        "meaning": "You understood me in the wrong way.",
+        "wrongMeanings": [
+          "I don't know what this word means.",
+          "I have nothing to say."
+        ],
+        "choice": {
+          "situation": "You said that a friend looks different today. Now your friend is upset.",
+          "line": "So you think I look bad?",
+          "reply": "No, that's not what I meant! I like your new haircut.",
+          "wrongReplies": [
+            "I can live with that. I don't like your hair.",
+            "I'm not convinced that you have hair."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Are you saying that I'm lazy?",
+            "reply": "No, no, that's not what I meant."
+          },
+          {
+            "line": "You said you didn't want to come.",
+            "reply": "That's not what I meant. I just can't come today.",
+            "ukrainian": "Я не це мав на увазі. Я просто не можу сьогодні."
+          },
+          {
+            "line": "So it's all my fault?",
+            "reply": "That's not what I meant, and you know it."
+          },
+          {
+            "line": "Fine, I'll never cook for you again!",
+            "reply": "Wait, that's not what I meant!"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6804",
+    "items": [
+      {
+        "english": "Let me put it this way",
+        "ukrainian": "скажу це так",
+        "meaning": "I'll explain it with other words.",
+        "wrongMeanings": [
+          "I'll put it on the table.",
+          "Show me the way."
+        ],
+        "choice": {
+          "situation": "A friend asks if the concert was good. You want to say no in a funny way.",
+          "line": "Was the concert any good?",
+          "reply": "Let me put it this way: we left after ten minutes.",
+          "wrongReplies": [
+            "That's beside the point. We talked about the concert.",
+            "I see it differently. I agree with you."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Is he a good driver?",
+            "reply": "Let me put it this way: I took the bus home."
+          },
+          {
+            "line": "Do you like your new boss?",
+            "reply": "Let me put it this way. I'm looking for a new job.",
+            "ukrainian": "Скажу це так. Я шукаю нову роботу."
+          },
+          {
+            "line": "I still don't understand the problem.",
+            "reply": "OK, let me put it this way."
+          },
+          {
+            "line": "Are you hungry?",
+            "reply": "Let me put it this way: I could eat a horse."
+          }
+        ]
+      },
+      {
+        "english": "That's beside the point",
+        "ukrainian": "це не стосується справи",
+        "meaning": "It may be true, but it isn't important here.",
+        "wrongMeanings": [
+          "It is next to the window.",
+          "This is the main idea."
+        ],
+        "choice": {
+          "situation": "Your friend borrowed your car without asking. Now he says that he drove carefully.",
+          "line": "But I drove really carefully!",
+          "reply": "That's beside the point. You didn't ask me.",
+          "wrongReplies": [
+            "Let me put it this way: thank you for asking me first.",
+            "I see it differently. You drove carefully."
+          ]
+        },
+        "talks": [
+          {
+            "line": "But it was cheap!",
+            "reply": "That's beside the point. We don't need it."
+          },
+          {
+            "line": "He's a really nice guy.",
+            "reply": "That's beside the point. Can he do the job?",
+            "ukrainian": "Це не стосується справи. Чи впорається він із роботою?"
+          },
+          {
+            "line": "Nobody noticed the mistake.",
+            "reply": "That's beside the point. We have to fix it."
+          },
+          {
+            "line": "I only read one of your messages!",
+            "reply": "That's beside the point. They're private."
+          }
+        ]
+      },
+      {
+        "english": "I see it differently",
+        "ukrainian": "я бачу це інакше",
+        "tip": "Ввічливо не погодитися. М'якше, ніж “You're wrong”.",
+        "meaning": "I have another opinion.",
+        "wrongMeanings": [
+          "I need new glasses.",
+          "I look different."
+        ],
+        "choice": {
+          "situation": "A colleague thinks that the project failed. You think that the team learned a lot.",
+          "line": "The whole project was a waste of time.",
+          "reply": "I see it differently. We learned a lot.",
+          "wrongReplies": [
+            "That's beside the point. It was a waste of time.",
+            "Let me put it this way: you're right about everything."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Kids shouldn't have phones at all.",
+            "reply": "I see it differently. They need to call home."
+          },
+          {
+            "line": "She was rude to us.",
+            "reply": "I see it differently. I think she was scared.",
+            "ukrainian": "Я бачу це інакше. Думаю, вона злякалася."
+          },
+          {
+            "line": "Working from home makes people lazy.",
+            "reply": "I see it differently. I get more done at home."
+          },
+          {
+            "line": "We lost, so it was a bad game.",
+            "reply": "I see it differently. We played well."
+          }
+        ]
+      }
+    ]
+  }
+]

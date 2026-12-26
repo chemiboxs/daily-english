@@ -1,0 +1,1336 @@
+{
+  "id": "present-perfect",
+  "title": "Present Perfect",
+  "group": "Tenses",
+  "part": "Present",
+  "example": "I have seen this movie.",
+  "keywords": "present perfect tenses have has done been ever never yet already since",
+  "explanation": {
+    "gist": "It began or happened before now, and it matters now.",
+    "line": {
+      "span": [
+        25,
+        67
+      ]
+    },
+    "uses": [
+      {
+        "title": "In your life, without a time",
+        "examples": [
+          "I have been to Paris."
+        ]
+      },
+      {
+        "title": "We see the result now",
+        "examples": [
+          "She has lost her keys."
+        ]
+      },
+      {
+        "title": "It began before and is still true",
+        "examples": [
+          "We have lived here for ten years."
+        ]
+      },
+      {
+        "title": "With ever and never",
+        "examples": [
+          "Have you ever seen a whale?"
+        ]
+      }
+    ],
+    "forms": [
+      {
+        "subjects": [
+          "I",
+          "You",
+          "We",
+          "They"
+        ],
+        "positive": "_ [have] {finished}.",
+        "negative": "_ [haven't] {finished}.",
+        "question": "[Have] _ {finished}?",
+        "answer": "Yes, _ have. / No, _ haven't."
+      },
+      {
+        "subjects": [
+          "He",
+          "She",
+          "It"
+        ],
+        "positive": "_ [has] {finished}.",
+        "negative": "_ [hasn't] {finished}.",
+        "question": "[Has] _ {finished}?",
+        "answer": "Yes, _ has. / No, _ hasn't."
+      }
+    ],
+    "notes": [
+      {
+        "title": "The third form",
+        "text": "Most verbs take -ed: worked. Others change: go, went, gone."
+      },
+      {
+        "title": "Short forms",
+        "text": "I've seen it. She's finished."
+      },
+      {
+        "title": "Been and gone",
+        "text": "He has been to Rome: he is back. He has gone to Rome: he is still there."
+      }
+    ],
+    "signals": [
+      "ever",
+      "never",
+      "already",
+      "yet",
+      "just",
+      "for",
+      "since"
+    ],
+    "mistakes": [
+      {
+        "wrong": "I have seen him yesterday.",
+        "right": "I saw him yesterday.",
+        "why": "The time is given, so Past Simple."
+      },
+      {
+        "wrong": "She have finished.",
+        "right": "She has finished.",
+        "why": "She takes “has”."
+      },
+      {
+        "wrong": "He has went home.",
+        "right": "He has gone home.",
+        "why": "After “has” comes the third form."
+      },
+      {
+        "wrong": "I know him for five years.",
+        "right": "I have known him for five years.",
+        "why": "It began before and is still true."
+      }
+    ],
+    "compare": {
+      "with": "past-simple",
+      "pairs": [
+        {
+          "own": "I have been to Paris.",
+          "ownWhy": "We do not say when.",
+          "other": "I went to Paris in May.",
+          "otherWhy": "We say when."
+        },
+        {
+          "own": "We have lived here for ten years.",
+          "ownWhy": "We still live here.",
+          "other": "We lived there for ten years.",
+          "otherWhy": "We do not live there now."
+        }
+      ]
+    },
+    "links": [
+      {
+        "section": "verbs",
+        "text": "go, went, gone"
+      },
+      {
+        "section": "mixups",
+        "text": "for and since, already and yet"
+      }
+    ]
+  },
+  "rules": {
+    "have": "I, you, we and they take “have”.",
+    "has": "He, she and it take “has”.",
+    "third": "After have or has comes the third form: seen, gone, done.",
+    "past": "It is about a finished time, so Past Simple.",
+    "life": "It is about the time until now, so Present Perfect.",
+    "still": "It began before and is still true, so Present Perfect.",
+    "q": "Have or has comes first, and then the person.",
+    "wh": "First the question word, then have or has.",
+    "neg": "“Not” stands after have or has.",
+    "nodo": "There is no “do” or “did” in Present Perfect."
+  },
+  "sort": [
+    {
+      "title": "Have or has?",
+      "baskets": [
+        "have",
+        "has"
+      ],
+      "hints": [
+        "I, you, we and they take “have”.",
+        "He, she and it take “has”."
+      ],
+      "items": [
+        {
+          "text": "I _ eaten.",
+          "basket": 0
+        },
+        {
+          "text": "We _ finished.",
+          "basket": 0
+        },
+        {
+          "text": "They _ arrived.",
+          "basket": 0
+        },
+        {
+          "text": "You _ won!",
+          "basket": 0
+        },
+        {
+          "text": "She _ left.",
+          "basket": 1
+        },
+        {
+          "text": "Tom _ called.",
+          "basket": 1
+        },
+        {
+          "text": "It _ stopped.",
+          "basket": 1
+        },
+        {
+          "text": "My mom _ cooked.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Is there a time?",
+      "baskets": [
+        "Past Simple",
+        "Present Perfect"
+      ],
+      "hints": [
+        "The finished time is given.",
+        "No finished time is given."
+      ],
+      "items": [
+        {
+          "text": "I saw him yesterday.",
+          "basket": 0
+        },
+        {
+          "text": "We moved in 2020.",
+          "basket": 0
+        },
+        {
+          "text": "She called an hour ago.",
+          "basket": 0
+        },
+        {
+          "text": "They left last night.",
+          "basket": 0
+        },
+        {
+          "text": "I have met her.",
+          "basket": 1
+        },
+        {
+          "text": "She has never flown.",
+          "basket": 1
+        },
+        {
+          "text": "We have already eaten.",
+          "basket": 1
+        },
+        {
+          "text": "He has lost his phone.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Which tense goes with it?",
+      "baskets": [
+        "Past Simple",
+        "Present Perfect"
+      ],
+      "hints": [
+        "This time is finished.",
+        "This time lasts until now."
+      ],
+      "items": [
+        {
+          "text": "yesterday",
+          "basket": 0
+        },
+        {
+          "text": "two days ago",
+          "basket": 0
+        },
+        {
+          "text": "last week",
+          "basket": 0
+        },
+        {
+          "text": "in 2015",
+          "basket": 0
+        },
+        {
+          "text": "since Monday",
+          "basket": 1
+        },
+        {
+          "text": "so far",
+          "basket": 1
+        },
+        {
+          "text": "since 2015",
+          "basket": 1
+        },
+        {
+          "text": "up to now",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "I _ this movie three times.",
+        "answer": "have seen",
+        "rule": "have",
+        "wrong": [
+          {
+            "text": "has seen",
+            "rule": "have"
+          },
+          {
+            "text": "have saw",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "She _ her keys. She can't open the door.",
+        "answer": "has lost",
+        "rule": "has",
+        "wrong": [
+          {
+            "text": "have lost",
+            "rule": "has"
+          },
+          {
+            "text": "has lose",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "We _ dinner yesterday.",
+        "answer": "cooked",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "have cooked",
+            "rule": "past"
+          },
+          {
+            "text": "has cooked",
+            "rule": "past"
+          }
+        ]
+      },
+      {
+        "text": "_ you ever been to London?",
+        "answer": "Have",
+        "rule": "q",
+        "wrong": [
+          {
+            "text": "Did",
+            "rule": "nodo"
+          },
+          {
+            "text": "Has",
+            "rule": "have"
+          }
+        ]
+      },
+      {
+        "text": "Tom _ finished his homework yet.",
+        "answer": "hasn't",
+        "rule": "neg",
+        "wrong": [
+          {
+            "text": "haven't",
+            "rule": "has"
+          },
+          {
+            "text": "didn't",
+            "rule": "nodo"
+          }
+        ]
+      },
+      {
+        "text": "They have _ home.",
+        "answer": "gone",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "went",
+            "rule": "third"
+          },
+          {
+            "text": "go",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "I _ him last week.",
+        "answer": "met",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "have met",
+            "rule": "past"
+          },
+          {
+            "text": "have meet",
+            "rule": "past"
+          }
+        ]
+      },
+      {
+        "text": "My parents _ in this house since 2010.",
+        "answer": "have lived",
+        "rule": "still",
+        "wrong": [
+          {
+            "text": "live",
+            "rule": "still"
+          },
+          {
+            "text": "has lived",
+            "rule": "have"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "Look! The rain _.",
+        "answer": "has stopped",
+        "rule": "has",
+        "wrong": [
+          {
+            "text": "have stopped",
+            "rule": "has"
+          },
+          {
+            "text": "has stop",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "Have you _ breakfast?",
+        "answer": "had",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "have",
+            "rule": "third"
+          },
+          {
+            "text": "has",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "I _ Emma for ten years. She is my best friend.",
+        "answer": "have known",
+        "rule": "still",
+        "wrong": [
+          {
+            "text": "know",
+            "rule": "still"
+          },
+          {
+            "text": "have knew",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "When _ your bike?",
+        "answer": "did you buy",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "have you bought",
+            "rule": "past"
+          },
+          {
+            "text": "you have bought",
+            "rule": "past"
+          }
+        ]
+      },
+      {
+        "text": "She _ to Rome in 2019.",
+        "answer": "went",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "has been",
+            "rule": "past"
+          },
+          {
+            "text": "has gone",
+            "rule": "past"
+          }
+        ]
+      },
+      {
+        "text": "He _ never eaten fish.",
+        "answer": "has",
+        "rule": "has",
+        "wrong": [
+          {
+            "text": "have",
+            "rule": "has"
+          },
+          {
+            "text": "did",
+            "rule": "nodo"
+          }
+        ]
+      },
+      {
+        "text": "Jack isn't here. He _ to the store.",
+        "answer": "has gone",
+        "rule": "has",
+        "wrong": [
+          {
+            "text": "have gone",
+            "rule": "has"
+          },
+          {
+            "text": "has went",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "_ this book? It is great!",
+        "answer": "Have you read",
+        "rule": "q",
+        "wrong": [
+          {
+            "text": "You have read",
+            "rule": "q"
+          },
+          {
+            "text": "Do you have read",
+            "rule": "nodo"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "How long _ in London?",
+        "answer": "have you lived",
+        "rule": "wh",
+        "wrong": [
+          {
+            "text": "do you live",
+            "rule": "still"
+          },
+          {
+            "text": "you have lived",
+            "rule": "wh"
+          }
+        ]
+      },
+      {
+        "text": "I _ my leg when I was ten.",
+        "answer": "broke",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "have broken",
+            "rule": "past"
+          },
+          {
+            "text": "have broke",
+            "rule": "past"
+          }
+        ]
+      },
+      {
+        "text": "This is the best cake I _ ever eaten.",
+        "answer": "have",
+        "rule": "have",
+        "wrong": [
+          {
+            "text": "has",
+            "rule": "have"
+          },
+          {
+            "text": "did",
+            "rule": "nodo"
+          }
+        ]
+      },
+      {
+        "text": "We _ each other since school.",
+        "answer": "have known",
+        "rule": "still",
+        "wrong": [
+          {
+            "text": "know",
+            "rule": "still"
+          },
+          {
+            "text": "are knowing",
+            "rule": "still"
+          }
+        ]
+      },
+      {
+        "text": "Nobody _ the answer yet.",
+        "answer": "has found",
+        "rule": "has",
+        "wrong": [
+          {
+            "text": "have found",
+            "rule": "has"
+          },
+          {
+            "text": "has find",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "What time _ this morning? It is evening now.",
+        "answer": "did you get up",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "have you got up",
+            "rule": "past"
+          },
+          {
+            "text": "have you get up",
+            "rule": "past"
+          }
+        ]
+      },
+      {
+        "text": "She has _ three books so far.",
+        "answer": "written",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "wrote",
+            "rule": "third"
+          },
+          {
+            "text": "write",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "My dad _ here since May. He likes his job.",
+        "answer": "has worked",
+        "rule": "still",
+        "wrong": [
+          {
+            "text": "works",
+            "rule": "still"
+          },
+          {
+            "text": "have worked",
+            "rule": "has"
+          }
+        ]
+      }
+    ]
+  ],
+  "change": [
+    [
+      {
+        "task": "negative",
+        "from": "I have finished.",
+        "to": [
+          "I haven't finished."
+        ],
+        "extra": [
+          "don't",
+          "not"
+        ],
+        "rule": "neg"
+      },
+      {
+        "task": "negative",
+        "from": "She has called.",
+        "to": [
+          "She hasn't called."
+        ],
+        "extra": [
+          "didn't",
+          "call"
+        ],
+        "rule": "neg"
+      },
+      {
+        "task": "question",
+        "from": "You have seen it.",
+        "to": [
+          "Have you seen it?"
+        ],
+        "extra": [
+          "Did",
+          "saw"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "question",
+        "from": "He has left.",
+        "to": [
+          "Has he left?"
+        ],
+        "extra": [
+          "Did",
+          "leave"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "negative",
+        "from": "They have arrived.",
+        "to": [
+          "They haven't arrived."
+        ],
+        "extra": [
+          "don't",
+          "arrive"
+        ],
+        "rule": "neg"
+      },
+      {
+        "task": "question",
+        "from": "Tom has eaten.",
+        "to": [
+          "Has Tom eaten?"
+        ],
+        "extra": [
+          "Did",
+          "ate"
+        ],
+        "rule": "q"
+      }
+    ],
+    [
+      {
+        "task": "ask",
+        "from": "She has bought a hat.",
+        "about": "a hat",
+        "to": [
+          "What has she bought?"
+        ],
+        "extra": [
+          "did",
+          "buy"
+        ],
+        "rule": "wh"
+      },
+      {
+        "task": "ask",
+        "from": "They have gone to the beach.",
+        "about": "to the beach",
+        "to": [
+          "Where have they gone?"
+        ],
+        "extra": [
+          "did",
+          "went"
+        ],
+        "rule": "wh"
+      },
+      {
+        "task": "positive",
+        "from": "I haven't read this book.",
+        "to": [
+          "I have read this book."
+        ],
+        "extra": [
+          "did",
+          "has"
+        ],
+        "rule": "have"
+      },
+      {
+        "task": "question",
+        "from": "Your sister has been to London.",
+        "to": [
+          "Has your sister been to London?"
+        ],
+        "extra": [
+          "Did",
+          "was"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "negative",
+        "from": "We have met before.",
+        "to": [
+          "We haven't met before."
+        ],
+        "extra": [
+          "didn't",
+          "meet"
+        ],
+        "rule": "neg"
+      },
+      {
+        "task": "ask",
+        "from": "They have known him for five years.",
+        "about": "for five years",
+        "to": [
+          "How long have they known him?"
+        ],
+        "extra": [
+          "do",
+          "know"
+        ],
+        "rule": "wh"
+      }
+    ],
+    [
+      {
+        "task": "negative",
+        "from": "The bus has left.",
+        "to": [
+          "The bus hasn't left."
+        ],
+        "rule": "neg"
+      },
+      {
+        "task": "question",
+        "from": "They have found their cat.",
+        "to": [
+          "Have they found their cat?"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "ask",
+        "from": "He has lost his phone.",
+        "about": "his phone",
+        "to": [
+          "What has he lost?"
+        ],
+        "rule": "wh"
+      },
+      {
+        "task": "ask",
+        "from": "She has lived here for ten years.",
+        "about": "for ten years",
+        "to": [
+          "How long has she lived here?"
+        ],
+        "rule": "wh"
+      },
+      {
+        "task": "positive",
+        "from": "Tom hasn't done his homework.",
+        "to": [
+          "Tom has done his homework.",
+          "Tom's done his homework."
+        ],
+        "rule": "has"
+      },
+      {
+        "task": "negative",
+        "from": "I have told her.",
+        "to": [
+          "I haven't told her."
+        ],
+        "rule": "neg"
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "She have finished.",
+        "wrong": "have",
+        "right": [
+          "has"
+        ],
+        "rule": "has"
+      },
+      {
+        "text": "I have saw this movie.",
+        "wrong": "saw",
+        "right": [
+          "seen"
+        ],
+        "rule": "third"
+      },
+      {
+        "text": "I have seen him yesterday.",
+        "wrong": "have seen",
+        "right": [
+          "saw"
+        ],
+        "rule": "past"
+      },
+      {
+        "text": "We have already eaten.",
+        "rule": "third"
+      },
+      {
+        "text": "He has went home.",
+        "wrong": "went",
+        "right": [
+          "gone"
+        ],
+        "rule": "third"
+      },
+      {
+        "text": "Did you ever been to Paris?",
+        "wrong": "Did",
+        "right": [
+          "Have"
+        ],
+        "rule": "nodo"
+      }
+    ],
+    [
+      {
+        "text": "I know her for ten years.",
+        "wrong": "know",
+        "right": [
+          "have known",
+          "'ve known"
+        ],
+        "rule": "still"
+      },
+      {
+        "text": "They hasn't called yet.",
+        "wrong": "hasn't",
+        "right": [
+          "haven't"
+        ],
+        "rule": "have"
+      },
+      {
+        "text": "When have you bought this car?",
+        "wrong": "have you bought",
+        "right": [
+          "did you buy"
+        ],
+        "rule": "past"
+      },
+      {
+        "text": "My parents have lived here since 2005.",
+        "rule": "still"
+      },
+      {
+        "text": "He hasn't did his homework.",
+        "wrong": "did",
+        "right": [
+          "done"
+        ],
+        "rule": "third"
+      },
+      {
+        "text": "Have she left?",
+        "wrong": "Have",
+        "right": [
+          "Has"
+        ],
+        "rule": "has"
+      }
+    ],
+    [
+      {
+        "text": "She has moved to London last year.",
+        "wrong": "has moved",
+        "right": [
+          "moved"
+        ],
+        "rule": "past"
+      },
+      {
+        "text": "I have never ate fish.",
+        "wrong": "ate",
+        "right": [
+          "eaten"
+        ],
+        "rule": "third"
+      },
+      {
+        "text": "How long do you know Anna?",
+        "wrong": "do you know",
+        "right": [
+          "have you known"
+        ],
+        "rule": "still"
+      },
+      {
+        "text": "You have seen my glasses?",
+        "wrong": "You have",
+        "right": [
+          "Have you"
+        ],
+        "rule": "q"
+      },
+      {
+        "text": "Nobody has called today.",
+        "rule": "has"
+      },
+      {
+        "text": "We live here since May.",
+        "wrong": "live",
+        "right": [
+          "have lived",
+          "'ve lived",
+          "have been living"
+        ],
+        "rule": "still"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "Ready for the trip",
+        "options": [
+          "have",
+          "has"
+        ],
+        "lines": [
+          {
+            "text": "We _ packed our bags.",
+            "gaps": [
+              {
+                "answers": [
+                  "have"
+                ],
+                "rule": "have"
+              }
+            ]
+          },
+          {
+            "text": "Dad _ washed the car.",
+            "gaps": [
+              {
+                "answers": [
+                  "has"
+                ],
+                "rule": "has"
+              }
+            ]
+          },
+          {
+            "text": "Mom and I _ made sandwiches.",
+            "gaps": [
+              {
+                "answers": [
+                  "have"
+                ],
+                "rule": "have"
+              }
+            ]
+          },
+          {
+            "text": "And the cat _ gone to sleep in my bag!",
+            "gaps": [
+              {
+                "answers": [
+                  "has"
+                ],
+                "rule": "has"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The new family",
+        "options": [
+          "have",
+          "has"
+        ],
+        "lines": [
+          {
+            "text": "A new family _ moved in next door.",
+            "gaps": [
+              {
+                "answers": [
+                  "has"
+                ],
+                "rule": "has"
+              }
+            ]
+          },
+          {
+            "text": "They _ painted the house.",
+            "gaps": [
+              {
+                "answers": [
+                  "have"
+                ],
+                "rule": "have"
+              }
+            ]
+          },
+          {
+            "text": "Their son _ been here twice.",
+            "gaps": [
+              {
+                "answers": [
+                  "has"
+                ],
+                "rule": "has"
+              }
+            ]
+          },
+          {
+            "text": "He and I _ become friends.",
+            "gaps": [
+              {
+                "answers": [
+                  "have"
+                ],
+                "rule": "have"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Old friends",
+        "lines": [
+          {
+            "text": "I _ Tom since we were five.",
+            "gaps": [
+              {
+                "verb": "know",
+                "answers": [
+                  "have known"
+                ],
+                "rule": "still"
+              }
+            ]
+          },
+          {
+            "text": "We _ good friends all these years.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "have been"
+                ],
+                "rule": "still"
+              }
+            ]
+          },
+          {
+            "text": "He _ in London for two years now.",
+            "gaps": [
+              {
+                "verb": "live",
+                "answers": [
+                  "has lived",
+                  "has been living"
+                ],
+                "rule": "still"
+              }
+            ]
+          },
+          {
+            "text": "I _ him there yet.",
+            "gaps": [
+              {
+                "verb": "not / visit",
+                "answers": [
+                  "haven't visited"
+                ],
+                "rule": "neg"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Whales",
+        "lines": [
+          {
+            "text": "— _ a whale?",
+            "gaps": [
+              {
+                "verb": "you / ever / see",
+                "answers": [
+                  "Have you ever seen"
+                ],
+                "rule": "q"
+              }
+            ]
+          },
+          {
+            "text": "— No, I _ one in my life.",
+            "gaps": [
+              {
+                "verb": "never / see",
+                "answers": [
+                  "have never seen"
+                ],
+                "rule": "life"
+              }
+            ]
+          },
+          {
+            "text": "— My brother _ three whales so far.",
+            "gaps": [
+              {
+                "verb": "see",
+                "answers": [
+                  "has seen"
+                ],
+                "rule": "life"
+              }
+            ]
+          },
+          {
+            "text": "— Wow! How long _ by the sea?",
+            "gaps": [
+              {
+                "verb": "he / live",
+                "answers": [
+                  "has he lived",
+                  "has he been living"
+                ],
+                "rule": "wh"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A broken leg",
+        "lines": [
+          {
+            "text": "Jack _ his leg last week.",
+            "gaps": [
+              {
+                "verb": "break",
+                "answers": [
+                  "broke"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "He _ at home since then.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "has been"
+                ],
+                "rule": "still"
+              }
+            ]
+          },
+          {
+            "text": "Yesterday I _ him.",
+            "gaps": [
+              {
+                "verb": "visit",
+                "answers": [
+                  "visited"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "He _ five books so far!",
+            "gaps": [
+              {
+                "verb": "read",
+                "answers": [
+                  "has read"
+                ],
+                "rule": "life"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A new city",
+        "lines": [
+          {
+            "text": "— How long _ in this city?",
+            "gaps": [
+              {
+                "verb": "you / be",
+                "answers": [
+                  "have you been"
+                ],
+                "rule": "wh"
+              }
+            ]
+          },
+          {
+            "text": "— For a year. I _ here last May.",
+            "gaps": [
+              {
+                "verb": "move",
+                "answers": [
+                  "moved",
+                  "came"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "— _ the museum yet?",
+            "gaps": [
+              {
+                "verb": "you / see",
+                "answers": [
+                  "Have you seen",
+                  "Did you see"
+                ],
+                "rule": "q"
+              }
+            ]
+          },
+          {
+            "text": "— Yes, I _ there last Sunday.",
+            "gaps": [
+              {
+                "verb": "go",
+                "answers": [
+                  "went"
+                ],
+                "rule": "past"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

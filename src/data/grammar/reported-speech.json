@@ -1,0 +1,1598 @@
+{
+  "id": "reported-speech",
+  "title": "Reported speech – she said",
+  "group": "More",
+  "example": "She said she was tired.",
+  "keywords": "reported speech indirect say tell ask said told asked",
+  "badge": [
+    "she said"
+  ],
+  "explanation": {
+    "gist": "We tell what somebody said. The verb usually goes one step back into the past.",
+    "same": {
+      "ukrainian": "Вона сказала, що втомилася.",
+      "english": "She said she [was] tired."
+    },
+    "path": [
+      {
+        "when": "Somebody said something",
+        "word": "said",
+        "example": "Tom said he was hungry."
+      },
+      {
+        "when": "Somebody asked a question",
+        "word": "asked if",
+        "example": "Tom asked me if I was hungry."
+      },
+      {
+        "when": "Somebody gave an order",
+        "word": "told to",
+        "example": "Tom told me to wait."
+      }
+    ],
+    "uses": [
+      {
+        "title": "The present becomes the past",
+        "examples": [
+          "“I like tea.” She said she liked tea."
+        ]
+      },
+      {
+        "title": "Will becomes would",
+        "examples": [
+          "“I will call you.” He said he would call me."
+        ]
+      },
+      {
+        "title": "Can becomes could",
+        "examples": [
+          "“I can swim.” She said she could swim."
+        ]
+      },
+      {
+        "title": "The past becomes “had done”",
+        "examples": [
+          "“I lost my key.” He said he had lost his key."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "Say and tell",
+        "text": "“Tell” needs a person: She told me. “Say” does not: She said."
+      },
+      {
+        "title": "That",
+        "text": "We can say it or leave it out: She said that she was tired. She said she was tired."
+      },
+      {
+        "title": "The person",
+        "text": "“I” becomes “he” or “she”, and “my” becomes “his” or “her”."
+      },
+      {
+        "title": "The time",
+        "text": "“Tomorrow” becomes “the next day”, “yesterday” becomes “the day before”."
+      },
+      {
+        "title": "Still true",
+        "text": "Then the present can stay: She said she lives in Paris."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "She said me that she was tired.",
+        "right": "She told me that she was tired.",
+        "why": "“Say” has no person after it."
+      },
+      {
+        "wrong": "He asked me where did I live.",
+        "right": "He asked me where I lived.",
+        "why": "It is not a question any more, so there is no “did”."
+      },
+      {
+        "wrong": "Mom said me don't run.",
+        "right": "Mom told me not to run.",
+        "why": "An order becomes “told me not to”."
+      }
+    ],
+    "compare": {
+      "names": [
+        "Say",
+        "Tell"
+      ],
+      "pairs": [
+        {
+          "own": "She said that she was busy.",
+          "ownWhy": "There is no person after “said”.",
+          "other": "She told me that she was busy.",
+          "otherWhy": "We name the person: me."
+        },
+        {
+          "own": "He said hello.",
+          "ownWhy": "These are his words.",
+          "other": "He told us a story.",
+          "otherWhy": "He told it to us."
+        }
+      ]
+    },
+    "links": [
+      {
+        "topic": "past-perfect",
+        "text": "He had lost his key"
+      },
+      {
+        "topic": "word-order",
+        "text": "where I lived"
+      }
+    ]
+  },
+  "rules": {
+    "back": "When we tell it later, the verb goes one step back: “am” becomes “was”, “like” becomes “liked”.",
+    "will": "When we tell it later, “will” becomes “would”. The verb after it has no ending.",
+    "can": "When we tell it later, “can” becomes “could”.",
+    "perfect": "When we tell it later, “did” and “have done” become “had done”.",
+    "who": "Another person tells it now, so “I” and “my” change too.",
+    "tell": "“Tell” needs a person: “told me”. After “said” we don't name the person.",
+    "say": "No person comes next, so “said”. “Told” needs one: “told me”.",
+    "order": "A question that we tell later has the order of a normal sentence, without “do” or “did”.",
+    "if": "A question for “yes” or “no” gets “if” when we tell it later.",
+    "to": "An order becomes “to” and the verb. If the order is “don't”, it is “not to”.",
+    "day": "It is not the same day any more, so “tomorrow” becomes “the next day”."
+  },
+  "sort": [
+    {
+      "title": "Said or told?",
+      "baskets": [
+        "said",
+        "told"
+      ],
+      "hints": [
+        "No person stands after it.",
+        "A person stands after it: me, us, Anna."
+      ],
+      "items": [
+        {
+          "text": "She _ she was tired.",
+          "basket": 0
+        },
+        {
+          "text": "He _ that he was busy.",
+          "basket": 0
+        },
+        {
+          "text": "They _ nothing.",
+          "basket": 0
+        },
+        {
+          "text": "Tom _ hello.",
+          "basket": 0
+        },
+        {
+          "text": "She _ me her name.",
+          "basket": 1
+        },
+        {
+          "text": "He _ us a story.",
+          "basket": 1
+        },
+        {
+          "text": "They _ Anna the news.",
+          "basket": 1
+        },
+        {
+          "text": "Tom _ her that he was ill.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Who is speaking?",
+      "baskets": [
+        "Their own words",
+        "We tell it later"
+      ],
+      "hints": [
+        "The person says it now.",
+        "There is “said” or “asked”, and the verb is in the past."
+      ],
+      "items": [
+        {
+          "text": "“I am hungry.”",
+          "basket": 0
+        },
+        {
+          "text": "“We will come.”",
+          "basket": 0
+        },
+        {
+          "text": "“I can help you.”",
+          "basket": 0
+        },
+        {
+          "text": "“Where are you?”",
+          "basket": 0
+        },
+        {
+          "text": "He said he was hungry.",
+          "basket": 1
+        },
+        {
+          "text": "They said they would come.",
+          "basket": 1
+        },
+        {
+          "text": "She said she could help me.",
+          "basket": 1
+        },
+        {
+          "text": "He asked me where I was.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "If or to?",
+      "baskets": [
+        "if",
+        "to"
+      ],
+      "hints": [
+        "It was a question.",
+        "It was an order."
+      ],
+      "items": [
+        {
+          "text": "She asked me _ I was OK.",
+          "basket": 0
+        },
+        {
+          "text": "He asked us _ we were hungry.",
+          "basket": 0
+        },
+        {
+          "text": "They asked her _ she could drive.",
+          "basket": 0
+        },
+        {
+          "text": "I asked Tom _ he liked tea.",
+          "basket": 0
+        },
+        {
+          "text": "She told me _ sit down.",
+          "basket": 1
+        },
+        {
+          "text": "He told us _ wait.",
+          "basket": 1
+        },
+        {
+          "text": "They told her _ call the police.",
+          "basket": 1
+        },
+        {
+          "text": "I asked Tom _ close the door.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "“I am tired.” Yesterday Tom said he _ tired.",
+        "answer": "was",
+        "rule": "back",
+        "wrong": [
+          {
+            "text": "am",
+            "rule": "who"
+          },
+          {
+            "text": "were",
+            "rule": "back"
+          },
+          {
+            "text": "be",
+            "rule": "back"
+          }
+        ]
+      },
+      {
+        "text": "“I like pizza.” Emma said she _ pizza.",
+        "answer": "liked",
+        "rule": "back",
+        "wrong": [
+          {
+            "text": "like",
+            "rule": "back"
+          },
+          {
+            "text": "liking",
+            "rule": "back"
+          },
+          {
+            "text": "had like",
+            "rule": "back"
+          }
+        ]
+      },
+      {
+        "text": "“I will help you.” Last week Jack said he _ help me.",
+        "answer": "would",
+        "rule": "will",
+        "wrong": [
+          {
+            "text": "will",
+            "rule": "will"
+          },
+          {
+            "text": "did",
+            "rule": "will"
+          },
+          {
+            "text": "was",
+            "rule": "will"
+          }
+        ]
+      },
+      {
+        "text": "“I can swim.” When she was five, Anna said she _ swim.",
+        "answer": "could",
+        "rule": "can",
+        "wrong": [
+          {
+            "text": "can",
+            "rule": "can"
+          },
+          {
+            "text": "was",
+            "rule": "can"
+          },
+          {
+            "text": "will",
+            "rule": "can"
+          }
+        ]
+      },
+      {
+        "text": "Emma _ me she was busy.",
+        "answer": "told",
+        "rule": "tell",
+        "wrong": [
+          {
+            "text": "said",
+            "rule": "tell"
+          },
+          {
+            "text": "talked",
+            "rule": "tell"
+          },
+          {
+            "text": "spoke",
+            "rule": "tell"
+          }
+        ]
+      },
+      {
+        "text": "Tom _ that he was hungry.",
+        "answer": "said",
+        "rule": "say",
+        "wrong": [
+          {
+            "text": "told",
+            "rule": "say"
+          },
+          {
+            "text": "talked",
+            "rule": "say"
+          },
+          {
+            "text": "asked",
+            "rule": "say"
+          }
+        ]
+      },
+      {
+        "text": "“My dog is ill.” Tom said that _ dog was ill.",
+        "answer": "his",
+        "rule": "who",
+        "wrong": [
+          {
+            "text": "my",
+            "rule": "who"
+          },
+          {
+            "text": "your",
+            "rule": "who"
+          },
+          {
+            "text": "him",
+            "rule": "who"
+          }
+        ]
+      },
+      {
+        "text": "“I am at home.” Anna told me that _ was at home.",
+        "answer": "she",
+        "rule": "who",
+        "wrong": [
+          {
+            "text": "I",
+            "rule": "who"
+          },
+          {
+            "text": "her",
+            "rule": "who"
+          },
+          {
+            "text": "you",
+            "rule": "who"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "“I have lost my keys.” Tom said he _ his keys.",
+        "answer": "had lost",
+        "rule": "perfect",
+        "wrong": [
+          {
+            "text": "have lost",
+            "rule": "perfect"
+          },
+          {
+            "text": "was lost",
+            "rule": "perfect"
+          },
+          {
+            "text": "had lose",
+            "rule": "perfect"
+          }
+        ]
+      },
+      {
+        "text": "“Where do you live?” She asked me where _.",
+        "answer": "I lived",
+        "rule": "order",
+        "wrong": [
+          {
+            "text": "did I live",
+            "rule": "order"
+          },
+          {
+            "text": "do I live",
+            "rule": "order"
+          },
+          {
+            "text": "lived I",
+            "rule": "order"
+          }
+        ]
+      },
+      {
+        "text": "“Are you hungry?” Mom asked me _ I was hungry.",
+        "answer": "if",
+        "rule": "if",
+        "wrong": [
+          {
+            "text": "that",
+            "rule": "if"
+          },
+          {
+            "text": "what",
+            "rule": "if"
+          },
+          {
+            "text": "do",
+            "rule": "if"
+          }
+        ]
+      },
+      {
+        "text": "“Open the window.” The teacher told me _ the window.",
+        "answer": "to open",
+        "rule": "to",
+        "wrong": [
+          {
+            "text": "open",
+            "rule": "to"
+          },
+          {
+            "text": "opened",
+            "rule": "to"
+          },
+          {
+            "text": "that open",
+            "rule": "to"
+          }
+        ]
+      },
+      {
+        "text": "“Don't run!” Dad told us _.",
+        "answer": "not to run",
+        "rule": "to",
+        "wrong": [
+          {
+            "text": "don't run",
+            "rule": "to"
+          },
+          {
+            "text": "not run",
+            "rule": "to"
+          },
+          {
+            "text": "to not running",
+            "rule": "to"
+          }
+        ]
+      },
+      {
+        "text": "“We saw a bear.” They said they _ a bear.",
+        "answer": "had seen",
+        "rule": "perfect",
+        "wrong": [
+          {
+            "text": "had saw",
+            "rule": "perfect"
+          },
+          {
+            "text": "have saw",
+            "rule": "perfect"
+          },
+          {
+            "text": "seen",
+            "rule": "perfect"
+          }
+        ]
+      },
+      {
+        "text": "“What is your name?” He asked me what _.",
+        "answer": "my name was",
+        "rule": "order",
+        "wrong": [
+          {
+            "text": "was my name",
+            "rule": "order"
+          },
+          {
+            "text": "is my name",
+            "rule": "order"
+          },
+          {
+            "text": "your name was",
+            "rule": "who"
+          }
+        ]
+      },
+      {
+        "text": "“We will call you.” On Monday they said they _ me.",
+        "answer": "would call",
+        "rule": "will",
+        "wrong": [
+          {
+            "text": "would called",
+            "rule": "will"
+          },
+          {
+            "text": "will called",
+            "rule": "will"
+          },
+          {
+            "text": "calling",
+            "rule": "will"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "“I will come tomorrow.” A week ago Jack said he would come _.",
+        "answer": "the next day",
+        "rule": "day",
+        "wrong": [
+          {
+            "text": "tomorrow",
+            "rule": "day"
+          },
+          {
+            "text": "yesterday",
+            "rule": "day"
+          },
+          {
+            "text": "the day before",
+            "rule": "day"
+          }
+        ]
+      },
+      {
+        "text": "“Do you like my hat?” Grandma asked me if I liked _ hat.",
+        "answer": "her",
+        "rule": "who",
+        "wrong": [
+          {
+            "text": "my",
+            "rule": "who"
+          },
+          {
+            "text": "your",
+            "rule": "who"
+          },
+          {
+            "text": "she",
+            "rule": "who"
+          }
+        ]
+      },
+      {
+        "text": "“I can't find my phone.” Emma said she _ her phone.",
+        "answer": "couldn't find",
+        "rule": "can",
+        "wrong": [
+          {
+            "text": "didn't can find",
+            "rule": "can"
+          },
+          {
+            "text": "can't to find",
+            "rule": "can"
+          },
+          {
+            "text": "couldn't found",
+            "rule": "can"
+          }
+        ]
+      },
+      {
+        "text": "“When did you arrive?” He asked us when we _.",
+        "answer": "had arrived",
+        "rule": "perfect",
+        "wrong": [
+          {
+            "text": "did arrive",
+            "rule": "order"
+          },
+          {
+            "text": "have arrive",
+            "rule": "perfect"
+          },
+          {
+            "text": "arriving",
+            "rule": "perfect"
+          }
+        ]
+      },
+      {
+        "text": "The doctor _ me to stay in bed.",
+        "answer": "told",
+        "rule": "tell",
+        "wrong": [
+          {
+            "text": "said",
+            "rule": "tell"
+          },
+          {
+            "text": "spoke",
+            "rule": "tell"
+          },
+          {
+            "text": "talked",
+            "rule": "tell"
+          }
+        ]
+      },
+      {
+        "text": "“Did you see the game?” He asked me _ the game.",
+        "answer": "if I had seen",
+        "rule": "if",
+        "wrong": [
+          {
+            "text": "did I see",
+            "rule": "order"
+          },
+          {
+            "text": "that I had seen",
+            "rule": "if"
+          },
+          {
+            "text": "if did I see",
+            "rule": "order"
+          }
+        ]
+      },
+      {
+        "text": "“Please don't tell Dad.” My brother asked me _ Dad.",
+        "answer": "not to tell",
+        "rule": "to",
+        "wrong": [
+          {
+            "text": "don't tell",
+            "rule": "to"
+          },
+          {
+            "text": "to don't tell",
+            "rule": "to"
+          },
+          {
+            "text": "not tell",
+            "rule": "to"
+          }
+        ]
+      },
+      {
+        "text": "Who _ you that the store was closed?",
+        "answer": "told",
+        "rule": "tell",
+        "wrong": [
+          {
+            "text": "said",
+            "rule": "tell"
+          },
+          {
+            "text": "spoke",
+            "rule": "tell"
+          },
+          {
+            "text": "talked",
+            "rule": "tell"
+          }
+        ]
+      }
+    ]
+  ],
+  "change": [
+    [
+      {
+        "task": "report",
+        "from": "Anna: “I am tired.”",
+        "to": [
+          "Anna said she was tired."
+        ],
+        "extra": [
+          "am",
+          "I"
+        ],
+        "rule": "back"
+      },
+      {
+        "task": "report",
+        "from": "Tom: “I like this song.”",
+        "to": [
+          "Tom said he liked this song."
+        ],
+        "extra": [
+          "like",
+          "I"
+        ],
+        "rule": "back"
+      },
+      {
+        "task": "report",
+        "from": "Emma: “I will call you.”",
+        "to": [
+          "Emma said she would call me."
+        ],
+        "extra": [
+          "will",
+          "you"
+        ],
+        "rule": "will"
+      },
+      {
+        "task": "report",
+        "from": "Jack: “I can't find my bag.”",
+        "to": [
+          "Jack said he couldn't find his bag."
+        ],
+        "extra": [
+          "can't",
+          "my"
+        ],
+        "rule": "can"
+      },
+      {
+        "task": "report",
+        "from": "The children: “We are hungry.”",
+        "to": [
+          "The children said they were hungry."
+        ],
+        "extra": [
+          "are",
+          "we"
+        ],
+        "rule": "who"
+      },
+      {
+        "task": "report",
+        "from": "Tom: “My phone is new.”",
+        "to": [
+          "Tom said his phone was new."
+        ],
+        "extra": [
+          "told",
+          "my"
+        ],
+        "rule": "who"
+      }
+    ],
+    [
+      {
+        "task": "report",
+        "from": "Mom: “Are you hungry?”",
+        "to": [
+          "Mom asked me if I was hungry."
+        ],
+        "extra": [
+          "are",
+          "that"
+        ],
+        "rule": "if"
+      },
+      {
+        "task": "report",
+        "from": "Dad: “Close the door.”",
+        "to": [
+          "Dad told me to close the door."
+        ],
+        "extra": [
+          "said",
+          "closed"
+        ],
+        "rule": "to"
+      },
+      {
+        "task": "report",
+        "from": "The teacher: “Where is your book?”",
+        "to": [
+          "The teacher asked me where my book was."
+        ],
+        "extra": [
+          "is",
+          "your"
+        ],
+        "rule": "order"
+      },
+      {
+        "task": "report",
+        "from": "Grandma: “Don't worry!”",
+        "to": [
+          "Grandma told me not to worry."
+        ],
+        "extra": [
+          "don't",
+          "said"
+        ],
+        "rule": "to"
+      },
+      {
+        "task": "report",
+        "from": "Tom: “Do you like tea?”",
+        "to": [
+          "Tom asked me if I liked tea."
+        ],
+        "extra": [
+          "do",
+          "like"
+        ],
+        "rule": "if"
+      },
+      {
+        "task": "report",
+        "from": "Emma: “What do you want?”",
+        "to": [
+          "Emma asked me what I wanted."
+        ],
+        "extra": [
+          "did",
+          "want"
+        ],
+        "rule": "order"
+      }
+    ],
+    [
+      {
+        "task": "report",
+        "from": "Jack: “I have lost my ticket.”",
+        "to": [
+          "Jack said he had lost his ticket.",
+          "Jack said that he had lost his ticket.",
+          "Jack told me he had lost his ticket.",
+          "Jack told me that he had lost his ticket."
+        ],
+        "rule": "perfect"
+      },
+      {
+        "task": "report",
+        "from": "Anna: “I will be late.”",
+        "to": [
+          "Anna said she would be late.",
+          "Anna said that she would be late.",
+          "Anna told me she would be late.",
+          "Anna told me that she would be late."
+        ],
+        "rule": "will"
+      },
+      {
+        "task": "report",
+        "from": "Dad: “Where are my keys?”",
+        "to": [
+          "Dad asked where his keys were.",
+          "Dad asked me where his keys were.",
+          "Dad asked us where his keys were."
+        ],
+        "rule": "order"
+      },
+      {
+        "task": "report",
+        "from": "Tom: “We saw a snake.”",
+        "to": [
+          "Tom said they had seen a snake.",
+          "Tom said that they had seen a snake.",
+          "Tom told me they had seen a snake.",
+          "Tom told me that they had seen a snake.",
+          "Tom said they saw a snake.",
+          "Tom said that they saw a snake.",
+          "Tom told me they saw a snake.",
+          "Tom told me that they saw a snake."
+        ],
+        "rule": "perfect"
+      },
+      {
+        "task": "report",
+        "from": "The doctor: “Drink more water.”",
+        "to": [
+          "The doctor told me to drink more water.",
+          "The doctor asked me to drink more water.",
+          "The doctor told us to drink more water.",
+          "The doctor asked us to drink more water.",
+          "The doctor said to drink more water."
+        ],
+        "rule": "to"
+      },
+      {
+        "task": "report",
+        "from": "Emma: “Can you swim?”",
+        "to": [
+          "Emma asked me if I could swim.",
+          "Emma asked if I could swim.",
+          "Emma asked me whether I could swim.",
+          "Emma asked whether I could swim.",
+          "Emma asked us if we could swim.",
+          "Emma asked if we could swim."
+        ],
+        "rule": "if"
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "She said me that she was busy.",
+        "wrong": "said",
+        "right": [
+          "told"
+        ],
+        "rule": "tell"
+      },
+      {
+        "text": "Yesterday Tom said he is tired.",
+        "wrong": "is",
+        "right": [
+          "was"
+        ],
+        "rule": "back"
+      },
+      {
+        "text": "He told that he was hungry.",
+        "wrong": "told",
+        "right": [
+          "said"
+        ],
+        "rule": "say"
+      },
+      {
+        "text": "Anna said she could swim.",
+        "rule": "can"
+      },
+      {
+        "text": "Last week she said she will call me.",
+        "wrong": "will",
+        "right": [
+          "would"
+        ],
+        "rule": "will"
+      },
+      {
+        "text": "Emma told to me her name.",
+        "wrong": "told to me",
+        "right": [
+          "told me"
+        ],
+        "rule": "tell"
+      }
+    ],
+    [
+      {
+        "text": "He asked me where did I live.",
+        "wrong": "did I live",
+        "right": [
+          "I lived"
+        ],
+        "rule": "order"
+      },
+      {
+        "text": "Mom told me to wait outside.",
+        "rule": "to"
+      },
+      {
+        "text": "She asked me that I was hungry.",
+        "wrong": "that",
+        "right": [
+          "if",
+          "whether"
+        ],
+        "rule": "if"
+      },
+      {
+        "text": "Dad told us don't run.",
+        "wrong": "don't",
+        "right": [
+          "not to"
+        ],
+        "rule": "to"
+      },
+      {
+        "text": "Tom said that he had saw a bear.",
+        "wrong": "saw",
+        "right": [
+          "seen"
+        ],
+        "rule": "perfect"
+      },
+      {
+        "text": "The teacher said us to sit down.",
+        "wrong": "said",
+        "right": [
+          "told",
+          "asked"
+        ],
+        "rule": "tell"
+      }
+    ],
+    [
+      {
+        "text": "I asked him what was his name.",
+        "wrong": "was his name",
+        "right": [
+          "his name was"
+        ],
+        "rule": "order"
+      },
+      {
+        "text": "She asked me if I had seen her cat.",
+        "rule": "if"
+      },
+      {
+        "text": "He asked me did I like coffee.",
+        "wrong": "did I like",
+        "right": [
+          "if I liked",
+          "whether I liked"
+        ],
+        "rule": "if"
+      },
+      {
+        "text": "On Friday Jack said he would came later.",
+        "wrong": "came",
+        "right": [
+          "come"
+        ],
+        "rule": "will"
+      },
+      {
+        "text": "Emma asked me to don't tell her mom.",
+        "wrong": "to don't",
+        "right": [
+          "not to"
+        ],
+        "rule": "to"
+      },
+      {
+        "text": "When he was six, he said he can fly.",
+        "wrong": "can",
+        "right": [
+          "could"
+        ],
+        "rule": "can"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "At the airport",
+        "lines": [
+          {
+            "text": "“I am at the airport.” Anna said she _ at the airport.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "was"
+                ],
+                "rule": "back"
+              }
+            ]
+          },
+          {
+            "text": "“My plane is late.” She said her plane _ late.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "was"
+                ],
+                "rule": "back"
+              }
+            ]
+          },
+          {
+            "text": "“I will take a taxi.” She said she _ a taxi.",
+            "gaps": [
+              {
+                "verb": "take",
+                "answers": [
+                  "would take"
+                ],
+                "rule": "will"
+              }
+            ]
+          },
+          {
+            "text": "“I can't wait!” She said she _!",
+            "gaps": [
+              {
+                "verb": "can't / wait",
+                "answers": [
+                  "couldn't wait"
+                ],
+                "rule": "can"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "My little brother",
+        "lines": [
+          {
+            "text": "“I want a lion.” My brother said he _ a lion.",
+            "gaps": [
+              {
+                "verb": "want",
+                "answers": [
+                  "wanted"
+                ],
+                "rule": "back"
+              }
+            ]
+          },
+          {
+            "text": "“I can feed it.” He said he _ it.",
+            "gaps": [
+              {
+                "verb": "can / feed",
+                "answers": [
+                  "could feed"
+                ],
+                "rule": "can"
+              }
+            ]
+          },
+          {
+            "text": "“It will sleep in my bed.” He said it _ in his bed.",
+            "gaps": [
+              {
+                "verb": "sleep",
+                "answers": [
+                  "would sleep"
+                ],
+                "rule": "will"
+              }
+            ]
+          },
+          {
+            "text": "“I am not afraid!” He said he _ afraid.",
+            "gaps": [
+              {
+                "verb": "not / be",
+                "answers": [
+                  "wasn't"
+                ],
+                "rule": "back"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "What did he say?",
+        "lines": [
+          {
+            "text": "“I am sick.” — Where is Tom? — He said he _ sick.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "was"
+                ],
+                "rule": "back"
+              }
+            ]
+          },
+          {
+            "text": "“I can't come.” — He also said he _ come.",
+            "gaps": [
+              {
+                "verb": "not / can",
+                "answers": [
+                  "couldn't"
+                ],
+                "rule": "can"
+              }
+            ]
+          },
+          {
+            "text": "“I will call Emma.” — But he told me he _ Emma.",
+            "gaps": [
+              {
+                "verb": "call",
+                "answers": [
+                  "would call"
+                ],
+                "rule": "will"
+              }
+            ]
+          },
+          {
+            "text": "“Don't worry.” — And he told me _.",
+            "gaps": [
+              {
+                "verb": "not / worry",
+                "answers": [
+                  "not to worry"
+                ],
+                "rule": "to"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "At the doctor's",
+        "lines": [
+          {
+            "text": "“Where does it hurt?” The doctor asked me where it _.",
+            "gaps": [
+              {
+                "verb": "hurt",
+                "answers": [
+                  "hurt"
+                ],
+                "rule": "order"
+              }
+            ]
+          },
+          {
+            "text": "“Did you fall?” She asked me if I _.",
+            "gaps": [
+              {
+                "verb": "fall",
+                "answers": [
+                  "had fallen",
+                  "fell"
+                ],
+                "rule": "perfect"
+              }
+            ]
+          },
+          {
+            "text": "“Don't run for a week.” She told me _ for a week.",
+            "gaps": [
+              {
+                "verb": "not / run",
+                "answers": [
+                  "not to run"
+                ],
+                "rule": "to"
+              }
+            ]
+          },
+          {
+            "text": "“You will be fine.” She said I _ fine.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "would be"
+                ],
+                "rule": "will"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The new neighbor",
+        "lines": [
+          {
+            "text": "“I have lived in Rome.” The neighbor said he _ in Rome.",
+            "gaps": [
+              {
+                "verb": "live",
+                "answers": [
+                  "had lived"
+                ],
+                "rule": "perfect"
+              }
+            ]
+          },
+          {
+            "text": "“Do you have a ladder?” He asked us if we _ a ladder.",
+            "gaps": [
+              {
+                "verb": "have",
+                "answers": [
+                  "had"
+                ],
+                "rule": "if"
+              }
+            ]
+          },
+          {
+            "text": "“Come for tea!” He told us _ for tea.",
+            "gaps": [
+              {
+                "verb": "come",
+                "answers": [
+                  "to come"
+                ],
+                "rule": "to"
+              }
+            ]
+          },
+          {
+            "text": "“My wife makes great cakes.” He said his wife _ great cakes.",
+            "gaps": [
+              {
+                "verb": "make",
+                "answers": [
+                  "made"
+                ],
+                "rule": "back"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Office news",
+        "lines": [
+          {
+            "text": "“We are moving to a new office.” — Guess what! The boss said we _ to a new office.",
+            "gaps": [
+              {
+                "verb": "move",
+                "answers": [
+                  "were moving"
+                ],
+                "rule": "back"
+              }
+            ]
+          },
+          {
+            "text": "“When does it open?” — I asked her when it _.",
+            "gaps": [
+              {
+                "verb": "open",
+                "answers": [
+                  "opened"
+                ],
+                "rule": "order"
+              }
+            ]
+          },
+          {
+            "text": "“You will love it.” — She said we _ it.",
+            "gaps": [
+              {
+                "verb": "love",
+                "answers": [
+                  "would love"
+                ],
+                "rule": "will"
+              }
+            ]
+          },
+          {
+            "text": "“Don't tell anyone!” — Oops. She also told me _ anyone.",
+            "gaps": [
+              {
+                "verb": "not / tell",
+                "answers": [
+                  "not to tell"
+                ],
+                "rule": "to"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Who ate the cake?",
+        "lines": [
+          {
+            "text": "“I didn't touch the cake.” Tom said he _ the cake.",
+            "gaps": [
+              {
+                "verb": "not / touch",
+                "answers": [
+                  "hadn't touched",
+                  "didn't touch"
+                ],
+                "rule": "perfect"
+              }
+            ]
+          },
+          {
+            "text": "“I was at school.” Emma said she _ at school.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "had been",
+                  "was"
+                ],
+                "rule": "perfect"
+              }
+            ]
+          },
+          {
+            "text": "“Ask the dog!” Grandpa told us _ the dog.",
+            "gaps": [
+              {
+                "verb": "ask",
+                "answers": [
+                  "to ask"
+                ],
+                "rule": "to"
+              }
+            ]
+          },
+          {
+            "text": "“Where have you been?” I asked the dog where it _.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "had been"
+                ],
+                "rule": "order"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A strange call",
+        "lines": [
+          {
+            "text": "“Who are you?” I asked the man who he _.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "was"
+                ],
+                "rule": "order"
+              }
+            ]
+          },
+          {
+            "text": "“I can't tell you.” He said he _ me.",
+            "gaps": [
+              {
+                "verb": "can't / tell",
+                "answers": [
+                  "couldn't tell"
+                ],
+                "rule": "can"
+              }
+            ]
+          },
+          {
+            "text": "“Go to the window.” He told me _ to the window.",
+            "gaps": [
+              {
+                "verb": "go",
+                "answers": [
+                  "to go"
+                ],
+                "rule": "to"
+              }
+            ]
+          },
+          {
+            "text": "“I have brought your pizza!” He said he _ my pizza!",
+            "gaps": [
+              {
+                "verb": "bring",
+                "answers": [
+                  "had brought"
+                ],
+                "rule": "perfect"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A phone call from Mom",
+        "lines": [
+          {
+            "text": "“Are you eating well?” — Mom called. She asked me if I _ well.",
+            "gaps": [
+              {
+                "verb": "eat",
+                "answers": [
+                  "was eating"
+                ],
+                "rule": "if"
+              }
+            ]
+          },
+          {
+            "text": "“I have sent you some soup.” — She said she _ me some soup.",
+            "gaps": [
+              {
+                "verb": "send",
+                "answers": [
+                  "had sent"
+                ],
+                "rule": "perfect"
+              }
+            ]
+          },
+          {
+            "text": "“Can you call Grandma?” — And she asked if I _ Grandma.",
+            "gaps": [
+              {
+                "verb": "can / call",
+                "answers": [
+                  "could call"
+                ],
+                "rule": "if"
+              }
+            ]
+          },
+          {
+            "text": "“Put on a hat!” — Oh, and she told me _ on a hat. I am thirty!",
+            "gaps": [
+              {
+                "verb": "put",
+                "answers": [
+                  "to put"
+                ],
+                "rule": "to"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

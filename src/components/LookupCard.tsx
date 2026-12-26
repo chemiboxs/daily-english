@@ -1,9 +1,9 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { createPortal } from 'react-dom';
 import type { LookupTarget } from '../context/LookupProvider';
 import { findPhrase, findWord } from '../lookup';
-import { Explanation, getWiktionaryUrl, loadExplanations } from '../utils/wiktionary';
 import { Icon } from './Icon';
+import { MoreInEnglish } from './MoreInEnglish';
 import { SpeakButton } from './SpeakButton';
 
 const WIDTH = 320;
@@ -26,22 +26,11 @@ const getPlace = (word: DOMRect): React.CSSProperties => {
     : { left, width, bottom: window.innerHeight - word.top + GAP, maxHeight: above };
 };
 
-type Online = { state: 'closed' | 'loading' | 'failed' } | { state: 'loaded'; explanations: Explanation[] };
-
 export const LookupCard: React.FC<{ target: LookupTarget; onClose: () => void }> = ({ target, onClose }) => {
   const { word, sentence, start, place, canShow } = target;
   const meaning = findWord(word);
   const phrase = findPhrase(sentence, start, canShow);
-  const [online, setOnline] = useState<Online>({ state: 'closed' });
   const entry = meaning.base ?? (word === 'I' ? 'I' : meaning.word);
-
-  const loadMore = () => {
-    setOnline({ state: 'loading' });
-    loadExplanations(entry).then(
-      explanations => setOnline({ state: 'loaded', explanations }),
-      () => setOnline({ state: 'failed' })
-    );
-  };
 
   return createPortal(
     <div
@@ -57,6 +46,7 @@ export const LookupCard: React.FC<{ target: LookupTarget; onClose: () => void }>
         <div className="mb-2 mr-2.5 border-b border-line pb-2">
           <p className="text-[20px] font-bold">{phrase.english}</p>
           <p lang="uk">{phrase.ukrainian}</p>
+          <MoreInEnglish text={phrase.english} kind="phrase" />
         </div>
       )}
       <div className="flex items-center">
@@ -72,50 +62,7 @@ export const LookupCard: React.FC<{ target: LookupTarget; onClose: () => void }>
       <p lang={meaning.ukrainian ? 'uk' : undefined} className="mr-2.5">
         {meaning.ukrainian ?? 'No translation in the app yet.'}
       </p>
-
-      <div role="status" className="mr-2.5">
-        {online.state === 'loading' && <p className="py-2.5 text-muted">Loading…</p>}
-        {online.state === 'failed' && (
-          <p className="pt-2 text-warn-ink">Could not load it. Check the internet connection and try again.</p>
-        )}
-        {online.state === 'loaded' && (
-          <div className="mt-2 border-t border-line pt-2">
-            {online.explanations.length === 0 && <p>There is no simple explanation of this word.</p>}
-            {online.explanations.map(({ kind, senses }, index) => (
-              <div key={index} className="mb-2">
-                <p className="text-[15px] font-bold text-muted">{kind}</p>
-                <ul className="flex flex-col gap-1.5">
-                  {senses.map(({ text, example }) => (
-                    <li key={text}>
-                      {text}
-                      {example && <span className="block text-muted">{example}</span>}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-            {online.explanations.length > 0 && (
-              <p className="pb-1 text-[15px] text-muted">
-                From{' '}
-                <a
-                  href={getWiktionaryUrl(entry)}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="font-bold text-accent underline"
-                >
-                  Simple English Wiktionary
-                </a>{' '}
-                (CC BY-SA)
-              </p>
-            )}
-          </div>
-        )}
-      </div>
-      {(online.state === 'closed' || online.state === 'failed') && (
-        <button type="button" onClick={loadMore} className="text-button -ml-3">
-          {online.state === 'failed' ? 'Try again' : 'More in English'}
-        </button>
-      )}
+      <MoreInEnglish text={entry} kind="word" />
     </div>,
     document.body
   );

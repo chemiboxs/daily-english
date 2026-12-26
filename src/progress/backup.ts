@@ -1,8 +1,11 @@
 import { Dictionary, dictionaries } from '../dictionaries';
 import { getDictionaryMode } from '../utils/dictionarySchema';
 import { readStorage, writeStorage } from '../utils/storage';
-import { DifficultWords, loadDifficult, mergeDifficult, parseDifficult } from './difficult';
-import { Progress, loadProgress, mergeProgress, parseProgress, progressKey, saveProgress } from './progress';
+import { DifficultWords, dropKnownDifficult, loadDifficult, mergeDifficult, parseDifficult } from './difficult';
+import { Done, loadDone, mergeExercises } from './exercises';
+import { GrammarProgress, loadGrammar, mergeGrammar, parseGrammar } from './grammar';
+import { TypingResults, loadTyping, mergeTyping, parseTyping } from './typing';
+import { EMPTY, Progress, loadProgress, mergeProgress, parseProgress, progressKey, saveProgress } from './progress';
 
 /** Progress lives only in this browser. A backup file keeps it safe and takes it to another device. */
 const APP = 'english-learner-app';
@@ -17,12 +20,18 @@ export interface Backup {
   /** Progress by the name of the list, already sorted into the lists of this version. */
   progress: Map<string, Progress>;
   learned: number;
-  skipped: number;
+  known: number;
+  /** What was done in the exercises, by the name of the list. Older files have none. */
+  exercises: Map<string, Done>;
   /** Words for "Tricky words". Files from before it have none. */
   difficult: DifficultWords;
+  /** The best results in Typing. Files from before it have none. */
+  typing: TypingResults;
+  /** The finished levels in Grammar. Files from before it have none. */
+  grammar: GrammarProgress;
 }
 
-const hasMarks = ({ learned, skipped }: Progress): boolean => learned.length > 0 || skipped.length > 0;
+const hasMarks = ({ learned, known }: Progress): boolean => learned.length > 0 || known.length > 0;
 
 const createBackup = (): string => {
   const saved = dictionaries.map(({ name }) => [name, loadProgress(name)] as const);
@@ -31,7 +40,10 @@ const createBackup = (): string => {
     format: FORMAT,
     savedAt: new Date().toISOString(),
     progress: Object.fromEntries(saved.filter(([, progress]) => hasMarks(progress))),
+    exercises: Object.fromEntries(dictionaries.map(({ name }) => [name, loadDone(name)] as const).filter(([, done]) => Object.keys(done).length > 0)),
     difficult: loadDifficult(),
+    typing: loadTyping(),
+    grammar: loadGrammar(),
   });
 };
 
@@ -90,7 +102,7 @@ const findList = (name: string, id: string): Dictionary | undefined => {
 export const readBackup = async (file: File): Promise<Backup> => {
   const wrongFile = new Error('This is not a progress file of this app.');
   if (file.size > MAX_SIZE) throw wrongFile;
-  let data: { app?: unknown; format?: unknown; savedAt?: unknown; progress?: unknown; difficult?: unknown } | null;
+  let data: { app?: unknown; format?: unknown; savedAt?: unknown; progress?: unknown; exercises?: unknown; difficult?: unknown; typing?: unknown; grammar?: unknown } | null;
   try {
     data = JSON.parse(await file.text());
   } catch {
@@ -104,36 +116,48 @@ export const readBackup = async (file: File): Promise<Backup> => {
   const progress = new Map<string, Progress>();
   for (const [name, value] of Object.entries(data.progress)) {
     const saved = parseProgress(value);
-    const add = (id: string, field: 'learned' | 'skipped') => {
+    const add = (id: string, field: 'learned' | 'known') => {
       const list = findList(name, id);
       if (!list) return;
-      const own = progress.get(list.name) ?? { learned: [], skipped: [], repeatSkipped: false, reviews: {} };
+      const own = progress.get(list.name) ?? { ...EMPTY, learned: [], known: [], reviews: {} };
       own[field].push(id);
       if (field === 'learned' && saved.reviews[id]) own.reviews[id] = saved.reviews[id];
-      if (list.name === name) own.repeatSkipped = saved.repeatSkipped;
       progress.set(list.name, own);
     };
     saved.learned.forEach(id => add(id, 'learned'));
-    saved.skipped.forEach(id => add(id, 'skipped'));
+    saved.known.forEach(id => add(id, 'known'));
   }
-  const count = (field: 'learned' | 'skipped') =>
+  const exercises = new Map<string, Done>();
+  for (const [name, value] of Object.entries(data.exercises ?? {})) {
+    if (!value || typeof value !== 'object' || !dictionaries.some(list => list.name === name)) continue;
+    const lists = Object.entries(value).filter(([, ids]) => Array.isArray(ids) && ids.every(id => typeof id === 'string'));
+    if (lists.length > 0) exercises.set(name, Object.fromEntries(lists));
+  }
+  const count = (field: 'learned' | 'known') =>
     [...progress.values()].reduce((total, list) => total + list[field].length, 0);
   const backup = {
     savedAt: toDate(data.savedAt),
     progress,
     learned: count('learned'),
-    skipped: count('skipped'),
+    known: count('known'),
+    exercises,
     difficult: parseDifficult(data.difficult),
+    typing: parseTyping(data.typing),
+    grammar: parseGrammar(data.grammar),
   };
-  if (backup.learned + backup.skipped === 0) throw new Error('There is no progress in this file.');
+  if (backup.learned + backup.known + exercises.size + Object.keys(backup.typing).length + Object.keys(backup.grammar).length === 0) throw new Error('There is no progress in this file.');
   return backup;
 };
 
 /** Adds the progress of the file to the progress on this device. Nothing that is learned here is lost. */
-export const restoreBackup = ({ progress, difficult }: Backup): void => {
+export const restoreBackup = ({ progress, exercises, difficult, typing, grammar }: Backup): void => {
+  exercises.forEach((done, name) => mergeExercises(name, done));
   mergeDifficult(difficult);
+  mergeTyping(typing);
+  mergeGrammar(grammar);
   for (const [name, saved] of progress) {
     const isNew = readStorage(progressKey(name)) === null;
     saveProgress(name, isNew ? parseProgress(saved) : mergeProgress(loadProgress(name), saved));
   }
+  dropKnownDifficult();
 };

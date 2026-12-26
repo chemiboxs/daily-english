@@ -1,0 +1,512 @@
+[
+  {
+    "id": "6501",
+    "ukrainian": "відкритий до нового, без упереджень",
+    "english": "open-minded",
+    "phrases": [
+      "She's really open-minded about food.",
+      "My parents are more open-minded than I thought.",
+      "Try to be open-minded and listen first.",
+      "We need open-minded people on this team.",
+      "He's pretty open-minded for his age.",
+      "Travel makes you more open-minded."
+    ]
+  },
+  {
+    "id": "6502",
+    "ukrainian": "який усіх засуджує",
+    "english": "judgmental",
+    "phrases": [
+      "I don't want to sound judgmental, but that's a bad idea.",
+      "My aunt can be so judgmental.",
+      "You can tell me anything. I'm not judgmental.",
+      "Stop being so judgmental!",
+      "People online are often judgmental.",
+      "He gave me a judgmental look."
+    ]
+  },
+  {
+    "id": "6503",
+    "ukrainian": "зарозумілий",
+    "english": "arrogant",
+    "phrases": [
+      "He's smart, but he's so arrogant.",
+      "I thought she was arrogant, but she's just shy.",
+      "That was an arrogant thing to say.",
+      "Success made him arrogant.",
+      "Confident is good. Arrogant is not.",
+      "Nobody wants to work with an arrogant boss."
+    ]
+  },
+  {
+    "id": "6504",
+    "ukrainian": "скупий",
+    "english": "stingy",
+    "phrases": [
+      "Don't be stingy with the cheese!",
+      "He's too stingy to leave a tip.",
+      "My uncle is rich but stingy.",
+      "She's not stingy, she's just careful with money.",
+      "They're a bit stingy with vacation days.",
+      "The stingy landlord won't fix the heating."
+    ]
+  },
+  {
+    "id": "6505",
+    "ukrainian": "невпевнений у собі",
+    "english": "insecure",
+    "phrases": [
+      "I used to feel insecure about my accent.",
+      "He acts tough because he's insecure.",
+      "Social media makes many teenagers insecure.",
+      "She's insecure about her height.",
+      "Even famous people feel insecure sometimes.",
+      "Don't let one comment make you insecure."
+    ]
+  },
+  {
+    "id": "6506",
+    "ukrainian": "саркастичний",
+    "english": "sarcastic",
+    "phrases": [
+      "Are you being sarcastic?",
+      "I was being sarcastic. Of course I don't mean it!",
+      "She has a very sarcastic sense of humor.",
+      "It's hard to tell if he's sarcastic in a text.",
+      "His sarcastic comments hurt people.",
+      "\"Great job,\" she said in a sarcastic voice."
+    ]
+  },
+  {
+    "id": "6507",
+    "ukrainian": "прямолінійний (аж до грубості)",
+    "english": "blunt",
+    "phrases": [
+      "Can I be blunt?",
+      "He's a bit blunt, but he means well.",
+      "Her answer was short and blunt.",
+      "To be blunt, your plan won't work.",
+      "I like that she's blunt with me.",
+      "Sorry if that sounded blunt."
+    ]
+  },
+  {
+    "id": "6508",
+    "ukrainian": "уважний до інших",
+    "english": "considerate",
+    "phrases": [
+      "That was really considerate of you.",
+      "Our neighbors are quiet and considerate.",
+      "Be considerate and turn down the music.",
+      "He's the most considerate person I know.",
+      "It would be considerate to let them know.",
+      "She's considerate enough to ask first."
+    ]
+  },
+  {
+    "id": "6509",
+    "ukrainian": "незрілий, інфантильний",
+    "english": "immature",
+    "phrases": [
+      "He's thirty, but he's so immature.",
+      "That was an immature reaction.",
+      "I was too immature for a serious relationship.",
+      "Stop it, you're being immature!",
+      "Some of his jokes are pretty immature.",
+      "She finds boys her age immature."
+    ]
+  },
+  {
+    "id": "6510",
+    "ukrainian": "довірливий, легковірний",
+    "english": "gullible",
+    "phrases": [
+      "You believed that? You're so gullible!",
+      "Scams work on gullible people.",
+      "I was young and gullible.",
+      "He's gullible, so don't joke like that.",
+      "I'm not gullible enough to click on that link.",
+      "My brother is so gullible that he believes every ad."
+    ]
+  },
+  {
+    "id": "6511",
+    "ukrainian": "який заслуговує на довіру",
+    "english": "trustworthy",
+    "phrases": [
+      "Is this website trustworthy?",
+      "She's the most trustworthy person I know.",
+      "He seems trustworthy, but let's check.",
+      "I need a trustworthy babysitter.",
+      "The news came from a trustworthy source.",
+      "You have to prove that you're trustworthy."
+    ]
+  },
+  {
+    "id": "6512",
+    "ukrainian": "спонтанний",
+    "english": "spontaneous",
+    "phrases": [
+      "Let's do something spontaneous!",
+      "It was a spontaneous trip. We packed in ten minutes.",
+      "I wish I were more spontaneous.",
+      "She's fun and spontaneous.",
+      "His proposal was completely spontaneous.",
+      "We're not very spontaneous. We plan everything."
+    ]
+  },
+  {
+    "id": "6513",
+    "ukrainian": "рішуче налаштований",
+    "english": "determined",
+    "phrases": [
+      "She's determined to win.",
+      "I'm determined to finish this today.",
+      "He was determined not to cry.",
+      "They were tired but determined.",
+      "What a determined little girl!",
+      "I've never seen him so determined."
+    ]
+  },
+  {
+    "id": "6514",
+    "ukrainian": "у відчаї; який дуже потребує",
+    "english": "desperate",
+    "phrases": [
+      "I was desperate for a cup of coffee.",
+      "They're desperate to sell the house.",
+      "He made one last desperate attempt.",
+      "Don't sound too desperate in your message.",
+      "We were lost and getting desperate.",
+      "She's desperate for a new job."
+    ]
+  },
+  {
+    "id": "6515",
+    "ukrainian": "вдячний",
+    "english": "grateful",
+    "phrases": [
+      "I'm so grateful for your help.",
+      "She was grateful that nobody asked.",
+      "We should be grateful for what we have.",
+      "I'd be grateful if you could call me back.",
+      "He never sounds grateful.",
+      "I'm grateful to my first teacher."
+    ]
+  },
+  {
+    "id": "6516",
+    "ukrainian": "який відчув полегшення",
+    "english": "relieved",
+    "phrases": [
+      "I was so relieved when you called.",
+      "You look relieved!",
+      "We were relieved to hear the good news.",
+      "She felt relieved after the exam.",
+      "I'm just relieved that nobody got hurt.",
+      "He was relieved to be home again."
+    ]
+  },
+  {
+    "id": "6517",
+    "ukrainian": "у захваті, дуже радий",
+    "english": "thrilled",
+    "phrases": [
+      "I'm thrilled for you!",
+      "She was thrilled with her present.",
+      "We're thrilled to have you on the team.",
+      "He wasn't exactly thrilled about the idea.",
+      "My parents were thrilled to meet him.",
+      "The kids are thrilled that it's snowing."
+    ]
+  },
+  {
+    "id": "6518",
+    "ukrainian": "розбитий горем, спустошений",
+    "english": "devastated",
+    "phrases": [
+      "She was devastated when her dog died.",
+      "I was devastated by the news.",
+      "He looked devastated after the game.",
+      "The whole family was devastated.",
+      "We were devastated to lose the house.",
+      "I'd be devastated if you left."
+    ]
+  },
+  {
+    "id": "6519",
+    "ukrainian": "з розбитим серцем",
+    "english": "heartbroken",
+    "phrases": [
+      "He was heartbroken when they broke up.",
+      "The kids were heartbroken when we left the beach.",
+      "I was heartbroken for months.",
+      "She looked heartbroken.",
+      "Fans are heartbroken that the show is ending.",
+      "Don't call him now. He's heartbroken."
+    ]
+  },
+  {
+    "id": "6520",
+    "ukrainian": "який сумує за домом",
+    "english": "homesick",
+    "phrases": [
+      "I got homesick after a week.",
+      "Do you ever feel homesick?",
+      "The smell of this soup makes me homesick.",
+      "She was homesick during her first year abroad.",
+      "Call me if you get homesick.",
+      "He was too busy to be homesick."
+    ]
+  },
+  {
+    "id": "6521",
+    "ukrainian": "винний; який почувається винним",
+    "english": "guilty",
+    "phrases": [
+      "I feel guilty about yesterday.",
+      "The court found him guilty.",
+      "Don't feel guilty for resting.",
+      "You look guilty. What did you do?",
+      "She felt guilty for lying to her mom.",
+      "He says that he's not guilty."
+    ]
+  },
+  {
+    "id": "6522",
+    "ukrainian": "якому соромно",
+    "english": "ashamed",
+    "phrases": [
+      "I'm ashamed of what I said.",
+      "You have nothing to be ashamed of.",
+      "He was ashamed to ask for help.",
+      "You should be ashamed of yourself!",
+      "She felt ashamed of her messy car.",
+      "I'm not ashamed of my mistakes."
+    ]
+  },
+  {
+    "id": "6523",
+    "ukrainian": "ображений",
+    "english": "offended",
+    "phrases": [
+      "Please don't be offended.",
+      "She was offended that I forgot her birthday.",
+      "I wasn't offended, just surprised.",
+      "He gets offended so easily!",
+      "Many people were offended by the joke.",
+      "Would you be offended if I left early?"
+    ]
+  },
+  {
+    "id": "6524",
+    "ukrainian": "якому огидно",
+    "english": "disgusted",
+    "phrases": [
+      "I was disgusted by the smell.",
+      "She looked at the food, disgusted.",
+      "He was disgusted with their behavior.",
+      "We left because we were disgusted by the dirty room.",
+      "I'm disgusted at how they treated her.",
+      "The cat sniffed the food and walked away, disgusted."
+    ]
+  },
+  {
+    "id": "6525",
+    "ukrainian": "підозрілий; який підозрює",
+    "english": "suspicious",
+    "phrases": [
+      "That email looks suspicious.",
+      "My mom got suspicious when the house was quiet.",
+      "Did you notice anything suspicious?",
+      "I'm suspicious of deals that look too good.",
+      "He was acting suspicious all day.",
+      "The dog is suspicious of strangers."
+    ]
+  },
+  {
+    "id": "6526",
+    "ukrainian": "скептичний",
+    "english": "skeptical",
+    "british": [
+      "sceptical"
+    ],
+    "phrases": [
+      "I'm skeptical about this diet.",
+      "She was skeptical at first, but it worked.",
+      "Dad gave me a skeptical look.",
+      "Many scientists are skeptical.",
+      "It's good to be a little skeptical online.",
+      "I told him my plan, but he was skeptical."
+    ]
+  },
+  {
+    "id": "6527",
+    "ukrainian": "оптимістичний",
+    "english": "optimistic",
+    "phrases": [
+      "I'm optimistic about the interview.",
+      "The doctor sounded optimistic.",
+      "Try to stay optimistic.",
+      "We're not very optimistic about the weather.",
+      "That's an optimistic plan for one weekend.",
+      "She's always optimistic, even on Mondays."
+    ]
+  },
+  {
+    "id": "6528",
+    "ukrainian": "песимістичний",
+    "english": "pessimistic",
+    "phrases": [
+      "Don't be so pessimistic!",
+      "He's pessimistic about the future.",
+      "I'm not pessimistic, I'm realistic.",
+      "The news makes me pessimistic.",
+      "She has a pessimistic view of people.",
+      "You sound pessimistic. What's wrong?"
+    ]
+  },
+  {
+    "id": "6529",
+    "ukrainian": "забагато думати, накручувати себе",
+    "english": "overthink",
+    "phrases": [
+      "Don't overthink it.",
+      "I always overthink everything at night.",
+      "You're overthinking this. Just call her.",
+      "She overthinks every message.",
+      "I tend to overthink simple questions.",
+      "Stop overthinking and choose one!"
+    ]
+  },
+  {
+    "id": "6530",
+    "ukrainian": "вагатися",
+    "english": "hesitate",
+    "phrases": [
+      "Don't hesitate to call me.",
+      "She hesitated before she answered.",
+      "If you see a good deal, don't hesitate.",
+      "He hesitated for a second and then jumped.",
+      "Why are you hesitating?",
+      "I wouldn't hesitate to do it again."
+    ]
+  },
+  {
+    "id": "6531",
+    "ukrainian": "мати труднощі, боротися",
+    "english": "struggle",
+    "phrases": [
+      "I struggle with math.",
+      "She's struggling to pay the rent.",
+      "He struggled to open the jar.",
+      "We all struggle sometimes.",
+      "I'm struggling to stay awake.",
+      "Many small shops are struggling."
+    ]
+  },
+  {
+    "id": "6532",
+    "ukrainian": "шкодувати (про вчинок)",
+    "english": "regret",
+    "phrases": [
+      "I regret saying that.",
+      "You won't regret it!",
+      "She regrets not learning to drive.",
+      "Do you regret moving here?",
+      "I don't regret anything.",
+      "He regretted his words right away."
+    ]
+  },
+  {
+    "id": "6533",
+    "ukrainian": "тягнути час, відкладати справи",
+    "english": "procrastinate",
+    "phrases": [
+      "I always procrastinate before exams.",
+      "Stop procrastinating and start!",
+      "I clean the kitchen when I'm procrastinating.",
+      "She never procrastinates.",
+      "We procrastinated until the last day.",
+      "Why do I procrastinate so much?"
+    ]
+  },
+  {
+    "id": "6534",
+    "ukrainian": "ображати; образа",
+    "english": "insult",
+    "phrases": [
+      "Are you trying to insult me?",
+      "I didn't mean to insult you.",
+      "He took it as an insult.",
+      "She insulted the waiter.",
+      "They shouted insults at each other.",
+      "That's an insult to all cooks!"
+    ]
+  },
+  {
+    "id": "6535",
+    "ukrainian": "співчуття, емпатія",
+    "english": "empathy",
+    "phrases": [
+      "A good doctor needs empathy.",
+      "He has no empathy at all.",
+      "Books can teach children empathy.",
+      "She listened with real empathy.",
+      "A little empathy goes a long way.",
+      "Try to show some empathy."
+    ]
+  },
+  {
+    "id": "6536",
+    "ukrainian": "токсичний, отруйний",
+    "english": "toxic",
+    "phrases": [
+      "It was a toxic relationship.",
+      "I left because the office was toxic.",
+      "These berries are toxic to dogs.",
+      "She cut toxic people out of her life.",
+      "The smoke was toxic.",
+      "His toxic comments ruined the game."
+    ]
+  },
+  {
+    "id": "6537",
+    "ukrainian": "чарівний, привабливий",
+    "english": "charming",
+    "phrases": [
+      "He's charming when he wants something.",
+      "We stayed in a charming little village.",
+      "Your grandma is so charming!",
+      "What a charming café!",
+      "She has a charming smile.",
+      "He was charming, but I didn't trust him."
+    ]
+  },
+  {
+    "id": "6538",
+    "ukrainian": "який лякає, змушує ніяковіти",
+    "english": "intimidating",
+    "phrases": [
+      "My new boss is a bit intimidating.",
+      "Speaking in public can be intimidating.",
+      "The gym felt intimidating at first.",
+      "He's tall and intimidating, but really kind.",
+      "It's intimidating to walk into a room full of strangers.",
+      "The list of rules looked intimidating."
+    ]
+  },
+  {
+    "id": "6539",
+    "ukrainian": "спокусливий",
+    "english": "tempting",
+    "phrases": [
+      "That cake looks tempting.",
+      "It's a tempting offer, but no.",
+      "It's tempting to stay in bed.",
+      "The price was really tempting.",
+      "Pizza again? Tempting!",
+      "It was tempting to say yes."
+    ]
+  }
+]

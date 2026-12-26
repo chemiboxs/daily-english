@@ -1,0 +1,1190 @@
+{
+  "id": "question-tags",
+  "title": "Question tags – isn't it?",
+  "group": "More",
+  "example": "It is cold, isn't it?",
+  "keywords": "tag questions right isn't it don't you",
+  "badge": [
+    "isn't it?"
+  ],
+  "explanation": {
+    "gist": "We say something and ask the other person to agree.",
+    "same": {
+      "ukrainian": "Холодно, правда ж?",
+      "english": "It is cold, [isn't] it?"
+    },
+    "path": [
+      {
+        "when": "The sentence says yes",
+        "word": "isn't it?",
+        "example": "She is nice, isn't she?"
+      },
+      {
+        "when": "The sentence says no",
+        "word": "is it?",
+        "example": "It isn't far, is it?"
+      },
+      {
+        "when": "There is another verb",
+        "word": "don't you?",
+        "example": "You like fish, don't you?"
+      }
+    ],
+    "uses": [
+      {
+        "title": "We want the other person to agree",
+        "examples": [
+          "This cake is great, isn't it?"
+        ]
+      },
+      {
+        "title": "We want to check",
+        "examples": [
+          "You locked the door, didn't you?"
+        ]
+      },
+      {
+        "title": "We ask for help nicely",
+        "examples": [
+          "You couldn't help me, could you?"
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "The short word is the same",
+        "text": "can – can't, will – won't, has – hasn't. With no such word we use “do”, “does” or “did”."
+      },
+      {
+        "title": "How it sounds",
+        "text": "The voice goes down if we are sure, and up if we really want to know."
+      },
+      {
+        "title": "I am",
+        "text": "Here people say “aren't I”: I am late, aren't I?"
+      },
+      {
+        "title": "Let's",
+        "text": "Here it is “shall we”: Let's go, shall we?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "You like fish, isn't it?",
+        "right": "You like fish, don't you?",
+        "why": "“You like” needs “don't you”, not “isn't it”."
+      },
+      {
+        "wrong": "Tom is here, isn't Tom?",
+        "right": "Tom is here, isn't he?",
+        "why": "At the end we say “he”, not the name."
+      },
+      {
+        "wrong": "She can't swim, can't she?",
+        "right": "She can't swim, can she?",
+        "why": "The sentence says no, so the end says yes."
+      }
+    ],
+    "links": [
+      {
+        "topic": "to-be",
+        "text": "am, is, are"
+      },
+      {
+        "topic": "present-simple",
+        "text": "do, does"
+      }
+    ]
+  },
+  "rules": {
+    "other": "If the sentence says yes, the end says no. If the sentence says no, the end says yes.",
+    "same": "The end repeats the short word of the sentence: “can” and “can't”, “will” and “won't”.",
+    "do": "There is no short word in the sentence, so the end has “do”, “does” or “did”.",
+    "be": "The sentence has “am”, “is”, “are”, “was” or “were”, so the end has it too.",
+    "time": "The end is in the same time as the sentence.",
+    "lets": "“Let's” and “I am” are special: they take “shall we” and “aren't I”.",
+    "person": "At the end stands a short word for the person or thing: he, she, it, they."
+  },
+  "sort": [
+    {
+      "title": "Is it or isn't it?",
+      "baskets": [
+        "isn't it?",
+        "is it?"
+      ],
+      "hints": [
+        "The sentence says yes, so the end says no.",
+        "The sentence says no, so the end says yes."
+      ],
+      "items": [
+        {
+          "text": "It is cold, _",
+          "basket": 0
+        },
+        {
+          "text": "The soup is good, _",
+          "basket": 0
+        },
+        {
+          "text": "It is late, _",
+          "basket": 0
+        },
+        {
+          "text": "The test is easy, _",
+          "basket": 0
+        },
+        {
+          "text": "It isn't far, _",
+          "basket": 1
+        },
+        {
+          "text": "The bus isn't here, _",
+          "basket": 1
+        },
+        {
+          "text": "It isn't raining, _",
+          "basket": 1
+        },
+        {
+          "text": "The door isn't open, _",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Isn't or doesn't?",
+      "baskets": [
+        "isn't he?",
+        "doesn't he?"
+      ],
+      "hints": [
+        "The sentence has “is”.",
+        "There is another verb without “is”."
+      ],
+      "items": [
+        {
+          "text": "He is a doctor, _",
+          "basket": 0
+        },
+        {
+          "text": "Tom is tall, _",
+          "basket": 0
+        },
+        {
+          "text": "He is sleeping, _",
+          "basket": 0
+        },
+        {
+          "text": "Your dad is at work, _",
+          "basket": 0
+        },
+        {
+          "text": "He lives here, _",
+          "basket": 1
+        },
+        {
+          "text": "Tom plays chess, _",
+          "basket": 1
+        },
+        {
+          "text": "He knows you, _",
+          "basket": 1
+        },
+        {
+          "text": "Your dad works a lot, _",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Don't or didn't?",
+      "baskets": [
+        "don't you?",
+        "didn't you?"
+      ],
+      "hints": [
+        "It is about now or about every day.",
+        "It is about the past."
+      ],
+      "items": [
+        {
+          "text": "You like tea, _",
+          "basket": 0
+        },
+        {
+          "text": "You live near here, _",
+          "basket": 0
+        },
+        {
+          "text": "You often read, _",
+          "basket": 0
+        },
+        {
+          "text": "You know Anna, _",
+          "basket": 0
+        },
+        {
+          "text": "You called him, _",
+          "basket": 1
+        },
+        {
+          "text": "You went home, _",
+          "basket": 1
+        },
+        {
+          "text": "You saw it, _",
+          "basket": 1
+        },
+        {
+          "text": "You bought milk, _",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "It is cold today, _?",
+        "answer": "isn't it",
+        "rule": "other",
+        "wrong": [
+          {
+            "text": "is it",
+            "rule": "other"
+          },
+          {
+            "text": "doesn't it",
+            "rule": "be"
+          },
+          {
+            "text": "isn't he",
+            "rule": "person"
+          }
+        ]
+      },
+      {
+        "text": "You are Tom, _?",
+        "answer": "aren't you",
+        "rule": "other",
+        "wrong": [
+          {
+            "text": "are you",
+            "rule": "other"
+          },
+          {
+            "text": "don't you",
+            "rule": "be"
+          },
+          {
+            "text": "isn't it",
+            "rule": "person"
+          }
+        ]
+      },
+      {
+        "text": "She isn't at home, _?",
+        "answer": "is she",
+        "rule": "other",
+        "wrong": [
+          {
+            "text": "isn't she",
+            "rule": "other"
+          },
+          {
+            "text": "does she",
+            "rule": "be"
+          },
+          {
+            "text": "is it",
+            "rule": "person"
+          }
+        ]
+      },
+      {
+        "text": "They are late, _?",
+        "answer": "aren't they",
+        "rule": "other",
+        "wrong": [
+          {
+            "text": "are they",
+            "rule": "other"
+          },
+          {
+            "text": "don't they",
+            "rule": "be"
+          },
+          {
+            "text": "isn't it",
+            "rule": "person"
+          }
+        ]
+      },
+      {
+        "text": "You can swim, _?",
+        "answer": "can't you",
+        "rule": "same",
+        "wrong": [
+          {
+            "text": "can you",
+            "rule": "other"
+          },
+          {
+            "text": "don't you",
+            "rule": "same"
+          },
+          {
+            "text": "aren't you",
+            "rule": "same"
+          }
+        ]
+      },
+      {
+        "text": "He can't drive, _?",
+        "answer": "can he",
+        "rule": "other",
+        "wrong": [
+          {
+            "text": "can't he",
+            "rule": "other"
+          },
+          {
+            "text": "does he",
+            "rule": "same"
+          },
+          {
+            "text": "is he",
+            "rule": "same"
+          }
+        ]
+      },
+      {
+        "text": "This bag is yours, _?",
+        "answer": "isn't it",
+        "rule": "person",
+        "wrong": [
+          {
+            "text": "isn't this",
+            "rule": "person"
+          },
+          {
+            "text": "is it",
+            "rule": "other"
+          },
+          {
+            "text": "doesn't it",
+            "rule": "be"
+          }
+        ]
+      },
+      {
+        "text": "We aren't lost, _?",
+        "answer": "are we",
+        "rule": "other",
+        "wrong": [
+          {
+            "text": "aren't we",
+            "rule": "other"
+          },
+          {
+            "text": "do we",
+            "rule": "be"
+          },
+          {
+            "text": "is it",
+            "rule": "person"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "You like pizza, _?",
+        "answer": "don't you",
+        "rule": "do",
+        "wrong": [
+          {
+            "text": "isn't it",
+            "rule": "do"
+          },
+          {
+            "text": "aren't you",
+            "rule": "do"
+          },
+          {
+            "text": "do you",
+            "rule": "other"
+          }
+        ]
+      },
+      {
+        "text": "She works here, _?",
+        "answer": "doesn't she",
+        "rule": "do",
+        "wrong": [
+          {
+            "text": "isn't she",
+            "rule": "do"
+          },
+          {
+            "text": "don't she",
+            "rule": "do"
+          },
+          {
+            "text": "does she",
+            "rule": "other"
+          }
+        ]
+      },
+      {
+        "text": "You don't eat meat, _?",
+        "answer": "do you",
+        "rule": "other",
+        "wrong": [
+          {
+            "text": "don't you",
+            "rule": "other"
+          },
+          {
+            "text": "are you",
+            "rule": "do"
+          },
+          {
+            "text": "is it",
+            "rule": "do"
+          }
+        ]
+      },
+      {
+        "text": "They live in London, _?",
+        "answer": "don't they",
+        "rule": "do",
+        "wrong": [
+          {
+            "text": "aren't they",
+            "rule": "do"
+          },
+          {
+            "text": "doesn't they",
+            "rule": "do"
+          },
+          {
+            "text": "isn't it",
+            "rule": "do"
+          }
+        ]
+      },
+      {
+        "text": "Emma was tired, _?",
+        "answer": "wasn't she",
+        "rule": "be",
+        "wrong": [
+          {
+            "text": "isn't she",
+            "rule": "time"
+          },
+          {
+            "text": "didn't she",
+            "rule": "be"
+          },
+          {
+            "text": "was she",
+            "rule": "other"
+          }
+        ]
+      },
+      {
+        "text": "You called Dad, _?",
+        "answer": "didn't you",
+        "rule": "do",
+        "wrong": [
+          {
+            "text": "don't you",
+            "rule": "time"
+          },
+          {
+            "text": "weren't you",
+            "rule": "do"
+          },
+          {
+            "text": "did you",
+            "rule": "other"
+          }
+        ]
+      },
+      {
+        "text": "Your brother plays chess, _?",
+        "answer": "doesn't he",
+        "rule": "do",
+        "wrong": [
+          {
+            "text": "isn't he",
+            "rule": "do"
+          },
+          {
+            "text": "don't he",
+            "rule": "do"
+          },
+          {
+            "text": "doesn't brother",
+            "rule": "person"
+          }
+        ]
+      },
+      {
+        "text": "It didn't rain, _?",
+        "answer": "did it",
+        "rule": "other",
+        "wrong": [
+          {
+            "text": "didn't it",
+            "rule": "other"
+          },
+          {
+            "text": "does it",
+            "rule": "time"
+          },
+          {
+            "text": "was it",
+            "rule": "do"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "You will help me, _?",
+        "answer": "won't you",
+        "rule": "same",
+        "wrong": [
+          {
+            "text": "don't you",
+            "rule": "same"
+          },
+          {
+            "text": "will you",
+            "rule": "other"
+          },
+          {
+            "text": "aren't you",
+            "rule": "same"
+          }
+        ]
+      },
+      {
+        "text": "She has never been to Paris, _?",
+        "answer": "has she",
+        "rule": "other",
+        "wrong": [
+          {
+            "text": "hasn't she",
+            "rule": "other"
+          },
+          {
+            "text": "is she",
+            "rule": "same"
+          },
+          {
+            "text": "does she",
+            "rule": "same"
+          }
+        ]
+      },
+      {
+        "text": "Let's go home, _?",
+        "answer": "shall we",
+        "rule": "lets",
+        "wrong": [
+          {
+            "text": "don't we",
+            "rule": "lets"
+          },
+          {
+            "text": "aren't we",
+            "rule": "lets"
+          },
+          {
+            "text": "isn't it",
+            "rule": "lets"
+          }
+        ]
+      },
+      {
+        "text": "I am right, _?",
+        "answer": "aren't I",
+        "rule": "lets",
+        "wrong": [
+          {
+            "text": "am not I",
+            "rule": "lets"
+          },
+          {
+            "text": "don't I",
+            "rule": "be"
+          },
+          {
+            "text": "isn't it",
+            "rule": "person"
+          }
+        ]
+      },
+      {
+        "text": "They have finished, _?",
+        "answer": "haven't they",
+        "rule": "same",
+        "wrong": [
+          {
+            "text": "don't they",
+            "rule": "same"
+          },
+          {
+            "text": "didn't they",
+            "rule": "same"
+          },
+          {
+            "text": "have they",
+            "rule": "other"
+          }
+        ]
+      },
+      {
+        "text": "Nobody called, _?",
+        "answer": "did they",
+        "rule": "other",
+        "wrong": [
+          {
+            "text": "didn't they",
+            "rule": "other"
+          },
+          {
+            "text": "do they",
+            "rule": "time"
+          },
+          {
+            "text": "was it",
+            "rule": "do"
+          }
+        ]
+      },
+      {
+        "text": "You couldn't open this, _?",
+        "answer": "could you",
+        "rule": "other",
+        "wrong": [
+          {
+            "text": "couldn't you",
+            "rule": "other"
+          },
+          {
+            "text": "did you",
+            "rule": "same"
+          },
+          {
+            "text": "can you",
+            "rule": "time"
+          }
+        ]
+      },
+      {
+        "text": "There is some milk, _?",
+        "answer": "isn't there",
+        "rule": "be",
+        "wrong": [
+          {
+            "text": "isn't milk",
+            "rule": "person"
+          },
+          {
+            "text": "is there",
+            "rule": "other"
+          },
+          {
+            "text": "doesn't it",
+            "rule": "be"
+          }
+        ]
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "She is nice, isn't he?",
+        "wrong": "isn't he",
+        "right": [
+          "isn't she"
+        ],
+        "rule": "person"
+      },
+      {
+        "text": "You are ready, isn't it?",
+        "wrong": "isn't it",
+        "right": [
+          "aren't you"
+        ],
+        "rule": "person"
+      },
+      {
+        "text": "She isn't here, is she?",
+        "rule": "other"
+      },
+      {
+        "text": "Tom is here, isn't Tom?",
+        "wrong": "isn't Tom",
+        "right": [
+          "isn't he"
+        ],
+        "rule": "person"
+      },
+      {
+        "text": "He can't swim, can't he?",
+        "wrong": "can't he",
+        "right": [
+          "can he"
+        ],
+        "rule": "other"
+      },
+      {
+        "text": "They are nice, don't they?",
+        "wrong": "don't they",
+        "right": [
+          "aren't they"
+        ],
+        "rule": "be"
+      }
+    ],
+    [
+      {
+        "text": "You like fish, isn't it?",
+        "wrong": "isn't it",
+        "right": [
+          "don't you"
+        ],
+        "rule": "do"
+      },
+      {
+        "text": "She lives here, isn't she?",
+        "wrong": "isn't she",
+        "right": [
+          "doesn't she"
+        ],
+        "rule": "do"
+      },
+      {
+        "text": "You don't know him, don't you?",
+        "wrong": "don't you",
+        "right": [
+          "do you"
+        ],
+        "rule": "other"
+      },
+      {
+        "text": "You saw it, didn't you?",
+        "rule": "do"
+      },
+      {
+        "text": "He was angry, didn't he?",
+        "wrong": "didn't he",
+        "right": [
+          "wasn't he"
+        ],
+        "rule": "be"
+      },
+      {
+        "text": "They went home, don't they?",
+        "wrong": "don't they",
+        "right": [
+          "didn't they"
+        ],
+        "rule": "time"
+      }
+    ],
+    [
+      {
+        "text": "You will come, don't you?",
+        "wrong": "don't you",
+        "right": [
+          "won't you"
+        ],
+        "rule": "same"
+      },
+      {
+        "text": "Let's eat, shall we?",
+        "rule": "lets"
+      },
+      {
+        "text": "She has left, doesn't she?",
+        "wrong": "doesn't she",
+        "right": [
+          "hasn't she"
+        ],
+        "rule": "same"
+      },
+      {
+        "text": "I am late, am not I?",
+        "wrong": "am not I",
+        "right": [
+          "aren't I",
+          "am I not"
+        ],
+        "rule": "lets"
+      },
+      {
+        "text": "You never listen, don't you?",
+        "wrong": "don't you",
+        "right": [
+          "do you"
+        ],
+        "rule": "other"
+      },
+      {
+        "text": "There is a park here, isn't it?",
+        "wrong": "isn't it",
+        "right": [
+          "isn't there"
+        ],
+        "rule": "person"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "At the bus stop",
+        "options": [
+          "isn't",
+          "aren't",
+          "don't",
+          "doesn't"
+        ],
+        "lines": [
+          {
+            "text": "— It is cold today, _ it?",
+            "gaps": [
+              {
+                "answers": [
+                  "isn't"
+                ],
+                "rule": "other"
+              }
+            ]
+          },
+          {
+            "text": "— Yes. You are Emma, _ you?",
+            "gaps": [
+              {
+                "answers": [
+                  "aren't"
+                ],
+                "rule": "be"
+              }
+            ]
+          },
+          {
+            "text": "— I am! You live near the school, _ you?",
+            "gaps": [
+              {
+                "answers": [
+                  "don't"
+                ],
+                "rule": "do"
+              }
+            ]
+          },
+          {
+            "text": "— That's right. The bus is late, _ it?",
+            "gaps": [
+              {
+                "answers": [
+                  "isn't"
+                ],
+                "rule": "be"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "My cousin",
+        "options": [
+          "isn't",
+          "aren't",
+          "don't",
+          "doesn't"
+        ],
+        "lines": [
+          {
+            "text": "— Your cousin is a pilot, _ she?",
+            "gaps": [
+              {
+                "answers": [
+                  "isn't"
+                ],
+                "rule": "be"
+              }
+            ]
+          },
+          {
+            "text": "— Yes. You know her, _ you?",
+            "gaps": [
+              {
+                "answers": [
+                  "don't"
+                ],
+                "rule": "do"
+              }
+            ]
+          },
+          {
+            "text": "— A little. She lives in Rome, _ she?",
+            "gaps": [
+              {
+                "answers": [
+                  "doesn't"
+                ],
+                "rule": "do"
+              }
+            ]
+          },
+          {
+            "text": "— Yes. Her photos are great, _ they?",
+            "gaps": [
+              {
+                "answers": [
+                  "aren't"
+                ],
+                "rule": "be"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "After the party",
+        "options": [
+          "wasn't",
+          "didn't",
+          "did",
+          "was"
+        ],
+        "lines": [
+          {
+            "text": "— The party was fun, _ it?",
+            "gaps": [
+              {
+                "answers": [
+                  "wasn't"
+                ],
+                "rule": "be"
+              }
+            ]
+          },
+          {
+            "text": "— It was! You danced a lot, _ you?",
+            "gaps": [
+              {
+                "answers": [
+                  "didn't"
+                ],
+                "rule": "do"
+              }
+            ]
+          },
+          {
+            "text": "— Yes. Tom didn't dance, _ he?",
+            "gaps": [
+              {
+                "answers": [
+                  "did"
+                ],
+                "rule": "other"
+              }
+            ]
+          },
+          {
+            "text": "— No. But he liked the cake, _ he?",
+            "gaps": [
+              {
+                "answers": [
+                  "didn't"
+                ],
+                "rule": "do"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Did you do it?",
+        "options": [
+          "didn't",
+          "did",
+          "weren't",
+          "were"
+        ],
+        "lines": [
+          {
+            "text": "— You locked the door, _ you?",
+            "gaps": [
+              {
+                "answers": [
+                  "didn't"
+                ],
+                "rule": "do"
+              }
+            ]
+          },
+          {
+            "text": "— Yes. The windows were closed, _ they?",
+            "gaps": [
+              {
+                "answers": [
+                  "weren't"
+                ],
+                "rule": "be"
+              }
+            ]
+          },
+          {
+            "text": "— They were. You didn't forget the tickets, _ you?",
+            "gaps": [
+              {
+                "answers": [
+                  "did"
+                ],
+                "rule": "other"
+              }
+            ]
+          },
+          {
+            "text": "— Oh no. We weren't in a hurry, _ we?",
+            "gaps": [
+              {
+                "answers": [
+                  "were"
+                ],
+                "rule": "other"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Plans for Saturday",
+        "options": [
+          "have",
+          "won't",
+          "can't",
+          "shall",
+          "don't"
+        ],
+        "lines": [
+          {
+            "text": "— You haven't seen this movie, _ you?",
+            "gaps": [
+              {
+                "answers": [
+                  "have"
+                ],
+                "rule": "other"
+              }
+            ]
+          },
+          {
+            "text": "— No. You will buy the tickets, _ you?",
+            "gaps": [
+              {
+                "answers": [
+                  "won't"
+                ],
+                "rule": "same"
+              }
+            ]
+          },
+          {
+            "text": "— Sure. Emma can come too, _ she?",
+            "gaps": [
+              {
+                "answers": [
+                  "can't"
+                ],
+                "rule": "same"
+              }
+            ]
+          },
+          {
+            "text": "— Yes. Let's meet at six, _ we?",
+            "gaps": [
+              {
+                "answers": [
+                  "shall"
+                ],
+                "rule": "lets"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A new neighbor",
+        "options": [
+          "haven't",
+          "is",
+          "do",
+          "will",
+          "don't"
+        ],
+        "lines": [
+          {
+            "text": "— You have just moved in, _ you?",
+            "gaps": [
+              {
+                "answers": [
+                  "haven't"
+                ],
+                "rule": "same"
+              }
+            ]
+          },
+          {
+            "text": "— Yes. The street isn't noisy, _ it?",
+            "gaps": [
+              {
+                "answers": [
+                  "is"
+                ],
+                "rule": "other"
+              }
+            ]
+          },
+          {
+            "text": "— No. You don't play the drums, _ you?",
+            "gaps": [
+              {
+                "answers": [
+                  "do"
+                ],
+                "rule": "other"
+              }
+            ]
+          },
+          {
+            "text": "— I do! You won't be angry, _ you?",
+            "gaps": [
+              {
+                "answers": [
+                  "will"
+                ],
+                "rule": "other"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

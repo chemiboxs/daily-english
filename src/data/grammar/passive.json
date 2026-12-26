@@ -1,0 +1,1612 @@
+{
+  "id": "passive",
+  "title": "Passive – it was made",
+  "group": "More",
+  "example": "This house was built in 1950.",
+  "keywords": "passive voice was made is made by third form",
+  "badge": [
+    "was made"
+  ],
+  "explanation": {
+    "gist": "We talk about the thing. Who did it is not important, or we don't know.",
+    "same": {
+      "ukrainian": "Цей будинок збудували в 1950 році.",
+      "english": "This house [was] {built} in 1950."
+    },
+    "path": [
+      {
+        "when": "It is often or always so",
+        "word": "is made",
+        "example": "This cheese is made in Italy."
+      },
+      {
+        "when": "It was in the past",
+        "word": "was made",
+        "example": "This cake was made yesterday."
+      },
+      {
+        "when": "It is in the future",
+        "word": "will be made",
+        "example": "The cake will be made tomorrow."
+      }
+    ],
+    "uses": [
+      {
+        "title": "We don't know who did it",
+        "examples": [
+          "My bike was stolen."
+        ]
+      },
+      {
+        "title": "Everybody knows who did it",
+        "examples": [
+          "The thief was caught."
+        ]
+      },
+      {
+        "title": "The thing is more important",
+        "examples": [
+          "English is spoken here."
+        ]
+      },
+      {
+        "title": "We say who did it at the end",
+        "examples": [
+          "This song was written by my sister."
+        ]
+      }
+    ],
+    "forms": [
+      {
+        "subjects": [
+          "I",
+          "He",
+          "She",
+          "It"
+        ],
+        "positive": "_ [was] {found}.",
+        "negative": "_ [wasn't] {found}.",
+        "question": "[Was] _ {found}?",
+        "answer": "Yes, _ was. / No, _ wasn't."
+      },
+      {
+        "subjects": [
+          "You",
+          "We",
+          "They"
+        ],
+        "positive": "_ [were] {found}.",
+        "negative": "_ [weren't] {found}.",
+        "question": "[Were] _ {found}?",
+        "answer": "Yes, _ were. / No, _ weren't."
+      }
+    ],
+    "notes": [
+      {
+        "title": "The third form",
+        "text": "Most verbs take -ed: cleaned. Others change: make, made, made."
+      },
+      {
+        "title": "By",
+        "text": "It stands before the person: The cake was made by Emma."
+      },
+      {
+        "title": "Not every verb",
+        "text": "“Happen”, “arrive” and “come” are never passive."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "The house built in 1950.",
+        "right": "The house was built in 1950.",
+        "why": "The house did not build anything, so we need “was”."
+      },
+      {
+        "wrong": "My bike was stole.",
+        "right": "My bike was stolen.",
+        "why": "After “was” comes the third form."
+      },
+      {
+        "wrong": "The accident was happened at night.",
+        "right": "The accident happened at night.",
+        "why": "“Happen” is never passive."
+      },
+      {
+        "wrong": "Did the letter sent?",
+        "right": "Was the letter sent?",
+        "why": "There is no “did” here."
+      }
+    ],
+    "compare": {
+      "names": [
+        "Passive",
+        "Active"
+      ],
+      "pairs": [
+        {
+          "own": "The window was broken last night.",
+          "ownWhy": "We talk about the window.",
+          "other": "Tom broke the window last night.",
+          "otherWhy": "We talk about Tom."
+        },
+        {
+          "own": "The dog is fed at six.",
+          "ownWhy": "Somebody gives it food.",
+          "other": "The dog eats at six.",
+          "otherWhy": "The dog does it itself."
+        }
+      ]
+    },
+    "links": [
+      {
+        "section": "verbs",
+        "text": "steal, stole, stolen"
+      },
+      {
+        "topic": "past-simple",
+        "text": "Tom broke it"
+      }
+    ]
+  },
+  "rules": {
+    "be": "We need “is”, “are”, “was” or “were” before the third form.",
+    "third": "After “is”, “are”, “was”, “were” and “be” comes the third form: made, built, broken.",
+    "past": "It was in the past, so “was” or “were”.",
+    "now": "It is often or always so, so “is” or “are”.",
+    "many": "One thing takes “is” or “was”. Two or more take “are” or “were”.",
+    "active": "The person or thing in front does it, so it is a normal sentence without the passive.",
+    "by": "“By” tells us who did it.",
+    "neg": "“Not” stands after “is”, “are”, “was” or “were”. There is no “do” or “did”.",
+    "q": "“Is”, “are”, “was” or “were” stands before the thing. There is no “do” or “did”.",
+    "will": "It is about the future, so “will be” and the third form."
+  },
+  "sort": [
+    {
+      "title": "Who does it?",
+      "baskets": [
+        "It does it",
+        "Somebody else"
+      ],
+      "hints": [
+        "The person or thing in front does it.",
+        "The person or thing in front does nothing. Somebody else does it."
+      ],
+      "items": [
+        {
+          "text": "The dog eats at six.",
+          "basket": 0
+        },
+        {
+          "text": "Tom broke a cup.",
+          "basket": 0
+        },
+        {
+          "text": "The bus arrived late.",
+          "basket": 0
+        },
+        {
+          "text": "She sings in the park.",
+          "basket": 0
+        },
+        {
+          "text": "The dog is fed at six.",
+          "basket": 1
+        },
+        {
+          "text": "The cup was broken.",
+          "basket": 1
+        },
+        {
+          "text": "The bus was cleaned.",
+          "basket": 1
+        },
+        {
+          "text": "The song was sung in English.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Now or in the past?",
+      "baskets": [
+        "Usually",
+        "In the past"
+      ],
+      "hints": [
+        "“Is” and “are” tell what is usual.",
+        "“Was” and “were” tell what happened."
+      ],
+      "items": [
+        {
+          "text": "The room is cleaned every day.",
+          "basket": 0
+        },
+        {
+          "text": "English is spoken here.",
+          "basket": 0
+        },
+        {
+          "text": "These shoes are made in Italy.",
+          "basket": 0
+        },
+        {
+          "text": "Lunch is served at one.",
+          "basket": 0
+        },
+        {
+          "text": "The room was cleaned yesterday.",
+          "basket": 1
+        },
+        {
+          "text": "The letter was sent on Monday.",
+          "basket": 1
+        },
+        {
+          "text": "These photos were taken in May.",
+          "basket": 1
+        },
+        {
+          "text": "The house was built in 1950.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Was or were?",
+      "baskets": [
+        "was",
+        "were"
+      ],
+      "hints": [
+        "It is one thing or person.",
+        "There are two or more."
+      ],
+      "items": [
+        {
+          "text": "The cake _ eaten.",
+          "basket": 0
+        },
+        {
+          "text": "My phone _ stolen.",
+          "basket": 0
+        },
+        {
+          "text": "The door _ locked.",
+          "basket": 0
+        },
+        {
+          "text": "Nobody _ hurt.",
+          "basket": 0
+        },
+        {
+          "text": "The cookies _ eaten.",
+          "basket": 1
+        },
+        {
+          "text": "My keys _ found.",
+          "basket": 1
+        },
+        {
+          "text": "The windows _ closed.",
+          "basket": 1
+        },
+        {
+          "text": "Two people _ hurt.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "This cake _ by my grandma yesterday.",
+        "answer": "was made",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "made",
+            "rule": "active"
+          },
+          {
+            "text": "is made",
+            "rule": "past"
+          },
+          {
+            "text": "was make",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "English _ in many countries.",
+        "answer": "is spoken",
+        "rule": "now",
+        "wrong": [
+          {
+            "text": "speaks",
+            "rule": "active"
+          },
+          {
+            "text": "are spoken",
+            "rule": "many"
+          },
+          {
+            "text": "is speaking",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "The house _ in 1950.",
+        "answer": "was built",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "built",
+            "rule": "be"
+          },
+          {
+            "text": "is built",
+            "rule": "past"
+          },
+          {
+            "text": "was build",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "These shoes _ in Italy.",
+        "answer": "are made",
+        "rule": "now",
+        "wrong": [
+          {
+            "text": "make",
+            "rule": "active"
+          },
+          {
+            "text": "is made",
+            "rule": "many"
+          },
+          {
+            "text": "are making",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "My bike _ last night.",
+        "answer": "was stolen",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "stole",
+            "rule": "active"
+          },
+          {
+            "text": "is stolen",
+            "rule": "past"
+          },
+          {
+            "text": "was stole",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "The windows _ every week.",
+        "answer": "are cleaned",
+        "rule": "now",
+        "wrong": [
+          {
+            "text": "clean",
+            "rule": "active"
+          },
+          {
+            "text": "is cleaned",
+            "rule": "many"
+          },
+          {
+            "text": "are cleaning",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "The letter was written _ my sister.",
+        "answer": "by",
+        "rule": "by",
+        "wrong": [
+          {
+            "text": "from",
+            "rule": "by"
+          },
+          {
+            "text": "with",
+            "rule": "by"
+          },
+          {
+            "text": "of",
+            "rule": "by"
+          }
+        ]
+      },
+      {
+        "text": "The gate _ at six every day.",
+        "answer": "is closed",
+        "rule": "now",
+        "wrong": [
+          {
+            "text": "are closed",
+            "rule": "many"
+          },
+          {
+            "text": "is closing",
+            "rule": "third"
+          },
+          {
+            "text": "is close",
+            "rule": "third"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "Breakfast _ at eight every morning.",
+        "answer": "is served",
+        "rule": "now",
+        "wrong": [
+          {
+            "text": "serves",
+            "rule": "active"
+          },
+          {
+            "text": "are served",
+            "rule": "many"
+          },
+          {
+            "text": "is serving",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "The photos _ by Tom last summer.",
+        "answer": "were taken",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "was taken",
+            "rule": "many"
+          },
+          {
+            "text": "took",
+            "rule": "active"
+          },
+          {
+            "text": "were took",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "Football _ all over the world.",
+        "answer": "is played",
+        "rule": "now",
+        "wrong": [
+          {
+            "text": "plays",
+            "rule": "active"
+          },
+          {
+            "text": "are played",
+            "rule": "many"
+          },
+          {
+            "text": "is playing",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "_ this picture painted by a child?",
+        "answer": "Was",
+        "rule": "q",
+        "wrong": [
+          {
+            "text": "Did",
+            "rule": "q"
+          },
+          {
+            "text": "Were",
+            "rule": "many"
+          },
+          {
+            "text": "Does",
+            "rule": "q"
+          }
+        ]
+      },
+      {
+        "text": "We _ to the party, so we stayed home.",
+        "answer": "weren't invited",
+        "rule": "neg",
+        "wrong": [
+          {
+            "text": "didn't invite",
+            "rule": "neg"
+          },
+          {
+            "text": "wasn't invited",
+            "rule": "many"
+          },
+          {
+            "text": "weren't invite",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "When _ this bridge built?",
+        "answer": "was",
+        "rule": "q",
+        "wrong": [
+          {
+            "text": "did",
+            "rule": "q"
+          },
+          {
+            "text": "were",
+            "rule": "many"
+          },
+          {
+            "text": "does",
+            "rule": "q"
+          }
+        ]
+      },
+      {
+        "text": "Somebody _ my bag!",
+        "answer": "took",
+        "rule": "active",
+        "wrong": [
+          {
+            "text": "was taken",
+            "rule": "active"
+          },
+          {
+            "text": "taken",
+            "rule": "active"
+          },
+          {
+            "text": "was took",
+            "rule": "active"
+          }
+        ]
+      },
+      {
+        "text": "The children _ to school by bus every day.",
+        "answer": "are taken",
+        "rule": "now",
+        "wrong": [
+          {
+            "text": "take",
+            "rule": "active"
+          },
+          {
+            "text": "is taken",
+            "rule": "many"
+          },
+          {
+            "text": "are taking",
+            "rule": "third"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "The winner _ tomorrow.",
+        "answer": "will be chosen",
+        "rule": "will",
+        "wrong": [
+          {
+            "text": "will choose",
+            "rule": "active"
+          },
+          {
+            "text": "was chosen",
+            "rule": "will"
+          },
+          {
+            "text": "will be choose",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "She wrote the book, but the pictures _ by her son.",
+        "answer": "were drawn",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "was drawn",
+            "rule": "many"
+          },
+          {
+            "text": "drew",
+            "rule": "active"
+          },
+          {
+            "text": "were drew",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "The train _ at nine, and we got on.",
+        "answer": "arrived",
+        "rule": "active",
+        "wrong": [
+          {
+            "text": "was arrived",
+            "rule": "active"
+          },
+          {
+            "text": "is arrived",
+            "rule": "active"
+          },
+          {
+            "text": "were arrived",
+            "rule": "active"
+          }
+        ]
+      },
+      {
+        "text": "Luckily, nobody _ in the accident.",
+        "answer": "was hurt",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "hurt",
+            "rule": "be"
+          },
+          {
+            "text": "were hurt",
+            "rule": "many"
+          },
+          {
+            "text": "was hurting",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "How many cookies _ last night?",
+        "answer": "were eaten",
+        "rule": "many",
+        "wrong": [
+          {
+            "text": "was eaten",
+            "rule": "many"
+          },
+          {
+            "text": "ate",
+            "rule": "active"
+          },
+          {
+            "text": "did eaten",
+            "rule": "q"
+          }
+        ]
+      },
+      {
+        "text": "The new road _ next year.",
+        "answer": "will be finished",
+        "rule": "will",
+        "wrong": [
+          {
+            "text": "will finish",
+            "rule": "active"
+          },
+          {
+            "text": "was finished",
+            "rule": "will"
+          },
+          {
+            "text": "will be finish",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "This room _ very often, so it is dusty.",
+        "answer": "isn't cleaned",
+        "rule": "neg",
+        "wrong": [
+          {
+            "text": "doesn't clean",
+            "rule": "neg"
+          },
+          {
+            "text": "aren't cleaned",
+            "rule": "many"
+          },
+          {
+            "text": "isn't cleaning",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "The driver _ by the police yesterday.",
+        "answer": "was stopped",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "stopped",
+            "rule": "be"
+          },
+          {
+            "text": "is stopped",
+            "rule": "past"
+          },
+          {
+            "text": "was stopping",
+            "rule": "third"
+          }
+        ]
+      }
+    ]
+  ],
+  "change": [
+    [
+      {
+        "task": "start",
+        "from": "Somebody stole my bike.",
+        "about": "my bike",
+        "to": [
+          "My bike was stolen."
+        ],
+        "extra": [
+          "were",
+          "stole"
+        ],
+        "rule": "past"
+      },
+      {
+        "task": "start",
+        "from": "They make these cars in Japan.",
+        "about": "these cars",
+        "to": [
+          "These cars are made in Japan."
+        ],
+        "extra": [
+          "is",
+          "make"
+        ],
+        "rule": "many"
+      },
+      {
+        "task": "start",
+        "from": "Somebody cleans the room every day.",
+        "about": "the room",
+        "to": [
+          "The room is cleaned every day."
+        ],
+        "extra": [
+          "are",
+          "cleans"
+        ],
+        "rule": "now"
+      },
+      {
+        "task": "start",
+        "from": "They built this house in 1950.",
+        "about": "this house",
+        "to": [
+          "This house was built in 1950."
+        ],
+        "extra": [
+          "were",
+          "build"
+        ],
+        "rule": "past"
+      },
+      {
+        "task": "start",
+        "from": "Somebody broke the windows.",
+        "about": "the windows",
+        "to": [
+          "The windows were broken."
+        ],
+        "extra": [
+          "was",
+          "broke"
+        ],
+        "rule": "many"
+      },
+      {
+        "task": "start",
+        "from": "They speak English here.",
+        "about": "English",
+        "to": [
+          "English is spoken here."
+        ],
+        "extra": [
+          "are",
+          "speak"
+        ],
+        "rule": "third"
+      }
+    ],
+    [
+      {
+        "task": "negative",
+        "from": "The door was locked.",
+        "to": [
+          "The door wasn't locked."
+        ],
+        "extra": [
+          "didn't",
+          "lock"
+        ],
+        "rule": "neg"
+      },
+      {
+        "task": "question",
+        "from": "These bags are made here.",
+        "to": [
+          "Are these bags made here?"
+        ],
+        "extra": [
+          "Do",
+          "make"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "question",
+        "from": "The letter was sent.",
+        "to": [
+          "Was the letter sent?"
+        ],
+        "extra": [
+          "Did",
+          "send"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "negative",
+        "from": "The rooms are cleaned every day.",
+        "to": [
+          "The rooms aren't cleaned every day."
+        ],
+        "extra": [
+          "don't",
+          "clean"
+        ],
+        "rule": "neg"
+      },
+      {
+        "task": "ask",
+        "from": "The house was built in 1950.",
+        "about": "in 1950",
+        "to": [
+          "When was the house built?"
+        ],
+        "extra": [
+          "did",
+          "build"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "ask",
+        "from": "The keys were found under the sofa.",
+        "about": "under the sofa",
+        "to": [
+          "Where were the keys found?"
+        ],
+        "extra": [
+          "did",
+          "find"
+        ],
+        "rule": "q"
+      }
+    ],
+    [
+      {
+        "task": "start",
+        "from": "My sister wrote this song.",
+        "about": "this song",
+        "to": [
+          "This song was written by my sister."
+        ],
+        "rule": "by"
+      },
+      {
+        "task": "start",
+        "from": "They will open the new school in May.",
+        "about": "the new school",
+        "to": [
+          "The new school will be opened in May."
+        ],
+        "rule": "will"
+      },
+      {
+        "task": "start",
+        "from": "They don't sell bread here.",
+        "about": "bread",
+        "to": [
+          "Bread isn't sold here."
+        ],
+        "rule": "neg"
+      },
+      {
+        "task": "start",
+        "from": "Somebody teaches the children at home.",
+        "about": "the children",
+        "to": [
+          "The children are taught at home."
+        ],
+        "rule": "many"
+      },
+      {
+        "task": "start",
+        "from": "A dog found the ring.",
+        "about": "the ring",
+        "to": [
+          "The ring was found by a dog."
+        ],
+        "rule": "by"
+      },
+      {
+        "task": "start",
+        "from": "Somebody took the photos in Rome.",
+        "about": "the photos",
+        "to": [
+          "The photos were taken in Rome."
+        ],
+        "rule": "past"
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "This cake was make by my mom.",
+        "wrong": "make",
+        "right": [
+          "made"
+        ],
+        "rule": "third"
+      },
+      {
+        "text": "The house built in 1950.",
+        "wrong": "built",
+        "right": [
+          "was built"
+        ],
+        "rule": "be"
+      },
+      {
+        "text": "These cars is made in Japan.",
+        "wrong": "is",
+        "right": [
+          "are"
+        ],
+        "rule": "many"
+      },
+      {
+        "text": "My phone was stolen yesterday.",
+        "rule": "past"
+      },
+      {
+        "text": "English is speak here.",
+        "wrong": "speak",
+        "right": [
+          "spoken"
+        ],
+        "rule": "third"
+      },
+      {
+        "text": "The picture was painted from a child.",
+        "wrong": "from",
+        "right": [
+          "by"
+        ],
+        "rule": "by"
+      }
+    ],
+    [
+      {
+        "text": "The windows was broken last night.",
+        "wrong": "was",
+        "right": [
+          "were"
+        ],
+        "rule": "many"
+      },
+      {
+        "text": "Was this song wrote by Tom?",
+        "wrong": "wrote",
+        "right": [
+          "written"
+        ],
+        "rule": "third"
+      },
+      {
+        "text": "These cookies are made with honey.",
+        "rule": "now"
+      },
+      {
+        "text": "The letter is sent yesterday.",
+        "wrong": "is",
+        "right": [
+          "was"
+        ],
+        "rule": "past"
+      },
+      {
+        "text": "My bag didn't found.",
+        "wrong": "didn't found",
+        "right": [
+          "wasn't found",
+          "hasn't been found"
+        ],
+        "rule": "neg"
+      },
+      {
+        "text": "The accident was happened at night.",
+        "wrong": "was happened",
+        "right": [
+          "happened"
+        ],
+        "rule": "active"
+      }
+    ],
+    [
+      {
+        "text": "When did this bridge built?",
+        "wrong": "did",
+        "right": [
+          "was"
+        ],
+        "rule": "q"
+      },
+      {
+        "text": "The winner will be choose tomorrow.",
+        "wrong": "choose",
+        "right": [
+          "chosen"
+        ],
+        "rule": "will"
+      },
+      {
+        "text": "The dinner was cooked by my dad.",
+        "rule": "by"
+      },
+      {
+        "text": "The bus was arrived late.",
+        "wrong": "was arrived",
+        "right": [
+          "arrived"
+        ],
+        "rule": "active"
+      },
+      {
+        "text": "Those trees planted by my grandfather.",
+        "wrong": "planted",
+        "right": [
+          "were planted"
+        ],
+        "rule": "be"
+      },
+      {
+        "text": "The tickets don't sold here.",
+        "wrong": "don't sold",
+        "right": [
+          "aren't sold"
+        ],
+        "rule": "neg"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "My new bike",
+        "lines": [
+          {
+            "text": "My old bike _ last month.",
+            "gaps": [
+              {
+                "verb": "steal",
+                "answers": [
+                  "was stolen"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "My new bike _ in Germany.",
+            "gaps": [
+              {
+                "verb": "make",
+                "answers": [
+                  "was made",
+                  "is made"
+                ],
+                "rule": "third"
+              }
+            ]
+          },
+          {
+            "text": "Bikes like this _ in many shops.",
+            "gaps": [
+              {
+                "verb": "sell",
+                "answers": [
+                  "are sold"
+                ],
+                "rule": "now"
+              }
+            ]
+          },
+          {
+            "text": "It _ to me by my grandma!",
+            "gaps": [
+              {
+                "verb": "give",
+                "answers": [
+                  "was given"
+                ],
+                "rule": "past"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Our school",
+        "lines": [
+          {
+            "text": "Our school _ in 1970.",
+            "gaps": [
+              {
+                "verb": "build",
+                "answers": [
+                  "was built"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "The rooms _ every evening.",
+            "gaps": [
+              {
+                "verb": "clean",
+                "answers": [
+                  "are cleaned"
+                ],
+                "rule": "now"
+              }
+            ]
+          },
+          {
+            "text": "Lunch _ at one o'clock every day.",
+            "gaps": [
+              {
+                "verb": "serve",
+                "answers": [
+                  "is served"
+                ],
+                "rule": "now"
+              }
+            ]
+          },
+          {
+            "text": "The pictures on the walls _ by the children last year.",
+            "gaps": [
+              {
+                "verb": "paint",
+                "answers": [
+                  "were painted"
+                ],
+                "rule": "many"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Where is my package?",
+        "lines": [
+          {
+            "text": "— Hi. My package _ last week, but it isn't here.",
+            "gaps": [
+              {
+                "verb": "send",
+                "answers": [
+                  "was sent"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "— Let me check. It _ to your neighbor yesterday.",
+            "gaps": [
+              {
+                "verb": "give",
+                "answers": [
+                  "was given"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "— Really? Nobody _ me!",
+            "gaps": [
+              {
+                "verb": "tell",
+                "answers": [
+                  "told"
+                ],
+                "rule": "active"
+              }
+            ]
+          },
+          {
+            "text": "— Sorry about that. Next time you _ a message.",
+            "gaps": [
+              {
+                "verb": "send",
+                "answers": [
+                  "will be sent"
+                ],
+                "rule": "will"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Where is the cake?",
+        "lines": [
+          {
+            "text": "— Where is the cake? — It _ last night!",
+            "gaps": [
+              {
+                "verb": "eat",
+                "answers": [
+                  "was eaten"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "— It _ by me!",
+            "gaps": [
+              {
+                "verb": "not / eat",
+                "answers": [
+                  "wasn't eaten",
+                  "hasn't been eaten"
+                ],
+                "rule": "neg"
+              }
+            ]
+          },
+          {
+            "text": "— This morning the empty box _ under the table.",
+            "gaps": [
+              {
+                "verb": "find",
+                "answers": [
+                  "was found"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "— Look at the happy dog! It _ the cake!",
+            "gaps": [
+              {
+                "verb": "eat",
+                "answers": [
+                  "ate",
+                  "has eaten"
+                ],
+                "rule": "active"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A famous picture",
+        "lines": [
+          {
+            "text": "This picture _ in 1889.",
+            "gaps": [
+              {
+                "verb": "paint",
+                "answers": [
+                  "was painted"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "It _ by many people every day.",
+            "gaps": [
+              {
+                "verb": "see",
+                "answers": [
+                  "is seen"
+                ],
+                "rule": "now"
+              }
+            ]
+          },
+          {
+            "text": "One night it _ from the museum.",
+            "gaps": [
+              {
+                "verb": "steal",
+                "answers": [
+                  "was stolen"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "Luckily, it _ a week later.",
+            "gaps": [
+              {
+                "verb": "find",
+                "answers": [
+                  "was found"
+                ],
+                "rule": "past"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The canceled flight",
+        "lines": [
+          {
+            "text": "— Excuse me, why aren't we leaving? — All flights _ this morning.",
+            "gaps": [
+              {
+                "verb": "cancel",
+                "answers": [
+                  "were canceled",
+                  "were cancelled",
+                  "have been canceled"
+                ],
+                "rule": "many"
+              }
+            ]
+          },
+          {
+            "text": "— Oh no! Why _ we told earlier?",
+            "gaps": [
+              {
+                "verb": "not / be",
+                "answers": [
+                  "weren't"
+                ],
+                "rule": "neg"
+              }
+            ]
+          },
+          {
+            "text": "— We are sorry. Your hotel _ by the airline tonight.",
+            "gaps": [
+              {
+                "verb": "pay for",
+                "answers": [
+                  "will be paid for"
+                ],
+                "rule": "will"
+              }
+            ]
+          },
+          {
+            "text": "— And my bags? — They _ to the hotel in an hour.",
+            "gaps": [
+              {
+                "verb": "bring",
+                "answers": [
+                  "will be brought"
+                ],
+                "rule": "will"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "The old hotel",
+        "lines": [
+          {
+            "text": "The hotel _ a hundred years ago.",
+            "gaps": [
+              {
+                "verb": "build",
+                "answers": [
+                  "was built"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "It _ for many years, and the rooms were empty.",
+            "gaps": [
+              {
+                "verb": "not / use",
+                "answers": [
+                  "wasn't used",
+                  "hadn't been used"
+                ],
+                "rule": "neg"
+              }
+            ]
+          },
+          {
+            "text": "Last year a young family _ it.",
+            "gaps": [
+              {
+                "verb": "buy",
+                "answers": [
+                  "bought"
+                ],
+                "rule": "active"
+              }
+            ]
+          },
+          {
+            "text": "Next summer it _ again!",
+            "gaps": [
+              {
+                "verb": "open",
+                "answers": [
+                  "will be opened",
+                  "will open"
+                ],
+                "rule": "will"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The museum",
+        "lines": [
+          {
+            "text": "— Two pictures _ from the museum last night.",
+            "gaps": [
+              {
+                "verb": "steal",
+                "answers": [
+                  "were stolen"
+                ],
+                "rule": "many"
+              }
+            ]
+          },
+          {
+            "text": "— Somebody _ a window and climbed in.",
+            "gaps": [
+              {
+                "verb": "break",
+                "answers": [
+                  "broke",
+                  "had broken"
+                ],
+                "rule": "active"
+              }
+            ]
+          },
+          {
+            "text": "— The thieves _ by a neighbor, and she called the police.",
+            "gaps": [
+              {
+                "verb": "see",
+                "answers": [
+                  "were seen"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "— The pictures _ back to the museum tomorrow.",
+            "gaps": [
+              {
+                "verb": "bring",
+                "answers": [
+                  "will be brought"
+                ],
+                "rule": "will"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Somebody took my bike",
+        "lines": [
+          {
+            "text": "— What happened? — My bike _ last night!",
+            "gaps": [
+              {
+                "verb": "steal",
+                "answers": [
+                  "was stolen"
+                ],
+                "rule": "past"
+              }
+            ]
+          },
+          {
+            "text": "— That sucks! _ it locked?",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "Was"
+                ],
+                "rule": "q"
+              }
+            ]
+          },
+          {
+            "text": "— Yes, but the lock _.",
+            "gaps": [
+              {
+                "verb": "break",
+                "answers": [
+                  "was broken"
+                ],
+                "rule": "third"
+              }
+            ]
+          },
+          {
+            "text": "— Did you call the police? — Yes. They _ two other bikes this morning.",
+            "gaps": [
+              {
+                "verb": "find",
+                "answers": [
+                  "found"
+                ],
+                "rule": "active"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

@@ -1,0 +1,236 @@
+[
+  {
+    "id": "6401",
+    "ukrainian": "збиратися, мати намір (розмовне від going to)",
+    "english": "gonna",
+    "alternatives": [
+      "going to"
+    ],
+    "phrases": [
+      "I'm gonna call you later.",
+      "What are you gonna do?",
+      "It's gonna rain.",
+      "We're gonna be late!",
+      "She's not gonna like this.",
+      "Are you gonna eat that?"
+    ],
+    "meaning": "“Going to”, said quickly. Good for friends and messages, not for a work email."
+  },
+  {
+    "id": "6402",
+    "ukrainian": "хотіти (розмовне від want to)",
+    "english": "wanna",
+    "alternatives": [
+      "want to"
+    ],
+    "phrases": [
+      "Do you wanna come with us?",
+      "I don't wanna go to bed.",
+      "Wanna watch a movie?",
+      "I just wanna sleep.",
+      "What do you wanna eat?",
+      "You don't wanna know."
+    ],
+    "meaning": "“Want to”, said quickly. Not with he or she: “she wants to”. Good for friends, not for a work email."
+  },
+  {
+    "id": "6403",
+    "ukrainian": "мусити, треба (розмовне від have got to)",
+    "english": "gotta",
+    "alternatives": [
+      "have to"
+    ],
+    "phrases": [
+      "I gotta go.",
+      "You gotta see this!",
+      "We gotta leave now.",
+      "Sorry, I gotta take this call.",
+      "You gotta be kidding!",
+      "I gotta get up at five tomorrow."
+    ],
+    "meaning": "“Have to”, said quickly. Good for friends and messages, not for a work email."
+  },
+  {
+    "id": "6404",
+    "ukrainian": "ніби, трохи (розмовне від kind of)",
+    "english": "kinda",
+    "alternatives": [
+      "kind of"
+    ],
+    "phrases": [
+      "I'm kinda tired.",
+      "It's kinda cold in here.",
+      "He's kinda cute.",
+      "I kinda like it.",
+      "That was kinda weird.",
+      "She looks kinda sad today."
+    ],
+    "meaning": "“Kind of”, said quickly: a little. Good for friends, not for a work email."
+  },
+  {
+    "id": "6405",
+    "ukrainian": "не знаю (розмовне від don't know)",
+    "english": "dunno",
+    "alternatives": [
+      "don't know"
+    ],
+    "phrases": [
+      "I dunno, maybe later.",
+      "Dunno. Ask Tom.",
+      "I dunno what to wear.",
+      "Where's the remote? Dunno.",
+      "I dunno why she left.",
+      "I dunno, it looks fine to me."
+    ],
+    "meaning": "“Don't know”, said quickly. Only for friends: it can sound rude."
+  },
+  {
+    "id": "6406",
+    "ukrainian": "дай-но мені (розмовне від let me)",
+    "english": "lemme",
+    "alternatives": [
+      "let me"
+    ],
+    "phrases": [
+      "Lemme see.",
+      "Lemme think about it.",
+      "Lemme help you with that.",
+      "Lemme check my phone.",
+      "Wait, lemme finish!",
+      "Lemme ask my mom."
+    ],
+    "meaning": "“Let me”, said quickly. Only for friends and messages."
+  },
+  {
+    "id": "6407",
+    "ukrainian": "дай мені (розмовне від give me)",
+    "english": "gimme",
+    "alternatives": [
+      "give me"
+    ],
+    "phrases": [
+      "Gimme a minute.",
+      "Gimme your hand.",
+      "Gimme that!",
+      "Gimme a call tomorrow.",
+      "Come on, gimme a chance.",
+      "Gimme five!"
+    ],
+    "meaning": "“Give me”, said quickly. Only for family and close friends: it can sound rude."
+  },
+  {
+    "id": "6408",
+    "ukrainian": "ага; так (розмовне)",
+    "english": "yeah",
+    "phrases": [
+      "Yeah, sure.",
+      "Yeah, I know.",
+      "Oh yeah, I forgot.",
+      "Yeah, that's fine.",
+      "Yeah, why not?",
+      "Do you like it? Yeah!"
+    ],
+    "meaning": "It is a relaxed “yes”. Friends say it all the time."
+  },
+  {
+    "id": "6409",
+    "ukrainian": "ні (розмовне)",
+    "english": "nope",
+    "phrases": [
+      "Nope, not yet.",
+      "Is he home? Nope.",
+      "Nope, never heard of it.",
+      "Any questions? Nope.",
+      "Are you ready? Nope!",
+      "Nope, that's not mine."
+    ],
+    "meaning": "It is a relaxed “no”."
+  },
+  {
+    "id": "6410",
+    "ukrainian": "купа, багато (розмовне)",
+    "english": "a bunch of",
+    "alternatives": [
+      "lots of"
+    ],
+    "phrases": [
+      "I have a bunch of things to do.",
+      "There's a bunch of people outside.",
+      "She sent me a bunch of photos.",
+      "I bought a bunch of stuff.",
+      "We tried a bunch of times.",
+      "A bunch of us are going to the beach."
+    ],
+    "meaning": "It means “a lot of”."
+  },
+  {
+    "id": "6411",
+    "ukrainian": "буквально; просто (для підсилення)",
+    "english": "literally",
+    "phrases": [
+      "I literally just got home.",
+      "It's literally two minutes away.",
+      "I was literally shaking.",
+      "There's literally nothing to eat.",
+      "She literally ran out of the room.",
+      "I literally can't move."
+    ],
+    "meaning": "People use it to make a sentence stronger."
+  },
+  {
+    "id": "6412",
+    "ukrainian": "ну добре (зміна теми); все одно",
+    "english": "anyway",
+    "phrases": [
+      "Anyway, how are you?",
+      "Anyway, I should go.",
+      "It was raining, but we went anyway.",
+      "Thanks anyway!",
+      "Anyway, back to work.",
+      "I don't need it anyway."
+    ],
+    "meaning": "It changes the topic or ends a conversation."
+  },
+  {
+    "id": "6413",
+    "ukrainian": "мабуть; ну, напевно",
+    "english": "I guess",
+    "phrases": [
+      "I guess you're right.",
+      "I guess so.",
+      "I guess we should go.",
+      "He's not coming, I guess.",
+      "I guess I was wrong.",
+      "It's OK, I guess."
+    ],
+    "meaning": "You think so, but you aren't completely sure or happy about it."
+  },
+  {
+    "id": "6414",
+    "ukrainian": "тобто, я маю на увазі",
+    "english": "I mean",
+    "phrases": [
+      "I mean, it's not bad.",
+      "She's nice. I mean, really nice.",
+      "On Monday. No, I mean Tuesday.",
+      "I mean, who doesn't like pizza?",
+      "It's far. I mean, two hours by car.",
+      "Look at her. I mean the girl in red."
+    ],
+    "meaning": "You correct yourself or explain more."
+  },
+  {
+    "id": "6415",
+    "ukrainian": "ви (звертання до друзів)",
+    "english": "you guys",
+    "phrases": [
+      "What are you guys doing?",
+      "Are you guys hungry?",
+      "Hey, you guys!",
+      "I miss you guys.",
+      "Do you guys live here?",
+      "Thank you guys so much!"
+    ],
+    "meaning": "It is for a group of friends: men, women or both."
+  }
+]

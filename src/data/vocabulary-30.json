@@ -1,0 +1,648 @@
+[
+  {
+    "id": "6142",
+    "ukrainian": "надійний",
+    "english": "reliable",
+    "phrases": [
+      "She is a reliable friend.",
+      "My old car is still reliable.",
+      "We need a reliable babysitter.",
+      "The bus here isn't very reliable.",
+      "He is always on time. He's so reliable!",
+      "Is this website reliable?"
+    ]
+  },
+  {
+    "id": "6143",
+    "ukrainian": "щедрий",
+    "english": "generous",
+    "phrases": [
+      "My aunt is very generous.",
+      "That's very generous of you!",
+      "He was generous with his time.",
+      "She made a generous gift to the school.",
+      "The cook gives generous portions.",
+      "You are too generous!"
+    ]
+  },
+  {
+    "id": "6144",
+    "ukrainian": "егоїстичний",
+    "english": "selfish",
+    "phrases": [
+      "Don't be so selfish!",
+      "He is selfish and never shares.",
+      "It was selfish to eat the whole cake.",
+      "She made a selfish decision.",
+      "I felt selfish, so I gave him half.",
+      "Selfish people have few friends."
+    ]
+  },
+  {
+    "id": "6145",
+    "ukrainian": "заздрісний; ревнивий",
+    "english": "jealous",
+    "phrases": [
+      "I'm jealous of your new bike!",
+      "The dog gets jealous when I hug the cat.",
+      "He was jealous of his brother.",
+      "Are you jealous?",
+      "She has a jealous boyfriend.",
+      "Don't be jealous. You'll get one too."
+    ]
+  },
+  {
+    "id": "6146",
+    "ukrainian": "амбітний, цілеспрямований",
+    "english": "ambitious",
+    "phrases": [
+      "She is ambitious and works hard.",
+      "It's an ambitious plan.",
+      "He is young and ambitious.",
+      "I'm not very ambitious. I just like my job.",
+      "Our team has ambitious goals.",
+      "An ambitious student never stops learning."
+    ]
+  },
+  {
+    "id": "6147",
+    "ukrainian": "нетерплячий",
+    "english": "impatient",
+    "phrases": [
+      "Don't be so impatient!",
+      "The children were getting impatient.",
+      "He is impatient with slow drivers.",
+      "I was impatient to open my present.",
+      "The impatient customer left.",
+      "I get impatient when I wait in line."
+    ]
+  },
+  {
+    "id": "6148",
+    "ukrainian": "упертий",
+    "english": "stubborn",
+    "phrases": [
+      "My brother is very stubborn.",
+      "The donkey is stubborn and won't move.",
+      "She is too stubborn to ask for help.",
+      "Don't be stubborn. Take an umbrella!",
+      "He has always been stubborn.",
+      "I have a stubborn cat."
+    ]
+  },
+  {
+    "id": "6149",
+    "ukrainian": "чутливий, вразливий",
+    "english": "sensitive",
+    "phrases": [
+      "She is sensitive and cries easily.",
+      "I have sensitive skin.",
+      "He is sensitive about his ears.",
+      "Dogs have very sensitive noses.",
+      "My teeth are sensitive to cold.",
+      "Be kind. He is a sensitive boy."
+    ]
+  },
+  {
+    "id": "6150",
+    "ukrainian": "розсудливий",
+    "english": "sensible",
+    "phrases": [
+      "That's a sensible idea.",
+      "Wear sensible shoes for the walk.",
+      "She is a sensible girl.",
+      "Be sensible and go to bed early.",
+      "It was sensible to wait for the rain to stop.",
+      "He gave me some sensible advice."
+    ]
+  },
+  {
+    "id": "6151",
+    "ukrainian": "який любить командувати",
+    "english": "bossy",
+    "phrases": [
+      "My older sister is bossy.",
+      "Don't be so bossy!",
+      "He gets bossy when we play.",
+      "She is a little bossy, but she's kind.",
+      "My bossy cat wakes me up at five.",
+      "Nobody likes a bossy friend."
+    ]
+  },
+  {
+    "id": "6152",
+    "ukrainian": "балакучий",
+    "english": "talkative",
+    "phrases": [
+      "The taxi driver was very talkative.",
+      "She is shy at school but talkative at home.",
+      "My talkative neighbor told me everything.",
+      "You're not very talkative today.",
+      "He gets talkative after dinner.",
+      "The class was too talkative."
+    ]
+  },
+  {
+    "id": "6153",
+    "ukrainian": "вірний, відданий",
+    "english": "loyal",
+    "phrases": [
+      "Dogs are loyal animals.",
+      "He is a loyal friend.",
+      "She stayed loyal to her team.",
+      "The café has many loyal customers.",
+      "The knight was loyal to the king.",
+      "A loyal friend tells you the truth."
+    ]
+  },
+  {
+    "id": "6154",
+    "ukrainian": "пропонувати (ідею)",
+    "english": "suggest",
+    "phrases": [
+      "I suggest a short break.",
+      "She suggested going to the beach.",
+      "What do you suggest?",
+      "He suggested a better plan.",
+      "Can you suggest a good movie?",
+      "I suggest that we leave early."
+    ]
+  },
+  {
+    "id": "6155",
+    "ukrainian": "пропозиція (ідея)",
+    "english": "suggestion",
+    "phrases": [
+      "Can I make a suggestion?",
+      "That's a great suggestion!",
+      "Do you have any suggestions?",
+      "We followed her suggestion.",
+      "His suggestion was to wait.",
+      "It was only a suggestion."
+    ]
+  },
+  {
+    "id": "6156",
+    "ukrainian": "рекомендувати",
+    "english": "recommend",
+    "phrases": [
+      "Can you recommend a good restaurant?",
+      "I recommend the soup.",
+      "My teacher recommended this book.",
+      "The doctor recommended a week of rest.",
+      "Which phone do you recommend?",
+      "I don't recommend this hotel."
+    ]
+  },
+  {
+    "id": "6157",
+    "ukrainian": "не погоджуватися",
+    "english": "disagree",
+    "phrases": [
+      "I disagree with you.",
+      "We often disagree about music.",
+      "They disagree on the price.",
+      "I'm sorry, but I disagree.",
+      "My parents never disagree in front of us.",
+      "You can disagree and still be friends."
+    ]
+  },
+  {
+    "id": "6158",
+    "ukrainian": "звинувачувати",
+    "english": "blame",
+    "phrases": [
+      "Don't blame me!",
+      "He blamed the dog for the mess.",
+      "I don't blame you for being angry.",
+      "She always blames her brother.",
+      "They blamed the weather for the delay.",
+      "Nobody is blaming you."
+    ]
+  },
+  {
+    "id": "6159",
+    "ukrainian": "визнавати, зізнаватися",
+    "english": "admit",
+    "phrases": [
+      "I admit it was my fault.",
+      "He admitted that he was wrong.",
+      "She never admits her mistakes.",
+      "I have to admit, the cake is good.",
+      "He admitted breaking the window.",
+      "Just admit it!"
+    ]
+  },
+  {
+    "id": "6160",
+    "ukrainian": "критикувати",
+    "english": "criticize",
+    "british": [
+      "criticise"
+    ],
+    "phrases": [
+      "My brother criticizes everything I do.",
+      "Don't criticize her cooking.",
+      "He was criticized for the decision.",
+      "It's easy to criticize.",
+      "She criticized my plan, but she was right.",
+      "Try to help, not to criticize."
+    ]
+  },
+  {
+    "id": "6161",
+    "ukrainian": "попереджати, застерігати",
+    "english": "warn",
+    "phrases": [
+      "I warned you!",
+      "They warned us about the storm.",
+      "She warned him not to touch the stove.",
+      "The sign warns people about the dog.",
+      "I must warn you, the soup is very hot.",
+      "Nobody warned me."
+    ]
+  },
+  {
+    "id": "6162",
+    "ukrainian": "наполягати",
+    "english": "insist",
+    "phrases": [
+      "I'll pay. I insist!",
+      "She insisted on helping us.",
+      "He insists that he is right.",
+      "My grandma insisted that I eat more.",
+      "If you insist, I'll take another piece.",
+      "They insisted on a window seat."
+    ]
+  },
+  {
+    "id": "6163",
+    "ukrainian": "поважати; повага",
+    "english": "respect",
+    "phrases": [
+      "I respect your opinion.",
+      "We should respect older people.",
+      "He has a lot of respect for his teacher.",
+      "Please respect the rules.",
+      "She treats everyone with respect.",
+      "You have to earn respect."
+    ]
+  },
+  {
+    "id": "6164",
+    "ukrainian": "поводитися",
+    "english": "behave",
+    "phrases": [
+      "The children behaved very well.",
+      "Behave yourself!",
+      "He behaves like a baby.",
+      "The dog doesn't know how to behave.",
+      "She behaved strangely yesterday.",
+      "How did they behave at the party?"
+    ]
+  },
+  {
+    "id": "6165",
+    "ukrainian": "поведінка",
+    "english": "behavior",
+    "british": [
+      "behaviour"
+    ],
+    "phrases": [
+      "His behavior surprised everyone.",
+      "The teacher talked to us about our behavior.",
+      "Good behavior is important.",
+      "She studies the behavior of wolves.",
+      "I don't understand his behavior.",
+      "The puppy's behavior is getting better."
+    ]
+  },
+  {
+    "id": "6166",
+    "ukrainian": "ставлення",
+    "english": "attitude",
+    "phrases": [
+      "She has a positive attitude.",
+      "I like your attitude!",
+      "His attitude to work is great.",
+      "You need to change your attitude.",
+      "People's attitudes have changed.",
+      "A good attitude helps when things go wrong."
+    ]
+  },
+  {
+    "id": "6167",
+    "ukrainian": "особистість, вдача",
+    "english": "personality",
+    "phrases": [
+      "She has a warm personality.",
+      "The twins have different personalities.",
+      "My cat has a strong personality.",
+      "He has the perfect personality for this job.",
+      "Your clothes show your personality.",
+      "I like her personality."
+    ]
+  },
+  {
+    "id": "6168",
+    "ukrainian": "якщо не; хіба що",
+    "english": "unless",
+    "phrases": [
+      "You can't go in unless you have a ticket.",
+      "We'll be late unless we hurry.",
+      "I won't tell him unless he asks.",
+      "Unless it rains, we'll eat outside.",
+      "Don't call me unless it's important.",
+      "She never sings unless she's happy."
+    ]
+  },
+  {
+    "id": "6169",
+    "ukrainian": "вплив, наслідок",
+    "english": "effect",
+    "phrases": [
+      "The medicine had no effect.",
+      "Music has a good effect on me.",
+      "What are the effects of too little sleep?",
+      "The change had an immediate effect.",
+      "Too much sun has bad effects on your skin.",
+      "The movie has great special effects."
+    ]
+  },
+  {
+    "id": "6170",
+    "ukrainian": "спричиняти, викликати",
+    "english": "cause",
+    "phrases": [
+      "What caused the fire?",
+      "The snow caused a lot of problems.",
+      "What did you say to cause this?",
+      "Sugar can cause problems with your teeth.",
+      "The storm caused a delay.",
+      "He didn't want to cause trouble."
+    ]
+  },
+  {
+    "id": "6171",
+    "ukrainian": "неправильно зрозуміти",
+    "english": "misunderstand",
+    "phrases": [
+      "I think you misunderstood me.",
+      "Don't misunderstand me. I like the idea.",
+      "He misunderstood the question.",
+      "It's easy to misunderstand a short message.",
+      "I'm sorry, I misunderstood.",
+      "She often misunderstands my jokes."
+    ]
+  },
+  {
+    "id": "6172",
+    "ukrainian": "плітки; пліткувати",
+    "english": "gossip",
+    "phrases": [
+      "I don't listen to gossip.",
+      "They gossip about everyone.",
+      "It's just gossip.",
+      "She loves gossip.",
+      "Stop gossiping and help me!",
+      "The whole office was full of gossip."
+    ]
+  },
+  {
+    "id": "6173",
+    "ukrainian": "чутка",
+    "english": "rumor",
+    "british": [
+      "rumour"
+    ],
+    "phrases": [
+      "It's only a rumor.",
+      "I heard a rumor about the new teacher.",
+      "The rumor isn't true.",
+      "Who started this rumor?",
+      "There is a rumor that the school will close.",
+      "Rumors spread fast."
+    ]
+  },
+  {
+    "id": "6174",
+    "ukrainian": "привабливий",
+    "english": "attractive",
+    "phrases": [
+      "She is an attractive woman.",
+      "The price is very attractive.",
+      "The city center is old and attractive.",
+      "He looks attractive in that suit.",
+      "They made me an attractive offer.",
+      "Bright flowers are attractive to bees."
+    ]
+  },
+  {
+    "id": "6175",
+    "ukrainian": "комплімент",
+    "english": "compliment",
+    "phrases": [
+      "Thanks for the compliment!",
+      "He gave me a nice compliment.",
+      "I take that as a compliment.",
+      "She got a lot of compliments on her dress.",
+      "That was a strange compliment.",
+      "Compliments make people smile."
+    ]
+  },
+  {
+    "id": "6176",
+    "ukrainian": "інакше, а то",
+    "english": "otherwise",
+    "phrases": [
+      "Hurry up; otherwise, we'll be late.",
+      "Take a coat. Otherwise, you'll be cold.",
+      "Write it down; otherwise, you'll forget.",
+      "The soup was salty, but otherwise it was a good meal.",
+      "I had to run; otherwise, I would have missed the bus.",
+      "Eat something now. Otherwise, you'll be hungry later."
+    ]
+  },
+  {
+    "id": "6177",
+    "ukrainian": "який дратує",
+    "english": "annoying",
+    "phrases": [
+      "That noise is so annoying!",
+      "My little brother can be really annoying.",
+      "It's annoying when the bus is late.",
+      "What an annoying song!",
+      "These ads are annoying.",
+      "I have an annoying cough."
+    ]
+  },
+  {
+    "id": "6178",
+    "ukrainian": "незручний, ніяковий (про ситуацію)",
+    "english": "awkward",
+    "phrases": [
+      "That was so awkward!",
+      "There was an awkward silence.",
+      "I feel awkward at parties.",
+      "It's awkward to ask for money.",
+      "We had an awkward conversation.",
+      "He gave me an awkward hug."
+    ]
+  },
+  {
+    "id": "6179",
+    "ukrainian": "очевидний",
+    "english": "obvious",
+    "phrases": [
+      "The answer is obvious.",
+      "It's obvious that she likes you.",
+      "Isn't it obvious?",
+      "He made an obvious mistake.",
+      "It was obvious that he was tired.",
+      "There's no obvious reason."
+    ]
+  },
+  {
+    "id": "6180",
+    "ukrainian": "безперечно, обов'язково",
+    "english": "definitely",
+    "phrases": [
+      "I'll definitely come.",
+      "This is definitely the right house.",
+      "You should definitely try it.",
+      "It's definitely not my fault.",
+      "Are you coming? Definitely!",
+      "She's definitely older than me."
+    ]
+  },
+  {
+    "id": "6181",
+    "ukrainian": "схоже; як кажуть",
+    "english": "apparently",
+    "phrases": [
+      "Apparently, they broke up.",
+      "The store is closed, apparently.",
+      "Apparently, it's going to snow.",
+      "He's moving to London, apparently.",
+      "Apparently, nobody told her.",
+      "I was wrong, apparently."
+    ]
+  },
+  {
+    "id": "6182",
+    "ukrainian": "саме так; рівно, точно",
+    "english": "exactly",
+    "phrases": [
+      "Exactly! That's what I said.",
+      "It's exactly six o'clock.",
+      "What exactly do you mean?",
+      "That's exactly what I need.",
+      "She looks exactly like her mom.",
+      "I don't know exactly where it is."
+    ]
+  },
+  {
+    "id": "6183",
+    "ukrainian": "вередливий, перебірливий",
+    "english": "picky",
+    "phrases": [
+      "My son is a picky eater.",
+      "Don't be so picky!",
+      "The cat is picky about her food.",
+      "I'm not picky. Any seat is fine.",
+      "She's picky about shoes.",
+      "He's too picky to find a girlfriend."
+    ]
+  },
+  {
+    "id": "6184",
+    "ukrainian": "з мінливим настроєм",
+    "english": "moody",
+    "phrases": [
+      "My sister is so moody!",
+      "He gets moody when he's hungry.",
+      "Teenagers can be moody.",
+      "Why are you so moody today?",
+      "I'm moody before my first coffee.",
+      "Our cat is old and moody."
+    ]
+  },
+  {
+    "id": "6185",
+    "ukrainian": "товариський",
+    "english": "outgoing",
+    "phrases": [
+      "She's outgoing and has a lot of friends.",
+      "I'm not very outgoing.",
+      "We need someone outgoing for this job.",
+      "My brother is more outgoing than me.",
+      "He was shy, but now he's really outgoing.",
+      "Your dog is so outgoing!"
+    ]
+  },
+  {
+    "id": "6186",
+    "ukrainian": "роздратований (коли щось не виходить)",
+    "english": "frustrated",
+    "phrases": [
+      "I'm so frustrated with this computer!",
+      "She got frustrated and gave up.",
+      "He was frustrated because nobody listened.",
+      "Don't get frustrated. It takes time.",
+      "I get frustrated when I can't find the right word.",
+      "You sound frustrated. What's wrong?"
+    ]
+  },
+  {
+    "id": "6187",
+    "ukrainian": "спантеличений",
+    "english": "confused",
+    "phrases": [
+      "I'm confused. Which bus do we take?",
+      "He looked confused.",
+      "The map got us even more confused.",
+      "She was confused by the question.",
+      "Sorry, I got confused with the dates.",
+      "Now I'm totally confused!"
+    ]
+  },
+  {
+    "id": "6188",
+    "ukrainian": "недолік, мінус",
+    "english": "downside",
+    "phrases": [
+      "What's the downside?",
+      "The only downside is the price.",
+      "The downside of this job is the early start.",
+      "Every plan has a downside.",
+      "It's a great apartment. The downside is the noise.",
+      "I can't see any downside."
+    ]
+  },
+  {
+    "id": "6189",
+    "ukrainian": "суворий",
+    "english": "strict",
+    "phrases": [
+      "My parents are pretty strict.",
+      "Our teacher is strict but fair.",
+      "The rules are very strict.",
+      "She's strict about bedtime.",
+      "His first boss was really strict.",
+      "They have strict rules about phones."
+    ]
+  },
+  {
+    "id": "6190",
+    "ukrainian": "безладний, неохайний",
+    "english": "messy",
+    "phrases": [
+      "My room is so messy!",
+      "Sorry, the house is a little messy.",
+      "He's a messy eater.",
+      "Her handwriting is messy.",
+      "The kitchen got messy when we baked.",
+      "Why is your desk always messy?"
+    ]
+  }
+]

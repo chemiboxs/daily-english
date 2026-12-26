@@ -1,6 +1,7 @@
-import { IrregularVerb, ListEntry, MixUp, Mode, Word } from './types/vocabulary';
+import { IrregularVerb, Letter, ListEntry, MixUp, Mode, PrepositionGroup, ShadowText, TalkSet, Word } from './types/vocabulary';
+import { StudyLevel } from './levels';
 import { STAGES } from './topics';
-import { parseDictionary } from './utils/dictionarySchema';
+import { getDictionaryName, parseDictionary } from './utils/dictionarySchema';
 
 interface DictionaryInfo {
   name: string;
@@ -8,41 +9,47 @@ interface DictionaryInfo {
   label: string;
   /** Name shown to the learner: "Family, numbers, colors", "Funny pictures". */
   title: string;
-  /** Its number among the lists of the same kind. Missing if the list has no topic in topics.ts. */
+  /** Its number in topics.ts and in the file name, not shown. Missing if the list has no topic in topics.ts. */
   number?: number;
+  level: StudyLevel;
   ids: string[];
 }
 
 export type Dictionary = DictionaryInfo &
-  ({ mode: 'words' | 'phrases'; items: Word[] } | { mode: 'irregular'; items: IrregularVerb[] } | { mode: 'mixups'; items: MixUp[] });
+  ({ mode: 'words' | 'phrases'; items: Word[] } | { mode: 'letters'; items: Letter[] } | { mode: 'shadowing'; items: ShadowText[] } | { mode: 'irregular'; items: IrregularVerb[] } | { mode: 'mixups'; items: MixUp[] } | { mode: 'talk'; items: TalkSet[] } | { mode: 'prepositions'; items: PrepositionGroup[] });
 
 /** "idioms 3.phrases" -> "idioms 3", "verbs.irreg.2" -> "verbs 2" */
 const getLabel = (name: string): string =>
   name.replace(/\.phrases$/, '').replace(/\.irreg(?:\.(\d+))?$/, (_, n) => (n ? ` ${n}` : ''));
 
-const getTitle = (label: string): { title: string; number?: number } => {
+const getTitle = (label: string): Pick<DictionaryInfo, 'title' | 'number' | 'level'> => {
   const [, kind, digits] = /^(.*) (\d+)$/.exec(label) ?? [];
   const number = Number(digits);
-  const topic = STAGES.find(stage => stage.label === kind && number in stage.topics)?.topics[number];
-  return topic ? { title: topic, number } : { title: label[0].toUpperCase() + label.slice(1) };
+  const stage = STAGES.find(stage => stage.label === kind && number in stage.topics);
+  if (!stage) return { title: label[0].toUpperCase() + label.slice(1), level: 'A1' };
+  const level = typeof stage.level === 'string' ? stage.level : stage.level[number];
+  if (!level) console.error(`${label} has no level in topics.ts`);
+  return { title: stage.topics[number], number, level: level ?? 'A1' };
 };
 
-/** "1. Family, numbers, colors" */
-export const getFullTitle = ({ number, title }: Dictionary): string => (number ? `${number}. ${title}` : title);
-
-const files = import.meta.glob<unknown>('./data/*.json', { eager: true, import: 'default' });
+const files = import.meta.glob<unknown>(['./data/*.json', './withheld/shadowing-*.json'], { eager: true, import: 'default' });
 
 export const dictionaries: Dictionary[] = Object.entries(files)
   .flatMap(([path, data]): Dictionary[] => {
-    const name = path.replace(/^.*\//, '').replace(/\.json$/, '');
+    const file = path.replace(/^.*\//, '');
+    const name = getDictionaryName(file);
     const parsed = parseDictionary(name, data);
     if (!parsed) return [];
-    if (parsed.problems.length > 0) console.error(`Problems in ${name}.json:`, parsed.problems);
+    if (parsed.problems.length > 0) console.error(`Problems in ${file}:`, parsed.problems);
     if (parsed.items.length === 0) return [];
     const label = getLabel(name);
     const info = { name, label, ...getTitle(label), ids: parsed.items.map(item => item.id) };
+    if (parsed.mode === 'letters') return [{ ...info, mode: parsed.mode, items: parsed.items }];
+    if (parsed.mode === 'shadowing') return [{ ...info, mode: parsed.mode, items: parsed.items }];
     if (parsed.mode === 'irregular') return [{ ...info, mode: parsed.mode, items: parsed.items }];
     if (parsed.mode === 'mixups') return [{ ...info, mode: parsed.mode, items: parsed.items }];
+    if (parsed.mode === 'prepositions') return [{ ...info, mode: parsed.mode, items: parsed.items }];
+    if (parsed.mode === 'talk') return [{ ...info, mode: parsed.mode, items: parsed.items }];
     return [{ ...info, mode: parsed.mode, items: parsed.items }];
   })
   .sort((a, b) => a.name.localeCompare(b.name, 'en', { numeric: true }));
@@ -58,7 +65,7 @@ export const getListEntries = (dictionary: Dictionary): ListEntry[] => {
       phrases: [...(verb.examples?.base ?? []), ...(verb.examples?.past ?? []), ...(verb.examples?.participle ?? [])],
     }));
   }
-  if (dictionary.mode === 'mixups') {
+  if (dictionary.mode === 'mixups' || dictionary.mode === 'prepositions') {
     return dictionary.items.map(({ id, tip, words }) => ({
       id,
       tip,
@@ -67,6 +74,15 @@ export const getListEntries = (dictionary: Dictionary): ListEntry[] => {
       phrases: words.flatMap(word => word.phrases.slice(0, 2)),
     }));
   }
+  if (dictionary.mode === 'talk') {
+    return dictionary.items.map(({ id, items }) => ({
+      id,
+      ukrainian: items.map(talk => talk.ukrainian).join(' / '),
+      english: items.map(talk => talk.english).join(' / '),
+      phrases: items.flatMap(talk => talk.talks.slice(0, 2).map(({ reply }) => reply)),
+    }));
+  }
+  if (dictionary.mode === 'shadowing') return dictionary.items.map(({ id, english, ukrainian }) => ({ id, english, ukrainian }));
   return dictionary.items;
 };
 
@@ -83,12 +99,12 @@ export const getGroups = (mode: Mode): { name: string; dictionaries: Dictionary[
   );
 };
 
-/** Every entry of a mode with its source. An id that occurs in several dictionaries is listed once. */
+/** Every entry of a mode with the name of its list. An id that occurs in several dictionaries is listed once. */
 export const getAllListEntries = (mode: Mode): ListEntry[] => {
   const entries = new Map<string, ListEntry>();
   for (const dictionary of getDictionaries(mode)) {
     for (const entry of getListEntries(dictionary)) {
-      if (!entries.has(entry.id)) entries.set(entry.id, { ...entry, source: getFullTitle(dictionary) });
+      if (!entries.has(entry.id)) entries.set(entry.id, { ...entry, list: dictionary.name });
     }
   }
   return [...entries.values()];

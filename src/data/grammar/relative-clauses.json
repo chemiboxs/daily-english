@@ -1,0 +1,1434 @@
+{
+  "id": "relative-clauses",
+  "title": "Who, which, that – the man who called",
+  "group": "More",
+  "example": "I have a friend who lives in Paris.",
+  "keywords": "who which that where whose relative clauses pronouns",
+  "badge": [
+    "who",
+    "which"
+  ],
+  "explanation": {
+    "gist": "We say which person or thing we mean, and make one sentence from two.",
+    "same": {
+      "ukrainian": "У мене є друг, який живе в Парижі.",
+      "english": "I have a friend [who] lives in Paris."
+    },
+    "path": [
+      {
+        "when": "A person",
+        "word": "who, that",
+        "example": "The man who called is my uncle."
+      },
+      {
+        "when": "A thing or an animal",
+        "word": "which, that",
+        "example": "This is the bus which goes to the beach."
+      },
+      {
+        "when": "A place where something happens",
+        "word": "where",
+        "example": "That is the café where we met."
+      }
+    ],
+    "uses": [
+      {
+        "title": "His, her, their: whose",
+        "examples": [
+          "I know a girl whose dad is a pilot."
+        ]
+      },
+      {
+        "title": "After everything, something, nothing: that",
+        "examples": [
+          "Everything that he said was true."
+        ]
+      },
+      {
+        "title": "Often we can leave it out",
+        "examples": [
+          "The cake you made was great."
+        ]
+      },
+      {
+        "title": "Between commas: something more about a person",
+        "examples": [
+          "My sister, who is ten, loves horses."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "When we can leave it out",
+        "text": "If another person comes next: the book (that) I read. Not if the verb comes next: the book that won."
+      },
+      {
+        "title": "No comma",
+        "text": "In Ukrainian there is always a comma. In English there is none if we need these words to know who it is."
+      },
+      {
+        "title": "Who and which",
+        "text": "Ukrainian has one word for both. In English “who” is for people and “which” is for things."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "The man which called is my uncle.",
+        "right": "The man who called is my uncle.",
+        "why": "A man is a person, so “who”."
+      },
+      {
+        "wrong": "I have a friend she lives in Paris.",
+        "right": "I have a friend who lives in Paris.",
+        "why": "“Who” joins the two sentences."
+      },
+      {
+        "wrong": "The film that we saw it was funny.",
+        "right": "The film that we saw was funny.",
+        "why": "“That” is the film already, so there is no “it”."
+      },
+      {
+        "wrong": "Everything what he said was true.",
+        "right": "Everything that he said was true.",
+        "why": "After “everything” we say “that”."
+      }
+    ],
+    "compare": {
+      "names": [
+        "Which",
+        "Where"
+      ],
+      "pairs": [
+        {
+          "own": "This is the shop which sells bread.",
+          "ownWhy": "The shop does it.",
+          "other": "This is the shop where I buy bread.",
+          "otherWhy": "I do it there."
+        },
+        {
+          "own": "I like the house which has a red door.",
+          "ownWhy": "We tell what the house has.",
+          "other": "This is the house where I was born.",
+          "otherWhy": "It happened there."
+        }
+      ]
+    },
+    "links": [
+      {
+        "topic": "pronouns",
+        "text": "he, his, him"
+      }
+    ]
+  },
+  "rules": {
+    "person": "It is about a person, so “who” or “that”.",
+    "thing": "It is about a thing or an animal, so “which” or “that”.",
+    "where": "It is about a place, and another person does something there, so “where”.",
+    "whose": "“Whose” means “his”, “her” or “their”: a boy whose bike is new.",
+    "need": "“Who”, “which” or “that” must join the two parts, because the verb comes next.",
+    "leave": "Another person comes next, so “that” can be left out.",
+    "twice": "“Who”, “which” and “that” already mean the person or thing, so there is no second “he”, “it” or “them”.",
+    "what": "“What” never stands after the name of a thing or after “everything”. We say “that”.",
+    "s": "The verb fits the person or thing before “who”, “which” or “that”: a man who has, people who have.",
+    "comma": "Between commas we say “who” or “which”, not “that”.",
+    "prep": "The small word stays at the end: “the man I talked to”."
+  },
+  "sort": [
+    {
+      "title": "Who or which?",
+      "baskets": [
+        "who",
+        "which"
+      ],
+      "hints": [
+        "It is a person.",
+        "It is a thing."
+      ],
+      "items": [
+        {
+          "text": "a man _ sells fish",
+          "basket": 0
+        },
+        {
+          "text": "a girl _ likes math",
+          "basket": 0
+        },
+        {
+          "text": "people _ live here",
+          "basket": 0
+        },
+        {
+          "text": "the doctor _ helped me",
+          "basket": 0
+        },
+        {
+          "text": "a book _ made me cry",
+          "basket": 1
+        },
+        {
+          "text": "a bag _ costs a lot",
+          "basket": 1
+        },
+        {
+          "text": "the bus _ goes to town",
+          "basket": 1
+        },
+        {
+          "text": "shoes _ are too small",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Which or where?",
+      "baskets": [
+        "which",
+        "where"
+      ],
+      "hints": [
+        "A verb comes next: the place does it.",
+        "A person comes next, and does something there."
+      ],
+      "items": [
+        {
+          "text": "the shop _ sells bread",
+          "basket": 0
+        },
+        {
+          "text": "the house _ has a red door",
+          "basket": 0
+        },
+        {
+          "text": "the room _ is upstairs",
+          "basket": 0
+        },
+        {
+          "text": "a city _ never sleeps",
+          "basket": 0
+        },
+        {
+          "text": "the shop _ I buy bread",
+          "basket": 1
+        },
+        {
+          "text": "the house _ I was born",
+          "basket": 1
+        },
+        {
+          "text": "the room _ we sleep",
+          "basket": 1
+        },
+        {
+          "text": "the city _ she lives",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Can we leave it out?",
+      "baskets": [
+        "Yes",
+        "No"
+      ],
+      "hints": [
+        "Another person comes after it.",
+        "The verb comes right after it."
+      ],
+      "items": [
+        {
+          "text": "the book that I read",
+          "basket": 0
+        },
+        {
+          "text": "the man who we saw",
+          "basket": 0
+        },
+        {
+          "text": "the cake that Mom made",
+          "basket": 0
+        },
+        {
+          "text": "the song which you like",
+          "basket": 0
+        },
+        {
+          "text": "the book that has pictures",
+          "basket": 1
+        },
+        {
+          "text": "the man who saw us",
+          "basket": 1
+        },
+        {
+          "text": "the cake that is on the table",
+          "basket": 1
+        },
+        {
+          "text": "the song which won",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "The man _ lives here is a doctor.",
+        "answer": "who",
+        "rule": "person",
+        "wrong": [
+          {
+            "text": "which",
+            "rule": "person"
+          },
+          {
+            "text": "where",
+            "rule": "person"
+          },
+          {
+            "text": "he",
+            "rule": "need"
+          }
+        ]
+      },
+      {
+        "text": "I have a bag _ is very old.",
+        "answer": "that",
+        "rule": "thing",
+        "wrong": [
+          {
+            "text": "who",
+            "rule": "thing"
+          },
+          {
+            "text": "what",
+            "rule": "what"
+          },
+          {
+            "text": "it",
+            "rule": "need"
+          }
+        ]
+      },
+      {
+        "text": "This is the café _ we met.",
+        "answer": "where",
+        "rule": "where",
+        "wrong": [
+          {
+            "text": "which",
+            "rule": "where"
+          },
+          {
+            "text": "who",
+            "rule": "where"
+          },
+          {
+            "text": "what",
+            "rule": "what"
+          }
+        ]
+      },
+      {
+        "text": "The girl _ is singing is my sister.",
+        "answer": "who",
+        "rule": "person",
+        "wrong": [
+          {
+            "text": "which",
+            "rule": "person"
+          },
+          {
+            "text": "what",
+            "rule": "what"
+          },
+          {
+            "text": "she",
+            "rule": "need"
+          }
+        ]
+      },
+      {
+        "text": "This is the bus _ goes to school.",
+        "answer": "which",
+        "rule": "thing",
+        "wrong": [
+          {
+            "text": "who",
+            "rule": "thing"
+          },
+          {
+            "text": "where",
+            "rule": "thing"
+          },
+          {
+            "text": "it",
+            "rule": "need"
+          }
+        ]
+      },
+      {
+        "text": "The woman _ called you is my aunt.",
+        "answer": "that",
+        "rule": "person",
+        "wrong": [
+          {
+            "text": "which",
+            "rule": "person"
+          },
+          {
+            "text": "what",
+            "rule": "what"
+          },
+          {
+            "text": "she",
+            "rule": "need"
+          }
+        ]
+      },
+      {
+        "text": "A library is a place _ you can read.",
+        "answer": "where",
+        "rule": "where",
+        "wrong": [
+          {
+            "text": "which",
+            "rule": "where"
+          },
+          {
+            "text": "who",
+            "rule": "where"
+          },
+          {
+            "text": "what",
+            "rule": "what"
+          }
+        ]
+      },
+      {
+        "text": "I like books _ have pictures.",
+        "answer": "that",
+        "rule": "thing",
+        "wrong": [
+          {
+            "text": "who",
+            "rule": "thing"
+          },
+          {
+            "text": "what",
+            "rule": "what"
+          },
+          {
+            "text": "they",
+            "rule": "need"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "The boy _ bike was stolen is sad.",
+        "answer": "whose",
+        "rule": "whose",
+        "wrong": [
+          {
+            "text": "who",
+            "rule": "whose"
+          },
+          {
+            "text": "his",
+            "rule": "whose"
+          },
+          {
+            "text": "who's",
+            "rule": "whose"
+          }
+        ]
+      },
+      {
+        "text": "The film that we saw _ great.",
+        "answer": "was",
+        "rule": "twice",
+        "wrong": [
+          {
+            "text": "it was",
+            "rule": "twice"
+          },
+          {
+            "text": "were",
+            "rule": "s"
+          },
+          {
+            "text": "it is",
+            "rule": "twice"
+          }
+        ]
+      },
+      {
+        "text": "People who _ early have more time.",
+        "answer": "get up",
+        "rule": "s",
+        "wrong": [
+          {
+            "text": "gets up",
+            "rule": "s"
+          },
+          {
+            "text": "they get up",
+            "rule": "twice"
+          },
+          {
+            "text": "getting up",
+            "rule": "s"
+          }
+        ]
+      },
+      {
+        "text": "Everything _ she says is true.",
+        "answer": "that",
+        "rule": "what",
+        "wrong": [
+          {
+            "text": "what",
+            "rule": "what"
+          },
+          {
+            "text": "who",
+            "rule": "thing"
+          },
+          {
+            "text": "it",
+            "rule": "twice"
+          }
+        ]
+      },
+      {
+        "text": "The dress that she _ was red.",
+        "answer": "wore",
+        "rule": "twice",
+        "wrong": [
+          {
+            "text": "wore it",
+            "rule": "twice"
+          },
+          {
+            "text": "it wore",
+            "rule": "twice"
+          },
+          {
+            "text": "was wore",
+            "rule": "twice"
+          }
+        ]
+      },
+      {
+        "text": "Is this the key _ opens the door?",
+        "answer": "that",
+        "rule": "need",
+        "wrong": [
+          {
+            "text": "nothing",
+            "rule": "need"
+          },
+          {
+            "text": "who",
+            "rule": "thing"
+          },
+          {
+            "text": "it",
+            "rule": "need"
+          }
+        ]
+      },
+      {
+        "text": "The hotel _ we stayed was by the sea.",
+        "answer": "where",
+        "rule": "where",
+        "wrong": [
+          {
+            "text": "which",
+            "rule": "where"
+          },
+          {
+            "text": "who",
+            "rule": "where"
+          },
+          {
+            "text": "what",
+            "rule": "what"
+          }
+        ]
+      },
+      {
+        "text": "The friends who I _ yesterday are from Paris.",
+        "answer": "met",
+        "rule": "twice",
+        "wrong": [
+          {
+            "text": "met them",
+            "rule": "twice"
+          },
+          {
+            "text": "them met",
+            "rule": "twice"
+          },
+          {
+            "text": "met they",
+            "rule": "twice"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "The man I talked _ was very kind.",
+        "answer": "to",
+        "rule": "prep",
+        "wrong": [
+          {
+            "text": "to him",
+            "rule": "twice"
+          },
+          {
+            "text": "nothing",
+            "rule": "prep"
+          },
+          {
+            "text": "him",
+            "rule": "prep"
+          }
+        ]
+      },
+      {
+        "text": "The girl _ dog ran away is crying.",
+        "answer": "whose",
+        "rule": "whose",
+        "wrong": [
+          {
+            "text": "who",
+            "rule": "whose"
+          },
+          {
+            "text": "her",
+            "rule": "whose"
+          },
+          {
+            "text": "that",
+            "rule": "whose"
+          }
+        ]
+      },
+      {
+        "text": "That is the chair _ I always sit on.",
+        "answer": "nothing",
+        "rule": "leave",
+        "wrong": [
+          {
+            "text": "who",
+            "rule": "thing"
+          },
+          {
+            "text": "where",
+            "rule": "leave"
+          },
+          {
+            "text": "what",
+            "rule": "what"
+          }
+        ]
+      },
+      {
+        "text": "My dad, _ is a cook, makes great soup.",
+        "answer": "who",
+        "rule": "person",
+        "wrong": [
+          {
+            "text": "that",
+            "rule": "comma"
+          },
+          {
+            "text": "which",
+            "rule": "person"
+          },
+          {
+            "text": "he",
+            "rule": "need"
+          }
+        ]
+      },
+      {
+        "text": "The things _ I bought are in the bag.",
+        "answer": "that",
+        "rule": "thing",
+        "wrong": [
+          {
+            "text": "what",
+            "rule": "what"
+          },
+          {
+            "text": "who",
+            "rule": "thing"
+          },
+          {
+            "text": "they",
+            "rule": "twice"
+          }
+        ]
+      },
+      {
+        "text": "I know a man who _ ten cats.",
+        "answer": "has",
+        "rule": "s",
+        "wrong": [
+          {
+            "text": "have",
+            "rule": "s"
+          },
+          {
+            "text": "he has",
+            "rule": "twice"
+          },
+          {
+            "text": "having",
+            "rule": "s"
+          }
+        ]
+      },
+      {
+        "text": "Paris, _ is my favorite city, is beautiful in spring.",
+        "answer": "which",
+        "rule": "thing",
+        "wrong": [
+          {
+            "text": "that",
+            "rule": "comma"
+          },
+          {
+            "text": "where",
+            "rule": "thing"
+          },
+          {
+            "text": "it",
+            "rule": "need"
+          }
+        ]
+      },
+      {
+        "text": "The people _ live upstairs are noisy.",
+        "answer": "who",
+        "rule": "person",
+        "wrong": [
+          {
+            "text": "which",
+            "rule": "person"
+          },
+          {
+            "text": "nothing",
+            "rule": "need"
+          },
+          {
+            "text": "they",
+            "rule": "need"
+          }
+        ]
+      }
+    ]
+  ],
+  "change": [
+    [
+      {
+        "task": "join",
+        "from": "I have a friend. She lives in Paris.",
+        "to": [
+          "I have a friend who lives in Paris."
+        ],
+        "extra": [
+          "she",
+          "which"
+        ],
+        "rule": "person"
+      },
+      {
+        "task": "join",
+        "from": "This is the bus. It goes to the beach.",
+        "to": [
+          "This is the bus that goes to the beach."
+        ],
+        "extra": [
+          "it",
+          "who"
+        ],
+        "rule": "thing"
+      },
+      {
+        "task": "join",
+        "from": "I know a boy. He has six sisters.",
+        "to": [
+          "I know a boy who has six sisters."
+        ],
+        "extra": [
+          "he",
+          "which"
+        ],
+        "rule": "person"
+      },
+      {
+        "task": "join",
+        "from": "She has a dog. It can dance.",
+        "to": [
+          "She has a dog that can dance."
+        ],
+        "extra": [
+          "it",
+          "what"
+        ],
+        "rule": "thing"
+      },
+      {
+        "task": "join",
+        "from": "We met a man. He writes books.",
+        "to": [
+          "We met a man who writes books."
+        ],
+        "extra": [
+          "he",
+          "which"
+        ],
+        "rule": "person"
+      },
+      {
+        "task": "join",
+        "from": "That is the café. We met there.",
+        "to": [
+          "That is the café where we met."
+        ],
+        "extra": [
+          "there",
+          "which"
+        ],
+        "rule": "where"
+      }
+    ],
+    [
+      {
+        "task": "join",
+        "from": "This is the cake. I made it.",
+        "to": [
+          "This is the cake that I made."
+        ],
+        "extra": [
+          "it",
+          "what"
+        ],
+        "rule": "twice"
+      },
+      {
+        "task": "join",
+        "from": "Where is the book? I bought it yesterday.",
+        "to": [
+          "Where is the book that I bought yesterday?"
+        ],
+        "extra": [
+          "it",
+          "who"
+        ],
+        "rule": "twice"
+      },
+      {
+        "task": "join",
+        "from": "I met a girl. Her dad is a pilot.",
+        "to": [
+          "I met a girl whose dad is a pilot."
+        ],
+        "extra": [
+          "her",
+          "who"
+        ],
+        "rule": "whose"
+      },
+      {
+        "task": "join",
+        "from": "That is the house. I was born there.",
+        "to": [
+          "That is the house where I was born."
+        ],
+        "extra": [
+          "there",
+          "what"
+        ],
+        "rule": "where"
+      },
+      {
+        "task": "join",
+        "from": "These are the photos. Tom took them.",
+        "to": [
+          "These are the photos that Tom took."
+        ],
+        "extra": [
+          "them",
+          "who"
+        ],
+        "rule": "twice"
+      },
+      {
+        "task": "join",
+        "from": "He is the man. We saw him on TV.",
+        "to": [
+          "He is the man who we saw on TV."
+        ],
+        "extra": [
+          "him",
+          "which"
+        ],
+        "rule": "twice"
+      }
+    ],
+    [
+      {
+        "task": "join",
+        "from": "I know a woman. She speaks five languages.",
+        "to": [
+          "I know a woman who speaks five languages.",
+          "I know a woman that speaks five languages."
+        ],
+        "rule": "person"
+      },
+      {
+        "task": "join",
+        "from": "This is the phone. I want it.",
+        "to": [
+          "This is the phone that I want.",
+          "This is the phone which I want.",
+          "This is the phone I want."
+        ],
+        "rule": "twice"
+      },
+      {
+        "task": "join",
+        "from": "That is the school. My mom works there.",
+        "to": [
+          "That is the school where my mom works.",
+          "That is the school my mom works at.",
+          "That is the school that my mom works at.",
+          "That is the school which my mom works at."
+        ],
+        "rule": "where"
+      },
+      {
+        "task": "join",
+        "from": "I have a friend. His brother is famous.",
+        "to": [
+          "I have a friend whose brother is famous."
+        ],
+        "rule": "whose"
+      },
+      {
+        "task": "join",
+        "from": "We need a car. It has seven seats.",
+        "to": [
+          "We need a car that has seven seats.",
+          "We need a car which has seven seats."
+        ],
+        "rule": "thing"
+      },
+      {
+        "task": "join",
+        "from": "She is the singer. I told you about her.",
+        "to": [
+          "She is the singer I told you about.",
+          "She is the singer who I told you about.",
+          "She is the singer that I told you about.",
+          "She is the singer whom I told you about."
+        ],
+        "rule": "prep"
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "The man which lives here is a doctor.",
+        "wrong": "which",
+        "right": [
+          "who",
+          "that"
+        ],
+        "rule": "person"
+      },
+      {
+        "text": "I have a bag who is very old.",
+        "wrong": "who",
+        "right": [
+          "that",
+          "which"
+        ],
+        "rule": "thing"
+      },
+      {
+        "text": "She is the girl who won the prize.",
+        "rule": "person"
+      },
+      {
+        "text": "The bus that it goes to school is late.",
+        "wrong": "that it",
+        "right": [
+          "that",
+          "which"
+        ],
+        "rule": "twice"
+      },
+      {
+        "text": "This is the house which I was born.",
+        "wrong": "which",
+        "right": [
+          "where"
+        ],
+        "rule": "where"
+      },
+      {
+        "text": "People who lives here are friendly.",
+        "wrong": "lives",
+        "right": [
+          "live"
+        ],
+        "rule": "s"
+      }
+    ],
+    [
+      {
+        "text": "I have a friend she lives in Paris.",
+        "wrong": "she",
+        "right": [
+          "who",
+          "that"
+        ],
+        "rule": "need"
+      },
+      {
+        "text": "Everything what he said was true.",
+        "wrong": "what",
+        "right": [
+          "that"
+        ],
+        "rule": "what"
+      },
+      {
+        "text": "The cake you made was great.",
+        "rule": "leave"
+      },
+      {
+        "text": "The boy who his bike was stolen is sad.",
+        "wrong": "who his",
+        "right": [
+          "whose"
+        ],
+        "rule": "whose"
+      },
+      {
+        "text": "The film that we saw it was funny.",
+        "wrong": "it was",
+        "right": [
+          "was"
+        ],
+        "rule": "twice"
+      },
+      {
+        "text": "Is this the key opens the door?",
+        "wrong": "opens",
+        "right": [
+          "that opens",
+          "which opens"
+        ],
+        "rule": "need"
+      }
+    ],
+    [
+      {
+        "text": "My sister, that is ten, loves horses.",
+        "wrong": "that",
+        "right": [
+          "who"
+        ],
+        "rule": "comma"
+      },
+      {
+        "text": "The man I talked was very kind.",
+        "wrong": "talked",
+        "right": [
+          "talked to",
+          "talked with"
+        ],
+        "rule": "prep"
+      },
+      {
+        "text": "The people who I work with them are nice.",
+        "wrong": "with them",
+        "right": [
+          "with"
+        ],
+        "rule": "twice"
+      },
+      {
+        "text": "The hotel where we stayed was by the sea.",
+        "rule": "where"
+      },
+      {
+        "text": "I know a woman who have nine cats.",
+        "wrong": "have",
+        "right": [
+          "has"
+        ],
+        "rule": "s"
+      },
+      {
+        "text": "The things what I need are in my bag.",
+        "wrong": "what",
+        "right": [
+          "that",
+          "which"
+        ],
+        "rule": "what"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "My street",
+        "options": [
+          "who",
+          "which",
+          "where",
+          "whose"
+        ],
+        "lines": [
+          {
+            "text": "My street has a small park _ everybody loves.",
+            "gaps": [
+              {
+                "answers": [
+                  "which"
+                ],
+                "rule": "thing"
+              }
+            ]
+          },
+          {
+            "text": "The woman _ lives next door is a singer.",
+            "gaps": [
+              {
+                "answers": [
+                  "who"
+                ],
+                "rule": "person"
+              }
+            ]
+          },
+          {
+            "text": "There is a café _ we eat on Sundays.",
+            "gaps": [
+              {
+                "answers": [
+                  "where"
+                ],
+                "rule": "where"
+              }
+            ]
+          },
+          {
+            "text": "And there is a dog _ knows everybody!",
+            "gaps": [
+              {
+                "answers": [
+                  "which"
+                ],
+                "rule": "thing"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "My class",
+        "options": [
+          "who",
+          "which",
+          "where",
+          "whose"
+        ],
+        "lines": [
+          {
+            "text": "The boy _ sits next to me is Tom.",
+            "gaps": [
+              {
+                "answers": [
+                  "who"
+                ],
+                "rule": "person"
+              }
+            ]
+          },
+          {
+            "text": "He has a pencil _ can write in five colors.",
+            "gaps": [
+              {
+                "answers": [
+                  "which"
+                ],
+                "rule": "thing"
+              }
+            ]
+          },
+          {
+            "text": "We have a room _ we play music.",
+            "gaps": [
+              {
+                "answers": [
+                  "where"
+                ],
+                "rule": "where"
+              }
+            ]
+          },
+          {
+            "text": "The teacher _ plays with us is great.",
+            "gaps": [
+              {
+                "answers": [
+                  "who"
+                ],
+                "rule": "person"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "The lost bag",
+        "options": [
+          "who",
+          "which",
+          "where",
+          "whose"
+        ],
+        "lines": [
+          {
+            "text": "— I am looking for a bag _ I left on the bus.",
+            "gaps": [
+              {
+                "answers": [
+                  "which"
+                ],
+                "rule": "thing"
+              }
+            ]
+          },
+          {
+            "text": "— There is a bag here with a book _ is very old.",
+            "gaps": [
+              {
+                "answers": [
+                  "which"
+                ],
+                "rule": "thing"
+              }
+            ]
+          },
+          {
+            "text": "— Are you the girl _ name is in the book?",
+            "gaps": [
+              {
+                "answers": [
+                  "whose"
+                ],
+                "rule": "whose"
+              }
+            ]
+          },
+          {
+            "text": "— Yes! You are the man _ saved my day!",
+            "gaps": [
+              {
+                "answers": [
+                  "who"
+                ],
+                "rule": "person"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A wedding",
+        "options": [
+          "who",
+          "which",
+          "where",
+          "whose"
+        ],
+        "lines": [
+          {
+            "text": "My cousin, _ is a cook, got married yesterday.",
+            "gaps": [
+              {
+                "answers": [
+                  "who"
+                ],
+                "rule": "person"
+              }
+            ]
+          },
+          {
+            "text": "The place _ they had the party was by a lake.",
+            "gaps": [
+              {
+                "answers": [
+                  "where"
+                ],
+                "rule": "where"
+              }
+            ]
+          },
+          {
+            "text": "The cake, _ he made himself, was huge.",
+            "gaps": [
+              {
+                "answers": [
+                  "which"
+                ],
+                "rule": "thing"
+              }
+            ]
+          },
+          {
+            "text": "A boy _ dad played the guitar danced all night.",
+            "gaps": [
+              {
+                "answers": [
+                  "whose"
+                ],
+                "rule": "whose"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "The detective",
+        "options": [
+          "who",
+          "which",
+          "where",
+          "whose",
+          "what"
+        ],
+        "lines": [
+          {
+            "text": "The detective looked at the window _ was broken.",
+            "gaps": [
+              {
+                "answers": [
+                  "which"
+                ],
+                "rule": "thing"
+              }
+            ]
+          },
+          {
+            "text": "“I am looking for a man _ shoes are wet,” he said.",
+            "gaps": [
+              {
+                "answers": [
+                  "whose"
+                ],
+                "rule": "whose"
+              }
+            ]
+          },
+          {
+            "text": "The cook, _ had just come in, looked at his feet.",
+            "gaps": [
+              {
+                "answers": [
+                  "who"
+                ],
+                "rule": "person"
+              }
+            ]
+          },
+          {
+            "text": "“Show me the room _ you sleep,” said the detective.",
+            "gaps": [
+              {
+                "answers": [
+                  "where"
+                ],
+                "rule": "where"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Grandpa's box",
+        "options": [
+          "who",
+          "which",
+          "where",
+          "whose",
+          "what"
+        ],
+        "lines": [
+          {
+            "text": "Grandpa has a box _ nobody may open.",
+            "gaps": [
+              {
+                "answers": [
+                  "which"
+                ],
+                "rule": "thing"
+              }
+            ]
+          },
+          {
+            "text": "He keeps it in the room _ he works.",
+            "gaps": [
+              {
+                "answers": [
+                  "where"
+                ],
+                "rule": "where"
+              }
+            ]
+          },
+          {
+            "text": "Yesterday I met a woman _ knew the secret.",
+            "gaps": [
+              {
+                "answers": [
+                  "who"
+                ],
+                "rule": "person"
+              }
+            ]
+          },
+          {
+            "text": "The box came from a friend _ name he never told us.",
+            "gaps": [
+              {
+                "answers": [
+                  "whose"
+                ],
+                "rule": "whose"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

@@ -1,0 +1,1282 @@
+{
+  "id": "must-be",
+  "title": "Guessing – must be, might be, can't be",
+  "group": "More",
+  "example": "She must be tired.",
+  "keywords": "modal verbs must might may could can't guess sure probably perhaps maybe",
+  "badge": [
+    "must be"
+  ],
+  "explanation": {
+    "gist": "We don't know for sure, but we think about it and make a guess.",
+    "same": {
+      "ukrainian": "Мабуть, вона втомлена.",
+      "english": "She [must] be tired."
+    },
+    "path": [
+      {
+        "when": "I am almost sure that it is so",
+        "word": "must",
+        "example": "He runs every day. He must be fit."
+      },
+      {
+        "when": "It is possible, but I don't know",
+        "word": "might",
+        "example": "Take an umbrella. It might rain."
+      },
+      {
+        "when": "I am almost sure that it is not so",
+        "word": "can't",
+        "example": "She can't be at home. The lights are off."
+      }
+    ],
+    "uses": [
+      {
+        "title": "A guess about now",
+        "examples": [
+          "You must be hungry after the trip."
+        ]
+      },
+      {
+        "title": "Something happens right now",
+        "examples": [
+          "It is quiet. The baby must be sleeping."
+        ]
+      },
+      {
+        "title": "A guess about the future",
+        "examples": [
+          "We might go to the beach tomorrow."
+        ]
+      },
+      {
+        "title": "Maybe not",
+        "examples": [
+          "I might not have time today."
+        ]
+      }
+    ],
+    "forms": [
+      {
+        "subjects": [
+          "I",
+          "You",
+          "He",
+          "She",
+          "It",
+          "We",
+          "They"
+        ],
+        "positive": "_ [must] {be} right.",
+        "negative": "_ [can't] {be} right.",
+        "question": "[Can] _ {be} right?",
+        "answer": "Yes, _ must be. / No, _ can't be."
+      }
+    ],
+    "notes": [
+      {
+        "title": "May and could",
+        "text": "They mean the same as “might”: She may be at work. She could be at work."
+      },
+      {
+        "title": "Two kinds of “must”",
+        "text": "You must stop: there is no choice. You must be tired: I am almost sure."
+      },
+      {
+        "title": "The other side of “must”",
+        "text": "For a guess it is “can't”, not “mustn't”. “Mustn't” means that it is not allowed."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "She must to be tired.",
+        "right": "She must be tired.",
+        "why": "There is no “to” after “must”."
+      },
+      {
+        "wrong": "It mustn't be Tom. He is in Paris.",
+        "right": "It can't be Tom. He is in Paris.",
+        "why": "It is a guess, so “can't”."
+      },
+      {
+        "wrong": "He might at home.",
+        "right": "He might be at home.",
+        "why": "A verb is missing: “be”."
+      }
+    ],
+    "compare": {
+      "names": [
+        "A guess",
+        "A rule"
+      ],
+      "pairs": [
+        {
+          "own": "You must be tired.",
+          "ownWhy": "I look at you, and I am almost sure.",
+          "other": "You must be home by nine.",
+          "otherWhy": "It is a rule. There is no choice."
+        },
+        {
+          "own": "That can't be true.",
+          "ownWhy": "I don't believe it.",
+          "other": "You mustn't tell anyone.",
+          "otherWhy": "It is not allowed."
+        }
+      ]
+    },
+    "links": [
+      {
+        "topic": "modals",
+        "text": "can, must, should"
+      }
+    ]
+  },
+  "rules": {
+    "sure": "We are almost sure that it is so, so “must”.",
+    "no": "We are almost sure that it is not so, so “can't”.",
+    "maybe": "It is possible, but we don't know, so “might”.",
+    "base": "After “must”, “might” and “can't” the verb has no ending and no “to”.",
+    "verb": "“Tired”, “at home” or “a doctor” need the verb “be”.",
+    "mustnt": "“Mustn't” means that it is not allowed. For a guess we say “can't”.",
+    "now": "It is happening right now, so “be” and a verb with -ing."
+  },
+  "sort": [
+    {
+      "title": "Sure or not sure?",
+      "baskets": [
+        "I am almost sure",
+        "I don't know"
+      ],
+      "hints": [
+        "There is “must” or “can't”.",
+        "There is “might”."
+      ],
+      "items": [
+        {
+          "text": "She must be a doctor.",
+          "basket": 0
+        },
+        {
+          "text": "It can't be true.",
+          "basket": 0
+        },
+        {
+          "text": "You must be cold.",
+          "basket": 0
+        },
+        {
+          "text": "He can't be twenty.",
+          "basket": 0
+        },
+        {
+          "text": "She might be a doctor.",
+          "basket": 1
+        },
+        {
+          "text": "It might be true.",
+          "basket": 1
+        },
+        {
+          "text": "You might be right.",
+          "basket": 1
+        },
+        {
+          "text": "He might be late.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Must or can't?",
+      "baskets": [
+        "must",
+        "can't"
+      ],
+      "hints": [
+        "I think that it is so.",
+        "I think that it is not so."
+      ],
+      "items": [
+        {
+          "text": "He yawns all the time. He _ be tired.",
+          "basket": 0
+        },
+        {
+          "text": "They have five cars. They _ be rich.",
+          "basket": 0
+        },
+        {
+          "text": "You didn't eat all day. You _ be hungry.",
+          "basket": 0
+        },
+        {
+          "text": "She won again! She _ be very happy.",
+          "basket": 0
+        },
+        {
+          "text": "He just had lunch. He _ be hungry.",
+          "basket": 1
+        },
+        {
+          "text": "It is only noon. It _ be dark outside.",
+          "basket": 1
+        },
+        {
+          "text": "She is in Rome. That _ be her.",
+          "basket": 1
+        },
+        {
+          "text": "He is only five. He _ be a driver.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "A guess or a rule?",
+      "baskets": [
+        "A guess",
+        "A rule"
+      ],
+      "hints": [
+        "We think that it is so.",
+        "There is no choice, or it is not allowed."
+      ],
+      "items": [
+        {
+          "text": "You must be tired.",
+          "basket": 0
+        },
+        {
+          "text": "This must be your bag.",
+          "basket": 0
+        },
+        {
+          "text": "That can't be right.",
+          "basket": 0
+        },
+        {
+          "text": "She must be sleeping.",
+          "basket": 0
+        },
+        {
+          "text": "You must stop at a red light.",
+          "basket": 1
+        },
+        {
+          "text": "We must pay by Friday.",
+          "basket": 1
+        },
+        {
+          "text": "You mustn't touch it.",
+          "basket": 1
+        },
+        {
+          "text": "You must wear a helmet.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "You worked all day. You _ be tired.",
+        "answer": "must",
+        "rule": "sure",
+        "wrong": [
+          {
+            "text": "can't",
+            "rule": "sure"
+          },
+          {
+            "text": "mustn't",
+            "rule": "mustnt"
+          }
+        ]
+      },
+      {
+        "text": "She is not at work. She _ be ill, but I don't know.",
+        "answer": "might",
+        "rule": "maybe",
+        "wrong": [
+          {
+            "text": "must",
+            "rule": "maybe"
+          },
+          {
+            "text": "can't",
+            "rule": "maybe"
+          }
+        ]
+      },
+      {
+        "text": "That _ be Tom! He is in Paris now.",
+        "answer": "can't",
+        "rule": "no",
+        "wrong": [
+          {
+            "text": "must",
+            "rule": "no"
+          },
+          {
+            "text": "might",
+            "rule": "no"
+          },
+          {
+            "text": "mustn't",
+            "rule": "mustnt"
+          }
+        ]
+      },
+      {
+        "text": "He has ten cats. He _ love cats.",
+        "answer": "must",
+        "rule": "sure",
+        "wrong": [
+          {
+            "text": "can't",
+            "rule": "sure"
+          },
+          {
+            "text": "mustn't",
+            "rule": "mustnt"
+          }
+        ]
+      },
+      {
+        "text": "She must _ very happy. She is smiling.",
+        "answer": "be",
+        "rule": "verb",
+        "wrong": [
+          {
+            "text": "is",
+            "rule": "base"
+          },
+          {
+            "text": "to be",
+            "rule": "base"
+          },
+          {
+            "text": "nothing",
+            "rule": "verb"
+          }
+        ]
+      },
+      {
+        "text": "I am not sure, but it _ rain today.",
+        "answer": "might",
+        "rule": "maybe",
+        "wrong": [
+          {
+            "text": "must",
+            "rule": "maybe"
+          },
+          {
+            "text": "can't",
+            "rule": "maybe"
+          }
+        ]
+      },
+      {
+        "text": "He _ be hungry. He has just had a big lunch.",
+        "answer": "can't",
+        "rule": "no",
+        "wrong": [
+          {
+            "text": "must",
+            "rule": "no"
+          },
+          {
+            "text": "mustn't",
+            "rule": "mustnt"
+          }
+        ]
+      },
+      {
+        "text": "It might _ tomorrow. Take a coat.",
+        "answer": "snow",
+        "rule": "base",
+        "wrong": [
+          {
+            "text": "snows",
+            "rule": "base"
+          },
+          {
+            "text": "to snow",
+            "rule": "base"
+          },
+          {
+            "text": "snowing",
+            "rule": "base"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "The lights are off. They must _.",
+        "answer": "be sleeping",
+        "rule": "now",
+        "wrong": [
+          {
+            "text": "sleeping",
+            "rule": "now"
+          },
+          {
+            "text": "to sleep",
+            "rule": "base"
+          },
+          {
+            "text": "sleeps",
+            "rule": "base"
+          }
+        ]
+      },
+      {
+        "text": "This _ be the right house. The number is different.",
+        "answer": "can't",
+        "rule": "no",
+        "wrong": [
+          {
+            "text": "must",
+            "rule": "no"
+          },
+          {
+            "text": "mustn't",
+            "rule": "mustnt"
+          }
+        ]
+      },
+      {
+        "text": "He _ at home. His car is here.",
+        "answer": "must be",
+        "rule": "sure",
+        "wrong": [
+          {
+            "text": "must",
+            "rule": "verb"
+          },
+          {
+            "text": "must is",
+            "rule": "base"
+          },
+          {
+            "text": "can't be",
+            "rule": "sure"
+          }
+        ]
+      },
+      {
+        "text": "Maybe she knows. She _ know the answer.",
+        "answer": "might",
+        "rule": "maybe",
+        "wrong": [
+          {
+            "text": "must",
+            "rule": "maybe"
+          },
+          {
+            "text": "can't",
+            "rule": "maybe"
+          }
+        ]
+      },
+      {
+        "text": "Everybody knows her. She _ be famous.",
+        "answer": "must",
+        "rule": "sure",
+        "wrong": [
+          {
+            "text": "can't",
+            "rule": "sure"
+          },
+          {
+            "text": "mustn't",
+            "rule": "mustnt"
+          }
+        ]
+      },
+      {
+        "text": "We _ go to the sea, but we haven't decided yet.",
+        "answer": "might",
+        "rule": "maybe",
+        "wrong": [
+          {
+            "text": "must",
+            "rule": "maybe"
+          },
+          {
+            "text": "can't",
+            "rule": "maybe"
+          }
+        ]
+      },
+      {
+        "text": "Listen! Somebody must _ the piano.",
+        "answer": "be playing",
+        "rule": "now",
+        "wrong": [
+          {
+            "text": "playing",
+            "rule": "now"
+          },
+          {
+            "text": "plays",
+            "rule": "base"
+          },
+          {
+            "text": "to play",
+            "rule": "base"
+          }
+        ]
+      },
+      {
+        "text": "It _ true! I don't believe it.",
+        "answer": "can't be",
+        "rule": "no",
+        "wrong": [
+          {
+            "text": "can't",
+            "rule": "verb"
+          },
+          {
+            "text": "mustn't be",
+            "rule": "mustnt"
+          },
+          {
+            "text": "must be",
+            "rule": "no"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "I might _ time tomorrow, so don't wait for me.",
+        "answer": "not have",
+        "rule": "maybe",
+        "wrong": [
+          {
+            "text": "don't have",
+            "rule": "base"
+          },
+          {
+            "text": "not to have",
+            "rule": "base"
+          },
+          {
+            "text": "have not",
+            "rule": "base"
+          }
+        ]
+      },
+      {
+        "text": "She speaks five languages. She must _ very clever.",
+        "answer": "be",
+        "rule": "verb",
+        "wrong": [
+          {
+            "text": "is",
+            "rule": "base"
+          },
+          {
+            "text": "been",
+            "rule": "base"
+          },
+          {
+            "text": "nothing",
+            "rule": "verb"
+          }
+        ]
+      },
+      {
+        "text": "He _ be a teacher. He is only sixteen!",
+        "answer": "can't",
+        "rule": "no",
+        "wrong": [
+          {
+            "text": "must",
+            "rule": "no"
+          },
+          {
+            "text": "mustn't",
+            "rule": "mustnt"
+          },
+          {
+            "text": "might",
+            "rule": "no"
+          }
+        ]
+      },
+      {
+        "text": "Don't call her now. She _ be driving, I am not sure.",
+        "answer": "might",
+        "rule": "maybe",
+        "wrong": [
+          {
+            "text": "must",
+            "rule": "maybe"
+          },
+          {
+            "text": "can't",
+            "rule": "maybe"
+          }
+        ]
+      },
+      {
+        "text": "Look at the snow! It _ be very cold outside.",
+        "answer": "must",
+        "rule": "sure",
+        "wrong": [
+          {
+            "text": "can't",
+            "rule": "sure"
+          },
+          {
+            "text": "mustn't",
+            "rule": "mustnt"
+          }
+        ]
+      },
+      {
+        "text": "They can't _ dinner. The kitchen is empty.",
+        "answer": "be cooking",
+        "rule": "now",
+        "wrong": [
+          {
+            "text": "cooking",
+            "rule": "now"
+          },
+          {
+            "text": "to cook",
+            "rule": "base"
+          },
+          {
+            "text": "cooks",
+            "rule": "base"
+          }
+        ]
+      },
+      {
+        "text": "There _ be a mistake. I bought one apple, and I paid fifty dollars!",
+        "answer": "must",
+        "rule": "sure",
+        "wrong": [
+          {
+            "text": "can't",
+            "rule": "sure"
+          },
+          {
+            "text": "mustn't",
+            "rule": "mustnt"
+          }
+        ]
+      },
+      {
+        "text": "He may _ late, so start without him.",
+        "answer": "be",
+        "rule": "verb",
+        "wrong": [
+          {
+            "text": "is",
+            "rule": "base"
+          },
+          {
+            "text": "to be",
+            "rule": "base"
+          },
+          {
+            "text": "nothing",
+            "rule": "verb"
+          }
+        ]
+      }
+    ]
+  ],
+  "find": [
+    [
+      {
+        "text": "You must tired.",
+        "word": "be",
+        "before": "tired",
+        "rule": "verb"
+      },
+      {
+        "text": "She might at home.",
+        "word": "be",
+        "before": "at",
+        "rule": "verb"
+      },
+      {
+        "text": "He must be very rich.",
+        "rule": "sure"
+      },
+      {
+        "text": "It can't true.",
+        "word": "be",
+        "before": "true",
+        "rule": "verb"
+      },
+      {
+        "text": "They might late.",
+        "word": "be",
+        "before": "late",
+        "rule": "verb"
+      },
+      {
+        "text": "This must your bag.",
+        "word": "be",
+        "before": "your",
+        "rule": "verb"
+      }
+    ],
+    [
+      {
+        "text": "The baby must sleeping.",
+        "word": "be",
+        "before": "sleeping",
+        "rule": "now"
+      },
+      {
+        "text": "We might go to the beach.",
+        "rule": "maybe"
+      },
+      {
+        "text": "He might reading now.",
+        "word": "be",
+        "before": "reading",
+        "rule": "now"
+      },
+      {
+        "text": "You must very hungry.",
+        "word": "be",
+        "before": "very",
+        "rule": "verb"
+      },
+      {
+        "text": "That can't your brother.",
+        "word": "be",
+        "before": "your",
+        "rule": "verb"
+      },
+      {
+        "text": "It might not easy.",
+        "word": "be",
+        "before": "easy",
+        "rule": "verb"
+      }
+    ],
+    [
+      {
+        "text": "They must having a party.",
+        "word": "be",
+        "before": "having",
+        "rule": "now"
+      },
+      {
+        "text": "She may not at work today.",
+        "word": "be",
+        "before": "at",
+        "rule": "verb"
+      },
+      {
+        "text": "He must know the answer.",
+        "rule": "sure"
+      },
+      {
+        "text": "You can't serious!",
+        "word": "be",
+        "before": "serious",
+        "rule": "verb"
+      },
+      {
+        "text": "There must a mistake.",
+        "word": "be",
+        "before": "a",
+        "rule": "verb"
+      },
+      {
+        "text": "It could raining there now.",
+        "word": "be",
+        "before": "raining",
+        "rule": "now"
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "She must to be tired.",
+        "wrong": "to be",
+        "right": [
+          "be"
+        ],
+        "rule": "base"
+      },
+      {
+        "text": "He must is at home.",
+        "wrong": "is",
+        "right": [
+          "be"
+        ],
+        "rule": "base"
+      },
+      {
+        "text": "It might rain today.",
+        "rule": "maybe"
+      },
+      {
+        "text": "It mustn't be Tom. He is in Paris.",
+        "wrong": "mustn't",
+        "right": [
+          "can't"
+        ],
+        "rule": "mustnt"
+      },
+      {
+        "text": "She might knows him.",
+        "wrong": "knows",
+        "right": [
+          "know"
+        ],
+        "rule": "base"
+      },
+      {
+        "text": "You must hungry.",
+        "wrong": "hungry",
+        "right": [
+          "be hungry"
+        ],
+        "rule": "verb"
+      }
+    ],
+    [
+      {
+        "text": "They must sleeping now.",
+        "wrong": "sleeping",
+        "right": [
+          "be sleeping",
+          "sleep"
+        ],
+        "rule": "now"
+      },
+      {
+        "text": "This can't be right.",
+        "rule": "no"
+      },
+      {
+        "text": "It might to snow tonight.",
+        "wrong": "to snow",
+        "right": [
+          "snow"
+        ],
+        "rule": "base"
+      },
+      {
+        "text": "He just ate. He mustn't be hungry.",
+        "wrong": "mustn't",
+        "right": [
+          "can't"
+        ],
+        "rule": "mustnt"
+      },
+      {
+        "text": "We might going to the sea.",
+        "wrong": "going",
+        "right": [
+          "go",
+          "be going"
+        ],
+        "rule": "base"
+      },
+      {
+        "text": "She must a doctor.",
+        "wrong": "a",
+        "right": [
+          "be a"
+        ],
+        "rule": "verb"
+      }
+    ],
+    [
+      {
+        "text": "I might don't have time.",
+        "wrong": "don't have",
+        "right": [
+          "not have"
+        ],
+        "rule": "base"
+      },
+      {
+        "text": "He can't to be fifty.",
+        "wrong": "to be",
+        "right": [
+          "be"
+        ],
+        "rule": "base"
+      },
+      {
+        "text": "Somebody must be cooking.",
+        "rule": "now"
+      },
+      {
+        "text": "They have no money. They must be rich.",
+        "wrong": "must",
+        "right": [
+          "can't"
+        ],
+        "rule": "no"
+      },
+      {
+        "text": "She may is at work.",
+        "wrong": "is",
+        "right": [
+          "be"
+        ],
+        "rule": "base"
+      },
+      {
+        "text": "He is always late. He must to have a slow clock.",
+        "wrong": "to have",
+        "right": [
+          "have"
+        ],
+        "rule": "base"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "Who is at the door?",
+        "options": [
+          "must",
+          "might",
+          "can't"
+        ],
+        "lines": [
+          {
+            "text": "— Somebody is knocking. It _ be Dad! He always comes at six.",
+            "gaps": [
+              {
+                "answers": [
+                  "must"
+                ],
+                "rule": "sure"
+              }
+            ]
+          },
+          {
+            "text": "— It _ be Dad. He is in Rome today.",
+            "gaps": [
+              {
+                "answers": [
+                  "can't"
+                ],
+                "rule": "no"
+              }
+            ]
+          },
+          {
+            "text": "— Then who is it? — I don't know. It _ be a neighbor.",
+            "gaps": [
+              {
+                "answers": [
+                  "might"
+                ],
+                "rule": "maybe"
+              }
+            ]
+          },
+          {
+            "text": "— I can smell pizza. It _ be the pizza man!",
+            "gaps": [
+              {
+                "answers": [
+                  "must"
+                ],
+                "rule": "sure"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The new boy",
+        "options": [
+          "must",
+          "might",
+          "can't"
+        ],
+        "lines": [
+          {
+            "text": "The new boy is very tall. He _ play basketball, but I am not sure.",
+            "gaps": [
+              {
+                "answers": [
+                  "might"
+                ],
+                "rule": "maybe"
+              }
+            ]
+          },
+          {
+            "text": "He reads all day. He _ love books.",
+            "gaps": [
+              {
+                "answers": [
+                  "must"
+                ],
+                "rule": "sure"
+              }
+            ]
+          },
+          {
+            "text": "He says that he is thirty. That _ be true!",
+            "gaps": [
+              {
+                "answers": [
+                  "can't"
+                ],
+                "rule": "no"
+              }
+            ]
+          },
+          {
+            "text": "He laughs a lot. He _ be a happy boy.",
+            "gaps": [
+              {
+                "answers": [
+                  "must"
+                ],
+                "rule": "sure"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Lost keys",
+        "options": [
+          "must",
+          "might",
+          "can't"
+        ],
+        "lines": [
+          {
+            "text": "— Where are my keys? They _ be in the car. I walked here!",
+            "gaps": [
+              {
+                "answers": [
+                  "can't"
+                ],
+                "rule": "no"
+              }
+            ]
+          },
+          {
+            "text": "— Look in your bag. They _ be there, who knows?",
+            "gaps": [
+              {
+                "answers": [
+                  "might"
+                ],
+                "rule": "maybe"
+              }
+            ]
+          },
+          {
+            "text": "— No. But I had them this morning, so they _ be in the house.",
+            "gaps": [
+              {
+                "answers": [
+                  "must"
+                ],
+                "rule": "sure"
+              }
+            ]
+          },
+          {
+            "text": "— Look at the dog! He _ be hiding something. He looks guilty.",
+            "gaps": [
+              {
+                "answers": [
+                  "must"
+                ],
+                "rule": "sure"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A strange noise",
+        "options": [
+          "must",
+          "might",
+          "can't"
+        ],
+        "lines": [
+          {
+            "text": "I heard a noise in the kitchen. It _ be Mom. She was asleep.",
+            "gaps": [
+              {
+                "answers": [
+                  "can't"
+                ],
+                "rule": "no"
+              }
+            ]
+          },
+          {
+            "text": "It _ be the cat, or maybe the wind.",
+            "gaps": [
+              {
+                "answers": [
+                  "might"
+                ],
+                "rule": "maybe"
+              }
+            ]
+          },
+          {
+            "text": "Then I saw an empty plate. Somebody _ be very hungry!",
+            "gaps": [
+              {
+                "answers": [
+                  "must"
+                ],
+                "rule": "sure"
+              }
+            ]
+          },
+          {
+            "text": "The cat had milk on its nose, so it _ be the cat.",
+            "gaps": [
+              {
+                "answers": [
+                  "must"
+                ],
+                "rule": "sure"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "The old photo",
+        "options": [
+          "must",
+          "might",
+          "can't",
+          "mustn't"
+        ],
+        "lines": [
+          {
+            "text": "— Who is this girl? She has your eyes. She _ be your sister!",
+            "gaps": [
+              {
+                "answers": [
+                  "must"
+                ],
+                "rule": "sure"
+              }
+            ]
+          },
+          {
+            "text": "— She _ be my sister. I have only brothers.",
+            "gaps": [
+              {
+                "answers": [
+                  "can't"
+                ],
+                "rule": "no"
+              }
+            ]
+          },
+          {
+            "text": "— Is it your mom? — It _ be. I am not sure.",
+            "gaps": [
+              {
+                "answers": [
+                  "might"
+                ],
+                "rule": "maybe"
+              }
+            ]
+          },
+          {
+            "text": "— Look, it says 1920. So it _ be your great-grandmother!",
+            "gaps": [
+              {
+                "answers": [
+                  "must"
+                ],
+                "rule": "sure"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Late again",
+        "options": [
+          "must",
+          "might",
+          "can't",
+          "mustn't"
+        ],
+        "lines": [
+          {
+            "text": "Anna is late, and she isn't answering. She _ be driving, or her phone is off.",
+            "gaps": [
+              {
+                "answers": [
+                  "might"
+                ],
+                "rule": "maybe"
+              }
+            ]
+          },
+          {
+            "text": "She _ be at home. I have just called there.",
+            "gaps": [
+              {
+                "answers": [
+                  "can't"
+                ],
+                "rule": "no"
+              }
+            ]
+          },
+          {
+            "text": "Wait, today is Sunday. She _ think that we meet on Monday!",
+            "gaps": [
+              {
+                "answers": [
+                  "must"
+                ],
+                "rule": "sure"
+              }
+            ]
+          },
+          {
+            "text": "No, there she is, all wet. It _ be raining hard outside.",
+            "gaps": [
+              {
+                "answers": [
+                  "must"
+                ],
+                "rule": "sure"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

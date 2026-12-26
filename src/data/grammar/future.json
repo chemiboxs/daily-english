@@ -1,0 +1,1373 @@
+{
+  "id": "future",
+  "title": "Future – will, going to",
+  "group": "Tenses",
+  "part": "Future",
+  "example": "I will help you. I am going to cook.",
+  "keywords": "future will going to verbs",
+  "badge": [
+    "will"
+  ],
+  "explanation": {
+    "gist": "“Will” is for a decision now, “going to” is for a plan.",
+    "path": [
+      {
+        "when": "I decide it right now, or I promise it",
+        "word": "will",
+        "example": "I will help you."
+      },
+      {
+        "when": "I planned it before",
+        "word": "going to",
+        "example": "I am going to cook tonight."
+      },
+      {
+        "when": "I can see that it is near",
+        "word": "going to",
+        "example": "Look, it is going to rain!"
+      }
+    ],
+    "uses": [
+      {
+        "title": "Will: what you think or hope",
+        "examples": [
+          "I think she will win."
+        ]
+      },
+      {
+        "title": "Will: a promise",
+        "examples": [
+          "I will call you tomorrow."
+        ]
+      },
+      {
+        "title": "Going to: a plan",
+        "examples": [
+          "We are going to buy a house."
+        ]
+      },
+      {
+        "title": "Going to: there is a sign",
+        "examples": [
+          "Careful! You are going to fall!"
+        ]
+      }
+    ],
+    "forms": [
+      {
+        "subjects": [
+          "I"
+        ],
+        "positive": "_ [am going to] {cook}.",
+        "negative": "_ [am not going to] {cook}.",
+        "question": "[Am] _ [going to] {cook}?",
+        "answer": "Yes, _ am. / No, _ am not."
+      },
+      {
+        "subjects": [
+          "He",
+          "She",
+          "It"
+        ],
+        "positive": "_ [is going to] {cook}.",
+        "negative": "_ [isn't going to] {cook}.",
+        "question": "[Is] _ [going to] {cook}?",
+        "answer": "Yes, _ is. / No, _ isn't."
+      },
+      {
+        "subjects": [
+          "You",
+          "We",
+          "They"
+        ],
+        "positive": "_ [are going to] {cook}.",
+        "negative": "_ [aren't going to] {cook}.",
+        "question": "[Are] _ [going to] {cook}?",
+        "answer": "Yes, _ are. / No, _ aren't."
+      }
+    ],
+    "notes": [
+      {
+        "title": "Will",
+        "text": "It is the same for everybody: I will, she will, they will. The negative is “won't”."
+      },
+      {
+        "title": "Short forms",
+        "text": "I'll help. She'll come. They won't wait."
+      }
+    ],
+    "signals": [
+      "tomorrow",
+      "next week",
+      "tonight",
+      "soon"
+    ],
+    "mistakes": [
+      {
+        "wrong": "I will to call you.",
+        "right": "I will call you.",
+        "why": "There is no “to” after “will”."
+      },
+      {
+        "wrong": "She going to cook.",
+        "right": "She is going to cook.",
+        "why": "“Going to” needs am, is or are."
+      },
+      {
+        "wrong": "He wills help us.",
+        "right": "He will help us.",
+        "why": "“Will” is the same for everybody."
+      },
+      {
+        "wrong": "I will call you when I will get home.",
+        "right": "I will call you when I get home.",
+        "why": "After “when” there is no “will”."
+      }
+    ],
+    "compare": {
+      "names": [
+        "Will",
+        "Going to"
+      ],
+      "pairs": [
+        {
+          "own": "The phone is ringing. I will get it.",
+          "ownWhy": "I decide it now.",
+          "other": "I am going to call Mom tonight.",
+          "otherWhy": "It was my plan before."
+        },
+        {
+          "own": "I think it will rain tomorrow.",
+          "ownWhy": "It is only what I think.",
+          "other": "Look, it is going to rain!",
+          "otherWhy": "I can see dark clouds."
+        }
+      ]
+    },
+    "links": [
+      {
+        "topic": "present-continuous",
+        "text": "I am meeting Anna tomorrow"
+      }
+    ]
+  },
+  "rules": {
+    "now": "The person decides it right now, so “will”.",
+    "promise": "A promise or an offer takes “will”.",
+    "think": "It is what someone thinks or hopes, so “will”.",
+    "plan": "It was planned before, so “going to”.",
+    "sign": "There is a sign that it is near, so “going to”.",
+    "plain": "After “will” and “going to” the verb has no ending.",
+    "noto": "There is no “to” after “will”.",
+    "form": "“Going to” needs am, is or are before it and a verb after it.",
+    "same": "“Will” is the same for everybody.",
+    "neg": "The negative of “will” is “won't”.",
+    "negbe": "“Not” stands after am, is or are.",
+    "q": "In a question “will”, am, is or are comes first.",
+    "wh": "First the question word, then “will”, am, is or are.",
+    "when": "After “when” and “if” there is no “will”."
+  },
+  "sort": [
+    {
+      "title": "A decision now or a plan?",
+      "baskets": [
+        "Now",
+        "Plan"
+      ],
+      "hints": [
+        "The person decides it right now.",
+        "The person planned it before."
+      ],
+      "items": [
+        {
+          "text": "OK, I will take this one.",
+          "basket": 0
+        },
+        {
+          "text": "Wait, I will help you.",
+          "basket": 0
+        },
+        {
+          "text": "The phone! I will get it.",
+          "basket": 0
+        },
+        {
+          "text": "You are cold? I will close the window.",
+          "basket": 0
+        },
+        {
+          "text": "I am going to start a new job in May.",
+          "basket": 1
+        },
+        {
+          "text": "We are going to visit Grandma on Sunday.",
+          "basket": 1
+        },
+        {
+          "text": "She is going to paint her room.",
+          "basket": 1
+        },
+        {
+          "text": "They are going to buy a car this year.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Will or going to?",
+      "baskets": [
+        "will",
+        "going to"
+      ],
+      "hints": [
+        "There is no am, is or are, so “will”.",
+        "After am, is or are we say “going to”."
+      ],
+      "items": [
+        {
+          "text": "I _ call you.",
+          "basket": 0
+        },
+        {
+          "text": "She _ like it.",
+          "basket": 0
+        },
+        {
+          "text": "We _ be late.",
+          "basket": 0
+        },
+        {
+          "text": "It _ be fun.",
+          "basket": 0
+        },
+        {
+          "text": "I am _ call him.",
+          "basket": 1
+        },
+        {
+          "text": "She is _ cook.",
+          "basket": 1
+        },
+        {
+          "text": "We are _ move.",
+          "basket": 1
+        },
+        {
+          "text": "It is _ snow.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "A sign or an opinion?",
+      "baskets": [
+        "I can see it",
+        "I think so"
+      ],
+      "hints": [
+        "There is a sign now, so “going to”.",
+        "It is only what someone thinks, so “will”."
+      ],
+      "items": [
+        {
+          "text": "Dark clouds! It is going to rain.",
+          "basket": 0
+        },
+        {
+          "text": "Careful! The glass is going to fall.",
+          "basket": 0
+        },
+        {
+          "text": "Her eyes are closing. She is going to fall asleep.",
+          "basket": 0
+        },
+        {
+          "text": "He is running too fast. He is going to fall.",
+          "basket": 0
+        },
+        {
+          "text": "I think you will like this book.",
+          "basket": 1
+        },
+        {
+          "text": "Maybe he will call later.",
+          "basket": 1
+        },
+        {
+          "text": "I am sure we will win.",
+          "basket": 1
+        },
+        {
+          "text": "I hope it will be sunny.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "I _ you tomorrow.",
+        "answer": "will call",
+        "rule": "promise",
+        "wrong": [
+          {
+            "text": "will to call",
+            "rule": "noto"
+          },
+          {
+            "text": "will calling",
+            "rule": "plain"
+          }
+        ]
+      },
+      {
+        "text": "She _ a cake tonight.",
+        "answer": "is going to make",
+        "rule": "plan",
+        "wrong": [
+          {
+            "text": "going to make",
+            "rule": "form"
+          },
+          {
+            "text": "is going to makes",
+            "rule": "plain"
+          }
+        ]
+      },
+      {
+        "text": "He _ us.",
+        "answer": "will help",
+        "rule": "same",
+        "wrong": [
+          {
+            "text": "wills help",
+            "rule": "same"
+          },
+          {
+            "text": "will helps",
+            "rule": "plain"
+          }
+        ]
+      },
+      {
+        "text": "We _ a new car.",
+        "answer": "are going to buy",
+        "rule": "form",
+        "wrong": [
+          {
+            "text": "is going to buy",
+            "rule": "form"
+          },
+          {
+            "text": "going to buy",
+            "rule": "form"
+          }
+        ]
+      },
+      {
+        "text": "They _ late.",
+        "answer": "won't be",
+        "rule": "neg",
+        "wrong": [
+          {
+            "text": "don't will be",
+            "rule": "neg"
+          },
+          {
+            "text": "won't are",
+            "rule": "plain"
+          }
+        ]
+      },
+      {
+        "text": "_ you help me?",
+        "answer": "Will",
+        "rule": "q",
+        "wrong": [
+          {
+            "text": "Do",
+            "rule": "q"
+          },
+          {
+            "text": "Are",
+            "rule": "q"
+          }
+        ]
+      },
+      {
+        "text": "It _ fun.",
+        "answer": "will be",
+        "rule": "plain",
+        "wrong": [
+          {
+            "text": "will is",
+            "rule": "plain"
+          },
+          {
+            "text": "will to be",
+            "rule": "noto"
+          }
+        ]
+      },
+      {
+        "text": "My parents _ Rome in May.",
+        "answer": "are going to visit",
+        "rule": "plan",
+        "wrong": [
+          {
+            "text": "are going visit",
+            "rule": "form"
+          },
+          {
+            "text": "going to visit",
+            "rule": "form"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "The phone is ringing. I _ it.",
+        "answer": "will get",
+        "rule": "now",
+        "wrong": [
+          {
+            "text": "am going to get",
+            "rule": "now"
+          },
+          {
+            "text": "get",
+            "rule": "now"
+          }
+        ]
+      },
+      {
+        "text": "Look at those dark clouds! It _.",
+        "answer": "is going to rain",
+        "rule": "sign",
+        "wrong": [
+          {
+            "text": "will rain",
+            "rule": "sign"
+          },
+          {
+            "text": "rains",
+            "rule": "sign"
+          }
+        ]
+      },
+      {
+        "text": "I bought paint because I _ my room.",
+        "answer": "am going to paint",
+        "rule": "plan",
+        "wrong": [
+          {
+            "text": "will paint",
+            "rule": "plan"
+          },
+          {
+            "text": "paint",
+            "rule": "plan"
+          }
+        ]
+      },
+      {
+        "text": "Is that bag heavy? I _ you.",
+        "answer": "will help",
+        "rule": "promise",
+        "wrong": [
+          {
+            "text": "am going to help",
+            "rule": "promise"
+          },
+          {
+            "text": "helping",
+            "rule": "promise"
+          }
+        ]
+      },
+      {
+        "text": "Careful! You _ your cup!",
+        "answer": "are going to drop",
+        "rule": "sign",
+        "wrong": [
+          {
+            "text": "going to drop",
+            "rule": "form"
+          },
+          {
+            "text": "drop",
+            "rule": "sign"
+          }
+        ]
+      },
+      {
+        "text": "We have the tickets. We _ a play tonight.",
+        "answer": "are going to see",
+        "rule": "plan",
+        "wrong": [
+          {
+            "text": "will see",
+            "rule": "plan"
+          },
+          {
+            "text": "going to see",
+            "rule": "form"
+          }
+        ]
+      },
+      {
+        "text": "Maybe he _ later.",
+        "answer": "will call",
+        "rule": "think",
+        "wrong": [
+          {
+            "text": "will calls",
+            "rule": "plain"
+          },
+          {
+            "text": "is call",
+            "rule": "think"
+          }
+        ]
+      },
+      {
+        "text": "I promise I _ late.",
+        "answer": "won't be",
+        "rule": "promise",
+        "wrong": [
+          {
+            "text": "don't be",
+            "rule": "neg"
+          },
+          {
+            "text": "won't to be",
+            "rule": "noto"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "I will text you when I _ home.",
+        "answer": "get",
+        "rule": "when",
+        "wrong": [
+          {
+            "text": "will get",
+            "rule": "when"
+          },
+          {
+            "text": "am going to get",
+            "rule": "when"
+          }
+        ]
+      },
+      {
+        "text": "If it _, we will stay home.",
+        "answer": "rains",
+        "rule": "when",
+        "wrong": [
+          {
+            "text": "will rain",
+            "rule": "when"
+          },
+          {
+            "text": "will rains",
+            "rule": "when"
+          }
+        ]
+      },
+      {
+        "text": "_ you going to eat that cake?",
+        "answer": "Are",
+        "rule": "q",
+        "wrong": [
+          {
+            "text": "Will",
+            "rule": "q"
+          },
+          {
+            "text": "Do",
+            "rule": "q"
+          }
+        ]
+      },
+      {
+        "text": "What _ to do tomorrow?",
+        "answer": "are you going",
+        "rule": "wh",
+        "wrong": [
+          {
+            "text": "you are going",
+            "rule": "wh"
+          },
+          {
+            "text": "will you going",
+            "rule": "form"
+          }
+        ]
+      },
+      {
+        "text": "When _ back?",
+        "answer": "will you be",
+        "rule": "wh",
+        "wrong": [
+          {
+            "text": "you will be",
+            "rule": "wh"
+          },
+          {
+            "text": "will be you",
+            "rule": "wh"
+          }
+        ]
+      },
+      {
+        "text": "She _ to the party. She is sick.",
+        "answer": "isn't going to come",
+        "rule": "negbe",
+        "wrong": [
+          {
+            "text": "won't comes",
+            "rule": "plain"
+          },
+          {
+            "text": "doesn't going to come",
+            "rule": "negbe"
+          }
+        ]
+      },
+      {
+        "text": "The bus is leaving! We _ it!",
+        "answer": "are going to miss",
+        "rule": "sign",
+        "wrong": [
+          {
+            "text": "will to miss",
+            "rule": "noto"
+          },
+          {
+            "text": "miss",
+            "rule": "sign"
+          }
+        ]
+      },
+      {
+        "text": "I am sure they _ us.",
+        "answer": "will help",
+        "rule": "think",
+        "wrong": [
+          {
+            "text": "will helping",
+            "rule": "plain"
+          },
+          {
+            "text": "helping",
+            "rule": "think"
+          }
+        ]
+      }
+    ]
+  ],
+  "change": [
+    [
+      {
+        "task": "negative",
+        "from": "I will be late.",
+        "to": [
+          "I won't be late."
+        ],
+        "extra": [
+          "don't",
+          "not"
+        ],
+        "rule": "neg"
+      },
+      {
+        "task": "negative",
+        "from": "She will call him.",
+        "to": [
+          "She won't call him."
+        ],
+        "extra": [
+          "doesn't",
+          "calls"
+        ],
+        "rule": "neg"
+      },
+      {
+        "task": "negative",
+        "from": "We are going to wait.",
+        "to": [
+          "We aren't going to wait."
+        ],
+        "extra": [
+          "don't",
+          "won't"
+        ],
+        "rule": "negbe"
+      },
+      {
+        "task": "question",
+        "from": "You will come with us.",
+        "to": [
+          "Will you come with us?"
+        ],
+        "extra": [
+          "Do",
+          "are"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "question",
+        "from": "He is going to cook.",
+        "to": [
+          "Is he going to cook?"
+        ],
+        "extra": [
+          "Does",
+          "Will"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "question",
+        "from": "They will like it.",
+        "to": [
+          "Will they like it?"
+        ],
+        "extra": [
+          "Do",
+          "Are"
+        ],
+        "rule": "q"
+      }
+    ],
+    [
+      {
+        "task": "negative",
+        "from": "It is going to rain.",
+        "to": [
+          "It isn't going to rain."
+        ],
+        "extra": [
+          "doesn't",
+          "won't"
+        ],
+        "rule": "negbe"
+      },
+      {
+        "task": "question",
+        "from": "She is going to sell her car.",
+        "to": [
+          "Is she going to sell her car?"
+        ],
+        "extra": [
+          "Does",
+          "Will"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "ask",
+        "from": "They will arrive at six.",
+        "about": "at six",
+        "to": [
+          "When will they arrive?",
+          "What time will they arrive?"
+        ],
+        "extra": [
+          "do",
+          "are"
+        ],
+        "rule": "wh"
+      },
+      {
+        "task": "ask",
+        "from": "They are going to stay in a hotel.",
+        "about": "in a hotel",
+        "to": [
+          "Where are they going to stay?"
+        ],
+        "extra": [
+          "do",
+          "will"
+        ],
+        "rule": "wh"
+      },
+      {
+        "task": "negative",
+        "from": "They will wait for us.",
+        "to": [
+          "They won't wait for us."
+        ],
+        "extra": [
+          "don't",
+          "aren't"
+        ],
+        "rule": "neg"
+      },
+      {
+        "task": "positive",
+        "from": "Will it be cold tomorrow?",
+        "to": [
+          "It will be cold tomorrow."
+        ],
+        "extra": [
+          "is",
+          "does"
+        ],
+        "rule": "plain"
+      }
+    ],
+    [
+      {
+        "task": "negative",
+        "from": "I am going to buy it.",
+        "to": [
+          "I am not going to buy it."
+        ],
+        "rule": "negbe"
+      },
+      {
+        "task": "question",
+        "from": "Your sister will be there.",
+        "to": [
+          "Will your sister be there?"
+        ],
+        "rule": "q"
+      },
+      {
+        "task": "ask",
+        "from": "He is going to bake a cake.",
+        "about": "a cake",
+        "to": [
+          "What is he going to bake?"
+        ],
+        "rule": "wh"
+      },
+      {
+        "task": "ask",
+        "from": "She will come back on Monday.",
+        "about": "on Monday",
+        "to": [
+          "When will she come back?"
+        ],
+        "rule": "wh"
+      },
+      {
+        "task": "negative",
+        "from": "Tom will forget your birthday.",
+        "to": [
+          "Tom won't forget your birthday."
+        ],
+        "rule": "neg"
+      },
+      {
+        "task": "positive",
+        "from": "Are they going to move to Paris?",
+        "to": [
+          "They are going to move to Paris."
+        ],
+        "rule": "form"
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "I will to call you later.",
+        "wrong": "will to",
+        "right": [
+          "will"
+        ],
+        "rule": "noto"
+      },
+      {
+        "text": "She going to cook tonight.",
+        "wrong": "going",
+        "right": [
+          "is going"
+        ],
+        "rule": "form"
+      },
+      {
+        "text": "He wills help you.",
+        "wrong": "wills",
+        "right": [
+          "will"
+        ],
+        "rule": "same"
+      },
+      {
+        "text": "We are going to visit Rome.",
+        "rule": "plan"
+      },
+      {
+        "text": "It will is cold tomorrow.",
+        "wrong": "is",
+        "right": [
+          "be"
+        ],
+        "rule": "plain"
+      },
+      {
+        "text": "They will came soon.",
+        "wrong": "came",
+        "right": [
+          "come"
+        ],
+        "rule": "plain"
+      }
+    ],
+    [
+      {
+        "text": "I don't will be late.",
+        "wrong": "don't will",
+        "right": [
+          "won't"
+        ],
+        "rule": "neg"
+      },
+      {
+        "text": "Do you will help me?",
+        "wrong": "Do you will",
+        "right": [
+          "Will you"
+        ],
+        "rule": "q"
+      },
+      {
+        "text": "I think she will win.",
+        "rule": "think"
+      },
+      {
+        "text": "We are going buy a house.",
+        "wrong": "going buy",
+        "right": [
+          "going to buy",
+          "buying",
+          "going to"
+        ],
+        "rule": "form"
+      },
+      {
+        "text": "He is going to cooks dinner.",
+        "wrong": "cooks",
+        "right": [
+          "cook"
+        ],
+        "rule": "plain"
+      },
+      {
+        "text": "My friends is going to come.",
+        "wrong": "is",
+        "right": [
+          "are"
+        ],
+        "rule": "form"
+      }
+    ],
+    [
+      {
+        "text": "I will call you when I will get home.",
+        "wrong": "will get",
+        "right": [
+          "get"
+        ],
+        "rule": "when"
+      },
+      {
+        "text": "If it will rain, we will stay home.",
+        "wrong": "will rain",
+        "right": [
+          "rains"
+        ],
+        "rule": "when"
+      },
+      {
+        "text": "She isn't going to tell anyone.",
+        "rule": "negbe"
+      },
+      {
+        "text": "What you are going to do?",
+        "wrong": "you are",
+        "right": [
+          "are you"
+        ],
+        "rule": "wh"
+      },
+      {
+        "text": "When you will come back?",
+        "wrong": "you will",
+        "right": [
+          "will you"
+        ],
+        "rule": "wh"
+      },
+      {
+        "text": "Does he going to call her?",
+        "wrong": "Does",
+        "right": [
+          "Is"
+        ],
+        "rule": "q"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "Tomorrow",
+        "lines": [
+          {
+            "text": "Tomorrow _ a busy day.",
+            "gaps": [
+              {
+                "verb": "will / be",
+                "answers": [
+                  "will be"
+                ],
+                "rule": "plain"
+              }
+            ]
+          },
+          {
+            "text": "I _ to the bank first.",
+            "gaps": [
+              {
+                "verb": "will / go",
+                "answers": [
+                  "will go"
+                ],
+                "rule": "noto"
+              }
+            ]
+          },
+          {
+            "text": "Then Mom and I _ lunch.",
+            "gaps": [
+              {
+                "verb": "will / have",
+                "answers": [
+                  "will have"
+                ],
+                "rule": "plain"
+              }
+            ]
+          },
+          {
+            "text": "We _ much time, but it _ fun.",
+            "gaps": [
+              {
+                "verb": "not / will / have",
+                "answers": [
+                  "won't have"
+                ],
+                "rule": "neg"
+              },
+              {
+                "verb": "will / be",
+                "answers": [
+                  "will be"
+                ],
+                "rule": "plain"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A new house",
+        "lines": [
+          {
+            "text": "We _ a house.",
+            "gaps": [
+              {
+                "verb": "going to / buy",
+                "answers": [
+                  "are going to buy"
+                ],
+                "rule": "form"
+              }
+            ]
+          },
+          {
+            "text": "Dad _ the walls.",
+            "gaps": [
+              {
+                "verb": "going to / paint",
+                "answers": [
+                  "is going to paint"
+                ],
+                "rule": "form"
+              }
+            ]
+          },
+          {
+            "text": "I _ a big room.",
+            "gaps": [
+              {
+                "verb": "going to / have",
+                "answers": [
+                  "am going to have"
+                ],
+                "rule": "form"
+              }
+            ]
+          },
+          {
+            "text": "Our cats _ the garden!",
+            "gaps": [
+              {
+                "verb": "going to / love",
+                "answers": [
+                  "are going to love"
+                ],
+                "rule": "form"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "The weekend",
+        "lines": [
+          {
+            "text": "— What _ this weekend?",
+            "gaps": [
+              {
+                "verb": "you / going to / do",
+                "answers": [
+                  "are you going to do"
+                ],
+                "rule": "wh"
+              }
+            ]
+          },
+          {
+            "text": "— We _ my aunt.",
+            "gaps": [
+              {
+                "verb": "going to / visit",
+                "answers": [
+                  "are going to visit"
+                ],
+                "rule": "plan"
+              }
+            ]
+          },
+          {
+            "text": "— _ by train?",
+            "gaps": [
+              {
+                "verb": "you / going to / go",
+                "answers": [
+                  "Are you going to go"
+                ],
+                "rule": "q"
+              }
+            ]
+          },
+          {
+            "text": "— No, Dad _.",
+            "gaps": [
+              {
+                "verb": "going to / drive",
+                "answers": [
+                  "is going to drive"
+                ],
+                "rule": "form"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "In the kitchen",
+        "lines": [
+          {
+            "text": "— This jar is hard to open. _ me?",
+            "gaps": [
+              {
+                "verb": "you / will / help",
+                "answers": [
+                  "Will you help"
+                ],
+                "rule": "q"
+              }
+            ]
+          },
+          {
+            "text": "— Sure, I _ it for you.",
+            "gaps": [
+              {
+                "verb": "will / open",
+                "answers": [
+                  "will open"
+                ],
+                "rule": "promise"
+              }
+            ]
+          },
+          {
+            "text": "— Be careful, you _ it!",
+            "gaps": [
+              {
+                "verb": "going to / drop",
+                "answers": [
+                  "are going to drop"
+                ],
+                "rule": "sign"
+              }
+            ]
+          },
+          {
+            "text": "— Don't worry, I _ it.",
+            "gaps": [
+              {
+                "verb": "not / will / drop",
+                "answers": [
+                  "won't drop"
+                ],
+                "rule": "promise"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Dark clouds",
+        "lines": [
+          {
+            "text": "— Look at those dark clouds! It _!",
+            "gaps": [
+              {
+                "verb": "rain",
+                "answers": [
+                  "is going to rain"
+                ],
+                "rule": "sign"
+              }
+            ]
+          },
+          {
+            "text": "— Oh no! Wait, I _ you my umbrella.",
+            "gaps": [
+              {
+                "verb": "give",
+                "answers": [
+                  "will give"
+                ],
+                "rule": "now"
+              }
+            ]
+          },
+          {
+            "text": "— Thanks! I _ it back when I _ you tomorrow.",
+            "gaps": [
+              {
+                "verb": "bring",
+                "answers": [
+                  "will bring"
+                ],
+                "rule": "promise"
+              },
+              {
+                "verb": "see",
+                "answers": [
+                  "see"
+                ],
+                "rule": "when"
+              }
+            ]
+          },
+          {
+            "text": "— OK. I _ you a message later.",
+            "gaps": [
+              {
+                "verb": "send",
+                "answers": [
+                  "will send"
+                ],
+                "rule": "promise"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A trip to Rome",
+        "lines": [
+          {
+            "text": "— I bought a ticket to Rome. I _ there for a week.",
+            "gaps": [
+              {
+                "verb": "stay",
+                "answers": [
+                  "am going to stay",
+                  "will stay",
+                  "am staying"
+                ],
+                "rule": "plan"
+              }
+            ]
+          },
+          {
+            "text": "— Great! I think you _ it.",
+            "gaps": [
+              {
+                "verb": "love",
+                "answers": [
+                  "will love",
+                  "are going to love"
+                ],
+                "rule": "think"
+              }
+            ]
+          },
+          {
+            "text": "— If the weather _ good, I _ a lot.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "is"
+                ],
+                "rule": "when"
+              },
+              {
+                "verb": "walk",
+                "answers": [
+                  "will walk",
+                  "am going to walk"
+                ],
+                "rule": "think"
+              }
+            ]
+          },
+          {
+            "text": "— Have fun! I _ your cat.",
+            "gaps": [
+              {
+                "verb": "feed",
+                "answers": [
+                  "will feed"
+                ],
+                "rule": "promise"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

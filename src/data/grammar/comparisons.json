@@ -1,0 +1,1121 @@
+{
+  "id": "comparisons",
+  "title": "Comparisons – bigger, the biggest",
+  "group": "More",
+  "example": "My bag is bigger than yours.",
+  "keywords": "comparisons comparative superlative adjectives than as more most better best",
+  "badge": [
+    "-er",
+    "-est"
+  ],
+  "explanation": {
+    "gist": "Short words take -er and -est. Long words take “more” and “the most”.",
+    "path": [
+      {
+        "when": "Two things are different",
+        "word": "bigger than",
+        "example": "My bag is bigger than yours."
+      },
+      {
+        "when": "One is above all the others",
+        "word": "the biggest",
+        "example": "It is the biggest bag in the store."
+      },
+      {
+        "when": "Two things are the same",
+        "word": "as big as",
+        "example": "Your bag is as big as mine."
+      }
+    ],
+    "uses": [
+      {
+        "title": "Short words",
+        "examples": [
+          "Tom is taller than me."
+        ]
+      },
+      {
+        "title": "Long words",
+        "examples": [
+          "This phone is more expensive."
+        ]
+      },
+      {
+        "title": "Words like “happy”",
+        "examples": [
+          "Today I am happier."
+        ]
+      },
+      {
+        "title": "Good and bad change completely",
+        "examples": [
+          "This soup is better.",
+          "It was the worst day of the week."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "A double letter",
+        "text": "big, bigger; hot, hotter; thin, thinner."
+      },
+      {
+        "title": "Much",
+        "text": "It makes a comparison stronger: much bigger, much more expensive."
+      },
+      {
+        "title": "Not as big as",
+        "text": "It means “smaller”: My bag is not as big as yours."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "This box is more bigger.",
+        "right": "This box is bigger.",
+        "why": "“Bigger” has -er already, so no “more”."
+      },
+      {
+        "wrong": "She is taller that me.",
+        "right": "She is taller than me.",
+        "why": "It is “than”, not “that”."
+      },
+      {
+        "wrong": "He is best student.",
+        "right": "He is the best student.",
+        "why": "The strongest form needs “the”."
+      },
+      {
+        "wrong": "My coffee is gooder.",
+        "right": "My coffee is better.",
+        "why": "“Good” changes completely."
+      }
+    ],
+    "compare": {
+      "names": [
+        "Bigger",
+        "The biggest"
+      ],
+      "pairs": [
+        {
+          "own": "London is bigger than my town.",
+          "ownWhy": "It is about two places.",
+          "other": "London is the biggest city in England.",
+          "otherWhy": "It is about all the cities."
+        },
+        {
+          "own": "This box is bigger than that one.",
+          "ownWhy": "It is about two boxes.",
+          "other": "This is the biggest box we have.",
+          "otherWhy": "It is about all the boxes."
+        }
+      ]
+    },
+    "links": [
+      {
+        "topic": "articles",
+        "text": "the best, the biggest"
+      }
+    ]
+  },
+  "rules": {
+    "er": "A short word takes -er.",
+    "est": "A short word takes -est.",
+    "more": "A long word takes “more”.",
+    "most": "A long word takes “the most”.",
+    "y": "Happy becomes happier and happiest. Words like it do the same.",
+    "dbl": "The last letter is doubled: bigger, hottest.",
+    "irr": "Good becomes better and best. Bad becomes worse and worst.",
+    "than": "After the comparison comes “than”.",
+    "the": "The strongest form needs “the”.",
+    "one": "-er and “more” never stand together.",
+    "as": "Between “as” and “as” the word does not change.",
+    "two": "It is about two things, not about all.",
+    "all": "It is about all of them, so it needs the strongest form.",
+    "much": "“Much” makes a comparison stronger."
+  },
+  "sort": [
+    {
+      "title": "-er or more?",
+      "baskets": [
+        "-er",
+        "more"
+      ],
+      "hints": [
+        "It is a short word.",
+        "It is a long word."
+      ],
+      "items": [
+        {
+          "text": "tall",
+          "basket": 0
+        },
+        {
+          "text": "old",
+          "basket": 0
+        },
+        {
+          "text": "cheap",
+          "basket": 0
+        },
+        {
+          "text": "fast",
+          "basket": 0
+        },
+        {
+          "text": "beautiful",
+          "basket": 1
+        },
+        {
+          "text": "expensive",
+          "basket": 1
+        },
+        {
+          "text": "interesting",
+          "basket": 1
+        },
+        {
+          "text": "difficult",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Than or the?",
+      "baskets": [
+        "than",
+        "the"
+      ],
+      "hints": [
+        "It compares two things.",
+        "It is the strongest form."
+      ],
+      "items": [
+        {
+          "text": "I am older _ you.",
+          "basket": 0
+        },
+        {
+          "text": "It is colder _ yesterday.",
+          "basket": 0
+        },
+        {
+          "text": "She is faster _ me.",
+          "basket": 0
+        },
+        {
+          "text": "This is better _ that.",
+          "basket": 0
+        },
+        {
+          "text": "He is _ oldest.",
+          "basket": 1
+        },
+        {
+          "text": "It is _ best day.",
+          "basket": 1
+        },
+        {
+          "text": "She is _ fastest girl.",
+          "basket": 1
+        },
+        {
+          "text": "This is _ worst song.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Two things or all of them?",
+      "baskets": [
+        "Two",
+        "All"
+      ],
+      "hints": [
+        "It compares two things.",
+        "One is above all the others."
+      ],
+      "items": [
+        {
+          "text": "Tea is healthier than lemonade.",
+          "basket": 0
+        },
+        {
+          "text": "I feel worse than yesterday.",
+          "basket": 0
+        },
+        {
+          "text": "My room is as big as yours.",
+          "basket": 0
+        },
+        {
+          "text": "Trains are faster than buses.",
+          "basket": 0
+        },
+        {
+          "text": "It is the longest river in Europe.",
+          "basket": 1
+        },
+        {
+          "text": "She is the funniest person I know.",
+          "basket": 1
+        },
+        {
+          "text": "It was the worst movie of the year.",
+          "basket": 1
+        },
+        {
+          "text": "Who is the tallest in your class?",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "I am _ than my sister.",
+        "answer": "taller",
+        "rule": "er",
+        "wrong": [
+          {
+            "text": "more tall",
+            "rule": "er"
+          },
+          {
+            "text": "tallest",
+            "rule": "two"
+          }
+        ]
+      },
+      {
+        "text": "This bag is _ than that one.",
+        "answer": "more expensive",
+        "rule": "more",
+        "wrong": [
+          {
+            "text": "expensiver",
+            "rule": "more"
+          },
+          {
+            "text": "most expensive",
+            "rule": "two"
+          }
+        ]
+      },
+      {
+        "text": "He is the _ boy in the class.",
+        "answer": "tallest",
+        "rule": "est",
+        "wrong": [
+          {
+            "text": "taller",
+            "rule": "all"
+          },
+          {
+            "text": "most tall",
+            "rule": "est"
+          }
+        ]
+      },
+      {
+        "text": "Today is _ than yesterday.",
+        "answer": "hotter",
+        "rule": "dbl",
+        "wrong": [
+          {
+            "text": "hoter",
+            "rule": "dbl"
+          },
+          {
+            "text": "more hot",
+            "rule": "er"
+          }
+        ]
+      },
+      {
+        "text": "My coffee is _ than yours.",
+        "answer": "better",
+        "rule": "irr",
+        "wrong": [
+          {
+            "text": "gooder",
+            "rule": "irr"
+          },
+          {
+            "text": "more good",
+            "rule": "irr"
+          }
+        ]
+      },
+      {
+        "text": "She is _ than me.",
+        "answer": "older",
+        "rule": "er",
+        "wrong": [
+          {
+            "text": "oldest",
+            "rule": "two"
+          },
+          {
+            "text": "old",
+            "rule": "er"
+          }
+        ]
+      },
+      {
+        "text": "A plane is faster _ a train.",
+        "answer": "than",
+        "rule": "than",
+        "wrong": [
+          {
+            "text": "that",
+            "rule": "than"
+          },
+          {
+            "text": "as",
+            "rule": "than"
+          }
+        ]
+      },
+      {
+        "text": "It is _ best cake in town.",
+        "answer": "the",
+        "rule": "the",
+        "wrong": [
+          {
+            "text": "a",
+            "rule": "the"
+          },
+          {
+            "text": "more",
+            "rule": "the"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "Math is _ than English for me.",
+        "answer": "easier",
+        "rule": "y",
+        "wrong": [
+          {
+            "text": "easyer",
+            "rule": "y"
+          },
+          {
+            "text": "more easy",
+            "rule": "y"
+          }
+        ]
+      },
+      {
+        "text": "This is _ book in the library.",
+        "answer": "the most interesting",
+        "rule": "most",
+        "wrong": [
+          {
+            "text": "the interestingest",
+            "rule": "most"
+          },
+          {
+            "text": "more interesting",
+            "rule": "all"
+          }
+        ]
+      },
+      {
+        "text": "The weather is _ than last week.",
+        "answer": "worse",
+        "rule": "irr",
+        "wrong": [
+          {
+            "text": "badder",
+            "rule": "irr"
+          },
+          {
+            "text": "worst",
+            "rule": "two"
+          }
+        ]
+      },
+      {
+        "text": "I am as _ as my brother.",
+        "answer": "tall",
+        "rule": "as",
+        "wrong": [
+          {
+            "text": "taller",
+            "rule": "as"
+          },
+          {
+            "text": "tallest",
+            "rule": "as"
+          }
+        ]
+      },
+      {
+        "text": "It was _ day of my life.",
+        "answer": "the happiest",
+        "rule": "y",
+        "wrong": [
+          {
+            "text": "the happyest",
+            "rule": "y"
+          },
+          {
+            "text": "happier",
+            "rule": "all"
+          }
+        ]
+      },
+      {
+        "text": "Your house is _ than ours.",
+        "answer": "bigger",
+        "rule": "dbl",
+        "wrong": [
+          {
+            "text": "more bigger",
+            "rule": "one"
+          },
+          {
+            "text": "biger",
+            "rule": "dbl"
+          }
+        ]
+      },
+      {
+        "text": "This test is _ than the last one.",
+        "answer": "more difficult",
+        "rule": "more",
+        "wrong": [
+          {
+            "text": "difficulter",
+            "rule": "more"
+          },
+          {
+            "text": "the most difficult",
+            "rule": "two"
+          }
+        ]
+      },
+      {
+        "text": "I am not as fast _ you.",
+        "answer": "as",
+        "rule": "as",
+        "wrong": [
+          {
+            "text": "than",
+            "rule": "as"
+          },
+          {
+            "text": "that",
+            "rule": "as"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "My new phone is _ better than the old one.",
+        "answer": "much",
+        "rule": "much",
+        "wrong": [
+          {
+            "text": "more",
+            "rule": "one"
+          },
+          {
+            "text": "very",
+            "rule": "much"
+          }
+        ]
+      },
+      {
+        "text": "Which is _, the sun or the moon?",
+        "answer": "bigger",
+        "rule": "two",
+        "wrong": [
+          {
+            "text": "biggest",
+            "rule": "two"
+          },
+          {
+            "text": "most big",
+            "rule": "two"
+          }
+        ]
+      },
+      {
+        "text": "He is _ player on our team.",
+        "answer": "the worst",
+        "rule": "irr",
+        "wrong": [
+          {
+            "text": "the baddest",
+            "rule": "irr"
+          },
+          {
+            "text": "worse",
+            "rule": "all"
+          }
+        ]
+      },
+      {
+        "text": "Soup is _ than chips.",
+        "answer": "healthier",
+        "rule": "y",
+        "wrong": [
+          {
+            "text": "more healthier",
+            "rule": "one"
+          },
+          {
+            "text": "healthyer",
+            "rule": "y"
+          }
+        ]
+      },
+      {
+        "text": "The red car isn't as _ as the blue one.",
+        "answer": "expensive",
+        "rule": "as",
+        "wrong": [
+          {
+            "text": "more expensive",
+            "rule": "as"
+          },
+          {
+            "text": "most expensive",
+            "rule": "as"
+          }
+        ]
+      },
+      {
+        "text": "It is the _ place in the world.",
+        "answer": "most beautiful",
+        "rule": "most",
+        "wrong": [
+          {
+            "text": "more beautiful",
+            "rule": "all"
+          },
+          {
+            "text": "beautifulest",
+            "rule": "most"
+          }
+        ]
+      },
+      {
+        "text": "Jack runs _ than me.",
+        "answer": "faster",
+        "rule": "er",
+        "wrong": [
+          {
+            "text": "more fast",
+            "rule": "er"
+          },
+          {
+            "text": "fastest",
+            "rule": "two"
+          }
+        ]
+      },
+      {
+        "text": "This is the _ movie I know.",
+        "answer": "funniest",
+        "rule": "y",
+        "wrong": [
+          {
+            "text": "funnier",
+            "rule": "all"
+          },
+          {
+            "text": "funnyest",
+            "rule": "y"
+          }
+        ]
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "She is more tall than me.",
+        "wrong": "more tall",
+        "right": [
+          "taller"
+        ],
+        "rule": "er"
+      },
+      {
+        "text": "He is taller that me.",
+        "wrong": "that",
+        "right": [
+          "than"
+        ],
+        "rule": "than"
+      },
+      {
+        "text": "This soup is gooder.",
+        "wrong": "gooder",
+        "right": [
+          "better"
+        ],
+        "rule": "irr"
+      },
+      {
+        "text": "My bag is bigger than yours.",
+        "rule": "dbl"
+      },
+      {
+        "text": "It is the most cheap store.",
+        "wrong": "most cheap",
+        "right": [
+          "cheapest"
+        ],
+        "rule": "est"
+      },
+      {
+        "text": "Today is coldest than yesterday.",
+        "wrong": "coldest",
+        "right": [
+          "colder"
+        ],
+        "rule": "two"
+      }
+    ],
+    [
+      {
+        "text": "This box is more bigger.",
+        "wrong": "more bigger",
+        "right": [
+          "bigger",
+          "much bigger"
+        ],
+        "rule": "one"
+      },
+      {
+        "text": "She is best singer in our school.",
+        "wrong": "best",
+        "right": [
+          "the best"
+        ],
+        "rule": "the"
+      },
+      {
+        "text": "My brother is happyer now.",
+        "wrong": "happyer",
+        "right": [
+          "happier"
+        ],
+        "rule": "y"
+      },
+      {
+        "text": "This movie is as long as that one.",
+        "rule": "as"
+      },
+      {
+        "text": "It is the expensivest phone.",
+        "wrong": "expensivest",
+        "right": [
+          "most expensive"
+        ],
+        "rule": "most"
+      },
+      {
+        "text": "I feel badder than yesterday.",
+        "wrong": "badder",
+        "right": [
+          "worse"
+        ],
+        "rule": "irr"
+      }
+    ],
+    [
+      {
+        "text": "I am as older as you.",
+        "wrong": "older",
+        "right": [
+          "old"
+        ],
+        "rule": "as"
+      },
+      {
+        "text": "He is not as strong than me.",
+        "wrong": "as strong than",
+        "right": [
+          "as strong as",
+          "stronger than",
+          "as"
+        ],
+        "rule": "as"
+      },
+      {
+        "text": "It is very better than before.",
+        "wrong": "very",
+        "right": [
+          "much",
+          "far",
+          "a lot",
+          "even"
+        ],
+        "rule": "much"
+      },
+      {
+        "text": "This is the most interesting book here.",
+        "rule": "most"
+      },
+      {
+        "text": "Anna is the younger of all my friends.",
+        "wrong": "younger",
+        "right": [
+          "youngest"
+        ],
+        "rule": "all"
+      },
+      {
+        "text": "This question is more easy than that one.",
+        "wrong": "more easy",
+        "right": [
+          "easier"
+        ],
+        "rule": "y"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "Two places",
+        "lines": [
+          {
+            "text": "London is _ than my town.",
+            "gaps": [
+              {
+                "verb": "big",
+                "answers": [
+                  "bigger"
+                ],
+                "rule": "dbl"
+              }
+            ]
+          },
+          {
+            "text": "The streets are _.",
+            "gaps": [
+              {
+                "verb": "long",
+                "answers": [
+                  "longer"
+                ],
+                "rule": "er"
+              }
+            ]
+          },
+          {
+            "text": "The houses are _.",
+            "gaps": [
+              {
+                "verb": "tall",
+                "answers": [
+                  "taller"
+                ],
+                "rule": "er"
+              }
+            ]
+          },
+          {
+            "text": "But my town is _ than London.",
+            "gaps": [
+              {
+                "verb": "quiet",
+                "answers": [
+                  "quieter",
+                  "more quiet"
+                ],
+                "rule": "er"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "My family",
+        "lines": [
+          {
+            "text": "I am _ than my brother.",
+            "gaps": [
+              {
+                "verb": "old",
+                "answers": [
+                  "older"
+                ],
+                "rule": "er"
+              }
+            ]
+          },
+          {
+            "text": "He is _ than me.",
+            "gaps": [
+              {
+                "verb": "strong",
+                "answers": [
+                  "stronger"
+                ],
+                "rule": "er"
+              }
+            ]
+          },
+          {
+            "text": "Mom is _ than Dad.",
+            "gaps": [
+              {
+                "verb": "funny",
+                "answers": [
+                  "funnier"
+                ],
+                "rule": "y"
+              }
+            ]
+          },
+          {
+            "text": "But Dad is a _ cook than Mom!",
+            "gaps": [
+              {
+                "verb": "good",
+                "answers": [
+                  "better"
+                ],
+                "rule": "irr"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Three phones",
+        "lines": [
+          {
+            "text": "The red phone is the _.",
+            "gaps": [
+              {
+                "verb": "cheap",
+                "answers": [
+                  "cheapest"
+                ],
+                "rule": "est"
+              }
+            ]
+          },
+          {
+            "text": "The black one is the _.",
+            "gaps": [
+              {
+                "verb": "expensive",
+                "answers": [
+                  "most expensive"
+                ],
+                "rule": "most"
+              }
+            ]
+          },
+          {
+            "text": "The white one is _ than the red one.",
+            "gaps": [
+              {
+                "verb": "good",
+                "answers": [
+                  "better"
+                ],
+                "rule": "irr"
+              }
+            ]
+          },
+          {
+            "text": "But it has the _ camera.",
+            "gaps": [
+              {
+                "verb": "bad",
+                "answers": [
+                  "worst"
+                ],
+                "rule": "irr"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Animals",
+        "lines": [
+          {
+            "text": "The elephant is the _ animal here.",
+            "gaps": [
+              {
+                "verb": "heavy",
+                "answers": [
+                  "heaviest"
+                ],
+                "rule": "y"
+              }
+            ]
+          },
+          {
+            "text": "The giraffe is _ than the elephant.",
+            "gaps": [
+              {
+                "verb": "tall",
+                "answers": [
+                  "taller"
+                ],
+                "rule": "er"
+              }
+            ]
+          },
+          {
+            "text": "The monkeys are the _.",
+            "gaps": [
+              {
+                "verb": "funny",
+                "answers": [
+                  "funniest"
+                ],
+                "rule": "y"
+              }
+            ]
+          },
+          {
+            "text": "But the tiger is the _.",
+            "gaps": [
+              {
+                "verb": "beautiful",
+                "answers": [
+                  "most beautiful"
+                ],
+                "rule": "most"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Two hotels",
+        "lines": [
+          {
+            "text": "— Is the first hotel _ than the second?",
+            "gaps": [
+              {
+                "verb": "good",
+                "answers": [
+                  "better"
+                ],
+                "rule": "irr"
+              }
+            ]
+          },
+          {
+            "text": "— The first one is _, but it is much _.",
+            "gaps": [
+              {
+                "verb": "cheap",
+                "answers": [
+                  "cheaper"
+                ],
+                "rule": "er"
+              },
+              {
+                "verb": "small",
+                "answers": [
+                  "smaller"
+                ],
+                "rule": "much"
+              }
+            ]
+          },
+          {
+            "text": "— Is the second one _ than the first?",
+            "gaps": [
+              {
+                "verb": "comfortable",
+                "answers": [
+                  "more comfortable"
+                ],
+                "rule": "more"
+              }
+            ]
+          },
+          {
+            "text": "— Yes, but it isn't as _ as the first one.",
+            "gaps": [
+              {
+                "verb": "quiet",
+                "answers": [
+                  "quiet"
+                ],
+                "rule": "as"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Last summer",
+        "lines": [
+          {
+            "text": "It was the _ summer of my life.",
+            "gaps": [
+              {
+                "verb": "hot",
+                "answers": [
+                  "hottest"
+                ],
+                "rule": "dbl"
+              }
+            ]
+          },
+          {
+            "text": "The sea was _ than the air.",
+            "gaps": [
+              {
+                "verb": "warm",
+                "answers": [
+                  "warmer"
+                ],
+                "rule": "er"
+              }
+            ]
+          },
+          {
+            "text": "We ate the _ ice cream in Rome.",
+            "gaps": [
+              {
+                "verb": "good",
+                "answers": [
+                  "best"
+                ],
+                "rule": "irr"
+              }
+            ]
+          },
+          {
+            "text": "Now winter feels _ than ever!",
+            "gaps": [
+              {
+                "verb": "cold",
+                "answers": [
+                  "colder"
+                ],
+                "rule": "er"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

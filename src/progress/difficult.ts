@@ -1,8 +1,8 @@
 import { Dictionary, dictionaries } from '../dictionaries';
 import { Mode } from '../types/vocabulary';
 import { readStorage, writeStorage } from '../utils/storage';
-import { EntryKey, recordMissed } from './history';
-import { getToday } from './progress';
+import { EntryKey, recordAnswered, recordMissed } from './history';
+import { getToday, loadProgress } from './progress';
 
 /**
  * Words of all lists whose answer had to be shown. "Tricky words" asks only them. One leaves when it was answered
@@ -47,9 +47,9 @@ export const loadDifficult = (): DifficultWords => {
 
 const save = (words: DifficultWords): void => writeStorage(KEY, JSON.stringify(words));
 
-/** The answer had to be shown. */
-export const markHelped = (mode: Mode, id: string): void => {
-  recordMissed(mode, id);
+/** The answer had to be shown, or a review was wrong. */
+export const markHelped = (mode: Mode, id: string, isShown = true): void => {
+  (isShown ? recordMissed : recordAnswered)(mode, id);
   save({ ...loadDifficult(), [`${mode}:${id}`]: { missedOn: getToday(), rightOn: 0, rightDays: 0 } });
 };
 
@@ -63,6 +63,12 @@ export const markKnown = (mode: Mode, id: string): void => {
   save(rightDays >= RIGHT_DAYS ? others : { ...others, [key]: { ...word, rightOn: today, rightDays } });
 };
 
+/** The learner knows them after all, or their progress was reset. */
+export const removeDifficult = (keys: EntryKey[]): void =>
+  save(Object.fromEntries(Object.entries(loadDifficult()).filter(([key]) => !keys.includes(key as EntryKey))));
+
+export const countDifficult = (): number => Object.keys(loadDifficult()).length;
+
 /** Words to practice now, the longest waiting first. Those that were right today wait for another day. */
 export const collectDifficult = (): { dictionary: Dictionary; id: string }[] =>
   (Object.entries(loadDifficult()) as [EntryKey, DifficultWord][])
@@ -72,6 +78,17 @@ export const collectDifficult = (): { dictionary: Dictionary; id: string }[] =>
       const dictionary = findList(key);
       return dictionary ? [{ dictionary, id: key.slice(key.indexOf(':') + 1) }] : [];
     });
+
+/** What the learner knows is never tricky. */
+export const dropKnownDifficult = (): void =>
+  save(
+    Object.fromEntries(
+      Object.entries(loadDifficult()).filter(([key]) => {
+        const list = findList(key as EntryKey);
+        return list && !loadProgress(list.name).known.includes(key.slice(key.indexOf(':') + 1));
+      })
+    )
+  );
 
 /** Adds the words of a progress file. The latest answer counts. */
 export const mergeDifficult = (other: DifficultWords): void => {

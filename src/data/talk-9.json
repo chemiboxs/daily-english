@@ -1,0 +1,234 @@
+[
+  {
+    "id": "6315",
+    "items": [
+      {
+        "english": "I'd like to check in",
+        "ukrainian": "я хотів би заселитися",
+        "meaning": "I have a room here, and I want to get my key.",
+        "wrongMeanings": [
+          "I want to look inside.",
+          "I want to pay and leave."
+        ],
+        "choice": {
+          "situation": "You come to a hotel. You have booked a room.",
+          "line": "Good evening! How can I help you?",
+          "reply": "Hi. I'd like to check in.",
+          "wrongReplies": [
+            "Hi. What time is checkout? I live here.",
+            "Can I leave my bags here forever?"
+          ]
+        },
+        "talks": [
+          {
+            "line": "Welcome to our hotel!",
+            "reply": "Thank you. I'd like to check in, please."
+          },
+          {
+            "line": "Hello! Do you have a reservation?",
+            "reply": "Yes, I'd like to check in. My name is Brown.",
+            "ukrainian": "Так, я хотів би заселитися. Моє прізвище Браун."
+          },
+          {
+            "line": "Next, please.",
+            "reply": "Hi, I'd like to check in."
+          },
+          {
+            "line": "Are you here for the restaurant?",
+            "reply": "No, I'd like to check in."
+          }
+        ]
+      },
+      {
+        "english": "What time is checkout",
+        "ukrainian": "о котрій треба звільнити номер?",
+        "meaning": "When do we have to leave the room?",
+        "wrongMeanings": [
+          "When does the store close?",
+          "When can we get the key?"
+        ],
+        "choice": {
+          "situation": "You are leaving the hotel tomorrow. You want to know when you must leave the room.",
+          "line": "Is there anything else you'd like to know?",
+          "reply": "Yes. What time is checkout?",
+          "wrongReplies": [
+            "Yes. I'd like to check in tomorrow and yesterday.",
+            "Can I leave my bags here? I'm not leaving."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Here is your key. Room twelve.",
+            "reply": "Thanks. What time is checkout?"
+          },
+          {
+            "line": "You're staying for one night, right?",
+            "reply": "Right. What time is checkout?",
+            "ukrainian": "Так. О котрій треба звільнити номер?"
+          },
+          {
+            "line": "Breakfast is from seven to ten.",
+            "reply": "And what time is checkout?"
+          },
+          {
+            "line": "Enjoy your stay!",
+            "reply": "Thank you! Oh, what time is checkout?"
+          }
+        ]
+      },
+      {
+        "english": "Can I leave my bags here",
+        "ukrainian": "чи можна залишити тут речі?",
+        "meaning": "I want you to keep my things for some time.",
+        "wrongMeanings": [
+          "Can I throw these bags away?",
+          "Can I buy a bag here?"
+        ],
+        "choice": {
+          "situation": "You have left your room, but your flight is in the evening. You don't want to carry your things.",
+          "line": "You're all set. Have a nice day!",
+          "reply": "Thanks. Can I leave my bags here until six?",
+          "wrongReplies": [
+            "Thanks. I'd like to check in at six.",
+            "What time is checkout for my bags?"
+          ]
+        },
+        "talks": [
+          {
+            "line": "Your room will be ready at three.",
+            "reply": "OK. Can I leave my bags here?"
+          },
+          {
+            "line": "The museum is right across the street.",
+            "reply": "Great. Can I leave my bags here for an hour?",
+            "ukrainian": "Чудово. Чи можна залишити тут речі на годину?"
+          },
+          {
+            "line": "The tour starts in ten minutes.",
+            "reply": "Can I leave my bags here?"
+          },
+          {
+            "line": "You can't take that on the bus, sorry.",
+            "reply": "Oh. Can I leave my bags here, then?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6316",
+    "items": [
+      {
+        "english": "How do I get to",
+        "ukrainian": "як дістатися до",
+        "meaning": "What is the way to this place?",
+        "wrongMeanings": [
+          "What can I buy there?",
+          "When did I come there?"
+        ],
+        "choice": {
+          "situation": "You are in a new city, and you want to go to the museum.",
+          "line": "You look lost. Can I help you?",
+          "reply": "Yes, please! How do I get to the museum?",
+          "wrongReplies": [
+            "Yes! Is it far from here to help me?",
+            "Could you take a picture of us? We're lost."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Excuse me, do you need help?",
+            "reply": "Yes. How do I get to the station?"
+          },
+          {
+            "line": "The beach is beautiful. You should go.",
+            "reply": "How do I get to it from here?",
+            "ukrainian": "Як дістатися до нього звідси?"
+          },
+          {
+            "line": "Welcome to the airport information desk.",
+            "reply": "Hi. How do I get to the city center?"
+          },
+          {
+            "line": "There's a great bakery nearby.",
+            "reply": "Oh, how do I get to it?"
+          }
+        ]
+      },
+      {
+        "english": "Is it far from here",
+        "ukrainian": "це далеко звідси?",
+        "meaning": "I want to know if I can get there quickly.",
+        "wrongMeanings": [
+          "Did you come from far away?",
+          "Is it bigger than this one?"
+        ],
+        "choice": {
+          "situation": "Someone tells you about a good café. You don't want to walk for an hour.",
+          "line": "There's a nice café near the park.",
+          "reply": "Sounds good. Is it far from here?",
+          "wrongReplies": [
+            "Sounds good. How do I get to sleep?",
+            "Could you take a picture of us in the park?"
+          ]
+        },
+        "talks": [
+          {
+            "line": "The castle is really worth a visit.",
+            "reply": "Is it far from here?"
+          },
+          {
+            "line": "You need another pharmacy. This one is closed.",
+            "reply": "Oh no. Is it far from here?",
+            "ukrainian": "О ні. Це далеко звідси?"
+          },
+          {
+            "line": "Our hotel is on King Street.",
+            "reply": "Is it far from here? My feet hurt."
+          },
+          {
+            "line": "Let's go to my place.",
+            "reply": "Is it far from here?"
+          }
+        ]
+      },
+      {
+        "english": "Could you take a picture of us",
+        "ukrainian": "чи не могли б ви нас сфотографувати?",
+        "meaning": "Please use our camera and photograph us.",
+        "wrongMeanings": [
+          "Can we have your photo?",
+          "Could you draw us?"
+        ],
+        "choice": {
+          "situation": "You and your friend are at a famous tower. You want to be in the photo together.",
+          "line": "Beautiful tower, isn't it?",
+          "reply": "It is! Could you take a picture of us?",
+          "wrongReplies": [
+            "It is! Is it far from here?",
+            "How do I get to it? We're at the tower."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Are you two here on vacation?",
+            "reply": "Yes! Could you take a picture of us?"
+          },
+          {
+            "line": "What a view!",
+            "reply": "I know! Could you take a picture of us, please?",
+            "ukrainian": "Так! Чи не могли б ви нас сфотографувати, будь ласка?"
+          },
+          {
+            "line": "Do you need any help?",
+            "reply": "Yes, could you take a picture of us?"
+          },
+          {
+            "line": "Nice hats!",
+            "reply": "Thanks! Could you take a picture of us in them?"
+          }
+        ]
+      }
+    ]
+  }
+]

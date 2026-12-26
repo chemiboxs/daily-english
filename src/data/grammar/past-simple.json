@@ -1,0 +1,508 @@
+{
+  "id": "past-simple",
+  "title": "Past Simple",
+  "group": "Tenses",
+  "part": "Past",
+  "example": "I worked yesterday.",
+  "keywords": "tenses verbs",
+  "explanation": {
+    "gist": "For finished actions at a finished time.",
+    "line": { "dots": [34] },
+    "uses": [
+      { "title": "One finished action", "examples": ["I called Mom yesterday."] },
+      { "title": "One action after another", "examples": ["She got up, washed her face and left."] },
+      { "title": "Habits in the past", "examples": ["We played outside every day."] },
+      { "title": "Facts in the past", "examples": ["My grandfather was a doctor."] }
+    ],
+    "forms": [
+      {
+        "subjects": ["I", "You", "He", "She", "It", "We", "They"],
+        "positive": "_ {worked} yesterday.",
+        "negative": "_ [didn't] {work} yesterday.",
+        "question": "[Did] _ {work} yesterday?",
+        "answer": "Yes, _ did. / No, _ didn't."
+      }
+    ],
+    "notes": [
+      { "title": "Spelling", "text": "Work: worked. Live: lived. Stop: stopped. Study: studied." },
+      { "title": "Irregular verbs", "text": "They have their own form: go, went. You can learn them in “Irregular Verbs”." },
+      { "title": "The verb “be”", "text": "I, he, she, it was. You, we, they were. It needs no “did”: Were you at home? I wasn't at home." }
+    ],
+    "signals": ["yesterday", "last week", "two days ago", "in 2020", "when I was a child", "then"],
+    "mistakes": [
+      { "wrong": "I didn't went.", "right": "I didn't go.", "why": "“Didn't” already shows the past." },
+      { "wrong": "Did she called?", "right": "Did she call?", "why": "After “did” the verb has no -ed." },
+      { "wrong": "We was at home.", "right": "We were at home.", "why": "You, we and they need “were”." },
+      { "wrong": "I goed home.", "right": "I went home.", "why": "“Go” is irregular." }
+    ],
+    "compare": {
+      "with": "past-continuous",
+      "pairs": [
+        {
+          "own": "I cooked dinner.",
+          "ownWhy": "It is finished. Dinner was ready.",
+          "other": "I was cooking dinner.",
+          "otherWhy": "I was in the middle of it."
+        },
+        {
+          "own": "When Dad came, we ate.",
+          "ownWhy": "He came first. Then we ate.",
+          "other": "When Dad came, we were eating.",
+          "otherWhy": "We began before he came."
+        }
+      ]
+    },
+    "links": [
+      {
+        "section": "verbs",
+        "text": "go, went, gone"
+      }
+    ]
+  },
+  "rules": {
+    "ed": "A regular verb takes -ed: worked.",
+    "irr": "This verb is irregular. You can learn it in “Irregular Verbs”.",
+    "spell": "Stop: stopped. Study: studied. Live: lived.",
+    "past": "It is about the past, so the verb needs its past form.",
+    "be": "I, he, she, it was. You, we, they were.",
+    "nobe": "With “was” and “were” no “did” is needed.",
+    "nowas": "No “was” or “were” before the basic form of a verb.",
+    "did": "“Did” already shows the past, so the verb stays in its basic form.",
+    "didnt": "Make a negative with “didn't” and the basic form.",
+    "q": "First “did”, then the person, then the basic form.",
+    "wh": "First the question word, then “did”, then the person and the basic form.",
+    "done": "It is finished, so Past Simple fits.",
+    "row": "One action comes after another, so Past Simple fits.",
+    "short": "It is a short action in the middle of a longer one, so Past Simple fits.",
+    "habit": "It was a habit in the past, so Past Simple fits.",
+    "middle": "It was in progress at that moment, so Past Continuous fits.",
+    "state": "It is a feeling or a thought, not an action, so it takes no -ing.",
+    "present": "It is true now, so the verb stays in the present."
+  },
+  "sort": [
+    {
+      "title": "How does the verb make its past?",
+      "baskets": ["Takes -ed", "Has its own form"],
+      "hints": ["It is a regular verb: just add -ed.", "It is an irregular verb."],
+      "items": [
+        { "text": "play", "basket": 0 },
+        { "text": "cook", "basket": 0 },
+        { "text": "help", "basket": 0 },
+        { "text": "watch", "basket": 0 },
+        { "text": "go", "basket": 1 },
+        { "text": "see", "basket": 1 },
+        { "text": "buy", "basket": 1 },
+        { "text": "write", "basket": 1 }
+      ]
+    },
+    {
+      "title": "Past or present?",
+      "baskets": ["Past", "Present"],
+      "hints": ["This time is finished.", "This time is not finished."],
+      "items": [
+        { "text": "yesterday", "basket": 0 },
+        { "text": "last week", "basket": 0 },
+        { "text": "two days ago", "basket": 0 },
+        { "text": "when I was five", "basket": 0 },
+        { "text": "now", "basket": 1 },
+        { "text": "at the moment", "basket": 1 },
+        { "text": "right now", "basket": 1 },
+        { "text": "these days", "basket": 1 }
+      ]
+    },
+    {
+      "title": "Was it finished?",
+      "baskets": ["Finished", "In the middle of it"],
+      "hints": ["The verb is in Past Simple: it was done to the end.", "There is “was” or “were” and a verb with -ing: it was in progress."],
+      "items": [
+        { "text": "I cooked dinner.", "basket": 0 },
+        { "text": "She read the whole book.", "basket": 0 },
+        { "text": "We walked home.", "basket": 0 },
+        { "text": "He wrote me a letter.", "basket": 0 },
+        { "text": "I was cooking dinner.", "basket": 1 },
+        { "text": "She was reading a book.", "basket": 1 },
+        { "text": "We were walking home.", "basket": 1 },
+        { "text": "He was writing a letter.", "basket": 1 }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "We _ a movie last night.",
+        "answer": "watched",
+        "rule": "ed",
+        "wrong": [
+          { "text": "watch", "rule": "past" },
+          { "text": "were watch", "rule": "nowas" }
+        ]
+      },
+      {
+        "text": "I _ to the store yesterday.",
+        "answer": "went",
+        "rule": "irr",
+        "wrong": [
+          { "text": "goed", "rule": "irr" },
+          { "text": "go", "rule": "past" }
+        ]
+      },
+      {
+        "text": "She _ at home last night.",
+        "answer": "was",
+        "rule": "be",
+        "wrong": [
+          { "text": "were", "rule": "be" },
+          { "text": "is", "rule": "past" }
+        ]
+      },
+      {
+        "text": "They _ late for the party yesterday.",
+        "answer": "were",
+        "rule": "be",
+        "wrong": [
+          { "text": "was", "rule": "be" },
+          { "text": "are", "rule": "past" }
+        ]
+      },
+      {
+        "text": "The bus _ here a minute ago.",
+        "answer": "stopped",
+        "rule": "spell",
+        "wrong": [
+          { "text": "stoped", "rule": "spell" },
+          { "text": "stops", "rule": "past" }
+        ]
+      },
+      {
+        "text": "He _ a new car last year.",
+        "answer": "bought",
+        "rule": "irr",
+        "wrong": [
+          { "text": "buyed", "rule": "irr" },
+          { "text": "buys", "rule": "past" }
+        ]
+      },
+      {
+        "text": "Mom _ English at school.",
+        "answer": "studied",
+        "rule": "spell",
+        "wrong": [
+          { "text": "studyed", "rule": "spell" },
+          { "text": "was study", "rule": "nowas" }
+        ]
+      },
+      {
+        "text": "My grandparents _ in a village when they were young.",
+        "answer": "lived",
+        "rule": "ed",
+        "wrong": [
+          { "text": "live", "rule": "past" },
+          { "text": "were live", "rule": "nowas" }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "I _ him yesterday.",
+        "answer": "didn't see",
+        "rule": "didnt",
+        "wrong": [
+          { "text": "didn't saw", "rule": "did" },
+          { "text": "wasn't see", "rule": "nowas" }
+        ]
+      },
+      {
+        "text": "_ you call me last night?",
+        "answer": "Did",
+        "rule": "q",
+        "wrong": [
+          { "text": "Were", "rule": "nowas" },
+          { "text": "Do", "rule": "past" }
+        ]
+      },
+      {
+        "text": "Where _ yesterday?",
+        "answer": "did you go",
+        "rule": "q",
+        "wrong": [
+          { "text": "did you went", "rule": "did" },
+          { "text": "you went", "rule": "q" }
+        ]
+      },
+      {
+        "text": "We _ hungry after lunch.",
+        "answer": "weren't",
+        "rule": "be",
+        "wrong": [
+          { "text": "didn't", "rule": "nobe" },
+          { "text": "wasn't", "rule": "be" }
+        ]
+      },
+      {
+        "text": "_ she at school last Monday?",
+        "answer": "Was",
+        "rule": "nobe",
+        "wrong": [
+          { "text": "Did", "rule": "nobe" },
+          { "text": "Were", "rule": "be" }
+        ]
+      },
+      {
+        "text": "He _ the door.",
+        "answer": "didn't close",
+        "rule": "did",
+        "wrong": [
+          { "text": "didn't closed", "rule": "did" },
+          { "text": "not closed", "rule": "didnt" }
+        ]
+      },
+      {
+        "text": "What _ for breakfast?",
+        "answer": "did you have",
+        "rule": "did",
+        "wrong": [
+          { "text": "did you had", "rule": "did" },
+          { "text": "were you have", "rule": "nowas" }
+        ]
+      },
+      {
+        "text": "It _ yesterday.",
+        "answer": "didn't rain",
+        "rule": "didnt",
+        "wrong": [
+          { "text": "wasn't rain", "rule": "nowas" },
+          { "text": "didn't rained", "rule": "did" }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "I was sleeping when you _.",
+        "answer": "called",
+        "rule": "short",
+        "wrong": [
+          { "text": "were calling", "rule": "short" },
+          { "text": "call", "rule": "past" }
+        ]
+      },
+      {
+        "text": "She came home, _ dinner and went to bed.",
+        "answer": "had",
+        "rule": "row",
+        "wrong": [
+          { "text": "was having", "rule": "row" },
+          { "text": "has", "rule": "past" }
+        ]
+      },
+      {
+        "text": "The phone rang while I _ a shower.",
+        "answer": "was taking",
+        "rule": "middle",
+        "wrong": [
+          { "text": "take", "rule": "past" },
+          { "text": "were taking", "rule": "be" }
+        ]
+      },
+      {
+        "text": "When _ your bike?",
+        "answer": "did you buy",
+        "rule": "q",
+        "wrong": [
+          { "text": "did you bought", "rule": "did" },
+          { "text": "you bought", "rule": "q" }
+        ]
+      },
+      {
+        "text": "He _ in London now, but he was born in Paris.",
+        "answer": "lives",
+        "rule": "present",
+        "wrong": [
+          { "text": "lived", "rule": "present" },
+          { "text": "was living", "rule": "present" }
+        ]
+      },
+      {
+        "text": "I _ the answer, so I said nothing.",
+        "answer": "didn't know",
+        "rule": "state",
+        "wrong": [
+          { "text": "wasn't knowing", "rule": "state" },
+          { "text": "didn't knew", "rule": "did" }
+        ]
+      },
+      {
+        "text": "When I was a child, we _ to the sea every summer.",
+        "answer": "went",
+        "rule": "habit",
+        "wrong": [
+          { "text": "were going", "rule": "habit" },
+          { "text": "go", "rule": "past" }
+        ]
+      },
+      {
+        "text": "The teacher _ in, and then everybody stood up.",
+        "answer": "came",
+        "rule": "row",
+        "wrong": [
+          { "text": "was coming", "rule": "row" },
+          { "text": "comes", "rule": "past" }
+        ]
+      }
+    ]
+  ],
+  "change": [
+    [
+      { "task": "negative", "from": "I saw Tom.", "to": ["I didn't see Tom."], "extra": ["saw", "wasn't"], "rule": "did" },
+      { "task": "negative", "from": "She called me.", "to": ["She didn't call me."], "extra": ["called", "wasn't"], "rule": "did" },
+      { "task": "negative", "from": "They were at home.", "to": ["They weren't at home."], "extra": ["didn't", "be"], "rule": "nobe" },
+      { "task": "negative", "from": "We went to the park.", "to": ["We didn't go to the park."], "extra": ["went", "weren't"], "rule": "did" },
+      { "task": "negative", "from": "He had breakfast.", "to": ["He didn't have breakfast."], "extra": ["had", "hasn't"], "rule": "did" },
+      { "task": "negative", "from": "The dog ate my lunch.", "to": ["The dog didn't eat my lunch."], "extra": ["ate", "wasn't"], "rule": "did" }
+    ],
+    [
+      { "task": "question", "from": "You slept well.", "to": ["Did you sleep well?"], "extra": ["slept", "Were"], "rule": "q" },
+      { "task": "question", "from": "She found her keys.", "to": ["Did she find her keys?"], "extra": ["found", "Was"], "rule": "did" },
+      { "task": "question", "from": "It was cold yesterday.", "to": ["Was it cold yesterday?"], "extra": ["Did", "be"], "rule": "nobe" },
+      { "task": "question", "from": "They won the game.", "to": ["Did they win the game?"], "extra": ["won", "Were"], "rule": "did" },
+      { "task": "question", "from": "Your brother wrote this.", "to": ["Did your brother write this?"], "extra": ["wrote", "Was"], "rule": "q" },
+      { "task": "question", "from": "The kids liked the movie.", "to": ["Did the kids like the movie?"], "extra": ["liked", "Were"], "rule": "did" }
+    ],
+    [
+      { "task": "ask", "from": "They went to Rome.", "about": "to Rome", "to": ["Where did they go?"], "rule": "wh" },
+      { "task": "ask", "from": "He bought flowers.", "about": "flowers", "to": ["What did he buy?"], "rule": "wh" },
+      { "task": "ask", "from": "She left at six.", "about": "at six", "to": ["When did she leave?", "What time did she leave?"], "rule": "wh" },
+      { "task": "positive", "from": "Did he take the bus?", "to": ["He took the bus."], "rule": "irr" },
+      { "task": "negative", "from": "Mom knew about it.", "to": ["Mom didn't know about it."], "rule": "did" },
+      { "task": "question", "from": "They were late.", "to": ["Were they late?"], "rule": "nobe" }
+    ]
+  ],
+  "fix": [
+    [
+      { "text": "We was very tired.", "wrong": "was", "right": ["were"], "rule": "be" },
+      { "text": "I buyed some bread.", "wrong": "buyed", "right": ["bought"], "rule": "irr" },
+      { "text": "She were at work yesterday.", "wrong": "were", "right": ["was"], "rule": "be" },
+      { "text": "He stoped the car.", "wrong": "stoped", "right": ["stopped"], "rule": "spell" },
+      { "text": "Yesterday I go to the dentist.", "wrong": "go", "right": ["went"], "rule": "past" },
+      { "text": "They cook dinner last night.", "wrong": "cook", "right": ["cooked"], "rule": "past" }
+    ],
+    [
+      { "text": "I didn't went to school.", "wrong": "went", "right": ["go"], "rule": "did" },
+      { "text": "Did she called you?", "wrong": "called", "right": ["call"], "rule": "did" },
+      { "text": "Did you at home yesterday?", "wrong": "Did", "right": ["Were"], "rule": "nobe" },
+      { "text": "He didn't sleep well.", "rule": "didnt" },
+      { "text": "Were you see the movie?", "wrong": "Were", "right": ["Did"], "rule": "nowas" },
+      { "text": "She didn't ate anything.", "wrong": "ate", "right": ["eat"], "rule": "did" }
+    ],
+    [
+      { "text": "What did you bought?", "wrong": "bought", "right": ["buy"], "rule": "did" },
+      { "text": "I was agree with him.", "wrong": "was agree", "right": ["agreed"], "rule": "nowas" },
+      { "text": "Who did you meet yesterday?", "rule": "q" },
+      { "text": "I was breaking my leg last year.", "wrong": "was breaking", "right": ["broke"], "rule": "done" },
+      { "text": "She came in and sits down.", "wrong": "came in and sits", "right": ["came in and sat", "comes in and sits", "sat"], "rule": "row" },
+      { "text": "I was knowing him at school.", "wrong": "was knowing", "right": ["knew"], "rule": "state" }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "Last Sunday",
+        "lines": [
+          { "text": "We _ to the lake.", "gaps": [ { "verb": "go", "answers": ["went"], "rule": "irr" } ] },
+          {
+            "text": "The water _ cold, but I _ a lot.",
+            "gaps": [
+              { "verb": "be", "answers": ["was"], "rule": "be" },
+              { "verb": "swim", "answers": ["swam"], "rule": "irr" }
+            ]
+          },
+          { "text": "Then we _ sandwiches.", "gaps": [ { "verb": "eat", "answers": ["ate"], "rule": "irr" } ] },
+          { "text": "In the evening we _ home.", "gaps": [ { "verb": "walk", "answers": ["walked"], "rule": "ed" } ] }
+        ]
+      },
+      {
+        "title": "My first day at school",
+        "lines": [
+          { "text": "I _ six years old.", "gaps": [ { "verb": "be", "answers": ["was"], "rule": "be" } ] },
+          { "text": "Mom _ a photo of me.", "gaps": [ { "verb": "take", "answers": ["took"], "rule": "irr" } ] },
+          { "text": "I _ next to Emma.", "gaps": [ { "verb": "sit", "answers": ["sat"], "rule": "irr" } ] },
+          {
+            "text": "We _ and _ a lot.",
+            "gaps": [
+              { "verb": "talk", "answers": ["talked"], "rule": "ed" },
+              { "verb": "laugh", "answers": ["laughed"], "rule": "ed" }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "The trip",
+        "lines": [
+          { "text": "— _ a good trip?", "gaps": [ { "verb": "you / have", "answers": ["Did you have"], "rule": "q" } ] },
+          { "text": "— Yes, but we _ much time.", "gaps": [ { "verb": "not / have", "answers": ["didn't have"], "rule": "didnt" } ] },
+          { "text": "— Where _?", "gaps": [ { "verb": "you / stay", "answers": ["did you stay"], "rule": "q" } ] },
+          {
+            "text": "— We _ in a small hotel. The rooms _ big, but they were clean.",
+            "gaps": [
+              { "verb": "stay", "answers": ["stayed"], "rule": "ed" },
+              { "verb": "not / be", "answers": ["weren't"], "rule": "be" }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The lost key",
+        "lines": [
+          { "text": "— Why _ home so late last night?", "gaps": [ { "verb": "you / come", "answers": ["did you come"], "rule": "q" } ] },
+          { "text": "— I _ my key.", "gaps": [ { "verb": "lose", "answers": ["lost", "have lost"], "rule": "irr" } ] },
+          { "text": "— _ me?", "gaps": [ { "verb": "you / call", "answers": ["Did you call"], "rule": "q" } ] },
+          { "text": "— Yes, but you _.", "gaps": [ { "verb": "not / answer", "answers": ["didn't answer"], "rule": "didnt" } ] },
+          { "text": "— Sorry, I _ asleep.", "gaps": [ { "verb": "be", "answers": ["was"], "rule": "be" } ] }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A noise at night",
+        "lines": [
+          {
+            "text": "I _ when I _ a noise.",
+            "gaps": [
+              { "verb": "sleep", "answers": ["was sleeping"], "rule": "middle" },
+              { "verb": "hear", "answers": ["heard"], "rule": "short" }
+            ]
+          },
+          {
+            "text": "I _ up and _ into the kitchen.",
+            "gaps": [
+              { "verb": "get", "answers": ["got"], "rule": "row" },
+              { "verb": "go", "answers": ["went"], "rule": "row" }
+            ]
+          },
+          { "text": "At that moment our cat _ my sandwich!", "gaps": [ { "verb": "eat", "answers": ["was eating"], "rule": "middle" } ] }
+        ]
+      },
+      {
+        "title": "How we met",
+        "lines": [
+          {
+            "text": "I _ for the bus when it _ to rain.",
+            "gaps": [
+              { "verb": "wait", "answers": ["was waiting"], "rule": "middle" },
+              { "verb": "start", "answers": ["started"], "rule": "short" }
+            ]
+          },
+          {
+            "text": "Then a girl _ her umbrella and _ at me.",
+            "gaps": [
+              { "verb": "open", "answers": ["opened"], "rule": "row" },
+              { "verb": "smile", "answers": ["smiled"], "rule": "row" }
+            ]
+          },
+          { "text": "That girl _ my wife now.", "gaps": [ { "verb": "be", "answers": ["is"], "rule": "present" } ] }
+        ]
+      }
+    ]
+  ]
+}

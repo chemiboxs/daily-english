@@ -1,0 +1,234 @@
+[
+  {
+    "id": "6303",
+    "items": [
+      {
+        "english": "I'm good at",
+        "ukrainian": "я добре вмію; я сильний у",
+        "meaning": "I can do it well.",
+        "wrongMeanings": [
+          "I am a kind person.",
+          "I am in a nice place."
+        ],
+        "choice": {
+          "situation": "You are at a job interview. They want to know your strong sides.",
+          "line": "What are your strong sides?",
+          "reply": "I'm good at working with people.",
+          "wrongReplies": [
+            "I'd love to learn what a strong side is.",
+            "I've done this before, and it was awful."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Can you cook?",
+            "reply": "Yes, I'm good at making soup."
+          },
+          {
+            "line": "Why should we hire you?",
+            "reply": "I'm good at solving problems.",
+            "ukrainian": "Я добре вмію розв'язувати проблеми."
+          },
+          {
+            "line": "Do you like math?",
+            "reply": "Yes, I'm good at it."
+          },
+          {
+            "line": "Who can draw a poster?",
+            "reply": "I can! I'm good at drawing."
+          }
+        ]
+      },
+      {
+        "english": "I'd love to learn",
+        "ukrainian": "я б дуже хотів навчитися",
+        "meaning": "I can't do it yet, but I really want to.",
+        "wrongMeanings": [
+          "I loved my school.",
+          "I know it very well."
+        ],
+        "choice": {
+          "situation": "At an interview they ask about a program that you don't know. You want to know it.",
+          "line": "Can you use this program?",
+          "reply": "Not yet, but I'd love to learn.",
+          "wrongReplies": [
+            "Yes, I'm good at not using it.",
+            "No, but I've done this before in a dream."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Do you speak French?",
+            "reply": "No, but I'd love to learn it."
+          },
+          {
+            "line": "Can you drive a truck?",
+            "reply": "Not yet. I'd love to learn how.",
+            "ukrainian": "Ще ні. Я б дуже хотів навчитися."
+          },
+          {
+            "line": "Have you ever used this machine?",
+            "reply": "No, but I'd love to learn."
+          },
+          {
+            "line": "Do you play the guitar?",
+            "reply": "I don't, but I'd love to learn."
+          }
+        ]
+      },
+      {
+        "english": "I've done this before",
+        "ukrainian": "я вже таке робив",
+        "meaning": "I know how to do it, because I did it in the past.",
+        "wrongMeanings": [
+          "I am bored with it.",
+          "I finished it five minutes ago."
+        ],
+        "choice": {
+          "situation": "You worked in a store for two years. Now you want a job in another store.",
+          "line": "Is this kind of work new for you?",
+          "reply": "No, I've done this before. I worked in a store for two years.",
+          "wrongReplies": [
+            "Yes, but I'd love to learn how to sell.",
+            "Yes. I'm good at buying things."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Do you need any help with the machine?",
+            "reply": "No, thanks. I've done this before."
+          },
+          {
+            "line": "Are you nervous about the presentation?",
+            "reply": "Not really. I've done this before.",
+            "ukrainian": "Не дуже. Я вже таке робив."
+          },
+          {
+            "line": "Can you work with children?",
+            "reply": "Sure, I've done this before."
+          },
+          {
+            "line": "Wow, you're fast!",
+            "reply": "Well, I've done this before."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6304",
+    "items": [
+      {
+        "english": "What are the hours",
+        "ukrainian": "який графік роботи?",
+        "meaning": "When does the work start and end?",
+        "wrongMeanings": [
+          "What time is it now?",
+          "How old is the company?"
+        ],
+        "choice": {
+          "situation": "They offer you a job in a café. You want to know when you will work.",
+          "line": "Do you have any questions about the job?",
+          "reply": "Yes. What are the hours?",
+          "wrongReplies": [
+            "Yes. Could you say that again about my name?",
+            "No. When can I start asking?"
+          ]
+        },
+        "talks": [
+          {
+            "line": "We need someone at the front desk.",
+            "reply": "What are the hours?"
+          },
+          {
+            "line": "The job is part-time.",
+            "reply": "Great. What are the hours?",
+            "ukrainian": "Чудово. Який графік роботи?"
+          },
+          {
+            "line": "You will work with one more person.",
+            "reply": "Good. What are the hours?"
+          },
+          {
+            "line": "Would you like to work at the pool?",
+            "reply": "Maybe. What are the hours?"
+          }
+        ]
+      },
+      {
+        "english": "When can I start",
+        "ukrainian": "коли я можу почати?",
+        "meaning": "I want to know my first day at work.",
+        "wrongMeanings": [
+          "Why is it so late?",
+          "How do I turn it on?"
+        ],
+        "choice": {
+          "situation": "They tell you that you got the job. You are happy and ready.",
+          "line": "Congratulations! You've got the job.",
+          "reply": "Thank you! When can I start?",
+          "wrongReplies": [
+            "Thank you! What are the hours in a day?",
+            "Could you say that again? I don't want it."
+          ]
+        },
+        "talks": [
+          {
+            "line": "We'd like to offer you the job.",
+            "reply": "That's great! When can I start?"
+          },
+          {
+            "line": "Everyone here liked you.",
+            "reply": "I'm so glad! When can I start?",
+            "ukrainian": "Я такий радий! Коли я можу почати?"
+          },
+          {
+            "line": "The contract is ready.",
+            "reply": "Perfect. When can I start?"
+          },
+          {
+            "line": "There is a free place on the course.",
+            "reply": "Wonderful! When can I start?"
+          }
+        ]
+      },
+      {
+        "english": "Could you say that again",
+        "ukrainian": "чи не могли б ви повторити?",
+        "meaning": "I didn't hear or understand. Please repeat it.",
+        "wrongMeanings": [
+          "Please don't speak.",
+          "You said the wrong thing."
+        ],
+        "choice": {
+          "situation": "The manager speaks very fast, and you don't understand the question.",
+          "line": "What makes you the right person for our team?",
+          "reply": "Sorry, could you say that again?",
+          "wrongReplies": [
+            "When can I start? I'm ready.",
+            "What are the hours? It's late."
+          ]
+        },
+        "talks": [
+          {
+            "line": "My name is Professor Brown.",
+            "reply": "Sorry, could you say that again?"
+          },
+          {
+            "line": "The number is 555-0142.",
+            "reply": "Could you say that again, please?",
+            "ukrainian": "Чи не могли б ви повторити, будь ласка?"
+          },
+          {
+            "line": "Turn left, then right, then left.",
+            "reply": "Could you say that again more slowly?"
+          },
+          {
+            "line": "The train leaves from platform nine.",
+            "reply": "It's noisy here. Could you say that again?"
+          }
+        ]
+      }
+    ]
+  }
+]

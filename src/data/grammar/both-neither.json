@@ -1,0 +1,1300 @@
+{
+  "id": "both-neither",
+  "title": "Both, neither, either – two things",
+  "group": "More",
+  "example": "Both films are good. I like both of them.",
+  "keywords": "both and neither nor either or two",
+  "badge": [
+    "both"
+  ],
+  "explanation": {
+    "gist": "These words are only about two people or things.",
+    "same": {
+      "ukrainian": "Ані Том, ані Емма не прийшли.",
+      "english": "[Neither] Tom [nor] Emma came."
+    },
+    "path": [
+      {
+        "when": "One and the other",
+        "word": "both",
+        "example": "Both girls are tall."
+      },
+      {
+        "when": "Not one and not the other",
+        "word": "neither",
+        "example": "Neither answer is right."
+      },
+      {
+        "when": "One or the other, it doesn't matter which",
+        "word": "either",
+        "example": "You can take either bus."
+      }
+    ],
+    "uses": [
+      {
+        "title": "We name the two",
+        "examples": [
+          "Both Tom and Emma can swim.",
+          "Neither Tom nor Emma can swim.",
+          "We can eat either pizza or pasta."
+        ]
+      },
+      {
+        "title": "Before “of them”",
+        "examples": [
+          "Both of them are my friends.",
+          "Neither of them is ready."
+        ]
+      },
+      {
+        "title": "Short answers",
+        "examples": [
+          "Tea or coffee? Either is fine."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "No second “not”",
+        "text": "In Ukrainian we say “no” twice. “Neither” is enough: Neither of them came."
+      },
+      {
+        "title": "One or many",
+        "text": "After “both” come many: both answers are. After “neither” and “either” comes one: neither answer is."
+      },
+      {
+        "title": "Not … either",
+        "text": "It means the same as “neither”: I don't like either of them."
+      },
+      {
+        "title": "More than two",
+        "text": "Then we say “all”, “none” and “any”."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Neither of them didn't come.",
+        "right": "Neither of them came.",
+        "why": "“Neither” already says “no”."
+      },
+      {
+        "wrong": "Both answer is right.",
+        "right": "Both answers are right.",
+        "why": "“Both” means two, so “answers are”."
+      },
+      {
+        "wrong": "Neither Tom or Emma came.",
+        "right": "Neither Tom nor Emma came.",
+        "why": "After “neither” comes “nor”."
+      }
+    ],
+    "links": [
+      {
+        "topic": "quantity",
+        "text": "much, many, some"
+      }
+    ]
+  },
+  "rules": {
+    "both": "It is about one and the other, so “both”.",
+    "neither": "Not one and not the other, so “neither”.",
+    "either": "One or the other, it doesn't matter which, so “either”.",
+    "verb": "After “both” come many: “both books are”. After “neither” and “either” comes one: “neither book is”.",
+    "no": "“Neither” already says “no”. With another “not” we say “either”.",
+    "pair": "The pairs are: both … and, neither … nor, either … or.",
+    "of": "Before “them”, “us” and “you” we say “both of”, “neither of” or “either of”."
+  },
+  "sort": [
+    {
+      "title": "Two or nobody?",
+      "baskets": [
+        "both",
+        "neither"
+      ],
+      "hints": [
+        "One and the other.",
+        "Not one and not the other."
+      ],
+      "items": [
+        {
+          "text": "Tom and Emma are tall. _ of them are tall.",
+          "basket": 0
+        },
+        {
+          "text": "I have a cat and a dog. I love _.",
+          "basket": 0
+        },
+        {
+          "text": "Two tests, two good grades! I passed _.",
+          "basket": 0
+        },
+        {
+          "text": "She has two sisters. _ are doctors.",
+          "basket": 0
+        },
+        {
+          "text": "Tom can't swim, and Emma can't swim. _ of them can swim.",
+          "basket": 1
+        },
+        {
+          "text": "The two shops are closed. _ shop is open.",
+          "basket": 1
+        },
+        {
+          "text": "Two answers, two mistakes! _ is right.",
+          "basket": 1
+        },
+        {
+          "text": "They are not at home. _ of them is here.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "And, or?",
+      "baskets": [
+        "and",
+        "or"
+      ],
+      "hints": [
+        "It stands with “both”.",
+        "It stands with “either”."
+      ],
+      "items": [
+        {
+          "text": "both Tom _ Emma",
+          "basket": 0
+        },
+        {
+          "text": "both fish _ meat",
+          "basket": 0
+        },
+        {
+          "text": "both big _ heavy",
+          "basket": 0
+        },
+        {
+          "text": "both here _ there",
+          "basket": 0
+        },
+        {
+          "text": "either Tom _ Emma",
+          "basket": 1
+        },
+        {
+          "text": "either fish _ meat",
+          "basket": 1
+        },
+        {
+          "text": "either today _ tomorrow",
+          "basket": 1
+        },
+        {
+          "text": "either here _ there",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Is or are?",
+      "baskets": [
+        "are",
+        "is"
+      ],
+      "hints": [
+        "“Both” means two.",
+        "“Neither” takes only one."
+      ],
+      "items": [
+        {
+          "text": "Both boys _ here.",
+          "basket": 0
+        },
+        {
+          "text": "Both of them _ open.",
+          "basket": 0
+        },
+        {
+          "text": "Both doors _ red.",
+          "basket": 0
+        },
+        {
+          "text": "Both my sisters _ tall.",
+          "basket": 0
+        },
+        {
+          "text": "Neither boy _ here.",
+          "basket": 1
+        },
+        {
+          "text": "Neither shop _ open.",
+          "basket": 1
+        },
+        {
+          "text": "Neither door _ red.",
+          "basket": 1
+        },
+        {
+          "text": "Neither answer _ right.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "I have two brothers. _ of them are tall.",
+        "answer": "Both",
+        "rule": "both",
+        "wrong": [
+          {
+            "text": "Neither",
+            "rule": "both"
+          },
+          {
+            "text": "Either",
+            "rule": "both"
+          }
+        ]
+      },
+      {
+        "text": "_ Tom and Emma like pizza.",
+        "answer": "Both",
+        "rule": "pair",
+        "wrong": [
+          {
+            "text": "Either",
+            "rule": "pair"
+          },
+          {
+            "text": "Neither",
+            "rule": "pair"
+          }
+        ]
+      },
+      {
+        "text": "We can go either today _ tomorrow.",
+        "answer": "or",
+        "rule": "pair",
+        "wrong": [
+          {
+            "text": "and",
+            "rule": "pair"
+          },
+          {
+            "text": "nor",
+            "rule": "pair"
+          }
+        ]
+      },
+      {
+        "text": "Neither Tom _ Emma was at school.",
+        "answer": "nor",
+        "rule": "pair",
+        "wrong": [
+          {
+            "text": "and",
+            "rule": "pair"
+          },
+          {
+            "text": "but",
+            "rule": "pair"
+          }
+        ]
+      },
+      {
+        "text": "Both _ are open.",
+        "answer": "shops",
+        "rule": "verb",
+        "wrong": [
+          {
+            "text": "shop",
+            "rule": "verb"
+          },
+          {
+            "text": "the shop",
+            "rule": "verb"
+          }
+        ]
+      },
+      {
+        "text": "She speaks both French _ English.",
+        "answer": "and",
+        "rule": "pair",
+        "wrong": [
+          {
+            "text": "or",
+            "rule": "pair"
+          },
+          {
+            "text": "nor",
+            "rule": "pair"
+          }
+        ]
+      },
+      {
+        "text": "Red or blue? _ color is fine, you choose.",
+        "answer": "Either",
+        "rule": "either",
+        "wrong": [
+          {
+            "text": "Both",
+            "rule": "verb"
+          },
+          {
+            "text": "Neither",
+            "rule": "either"
+          }
+        ]
+      },
+      {
+        "text": "Neither _ is right.",
+        "answer": "answer",
+        "rule": "verb",
+        "wrong": [
+          {
+            "text": "answers",
+            "rule": "verb"
+          },
+          {
+            "text": "of answer",
+            "rule": "verb"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "I called Tom and Jack, but _ of them answered. I was sad.",
+        "answer": "neither",
+        "rule": "neither",
+        "wrong": [
+          {
+            "text": "both",
+            "rule": "neither"
+          },
+          {
+            "text": "either",
+            "rule": "neither"
+          }
+        ]
+      },
+      {
+        "text": "Neither of them _ yesterday.",
+        "answer": "came",
+        "rule": "no",
+        "wrong": [
+          {
+            "text": "didn't come",
+            "rule": "no"
+          },
+          {
+            "text": "don't came",
+            "rule": "no"
+          }
+        ]
+      },
+      {
+        "text": "I don't like _ of these two hats.",
+        "answer": "either",
+        "rule": "no",
+        "wrong": [
+          {
+            "text": "neither",
+            "rule": "no"
+          },
+          {
+            "text": "nothing",
+            "rule": "of"
+          }
+        ]
+      },
+      {
+        "text": "Both of my hands _ cold.",
+        "answer": "are",
+        "rule": "verb",
+        "wrong": [
+          {
+            "text": "is",
+            "rule": "verb"
+          },
+          {
+            "text": "am",
+            "rule": "verb"
+          }
+        ]
+      },
+      {
+        "text": "Both of _ live in London.",
+        "answer": "us",
+        "rule": "of",
+        "wrong": [
+          {
+            "text": "we",
+            "rule": "of"
+          },
+          {
+            "text": "our",
+            "rule": "of"
+          }
+        ]
+      },
+      {
+        "text": "You can sit on _ side, left or right, as you like.",
+        "answer": "either",
+        "rule": "either",
+        "wrong": [
+          {
+            "text": "both",
+            "rule": "verb"
+          },
+          {
+            "text": "neither",
+            "rule": "either"
+          }
+        ]
+      },
+      {
+        "text": "_ the soup nor the cake was good.",
+        "answer": "Neither",
+        "rule": "pair",
+        "wrong": [
+          {
+            "text": "Both",
+            "rule": "pair"
+          },
+          {
+            "text": "Either",
+            "rule": "pair"
+          }
+        ]
+      },
+      {
+        "text": "We have two cars, and _ are old.",
+        "answer": "both",
+        "rule": "both",
+        "wrong": [
+          {
+            "text": "neither",
+            "rule": "verb"
+          },
+          {
+            "text": "either",
+            "rule": "verb"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "I asked two people, but neither of _ knew the way.",
+        "answer": "them",
+        "rule": "of",
+        "wrong": [
+          {
+            "text": "they",
+            "rule": "of"
+          },
+          {
+            "text": "their",
+            "rule": "of"
+          },
+          {
+            "text": "nothing",
+            "rule": "of"
+          }
+        ]
+      },
+      {
+        "text": "I haven't seen _ of the two films.",
+        "answer": "either",
+        "rule": "no",
+        "wrong": [
+          {
+            "text": "neither",
+            "rule": "no"
+          },
+          {
+            "text": "nothing",
+            "rule": "of"
+          }
+        ]
+      },
+      {
+        "text": "Neither road _ to the lake.",
+        "answer": "goes",
+        "rule": "verb",
+        "wrong": [
+          {
+            "text": "go",
+            "rule": "verb"
+          },
+          {
+            "text": "doesn't go",
+            "rule": "no"
+          }
+        ]
+      },
+      {
+        "text": "He is _ clever and kind.",
+        "answer": "both",
+        "rule": "pair",
+        "wrong": [
+          {
+            "text": "either",
+            "rule": "pair"
+          },
+          {
+            "text": "neither",
+            "rule": "pair"
+          }
+        ]
+      },
+      {
+        "text": "We must _ leave now or wait until morning.",
+        "answer": "either",
+        "rule": "pair",
+        "wrong": [
+          {
+            "text": "both",
+            "rule": "pair"
+          },
+          {
+            "text": "neither",
+            "rule": "pair"
+          }
+        ]
+      },
+      {
+        "text": "I eat neither meat _ fish.",
+        "answer": "nor",
+        "rule": "pair",
+        "wrong": [
+          {
+            "text": "and",
+            "rule": "pair"
+          },
+          {
+            "text": "but",
+            "rule": "pair"
+          }
+        ]
+      },
+      {
+        "text": "Both _ are asleep.",
+        "answer": "children",
+        "rule": "verb",
+        "wrong": [
+          {
+            "text": "child",
+            "rule": "verb"
+          },
+          {
+            "text": "of children",
+            "rule": "of"
+          }
+        ]
+      },
+      {
+        "text": "Tom has two bikes, but he rides _ of them. He walks.",
+        "answer": "neither",
+        "rule": "neither",
+        "wrong": [
+          {
+            "text": "both",
+            "rule": "neither"
+          },
+          {
+            "text": "either",
+            "rule": "neither"
+          }
+        ]
+      }
+    ]
+  ],
+  "change": [
+    [
+      {
+        "task": "join",
+        "from": "Tom can swim. Emma can swim.",
+        "to": [
+          "Both Tom and Emma can swim."
+        ],
+        "extra": [
+          "or",
+          "neither"
+        ],
+        "rule": "pair"
+      },
+      {
+        "task": "join",
+        "from": "Tom can't swim. Emma can't swim.",
+        "to": [
+          "Neither Tom nor Emma can swim."
+        ],
+        "extra": [
+          "or",
+          "can't"
+        ],
+        "rule": "pair"
+      },
+      {
+        "task": "join",
+        "from": "I like tea. I like coffee.",
+        "to": [
+          "I like both tea and coffee."
+        ],
+        "extra": [
+          "or",
+          "nor"
+        ],
+        "rule": "pair"
+      },
+      {
+        "task": "join",
+        "from": "My mom is tall. My dad is tall.",
+        "to": [
+          "Both my mom and my dad are tall."
+        ],
+        "extra": [
+          "is",
+          "nor"
+        ],
+        "rule": "pair"
+      },
+      {
+        "task": "join",
+        "from": "Maybe we will walk. Maybe we will take a bus.",
+        "to": [
+          "We will either walk or take a bus."
+        ],
+        "extra": [
+          "both",
+          "nor"
+        ],
+        "rule": "pair"
+      },
+      {
+        "task": "join",
+        "from": "The soup isn't hot. The tea isn't hot.",
+        "to": [
+          "Neither the soup nor the tea is hot."
+        ],
+        "extra": [
+          "isn't",
+          "or"
+        ],
+        "rule": "pair"
+      }
+    ],
+    [
+      {
+        "task": "join",
+        "from": "She speaks French. She speaks English.",
+        "to": [
+          "She speaks both French and English."
+        ],
+        "extra": [
+          "or",
+          "neither"
+        ],
+        "rule": "pair"
+      },
+      {
+        "task": "join",
+        "from": "Jack didn't call. Anna didn't call.",
+        "to": [
+          "Neither Jack nor Anna called."
+        ],
+        "extra": [
+          "didn't",
+          "call"
+        ],
+        "rule": "no"
+      },
+      {
+        "task": "join",
+        "from": "The film was long. It was boring.",
+        "to": [
+          "The film was both long and boring."
+        ],
+        "extra": [
+          "or",
+          "nor"
+        ],
+        "rule": "pair"
+      },
+      {
+        "task": "join",
+        "from": "Maybe Tom has the key. Maybe Emma has the key.",
+        "to": [
+          "Either Tom or Emma has the key."
+        ],
+        "extra": [
+          "both",
+          "nor"
+        ],
+        "rule": "pair"
+      },
+      {
+        "task": "join",
+        "from": "The bus was late. The train was late.",
+        "to": [
+          "Both the bus and the train were late."
+        ],
+        "extra": [
+          "was",
+          "either"
+        ],
+        "rule": "verb"
+      },
+      {
+        "task": "join",
+        "from": "The shop isn't open. The bank isn't open.",
+        "to": [
+          "Neither the shop nor the bank is open."
+        ],
+        "extra": [
+          "isn't",
+          "or"
+        ],
+        "rule": "no"
+      }
+    ],
+    [
+      {
+        "task": "join",
+        "from": "Tom is tired. Emma is tired.",
+        "to": [
+          "Both Tom and Emma are tired.",
+          "Tom and Emma are both tired."
+        ],
+        "rule": "verb"
+      },
+      {
+        "task": "join",
+        "from": "Tom didn't come. Emma didn't come.",
+        "to": [
+          "Neither Tom nor Emma came."
+        ],
+        "rule": "no"
+      },
+      {
+        "task": "join",
+        "from": "He plays the piano. He plays the guitar.",
+        "to": [
+          "He plays both the piano and the guitar.",
+          "He plays both the piano and guitar."
+        ],
+        "rule": "pair"
+      },
+      {
+        "task": "join",
+        "from": "My brother can't cook. My sister can't cook.",
+        "to": [
+          "Neither my brother nor my sister can cook.",
+          "Neither my brother nor sister can cook.",
+          "Neither my sister nor my brother can cook."
+        ],
+        "rule": "no"
+      },
+      {
+        "task": "join",
+        "from": "Maybe she is at work. Maybe she is at home.",
+        "to": [
+          "She is either at work or at home.",
+          "She is either at home or at work."
+        ],
+        "rule": "pair"
+      },
+      {
+        "task": "join",
+        "from": "The cat was wet. The dog was wet.",
+        "to": [
+          "Both the cat and the dog were wet.",
+          "Both the dog and the cat were wet.",
+          "The cat and the dog were both wet."
+        ],
+        "rule": "verb"
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "Both answer are right.",
+        "wrong": "answer",
+        "right": [
+          "answers"
+        ],
+        "rule": "verb"
+      },
+      {
+        "text": "Neither Tom or Emma came.",
+        "wrong": "Neither Tom or",
+        "right": [
+          "Neither Tom nor",
+          "Either Tom or"
+        ],
+        "rule": "pair"
+      },
+      {
+        "text": "Both Tom and Emma can swim.",
+        "rule": "pair"
+      },
+      {
+        "text": "Both of they are here.",
+        "wrong": "they",
+        "right": [
+          "them"
+        ],
+        "rule": "of"
+      },
+      {
+        "text": "You can have either tea and coffee.",
+        "wrong": "either tea and",
+        "right": [
+          "either tea or",
+          "both tea and"
+        ],
+        "rule": "pair"
+      },
+      {
+        "text": "Neither shops is open.",
+        "wrong": "shops",
+        "right": [
+          "shop"
+        ],
+        "rule": "verb"
+      }
+    ],
+    [
+      {
+        "text": "Neither of them didn't come.",
+        "wrong": "didn't come",
+        "right": [
+          "came"
+        ],
+        "rule": "no"
+      },
+      {
+        "text": "I don't like neither of them.",
+        "wrong": "don't like neither",
+        "right": [
+          "don't like either",
+          "like neither"
+        ],
+        "rule": "no"
+      },
+      {
+        "text": "Both my sisters is tall.",
+        "wrong": "is",
+        "right": [
+          "are"
+        ],
+        "rule": "verb"
+      },
+      {
+        "text": "Neither of us knows him.",
+        "rule": "neither"
+      },
+      {
+        "text": "She is both clever or funny.",
+        "wrong": "both clever or",
+        "right": [
+          "both clever and",
+          "either clever or"
+        ],
+        "rule": "pair"
+      },
+      {
+        "text": "Both of we like fish.",
+        "wrong": "we",
+        "right": [
+          "us"
+        ],
+        "rule": "of"
+      }
+    ],
+    [
+      {
+        "text": "Neither film wasn't good.",
+        "wrong": "wasn't",
+        "right": [
+          "was"
+        ],
+        "rule": "no"
+      },
+      {
+        "text": "Either bus goes to the center.",
+        "rule": "either"
+      },
+      {
+        "text": "Neither road go to the sea.",
+        "wrong": "go",
+        "right": [
+          "goes"
+        ],
+        "rule": "verb"
+      },
+      {
+        "text": "I haven't read neither of these books.",
+        "wrong": "haven't read neither",
+        "right": [
+          "haven't read either",
+          "have read neither"
+        ],
+        "rule": "no"
+      },
+      {
+        "text": "We can either stay and go home.",
+        "wrong": "either stay and",
+        "right": [
+          "either stay or"
+        ],
+        "rule": "pair"
+      },
+      {
+        "text": "I asked both them.",
+        "wrong": "both",
+        "right": [
+          "both of"
+        ],
+        "rule": "of"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "My two cats",
+        "options": [
+          "both",
+          "neither",
+          "either"
+        ],
+        "lines": [
+          {
+            "text": "I have two cats, and _ are black.",
+            "gaps": [
+              {
+                "answers": [
+                  "both"
+                ],
+                "rule": "both"
+              }
+            ]
+          },
+          {
+            "text": "I love _ of them.",
+            "gaps": [
+              {
+                "answers": [
+                  "both"
+                ],
+                "rule": "of"
+              }
+            ]
+          },
+          {
+            "text": "But _ of them likes water. They hate it!",
+            "gaps": [
+              {
+                "answers": [
+                  "neither"
+                ],
+                "rule": "neither"
+              }
+            ]
+          },
+          {
+            "text": "They sleep on _ my bed or the sofa.",
+            "gaps": [
+              {
+                "answers": [
+                  "either"
+                ],
+                "rule": "pair"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "What shall we eat?",
+        "options": [
+          "both",
+          "neither",
+          "either"
+        ],
+        "lines": [
+          {
+            "text": "— We can have _ pizza or pasta.",
+            "gaps": [
+              {
+                "answers": [
+                  "either"
+                ],
+                "rule": "pair"
+              }
+            ]
+          },
+          {
+            "text": "— I like _ pizza and pasta!",
+            "gaps": [
+              {
+                "answers": [
+                  "both"
+                ],
+                "rule": "pair"
+              }
+            ]
+          },
+          {
+            "text": "— I am not hungry. I want _ pizza nor pasta.",
+            "gaps": [
+              {
+                "answers": [
+                  "neither"
+                ],
+                "rule": "pair"
+              }
+            ]
+          },
+          {
+            "text": "— OK. Dad and I are hungry, so _ of us will eat.",
+            "gaps": [
+              {
+                "answers": [
+                  "both"
+                ],
+                "rule": "both"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Two jobs",
+        "options": [
+          "both",
+          "neither",
+          "either"
+        ],
+        "lines": [
+          {
+            "text": "Anna had two interviews, and _ were hard.",
+            "gaps": [
+              {
+                "answers": [
+                  "both"
+                ],
+                "rule": "both"
+              }
+            ]
+          },
+          {
+            "text": "She waited, but _ company called her for a week.",
+            "gaps": [
+              {
+                "answers": [
+                  "neither"
+                ],
+                "rule": "neither"
+              }
+            ]
+          },
+          {
+            "text": "Then _ of them called on the same day!",
+            "gaps": [
+              {
+                "answers": [
+                  "both"
+                ],
+                "rule": "both"
+              }
+            ]
+          },
+          {
+            "text": "Now she can choose _ job. Lucky girl!",
+            "gaps": [
+              {
+                "answers": [
+                  "either"
+                ],
+                "rule": "either"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Lost in town",
+        "options": [
+          "both",
+          "neither",
+          "either"
+        ],
+        "lines": [
+          {
+            "text": "We asked two people, but _ of them knew the way.",
+            "gaps": [
+              {
+                "answers": [
+                  "neither"
+                ],
+                "rule": "neither"
+              }
+            ]
+          },
+          {
+            "text": "My map and my phone? I didn't have _ of them.",
+            "gaps": [
+              {
+                "answers": [
+                  "either"
+                ],
+                "rule": "no"
+              }
+            ]
+          },
+          {
+            "text": "Then we saw two buses. “_ bus goes to the center, so take any,” said the driver.",
+            "gaps": [
+              {
+                "answers": [
+                  "Either"
+                ],
+                "rule": "either"
+              }
+            ]
+          },
+          {
+            "text": "In the end _ my sister and I got home.",
+            "gaps": [
+              {
+                "answers": [
+                  "both"
+                ],
+                "rule": "pair"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "The twins",
+        "options": [
+          "both",
+          "neither",
+          "either"
+        ],
+        "lines": [
+          {
+            "text": "Jack and Tom are twins. _ of them have red hair.",
+            "gaps": [
+              {
+                "answers": [
+                  "Both"
+                ],
+                "rule": "both"
+              }
+            ]
+          },
+          {
+            "text": "I can't draw _ of them. They never sit still.",
+            "gaps": [
+              {
+                "answers": [
+                  "either"
+                ],
+                "rule": "no"
+              }
+            ]
+          },
+          {
+            "text": "_ Jack nor Tom likes math.",
+            "gaps": [
+              {
+                "answers": [
+                  "Neither"
+                ],
+                "rule": "pair"
+              }
+            ]
+          },
+          {
+            "text": "When something breaks, it was _ Jack or Tom.",
+            "gaps": [
+              {
+                "answers": [
+                  "either"
+                ],
+                "rule": "pair"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The two doors",
+        "options": [
+          "both",
+          "neither",
+          "either"
+        ],
+        "lines": [
+          {
+            "text": "The wizard showed her two doors. _ were closed.",
+            "gaps": [
+              {
+                "answers": [
+                  "Both"
+                ],
+                "rule": "both"
+              }
+            ]
+          },
+          {
+            "text": "“You can open _ door, but only one,” he said.",
+            "gaps": [
+              {
+                "answers": [
+                  "either"
+                ],
+                "rule": "either"
+              }
+            ]
+          },
+          {
+            "text": "But _ of the doors had a handle! How could she open one?",
+            "gaps": [
+              {
+                "answers": [
+                  "neither"
+                ],
+                "rule": "neither"
+              }
+            ]
+          },
+          {
+            "text": "She used _ her head and her foot.",
+            "gaps": [
+              {
+                "answers": [
+                  "both"
+                ],
+                "rule": "pair"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

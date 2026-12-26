@@ -1,0 +1,1185 @@
+{
+  "id": "have-done",
+  "title": "Have something done",
+  "group": "More",
+  "example": "I had my car fixed.",
+  "keywords": "get something done get my hair cut causative service",
+  "badge": [
+    "have it done"
+  ],
+  "explanation": {
+    "gist": "Somebody does a job for us. We don't do it ourselves.",
+    "same": {
+      "ukrainian": "Я підстригся. (у перукаря)",
+      "english": "I [had] my hair {cut}."
+    },
+    "path": [
+      {
+        "when": "Somebody does it for me",
+        "word": "have it done",
+        "example": "I have my car washed every month."
+      },
+      {
+        "when": "I do it",
+        "word": "do it",
+        "example": "I wash my car every Saturday."
+      }
+    ],
+    "uses": [
+      {
+        "title": "We pay for a service",
+        "examples": [
+          "She has her nails done every month.",
+          "We are having the roof fixed."
+        ]
+      },
+      {
+        "title": "Something bad happened to us",
+        "examples": [
+          "He had his phone stolen."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "Get",
+        "text": "In conversation people often say “get”: I got my hair cut. I need to get my car fixed."
+      },
+      {
+        "title": "The time",
+        "text": "Only “have” or “get” changes: I had it done, I'm having it done, I will have it done."
+      },
+      {
+        "title": "Who did it",
+        "text": "Usually it isn't important. If it is, we add “by”: I had it checked by a doctor."
+      },
+      {
+        "title": "Questions",
+        "text": "They need “do” and “did”: Where do you get your hair cut?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I cut my hair at the salon.",
+        "right": "I had my hair cut at the salon.",
+        "why": "If you “cut your hair”, you did it yourself."
+      },
+      {
+        "wrong": "I had fixed my car by Tom.",
+        "right": "I had my car fixed by Tom.",
+        "why": "The thing stands before the third form."
+      },
+      {
+        "wrong": "I need to have my phone repair.",
+        "right": "I need to have my phone repaired.",
+        "why": "After the thing stands the third form."
+      }
+    ],
+    "compare": {
+      "names": [
+        "I had it done",
+        "I did it"
+      ],
+      "pairs": [
+        {
+          "own": "I had the kitchen painted.",
+          "ownWhy": "A painter did it.",
+          "other": "I painted the kitchen.",
+          "otherWhy": "I did it myself."
+        }
+      ]
+    },
+    "links": [
+      {
+        "topic": "passive",
+        "text": "The car was fixed"
+      },
+      {
+        "section": "verbs",
+        "text": "steal, stole, stolen"
+      }
+    ]
+  },
+  "rules": {
+    "have": "Somebody else does the job, so we need “have” or “get”.",
+    "third": "After the thing stands the third form: fixed, cut, stolen.",
+    "order": "First the thing, then the third form: have the car fixed.",
+    "self": "The person does it without help, so a simple verb is enough.",
+    "time": "“Have” or “get” shows the time. In questions and with “not” we need “do”, “does” or “did”."
+  },
+  "sort": [
+    {
+      "title": "Who does it?",
+      "baskets": [
+        "I do it",
+        "Somebody else does it"
+      ],
+      "hints": [
+        "There is only a simple verb: I do it myself.",
+        "“Have” or “get”, the thing and the third form: it is a service."
+      ],
+      "items": [
+        {
+          "text": "I wash my car.",
+          "basket": 0
+        },
+        {
+          "text": "I cut the grass.",
+          "basket": 0
+        },
+        {
+          "text": "I fixed my bike.",
+          "basket": 0
+        },
+        {
+          "text": "I painted the door.",
+          "basket": 0
+        },
+        {
+          "text": "I have my car washed.",
+          "basket": 1
+        },
+        {
+          "text": "I get the grass cut.",
+          "basket": 1
+        },
+        {
+          "text": "I had my bike fixed.",
+          "basket": 1
+        },
+        {
+          "text": "I got the door painted.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "A service or bad luck?",
+      "baskets": [
+        "A service",
+        "Bad luck"
+      ],
+      "hints": [
+        "We want it and often pay for it.",
+        "Nobody wants it."
+      ],
+      "items": [
+        {
+          "text": "I had my hair cut.",
+          "basket": 0
+        },
+        {
+          "text": "She had her dress cleaned.",
+          "basket": 0
+        },
+        {
+          "text": "We had pizza delivered.",
+          "basket": 0
+        },
+        {
+          "text": "He got his teeth checked.",
+          "basket": 0
+        },
+        {
+          "text": "I had my bag stolen.",
+          "basket": 1
+        },
+        {
+          "text": "She had her account hacked.",
+          "basket": 1
+        },
+        {
+          "text": "We had our flight canceled.",
+          "basket": 1
+        },
+        {
+          "text": "He got his windows broken.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Now or in the past?",
+      "baskets": [
+        "Now or usually",
+        "In the past"
+      ],
+      "hints": [
+        "“Have”, “has” or “am having”.",
+        "“Had” or “got”."
+      ],
+      "items": [
+        {
+          "text": "I have my suits cleaned.",
+          "basket": 0
+        },
+        {
+          "text": "She is having her car fixed.",
+          "basket": 0
+        },
+        {
+          "text": "We get our food delivered.",
+          "basket": 0
+        },
+        {
+          "text": "He has his hair cut here.",
+          "basket": 0
+        },
+        {
+          "text": "I had my suits cleaned.",
+          "basket": 1
+        },
+        {
+          "text": "She got her car fixed.",
+          "basket": 1
+        },
+        {
+          "text": "We had our food delivered.",
+          "basket": 1
+        },
+        {
+          "text": "He got his hair cut here.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "I can't do it myself, so I will have my car _.",
+        "answer": "fixed",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "fix",
+            "rule": "third"
+          },
+          {
+            "text": "fixing",
+            "rule": "third"
+          },
+          {
+            "text": "to fix",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "I _ my hair cut at the salon yesterday.",
+        "answer": "had",
+        "rule": "have",
+        "wrong": [
+          {
+            "text": "was",
+            "rule": "have"
+          },
+          {
+            "text": "did",
+            "rule": "have"
+          },
+          {
+            "text": "made",
+            "rule": "have"
+          }
+        ]
+      },
+      {
+        "text": "We need to get the windows _.",
+        "answer": "cleaned",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "clean",
+            "rule": "third"
+          },
+          {
+            "text": "cleaning",
+            "rule": "third"
+          },
+          {
+            "text": "cleans",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "She has _ every month at the salon.",
+        "answer": "her nails done",
+        "rule": "order",
+        "wrong": [
+          {
+            "text": "done her nails",
+            "rule": "order"
+          },
+          {
+            "text": "her nails do",
+            "rule": "third"
+          },
+          {
+            "text": "her nails doing",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "I love cooking. I _ dinner myself every day.",
+        "answer": "cook",
+        "rule": "self",
+        "wrong": [
+          {
+            "text": "have cooked for me",
+            "rule": "self"
+          },
+          {
+            "text": "am cooked",
+            "rule": "self"
+          },
+          {
+            "text": "get cooked",
+            "rule": "self"
+          }
+        ]
+      },
+      {
+        "text": "He had his phone _ on the bus.",
+        "answer": "stolen",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "stole",
+            "rule": "third"
+          },
+          {
+            "text": "steal",
+            "rule": "third"
+          },
+          {
+            "text": "stealing",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "My dad is a mechanic. He _ his car himself.",
+        "answer": "fixes",
+        "rule": "self",
+        "wrong": [
+          {
+            "text": "has fixed by him",
+            "rule": "self"
+          },
+          {
+            "text": "gets fixed",
+            "rule": "self"
+          },
+          {
+            "text": "is fixed",
+            "rule": "self"
+          }
+        ]
+      },
+      {
+        "text": "We had a pizza _.",
+        "answer": "delivered",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "deliver",
+            "rule": "third"
+          },
+          {
+            "text": "delivering",
+            "rule": "third"
+          },
+          {
+            "text": "to deliver",
+            "rule": "third"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "Where _ you get your hair cut?",
+        "answer": "do",
+        "rule": "time",
+        "wrong": [
+          {
+            "text": "are",
+            "rule": "time"
+          },
+          {
+            "text": "have",
+            "rule": "time"
+          },
+          {
+            "text": "is",
+            "rule": "time"
+          }
+        ]
+      },
+      {
+        "text": "I _ my eyes checked next week.",
+        "answer": "'m having",
+        "rule": "time",
+        "wrong": [
+          {
+            "text": "had",
+            "rule": "time"
+          },
+          {
+            "text": "having",
+            "rule": "time"
+          },
+          {
+            "text": "have been",
+            "rule": "time"
+          }
+        ]
+      },
+      {
+        "text": "I _ have my passport photo taken. I took it at home.",
+        "answer": "didn't",
+        "rule": "time",
+        "wrong": [
+          {
+            "text": "wasn't",
+            "rule": "time"
+          },
+          {
+            "text": "hadn't",
+            "rule": "time"
+          },
+          {
+            "text": "haven't",
+            "rule": "time"
+          }
+        ]
+      },
+      {
+        "text": "They are having _ this month.",
+        "answer": "the kitchen painted",
+        "rule": "order",
+        "wrong": [
+          {
+            "text": "painted the kitchen",
+            "rule": "order"
+          },
+          {
+            "text": "the kitchen paint",
+            "rule": "third"
+          },
+          {
+            "text": "the kitchen painting it",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "You should get that tooth _.",
+        "answer": "looked at",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "look at",
+            "rule": "third"
+          },
+          {
+            "text": "looking at",
+            "rule": "third"
+          },
+          {
+            "text": "looks at",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "She _ her dress made for the wedding. It cost a lot.",
+        "answer": "had",
+        "rule": "have",
+        "wrong": [
+          {
+            "text": "was",
+            "rule": "have"
+          },
+          {
+            "text": "did",
+            "rule": "have"
+          },
+          {
+            "text": "has been",
+            "rule": "have"
+          }
+        ]
+      },
+      {
+        "text": "Did you _ your bike repaired?",
+        "answer": "get",
+        "rule": "time",
+        "wrong": [
+          {
+            "text": "got",
+            "rule": "time"
+          },
+          {
+            "text": "getting",
+            "rule": "time"
+          },
+          {
+            "text": "gets",
+            "rule": "time"
+          }
+        ]
+      },
+      {
+        "text": "The machine was broken, so I _ my shirts by hand.",
+        "answer": "washed",
+        "rule": "self",
+        "wrong": [
+          {
+            "text": "had washed by me",
+            "rule": "self"
+          },
+          {
+            "text": "got washed",
+            "rule": "self"
+          },
+          {
+            "text": "was washed",
+            "rule": "self"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "We've just _ the house painted.",
+        "answer": "had",
+        "rule": "time",
+        "wrong": [
+          {
+            "text": "have",
+            "rule": "time"
+          },
+          {
+            "text": "having",
+            "rule": "time"
+          },
+          {
+            "text": "been",
+            "rule": "have"
+          }
+        ]
+      },
+      {
+        "text": "I'd never have my name _ on my arm!",
+        "answer": "tattooed",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "tattoo",
+            "rule": "third"
+          },
+          {
+            "text": "tattooing",
+            "rule": "third"
+          },
+          {
+            "text": "to tattoo",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "He had _ by a professional.",
+        "answer": "his photo taken",
+        "rule": "order",
+        "wrong": [
+          {
+            "text": "taken his photo",
+            "rule": "order"
+          },
+          {
+            "text": "his photo took",
+            "rule": "third"
+          },
+          {
+            "text": "his photo take",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "How often does she _ the car checked?",
+        "answer": "have",
+        "rule": "time",
+        "wrong": [
+          {
+            "text": "has",
+            "rule": "time"
+          },
+          {
+            "text": "had",
+            "rule": "time"
+          },
+          {
+            "text": "having",
+            "rule": "time"
+          }
+        ]
+      },
+      {
+        "text": "I'm going to _ my wisdom teeth taken out.",
+        "answer": "have",
+        "rule": "time",
+        "wrong": [
+          {
+            "text": "had",
+            "rule": "time"
+          },
+          {
+            "text": "having",
+            "rule": "time"
+          },
+          {
+            "text": "be",
+            "rule": "have"
+          }
+        ]
+      },
+      {
+        "text": "They _ their bikes stolen while they were at the beach.",
+        "answer": "had",
+        "rule": "have",
+        "wrong": [
+          {
+            "text": "were",
+            "rule": "have"
+          },
+          {
+            "text": "did",
+            "rule": "have"
+          },
+          {
+            "text": "have been",
+            "rule": "have"
+          }
+        ]
+      },
+      {
+        "text": "If the noise doesn't stop, I'll have the washing machine _.",
+        "answer": "replaced",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "replace",
+            "rule": "third"
+          },
+          {
+            "text": "replacing",
+            "rule": "third"
+          },
+          {
+            "text": "to replace",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "I don't trust anyone with my cat's claws. I always _ them myself.",
+        "answer": "cut",
+        "rule": "self",
+        "wrong": [
+          {
+            "text": "have cut by me",
+            "rule": "self"
+          },
+          {
+            "text": "get cut",
+            "rule": "self"
+          },
+          {
+            "text": "am cut",
+            "rule": "self"
+          }
+        ]
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "I had my hair cutted yesterday.",
+        "wrong": "cutted",
+        "right": [
+          "cut"
+        ],
+        "rule": "third"
+      },
+      {
+        "text": "She had fixed her car by a mechanic.",
+        "wrong": "fixed her car",
+        "right": [
+          "her car fixed"
+        ],
+        "rule": "order"
+      },
+      {
+        "text": "We had our pizza delivered.",
+        "rule": "have"
+      },
+      {
+        "text": "I need to get my phone repair.",
+        "wrong": "repair",
+        "right": [
+          "repaired"
+        ],
+        "rule": "third"
+      },
+      {
+        "text": "He had his wallet stole.",
+        "wrong": "stole",
+        "right": [
+          "stolen"
+        ],
+        "rule": "third"
+      },
+      {
+        "text": "I get my car washed on Saturdays.",
+        "rule": "have"
+      }
+    ],
+    [
+      {
+        "text": "Where have you your hair cut?",
+        "wrong": "have you",
+        "right": [
+          "do you have",
+          "do you get",
+          "did you have",
+          "did you get"
+        ],
+        "rule": "time"
+      },
+      {
+        "text": "We are having the roof fixed this week.",
+        "rule": "time"
+      },
+      {
+        "text": "I was my bag stolen on the train.",
+        "wrong": "was",
+        "right": [
+          "had",
+          "got"
+        ],
+        "rule": "have"
+      },
+      {
+        "text": "She got done her nails for the party.",
+        "wrong": "done her nails",
+        "right": [
+          "her nails done"
+        ],
+        "rule": "order"
+      },
+      {
+        "text": "I didn't had my eyes checked last year.",
+        "wrong": "didn't had",
+        "right": [
+          "didn't have",
+          "didn't get",
+          "did not have",
+          "did not get"
+        ],
+        "rule": "time"
+      },
+      {
+        "text": "Can I get this pizza delivered?",
+        "rule": "third"
+      }
+    ],
+    [
+      {
+        "text": "He has just had his car check.",
+        "wrong": "check",
+        "right": [
+          "checked"
+        ],
+        "rule": "third"
+      },
+      {
+        "text": "I'm going to have cleaned my coat.",
+        "wrong": "cleaned my coat",
+        "right": [
+          "my coat cleaned"
+        ],
+        "rule": "order"
+      },
+      {
+        "text": "How much did you pay to have it done?",
+        "rule": "time"
+      },
+      {
+        "text": "My grandma is great at it. She has made her dresses made herself.",
+        "wrong": "has made her dresses made",
+        "right": [
+          "makes her dresses",
+          "made her dresses",
+          "has made her dresses"
+        ],
+        "rule": "self"
+      },
+      {
+        "text": "You should get your back looked at by a doctor.",
+        "rule": "third"
+      },
+      {
+        "text": "They were their house painted last summer.",
+        "wrong": "were",
+        "right": [
+          "had",
+          "got"
+        ],
+        "rule": "have"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "New hair",
+        "lines": [
+          {
+            "text": "— You look different! — I had my hair _ this morning.",
+            "gaps": [
+              {
+                "verb": "cut",
+                "answers": [
+                  "cut"
+                ],
+                "rule": "third"
+              }
+            ]
+          },
+          {
+            "text": "— It looks great. Where do you get it _?",
+            "gaps": [
+              {
+                "verb": "do",
+                "answers": [
+                  "done"
+                ],
+                "rule": "third"
+              }
+            ]
+          },
+          {
+            "text": "— At the new salon. I had my nails _ there too.",
+            "gaps": [
+              {
+                "verb": "paint",
+                "answers": [
+                  "painted"
+                ],
+                "rule": "third"
+              }
+            ]
+          },
+          {
+            "text": "— Nice! I always _ my hair myself.",
+            "gaps": [
+              {
+                "verb": "cut",
+                "answers": [
+                  "cut"
+                ],
+                "rule": "self"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The old car",
+        "lines": [
+          {
+            "text": "— Is your car OK? — No, I need to get it _.",
+            "gaps": [
+              {
+                "verb": "fix",
+                "answers": [
+                  "fixed"
+                ],
+                "rule": "third"
+              }
+            ]
+          },
+          {
+            "text": "— Again? You _ it fixed last month!",
+            "gaps": [
+              {
+                "verb": "have / get",
+                "answers": [
+                  "had",
+                  "got"
+                ],
+                "rule": "have"
+              }
+            ]
+          },
+          {
+            "text": "— I know. And yesterday I had the window _.",
+            "gaps": [
+              {
+                "verb": "break",
+                "answers": [
+                  "broken"
+                ],
+                "rule": "third"
+              }
+            ]
+          },
+          {
+            "text": "— You should have a new one _ from the factory!",
+            "gaps": [
+              {
+                "verb": "deliver",
+                "answers": [
+                  "delivered"
+                ],
+                "rule": "third"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Before the wedding",
+        "lines": [
+          {
+            "text": "— Is everything ready? — Almost. I'm having my dress _.",
+            "gaps": [
+              {
+                "verb": "clean",
+                "answers": [
+                  "cleaned"
+                ],
+                "rule": "third"
+              }
+            ]
+          },
+          {
+            "text": "— _ you get the cake made?",
+            "gaps": [
+              {
+                "verb": "do",
+                "answers": [
+                  "did"
+                ],
+                "rule": "time"
+              }
+            ]
+          },
+          {
+            "text": "— No, my aunt _ it herself last night.",
+            "gaps": [
+              {
+                "verb": "make",
+                "answers": [
+                  "made"
+                ],
+                "rule": "self"
+              }
+            ]
+          },
+          {
+            "text": "— And the photos? — We're having them _ by Jack.",
+            "gaps": [
+              {
+                "verb": "take",
+                "answers": [
+                  "taken"
+                ],
+                "rule": "third"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A bad day",
+        "lines": [
+          {
+            "text": "— Why are you so late? — I _ my bike stolen!",
+            "gaps": [
+              {
+                "verb": "have / get",
+                "answers": [
+                  "had",
+                  "got"
+                ],
+                "rule": "have"
+              }
+            ]
+          },
+          {
+            "text": "— Oh no! And your phone? — I dropped it. I have to get the screen _.",
+            "gaps": [
+              {
+                "verb": "replace",
+                "answers": [
+                  "replaced"
+                ],
+                "rule": "third"
+              }
+            ]
+          },
+          {
+            "text": "— I know a good place. I _ mine repaired there last year.",
+            "gaps": [
+              {
+                "verb": "have / get",
+                "answers": [
+                  "had",
+                  "got"
+                ],
+                "rule": "time"
+              }
+            ]
+          },
+          {
+            "text": "— Great. Now I just want to get some food _.",
+            "gaps": [
+              {
+                "verb": "deliver",
+                "answers": [
+                  "delivered"
+                ],
+                "rule": "third"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Moving in",
+        "lines": [
+          {
+            "text": "— The apartment looks new! — Yes, we've just _ it painted.",
+            "gaps": [
+              {
+                "verb": "have / get",
+                "answers": [
+                  "had",
+                  "gotten",
+                  "got"
+                ],
+                "rule": "time"
+              }
+            ]
+          },
+          {
+            "text": "— Did you do the floors too? — No, we had them _ by a friend.",
+            "gaps": [
+              {
+                "verb": "do",
+                "answers": [
+                  "done"
+                ],
+                "rule": "third"
+              }
+            ]
+          },
+          {
+            "text": "— And the lamp? — I _ that myself. That's why it's crooked.",
+            "gaps": [
+              {
+                "verb": "hang",
+                "answers": [
+                  "hung"
+                ],
+                "rule": "self"
+              }
+            ]
+          },
+          {
+            "text": "— Ha! Maybe you should get it _ by somebody else.",
+            "gaps": [
+              {
+                "verb": "hang",
+                "answers": [
+                  "hung"
+                ],
+                "rule": "third"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "At the dentist",
+        "lines": [
+          {
+            "text": "— When did you last _ your teeth checked?",
+            "gaps": [
+              {
+                "verb": "have / get",
+                "answers": [
+                  "have",
+                  "get"
+                ],
+                "rule": "time"
+              }
+            ]
+          },
+          {
+            "text": "— Two years ago. I had a tooth _ out then.",
+            "gaps": [
+              {
+                "verb": "take",
+                "answers": [
+                  "taken"
+                ],
+                "rule": "third"
+              }
+            ]
+          },
+          {
+            "text": "— You should have them _ twice a year.",
+            "gaps": [
+              {
+                "verb": "clean",
+                "answers": [
+                  "cleaned"
+                ],
+                "rule": "third"
+              }
+            ]
+          },
+          {
+            "text": "— I know. I _ them checked more often if it weren't so scary.",
+            "gaps": [
+              {
+                "verb": "have / get",
+                "answers": [
+                  "would have",
+                  "would get",
+                  "'d have",
+                  "'d get",
+                  "would've"
+                ],
+                "rule": "time"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}
