@@ -1,0 +1,301 @@
+[
+  {
+    "id": "7955",
+    "ukrainian": "подобатися; як, схожий на",
+    "english": "like",
+    "phrases": [
+      "I like your new jacket.",
+      "Do you like cheese?",
+      "She doesn't like cold weather.",
+      "You look like your mother.",
+      "My cat sleeps like a baby.",
+      "We like to play in the park."
+    ]
+  },
+  {
+    "id": "7956",
+    "ukrainian": "гаразд, нормально",
+    "english": "okay",
+    "alternatives": [
+      "OK",
+      "all right"
+    ],
+    "phrases": [
+      "Okay, let's go!",
+      "Are you okay?",
+      "Is it okay if I open the window?",
+      "Okay, I'll call you later.",
+      "The food was okay, but not great.",
+      "Don't worry. Everything is okay."
+    ]
+  },
+  {
+    "id": "7957",
+    "ukrainian": "впевнений; звісно",
+    "english": "sure",
+    "phrases": [
+      "Are you sure?",
+      "I'm sure he's at home.",
+      "I'm not sure about the time.",
+      "Sure, you can sit here.",
+      "She's sure that her answer is right.",
+      "Sure, I can help you."
+    ]
+  },
+  {
+    "id": "7958",
+    "ukrainian": "місце (де щось є чи відбувається)",
+    "english": "place",
+    "phrases": [
+      "This is a good place for a picnic.",
+      "This is the right place. I can see the sign.",
+      "I know a nice place to eat.",
+      "Put the keys back in their place.",
+      "Paris is a beautiful place.",
+      "What is your favorite place in the city?"
+    ]
+  },
+  {
+    "id": "7959",
+    "ukrainian": "вечірка",
+    "english": "party",
+    "phrases": [
+      "Are you coming to my party?",
+      "The party starts at six.",
+      "We had a big party for Emma's birthday.",
+      "Who was at the party?",
+      "I need a dress for the party.",
+      "It was a great party!"
+    ]
+  },
+  {
+    "id": "7960",
+    "ukrainian": "мить, момент",
+    "english": "moment",
+    "phrases": [
+      "Wait a moment, please.",
+      "Can I talk to you for a moment?",
+      "He's busy at the moment.",
+      "One moment. I'm looking for my glasses.",
+      "She was quiet for a moment.",
+      "It was the best moment of the day."
+    ]
+  },
+  {
+    "id": "7961",
+    "ukrainian": "клас (учні); заняття",
+    "english": "class",
+    "phrases": [
+      "There are twenty students in my class.",
+      "I have an English class today.",
+      "Our class went to the museum.",
+      "The class starts at nine.",
+      "She's the tallest girl in the class.",
+      "Don't be late for class!"
+    ]
+  },
+  {
+    "id": "7962",
+    "ukrainian": "прекрасний, чудовий (тепло, захоплено)",
+    "english": "wonderful",
+    "phrases": [
+      "We had a wonderful day.",
+      "You have a wonderful voice.",
+      "The weather is wonderful today.",
+      "Thank you for the wonderful present!",
+      "That's wonderful news!",
+      "Your mother is a wonderful cook."
+    ]
+  },
+  {
+    "id": "7963",
+    "ukrainian": "ласкаво просимо; бажаний (про гостя); прошу (you're …, у відповідь на подяку)",
+    "english": "welcome",
+    "phrases": [
+      "Welcome to our home!",
+      "Welcome back! How was your trip?",
+      "You're always welcome here.",
+      "Welcome to Rome!",
+      "\"Thank you!\" \"You're welcome!\"",
+      "The sign on the door says \"Welcome\"."
+    ]
+  },
+  {
+    "id": "7964",
+    "ukrainian": "до побачення (повна форма)",
+    "english": "goodbye",
+    "phrases": [
+      "Goodbye, see you tomorrow!",
+      "She said goodbye and closed the door.",
+      "Say goodbye to your grandma.",
+      "He left without saying goodbye.",
+      "I don't like to say goodbye.",
+      "Goodbye, and thank you for everything!"
+    ]
+  },
+  {
+    "id": "7965",
+    "ukrainian": "різниця, відмінність",
+    "english": "difference",
+    "phrases": [
+      "What's the difference between a river and a lake?",
+      "There's a big difference in price.",
+      "Can you see the difference?",
+      "I don't know the difference between these two words.",
+      "There's no difference. They're the same.",
+      "The age difference is only two years."
+    ]
+  },
+  {
+    "id": "7966",
+    "ukrainian": "жахливий, дуже поганий",
+    "english": "terrible",
+    "phrases": [
+      "The weather is terrible today.",
+      "I had a terrible day at work.",
+      "This soup tastes terrible.",
+      "I'm terrible at math.",
+      "That's a terrible idea!",
+      "He has a terrible headache."
+    ]
+  },
+  {
+    "id": "7967",
+    "ukrainian": "партнер, напарник",
+    "english": "partner",
+    "phrases": [
+      "Work with your partner.",
+      "Ask your partner three questions.",
+      "She is my tennis partner.",
+      "Who is your partner for this game?",
+      "He came to the party with his partner.",
+      "My dance partner is very good."
+    ]
+  },
+  {
+    "id": "7968",
+    "ukrainian": "долар",
+    "english": "dollar",
+    "phrases": [
+      "It costs one dollar.",
+      "I only have ten dollars.",
+      "Can I borrow a dollar?",
+      "This book was five dollars.",
+      "How much is a dollar in euros?",
+      "I found a dollar in my pocket."
+    ]
+  },
+  {
+    "id": "7969",
+    "ukrainian": "дія, вчинок",
+    "english": "action",
+    "phrases": [
+      "He likes action movies.",
+      "We need action, not words.",
+      "Every action has a result.",
+      "The teacher says a word, and we show the action.",
+      "Her quick action saved the cat.",
+      "The firefighters are ready for action."
+    ]
+  },
+  {
+    "id": "7970",
+    "ukrainian": "мистецтво; малювання (предмет)",
+    "english": "art",
+    "phrases": [
+      "I love modern art.",
+      "We have art on Mondays.",
+      "She studies art in Paris.",
+      "This museum is full of art.",
+      "My favorite subject is art.",
+      "Cooking is an art."
+    ]
+  },
+  {
+    "id": "7971",
+    "ukrainian": "тип, різновид",
+    "english": "type",
+    "phrases": [
+      "What type of music do you like?",
+      "I don't like this type of movie.",
+      "There are many types of tea.",
+      "What type of phone do you have?",
+      "This type of bread is very soft.",
+      "This is a new type of phone."
+    ]
+  },
+  {
+    "id": "7972",
+    "ukrainian": "особистий, персональний",
+    "english": "personal",
+    "phrases": [
+      "Can I ask you a personal question?",
+      "This is my personal phone number.",
+      "I don't talk about my personal life at work.",
+      "Don't read it. It's personal!",
+      "Write your personal information here.",
+      "She left her job for personal reasons."
+    ]
+  },
+  {
+    "id": "7973",
+    "ukrainian": "о, ой (вигук)",
+    "english": "oh",
+    "phrases": [
+      "Oh, I forgot my keys!",
+      "Oh no, it's raining again!",
+      "Oh, that's a great idea!",
+      "Oh, I see.",
+      "Oh, hi! I didn't see you there.",
+      "Oh, I'm so sorry!"
+    ]
+  },
+  {
+    "id": "7974",
+    "ukrainian": "пан (перед прізвищем)",
+    "english": "Mr.",
+    "british": [
+      "Mr"
+    ],
+    "phrases": [
+      "Good morning, Mr. Brown.",
+      "Mr. White is our math teacher.",
+      "Can I speak to Mr. Green, please?",
+      "This letter is for Mr. Smith.",
+      "Mr. Brown lives next door.",
+      "Is Mr. Wilson in his office?"
+    ]
+  },
+  {
+    "id": "7975",
+    "ukrainian": "пані (заміжня, перед прізвищем)",
+    "english": "Mrs.",
+    "british": [
+      "Mrs"
+    ],
+    "phrases": [
+      "Good evening, Mrs. Brown.",
+      "Mrs. White has two sons.",
+      "Thank you for your help, Mrs. Green.",
+      "Mrs. Smith works in the library.",
+      "Our neighbor, Mrs. Wilson, is very kind.",
+      "Is Mrs. Brown at home?"
+    ]
+  },
+  {
+    "id": "7976",
+    "ukrainian": "телевізор, телебачення",
+    "english": "TV",
+    "alternatives": [
+      "television"
+    ],
+    "phrases": [
+      "Turn off the TV, please.",
+      "What's on TV tonight?",
+      "We have a big TV in the living room.",
+      "I don't watch TV very often.",
+      "She fell asleep in front of the TV.",
+      "I saw him on TV last night."
+    ]
+  }
+]

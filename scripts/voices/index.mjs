@@ -25,6 +25,9 @@ const { values: options } = parseArgs({
     listen: { type: 'boolean' },
     only: { type: 'string' },
     list: { type: 'string' },
+    level: { type: 'string', multiple: true },
+    tile: { type: 'string', multiple: true },
+    without: { type: 'string', multiple: true },
     part: { type: 'string' },
     'remove-old': { type: 'boolean' },
     voice: { type: 'string' },
@@ -39,15 +42,22 @@ const { values: options } = parseArgs({
     audit: { type: 'boolean' },
   },
 });
+/** "--level a1,c1" is the same as "--level a1 --level c1". */
+const FILTERS = ['level', 'tile', 'without'];
+for (const name of FILTERS) options[name] = options[name]?.flatMap(value => value.split(',')).map(value => value.trim());
 /** What each command does is different work, so only one is given. Without one, everything that is missing is recorded. */
 const COMMANDS = ['check', 'remove-old', 'again', 'listen', 'say', 'repair', 'use', 'review', 'answers', 'even', 'audit', 'fix'];
+const WITH_LISTS = ['record', 'check', 'again', 'listen', 'audit', 'fix'];
 /** These change a command and do nothing alone. "record" is the run without a command. */
 const BELONGS = {
   show: ['check'],
   only: ['listen'],
   try: ['repair'],
   note: ['review'],
-  list: ['record', 'check', 'again', 'listen', 'audit', 'fix'],
+  list: WITH_LISTS,
+  level: WITH_LISTS,
+  tile: WITH_LISTS,
+  without: WITH_LISTS,
   part: ['record', 'again', 'listen', 'audit', 'fix'],
 };
 const findMistake = () => {
@@ -70,6 +80,11 @@ if (options.voice && !VOICES[options.voice]) {
 /** A voice without recordings takes many hours, so it is only started with --voice. */
 const hasRecordings = name => fs.existsSync(path.join(folder, name));
 const voices = Object.entries(VOICES).filter(([name]) => (options.voice ? name === options.voice : hasRecordings(name)));
+
+/** "--level a1,c1 --without shadowing", or nothing if the command is for the whole app. */
+const chosen = ['list', ...FILTERS].filter(name => options[name]).map(name => `--${name} ${[options[name]].flat().join(',')}`).join(' ');
+/** The recordings that the command is for, each with the chosen list in which it stands first, or nothing if it is for all. */
+const getWanted = async () => (chosen ? new Map((await getTexts(options)).map(({ name, source }) => [name, source])) : undefined);
 
 const showProgress = (name, done, total, failed, now) => {
   const filled = Math.floor((done / total) * 30);
@@ -183,7 +198,7 @@ const listenToAll = async () => {
   checkFfmpeg();
   const listen = await loadListener();
   checkModels();
-  const texts = (await getTexts(options.list)).filter(({ text }) => !options.only || hasWord(text, options.only));
+  const texts = (await getTexts(options)).filter(({ text }) => !options.only || hasWord(text, options.only));
   const all = voices.flatMap(([name, voice]) => {
     const files = new Set(listFiles(name));
     return texts.filter(text => files.has(`${text.name}.m4a`)).map(text => ({ ...text, folderName: name, voice }));
@@ -338,12 +353,11 @@ const update = async () => {
   if (names.size !== texts.length) throw new Error('Two texts have the same file name');
 
   const again = options.again ?? [];
-  /** With --list only the texts of one file are recorded. */
-  const wanted = options.list && new Set((await getTexts(options.list)).map(({ name }) => name));
+  const wanted = await getWanted();
   const isWanted = ({ name }) => !wanted || wanted.has(name);
   const isAgain = text => isWanted(text) && again.some(word => hasWord(text.text, word));
   for (const word of again) {
-    if (!texts.some(text => isWanted(text) && hasWord(text.text, word))) throw new Error(`No text of ${options.list ?? 'the app'} contains "${word}"`);
+    if (!texts.some(text => isWanted(text) && hasWord(text.text, word))) throw new Error(`No text of ${chosen || 'the app'} contains "${word}"`);
   }
   const isApproved = readApproved();
   /** A set that a person has approved is joined again only if it is named itself. */
@@ -359,7 +373,7 @@ const update = async () => {
     const named = texts.filter(text => files.has(`${text.name}.m4a`) && isAgain(text));
     const repeated = named.filter(text => !isKept(name, text));
     const unused = [...files].filter(file => !names.has(file));
-    const counts = `${texts.length} texts, ${missing.length} not recorded, ${repeated.length} to record again`;
+    const counts = `${texts.filter(isWanted).length} texts${chosen && ` with ${chosen}`}, ${missing.length} not recorded, ${repeated.length} to record again`;
     console.log(`${name}: ${counts}, ${unused.length} old recordings`);
     if (missing.length <= 20) missing.forEach(({ text }) => console.log(`  not recorded: ${text}`));
     repeated.forEach(({ text }) => console.log(`  again: ${text}`));
@@ -373,7 +387,7 @@ const update = async () => {
   }
   if (old > 0) console.log('Old recordings are not used any more. To delete them: npm run voices -- --remove-old');
   if (options.show) {
-    showMissing([...without].map(([text, names]) => ({ ...text, voices: names.length < voices.length ? ` (only ${names.join(', ')})` : '' })));
+    showMissing([...without].map(([text, names]) => ({ ...text, source: wanted?.get(text.name) ?? text.source, voices: names.length < voices.length ? ` (only ${names.join(', ')})` : '' })));
   }
   if (options.check) process.exitCode = jobs.length > 0 ? 1 : 0;
   if (options.check) return;
@@ -442,7 +456,7 @@ const audit = async () => {
   // What a person is judging now is also left alone, unless it was rejected
   const isApproved = (voice, { text }) => isChosen(voice, text) || items[getKey(voice, text)]?.status === 'review';
   const all = await getTexts();
-  const wanted = options.list && new Set((await getTexts(options.list)).map(({ name }) => name));
+  const wanted = await getWanted();
   const jobs = getPart(
     voices.flatMap(([name, voice]) => {
       const files = new Set(listFiles(name));

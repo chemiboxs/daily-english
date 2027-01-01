@@ -42,6 +42,7 @@ export const STAGES: Stage[] = [
       60: 'People, body, feelings',
       61: 'Free time and messages',
       62: 'Work, trips, little words',
+      68: 'Words you hear every day',
     },
   },
   {
@@ -72,6 +73,8 @@ export const STAGES: Stage[] = [
       54: 'Thoughts and feelings',
       55: 'Work, study, money',
       56: 'In town, events, linking words',
+      69: 'Ideas, reactions, little words',
+      70: 'People, things, actions',
     },
   },
   {
@@ -103,6 +106,7 @@ export const STAGES: Stage[] = [
       50: 'Ideas and descriptions',
       57: 'Work, people, society',
       58: 'Study, facts, science',
+      71: 'Strong words and feelings',
     },
   },
   {

@@ -6,11 +6,43 @@ const root = path.resolve(import.meta.dirname, '../..');
 /** Texts that are not in the word lists. */
 const OTHER_TEXTS = ['This is how your sentences will sound.'];
 
+/** "Word Traps" and "word-traps" are the same tile. */
+const simplify = name => name.toLowerCase().replace(/[^a-z0-9]/g, '');
+
+/** What is chosen with --level, --tile and --without, as the app shows it: the A2 texts of Shadowing are offered at B1 too. */
+const loadFilter = async (server, { level = [], tile = [], without = [] }) => {
+  const { STUDY_LEVELS } = await server.ssrLoadModule('/src/levels.ts');
+  const { SECTIONS, getLevelLists } = await server.ssrLoadModule('/src/sections.ts');
+  const { getTopicLevel } = await server.ssrLoadModule('/src/grammar.ts');
+  const tiles = [...SECTIONS, { id: 'grammar', title: 'Grammar' }];
+  const findLevel = name => {
+    const found = STUDY_LEVELS.find(other => simplify(other) === simplify(name));
+    if (!found) throw new Error(`No level "${name}". Choose from: ${STUDY_LEVELS.join(', ')}`);
+    return found;
+  };
+  const findTile = name => {
+    const found = tiles.find(({ id, title }) => [id, simplify(title)].includes(simplify(name)));
+    if (!found) throw new Error(`No tile "${name}". Choose from: ${tiles.map(({ id }) => id).join(', ')}`);
+    return found.id;
+  };
+  const levels = level.length > 0 ? level.map(findLevel) : ['All'];
+  const [only, left] = [tile.map(findTile), without.map(findTile)];
+  const chosen = tiles.map(({ id }) => id).filter(id => (only.length === 0 || only.includes(id)) && !left.includes(id));
+  const names = new Set(
+    chosen.filter(id => id !== 'grammar').flatMap(id => levels.flatMap(name => getLevelLists(id, name).map(list => list.name))),
+  );
+  return {
+    hasList: ({ name }) => names.has(name),
+    hasTopic: topic => chosen.includes('grammar') && (level.length === 0 || levels.includes(getTopicLevel(topic))),
+  };
+};
+
 /**
  * Every text that the app can read aloud, collected with the app's own code. A new kind of text is added here.
- * `list` is the name of one file in src/data, like "shadowing-2", or a test for the names of lists: then only their texts.
+ * `choice` is a test for the names of lists, or the options of the command line: then only the texts of these lists.
+ * `list` is the name of one file in src/data, like "shadowing-2"; `level`, `tile` and `without` are lists of names.
  */
-export const getTexts = async list => {
+export const getTexts = async (choice = {}) => {
   const server = await createServer({
     root,
     // Its own: in the shared folder it would break a running "npm run dev", which then shows an empty page
@@ -59,11 +91,16 @@ export const getTexts = async list => {
       });
 
     const { GRAMMAR, getTopicTexts } = await server.ssrLoadModule('/src/grammar.ts');
-    const isChosen = typeof list === 'function' ? list : name => !list || [name, name.replace('.phrases', '')].includes(getDictionaryName(list));
-    const chosen = dictionaries.filter(({ name }) => isChosen(name));
+    const { list, level, tile, without } = choice;
+    const isChosen = typeof choice === 'function' ? choice : name => !list || [name, name.replace('.phrases', '')].includes(getDictionaryName(list));
     // Its topics are not lists: "--list grammar" is all of them
-    const grammar = (typeof list === 'function' ? list('grammar') : !list || list === 'grammar') ? GRAMMAR : [];
-    if (chosen.length + grammar.length === 0) throw new Error(`No list "${list}" in src/data`);
+    const hasGrammar = typeof choice === 'function' ? choice('grammar') : !list || list === 'grammar';
+    const { hasList, hasTopic } = level || tile || without ? await loadFilter(server, choice) : { hasList: () => true, hasTopic: () => true };
+    const named = dictionaries.filter(({ name }) => isChosen(name));
+    if (named.length === 0 && !hasGrammar) throw new Error(`No list "${list}" in src/data`);
+    const chosen = named.filter(hasList);
+    const grammar = hasGrammar ? GRAMMAR.filter(hasTopic) : [];
+    if (chosen.length + grammar.length === 0) throw new Error('No list has this level and tile');
     for (const dictionary of chosen) {
       source = dictionary.name.replace('phrasal verbs', 'phrasal-verbs').replace(/ (?=\d)/, '-').replace('.phrases', '');
       for (const entry of getListEntries(dictionary)) {

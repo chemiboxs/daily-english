@@ -16,6 +16,7 @@ Node 22.12 or newer.
 | `npm run deploy` | Builds the app and publishes it in the repository `daily-lingo/daily-lingo.github.io` |
 | `npm run voices` | Records new and changed texts for the voices Heart and Emma, checks them and repeats bad ones |
 | `npm run voices -- --check` | Counts the recordings that are missing or old; `--show` saves the missing texts as a list |
+| `npm run voices -- --level a1,c1 --without shadowing` | Records only [some levels or tiles](VOICE-RECORDINGS.md#only-some-levels-or-tiles) |
 | `npm run voices -- --audit` | Looks for faults in finished recordings; `--fix` repairs them |
 | `npm run voices -- --repair "word"` | Makes better versions of a bad recording to choose from |
 | `npm run voices -- --answers` | Takes the answers of the [review page](VOICE-RECORDINGS.md#review-recordings) |

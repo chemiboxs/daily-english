@@ -201,21 +201,26 @@ A report first. Change nothing before the user agrees.
 
 Counted on 2 January 2027, by spelling, with Oxford, CEFR-J, Octanove and the Cambridge lists. Count again after words are added or moved, and update the table.
 
-| Level | Words | Fit | Fit % | Real speech % | One level off | Two or more off | In no list |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Start | 250 | 248 | 99% | 37.5% | 2 | 0 | 0 |
-| A1 | 377 | 358 | 95% | 22.3% | 16 | 3 | 0 |
-| A2 | 545 | 459 | 84% | 10.5% | 58 | 8 | 20 |
-| B1 | 594 | 471 | 79% | 6.2% | 78 | 3 | 42 |
-| B2 | 420 | 313 | 75% | 2.6% | 39 | 5 | 63 |
-| C1 | 120 | 119 | 99% | 1.3% | 1 | 0 | 0 |
-| All | 2,306 | 1,968 | 85% | 7.6% | 194 | 19 | 125 |
+| Level | Words | Fit | Fit % | Confirmed by 2+ lists % | Real speech % | Speech covered % | Off level | In no list |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Start | 250 | 248 | 99% | 99% | 37.5% | 61.9% | 2 | 0 |
+| A1 | 399 | 380 | 95% | 84% | 23.2% | 75.3% | 19 | 0 |
+| A2 | 583 | 497 | 85% | 51% | 11.8% | 85.5% | 66 | 20 |
+| B1 | 612 | 489 | 80% | 40% | 6.4% | 89.2% | 81 | 42 |
+| B2 | 420 | 313 | 75% | 23% | 2.6% | 89.9% | 44 | 63 |
+| C1 | 120 | 119 | 99% | 12% | 1.3% | 90.0% | 1 | 0 |
+| All | 2,384 | 2,046 | 86% | 52% | 8.2% | 90.0% | 213 | 125 |
 
 - **Real speech %:** the share of American films and series in which a typical (median) word of the level is heard, in its most common form. Source: [SUBTLEX-US](https://www.ugent.be/pp/experimentele-psychologie/en/research/documents/subtlexus), Ghent University, 8,388 films and series.
   It falls with the level, as it should. Words of two parts are not counted, and the films are older than "selfie" and "influencer".
+- **Speech covered %:** the share of all words spoken in these films that a learner knows after this level and the ones below it. Counted: word lists with their second answers, irregular verbs, Word Traps, prepositions and their regular forms.
+  Grammar words ("the", "would", "somebody") count from the first level whose materials use them. Phrases are not counted; with them the last number is 91.1%. Names and swearing stay in the total, so 100% is impossible.
+- **Confirmed by 2+ lists %:** at least two publishers give exactly this level. All Cambridge lists count as one. Start to B1 can have three, B2 only two (Oxford, CEFR-J) and C1 only two (Oxford, Octanove), so compare B2 and C1 with each other, not with A1.
+- **Off level:** the lists give another level; 19 of the 213 words are two or more levels off.
 - **Fit:** a list gives this level, or the lists disagree and this level lies between theirs. Start counts as A1. A word that only A2 Key has fits A1 and A2.
 - **In no list** is no fault: mostly new words, compounds and names of countries ("screenshot", "burnout", "Ukraine").
-- On that day 208 words moved (lists 54-62), which raised the fit of all levels from 76% to 85%. Then B2 got 102 words (lists 63-67). Grammar, phrases and sentences are not checked yet.
+- On that day 208 words moved (lists 54-62), which raised the fit of all levels from 76% to 85%. Then B2 got 102 words (lists 63-67), and A1-B1 got 78 very common spoken words that had no entry, such as "like" and "okay" (lists 68-71).
+  Left out: "lady" and "Dr.", because the lists don't agree on a level; "figure" and "mark", because films use them mostly in "figure out" and as a name. Grammar, phrases and sentences are not checked yet.
 
 **When a word may move:** three sources agree on the other level for the meaning that the app teaches, and it gets the highest level that they give. The sources are Oxford, CEFR-J and a Cambridge list: Starters or Movers for A1, A2 Key for A2, B1 Preliminary for B1. For B2 words, EFLLex counts as the third if one of them is missing.
 

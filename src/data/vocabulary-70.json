@@ -1,0 +1,249 @@
+[
+  {
+    "id": "7996",
+    "ukrainian": "речі, всяка всячина (розмовно, без множини)",
+    "english": "stuff",
+    "phrases": [
+      "Can I leave my stuff here?",
+      "There's too much stuff in this bag.",
+      "What's all this stuff on the table?",
+      "I have a lot of stuff to do today.",
+      "Don't touch my stuff!",
+      "They sell cool stuff in that store."
+    ]
+  },
+  {
+    "id": "7997",
+    "ukrainian": "пара (двоє людей); кілька, декілька",
+    "english": "couple",
+    "phrases": [
+      "They're a lovely couple.",
+      "I need a couple of minutes.",
+      "A young couple lives upstairs.",
+      "We stayed there for a couple of days.",
+      "The couple got married in Rome.",
+      "Can I ask you a couple of questions?"
+    ]
+  },
+  {
+    "id": "7998",
+    "ukrainian": "штат; держава",
+    "english": "state",
+    "phrases": [
+      "California is a warm state.",
+      "Which state are you from?",
+      "There are fifty states in the US.",
+      "Alaska is the biggest state.",
+      "The state pays for the schools.",
+      "We drove through five states."
+    ]
+  },
+  {
+    "id": "7999",
+    "ukrainian": "вид, рід (розмовно)",
+    "english": "sort",
+    "phrases": [
+      "What sort of books do you read?",
+      "I like all sorts of music.",
+      "What sort of person is he?",
+      "It's a sort of soup.",
+      "This sort of thing happens a lot.",
+      "You can find all sorts of things at the market."
+    ]
+  },
+  {
+    "id": "8000",
+    "ukrainian": "система",
+    "english": "system",
+    "phrases": [
+      "We have a new computer system at work.",
+      "The school system here is different.",
+      "How does this system work?",
+      "The heating system is broken.",
+      "It's a simple system, and it works.",
+      "Our solar system has eight planets."
+    ]
+  },
+  {
+    "id": "8001",
+    "ukrainian": "людський; людина (як вид)",
+    "english": "human",
+    "phrases": [
+      "The human body is amazing.",
+      "This robot looks almost human.",
+      "No human can run that fast.",
+      "It's only human to make mistakes.",
+      "Dogs understand human feelings.",
+      "Humans need water to live."
+    ]
+  },
+  {
+    "id": "8002",
+    "ukrainian": "крок; сходинка",
+    "english": "step",
+    "phrases": [
+      "Watch your step!",
+      "He took a step back.",
+      "The baby took her first steps today.",
+      "What's the next step?",
+      "There are three steps to the front door.",
+      "Follow these simple steps."
+    ]
+  },
+  {
+    "id": "8003",
+    "ukrainian": "приземлятися; суша, ділянка землі",
+    "english": "land",
+    "phrases": [
+      "The plane lands at seven.",
+      "We landed in London an hour late.",
+      "They bought some land near the river.",
+      "The bird landed on my hand.",
+      "After two weeks at sea, they saw land.",
+      "Cats usually land on their feet."
+    ]
+  },
+  {
+    "id": "8004",
+    "ukrainian": "накривати, вкривати; обкладинка",
+    "english": "cover",
+    "phrases": [
+      "Cover the pan and wait ten minutes.",
+      "Snow covered the whole town.",
+      "I love the cover of this book.",
+      "Cover your mouth when you cough.",
+      "She covered the baby with a blanket.",
+      "Her photo was on the cover of a magazine."
+    ]
+  },
+  {
+    "id": "8005",
+    "ukrainian": "одружитися (з кимось), вийти заміж",
+    "english": "marry",
+    "phrases": [
+      "Will you marry me?",
+      "She married her best friend.",
+      "He wants to marry her.",
+      "They married young.",
+      "Who did she marry?",
+      "He asked her to marry him on the beach."
+    ]
+  },
+  {
+    "id": "8006",
+    "ukrainian": "розслабитися, відпочити (без турбот)",
+    "english": "relax",
+    "phrases": [
+      "Sit down and relax.",
+      "I just want to relax this weekend.",
+      "Relax. It's only a test.",
+      "Music helps me relax.",
+      "We relaxed by the pool all day.",
+      "You need to relax more."
+    ]
+  },
+  {
+    "id": "8007",
+    "ukrainian": "зав'язувати, прив'язувати; краватка",
+    "english": "tie",
+    "phrases": [
+      "Tie your shoes.",
+      "He wears a tie to work.",
+      "Can you tie this ribbon for me?",
+      "He took off his tie after work.",
+      "She tied the dog to a tree.",
+      "That tie looks good with your shirt."
+    ]
+  },
+  {
+    "id": "8008",
+    "ukrainian": "костюм (піджак зі штанами); пасувати (комусь)",
+    "english": "suit",
+    "phrases": [
+      "He wore a dark suit to the wedding.",
+      "That color suits you.",
+      "I need a new suit for work.",
+      "This suit is too big for me.",
+      "Short hair really suits her.",
+      "She looks great in a suit."
+    ]
+  },
+  {
+    "id": "8009",
+    "ukrainian": "смак; куштувати, мати смак",
+    "english": "taste",
+    "phrases": [
+      "I don't like the taste of fish.",
+      "Taste this. It's delicious!",
+      "It tastes like chicken.",
+      "The soup tastes too salty.",
+      "We have the same taste in music.",
+      "Can I taste your ice cream?"
+    ]
+  },
+  {
+    "id": "8010",
+    "ukrainian": "перед, передня частина; передній",
+    "english": "front",
+    "phrases": [
+      "I'll meet you in front of the school.",
+      "The front door is open.",
+      "She always sits at the front of the class.",
+      "There's a picture on the front of the card.",
+      "I lost my front tooth.",
+      "Can I sit in the front seat?"
+    ]
+  },
+  {
+    "id": "8011",
+    "ukrainian": "середина; середній",
+    "english": "middle",
+    "phrases": [
+      "He stopped in the middle of the road.",
+      "I woke up in the middle of the night.",
+      "She's the middle child.",
+      "There's a big table in the middle of the room.",
+      "The middle button is missing.",
+      "I'm in the middle of something. Can I call you back?"
+    ]
+  },
+  {
+    "id": "8012",
+    "ukrainian": "положення, позиція; посада",
+    "english": "position",
+    "phrases": [
+      "I can't sleep in this position.",
+      "What position do you play on the team?",
+      "He changed his position in the chair.",
+      "She has a good position at the bank.",
+      "From this position, I can see the whole stage.",
+      "The players took their positions on the field."
+    ]
+  },
+  {
+    "id": "8013",
+    "ukrainian": "сцена (у фільмі, книжці); місце події",
+    "english": "scene",
+    "phrases": [
+      "The last scene made me cry.",
+      "This is my favorite scene in the movie.",
+      "The police arrived at the scene.",
+      "They filmed this scene in London.",
+      "The fight scene took a week to film.",
+      "I missed the opening scene."
+    ]
+  },
+  {
+    "id": "8014",
+    "ukrainian": "один-єдиний; неодружений; на одного",
+    "english": "single",
+    "phrases": [
+      "There wasn't a single cloud in the sky.",
+      "Is he married or single?",
+      "I'd like a single room, please.",
+      "She didn't make a single mistake.",
+      "I've been single for two years.",
+      "We won by a single point."
+    ]
+  }
+]

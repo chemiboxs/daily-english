@@ -1,0 +1,247 @@
+[
+  {
+    "id": "8015",
+    "ukrainian": "перейматися, дбати; догляд",
+    "english": "care",
+    "phrases": [
+      "I don't care what they think.",
+      "She really cares about her students.",
+      "Who cares?",
+      "He cares for his sick mother.",
+      "The cat needs special care.",
+      "I care about you a lot."
+    ]
+  },
+  {
+    "id": "8016",
+    "ukrainian": "жоден, ніхто (з них)",
+    "english": "none",
+    "phrases": [
+      "None of my friends called me.",
+      "I wanted some cake, but there was none left.",
+      "None of this is your fault.",
+      "None of these keys fit the door.",
+      "I looked for mistakes and found none.",
+      "None of us knew the answer."
+    ]
+  },
+  {
+    "id": "8017",
+    "ukrainian": "дурний, безглуздий",
+    "english": "stupid",
+    "alternatives": [
+      "dumb",
+      "silly"
+    ],
+    "phrases": [
+      "It was a stupid mistake.",
+      "I feel so stupid.",
+      "That's a stupid rule.",
+      "There are no stupid questions.",
+      "We had a stupid argument about the dishes.",
+      "It was stupid of me to forget my passport."
+    ]
+  },
+  {
+    "id": "8018",
+    "ukrainian": "повністю, цілком",
+    "english": "completely",
+    "alternatives": [
+      "entirely",
+      "fully"
+    ],
+    "phrases": [
+      "I completely forgot about the meeting.",
+      "The two sisters are completely different.",
+      "I'm completely lost.",
+      "The house was completely empty.",
+      "You're completely right.",
+      "She changed her hair completely."
+    ]
+  },
+  {
+    "id": "8019",
+    "ukrainian": "цікаво (чи, хто, чому…), замислюватися; диво",
+    "english": "wonder",
+    "phrases": [
+      "I wonder where he is now.",
+      "I wonder if it will rain.",
+      "Do you ever wonder why the sky is blue?",
+      "I was wondering if you could help me.",
+      "It's a wonder nobody got hurt.",
+      "I wonder what she's thinking about."
+    ]
+  },
+  {
+    "id": "8020",
+    "ukrainian": "попереду; наперед (планувати)",
+    "english": "ahead",
+    "phrases": [
+      "There's a gas station ahead.",
+      "Go straight ahead for two blocks.",
+      "We have a long day ahead of us.",
+      "Our team is ahead by two points.",
+      "You need to plan ahead.",
+      "Go on ahead. I'll catch up with you."
+    ]
+  },
+  {
+    "id": "8021",
+    "ukrainian": "абсолютно, безумовно",
+    "english": "absolutely",
+    "phrases": [
+      "You're absolutely right.",
+      "The view was absolutely beautiful.",
+      "I'm absolutely sure I locked the door.",
+      "There's absolutely nothing to do here.",
+      "\"Can I count on you?\" \"Absolutely!\"",
+      "It's absolutely freezing outside."
+    ]
+  },
+  {
+    "id": "8022",
+    "ukrainian": "безлад",
+    "english": "mess",
+    "phrases": [
+      "Your room is a mess!",
+      "How did you make such a mess?",
+      "Sorry about the mess.",
+      "My hair is a mess today.",
+      "Clean up your mess before you go.",
+      "The kitchen was a complete mess after the party."
+    ]
+  },
+  {
+    "id": "8023",
+    "ukrainian": "зовсім, цілковито (розмовно)",
+    "english": "totally",
+    "phrases": [
+      "I totally agree with you.",
+      "That's a totally different story.",
+      "I totally forgot your birthday!",
+      "She was totally surprised.",
+      "It's totally normal to be nervous.",
+      "The trip was totally worth it."
+    ]
+  },
+  {
+    "id": "8024",
+    "ukrainian": "назавжди, вічно; дуже довго (розмовно)",
+    "english": "forever",
+    "phrases": [
+      "I'll remember this day forever.",
+      "Nothing lasts forever.",
+      "It took forever to get here.",
+      "We can't stay here forever.",
+      "They promised to be friends forever.",
+      "This battery seems to last forever."
+    ]
+  },
+  {
+    "id": "8025",
+    "ukrainian": "довести (що це правда)",
+    "english": "prove",
+    "phrases": [
+      "Can you prove it?",
+      "She wants to prove that she's right.",
+      "You don't have to prove anything to me.",
+      "The photo proves that he was there.",
+      "Nobody could prove who did it.",
+      "He proved everyone wrong."
+    ]
+  },
+  {
+    "id": "8026",
+    "ukrainian": "задоволення, приємність",
+    "english": "pleasure",
+    "phrases": [
+      "It was a pleasure to meet you.",
+      "\"Thanks for your help.\" \"My pleasure!\"",
+      "Are you here for business or pleasure?",
+      "Reading gives me a lot of pleasure.",
+      "It's always a pleasure to see you.",
+      "She smiled with pleasure."
+    ]
+  },
+  {
+    "id": "8027",
+    "ukrainian": "шлюб",
+    "english": "marriage",
+    "phrases": [
+      "They have a happy marriage.",
+      "It was his second marriage.",
+      "Marriage is hard work.",
+      "Their marriage lasted fifty years.",
+      "She kept her last name after marriage.",
+      "What's the secret of a good marriage?"
+    ]
+  },
+  {
+    "id": "8028",
+    "ukrainian": "серйозно",
+    "english": "seriously",
+    "phrases": [
+      "Don't take it so seriously.",
+      "Seriously? You ate the whole pizza?",
+      "He takes his job very seriously.",
+      "I'm seriously thinking about moving.",
+      "Nobody was seriously hurt.",
+      "Seriously, you should see a doctor."
+    ]
+  },
+  {
+    "id": "8029",
+    "ukrainian": "хитрість, фокус, трюк; секрет (як щось зробити); обдурити",
+    "english": "trick",
+    "phrases": [
+      "It was just a trick.",
+      "My dog can do a few tricks.",
+      "He showed us a card trick.",
+      "They tricked him into paying twice.",
+      "The trick is to add a little salt.",
+      "I believed her, but she tricked me."
+    ]
+  },
+  {
+    "id": "8030",
+    "ukrainian": "вдосталь, більш ніж досить",
+    "english": "plenty",
+    "phrases": [
+      "We have plenty of time.",
+      "Have some more. There's plenty of food.",
+      "\"More tea?\" \"No thanks, I've had plenty.\"",
+      "Drink plenty of water.",
+      "There are plenty of seats in the back.",
+      "Ten minutes is plenty."
+    ]
+  },
+  {
+    "id": "8031",
+    "ukrainian": "очевидно, вочевидь",
+    "english": "obviously",
+    "alternatives": [
+      "clearly"
+    ],
+    "phrases": [
+      "He's obviously tired.",
+      "Obviously, I can't be in two places at once.",
+      "She was obviously upset about something.",
+      "This is obviously a mistake.",
+      "They obviously didn't read the instructions.",
+      "Obviously, we need more money."
+    ]
+  },
+  {
+    "id": "8032",
+    "ukrainian": "бути винним (гроші, вибачення), заборгувати; завдячувати",
+    "english": "owe",
+    "phrases": [
+      "I owe you ten dollars.",
+      "How much do I owe you?",
+      "You owe me an apology.",
+      "He still owes money to the bank.",
+      "I owe you a coffee.",
+      "We owe our success to the whole team."
+    ]
+  }
+]

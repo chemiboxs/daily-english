@@ -6,6 +6,7 @@ Daily Lingo: an English trainer for Ukrainian speakers of any age. Read [README.
   A new word or expression needs a review in `scripts/content/reviewed.json`, or the build stops.
 - **Every change of English text in `src/data` needs new recordings:** `npm run voices`, then `npm run voices -- --check`. It uses the best settings, checks every
   recording and repeats bad ones by itself. No questions to the user are needed.
+- **Recordings for some levels or tiles only:** `--level a1,c1`, `--tile words`, `--without shadowing`, see "Only some levels or tiles" in VOICE-RECORDINGS.md.
 - **Recordings:** follow [VOICE-RECORDINGS.md](VOICE-RECORDINGS.md), and read "In short" and "Before you start" first. It has the commands, every
   known fault and what was tried. Don't write new scripts, and don't copy files into `public/voices` yourself. New lessons go into that file.
 - **Faults in finished recordings:** `--audit` finds and `--fix` repairs a lost sound, a cut end or a sound too much, without a person. You cannot

@@ -1,0 +1,252 @@
+[
+  {
+    "id": "7977",
+    "ukrainian": "мати щось проти; розум, думки",
+    "english": "mind",
+    "phrases": [
+      "Do you mind if I sit here?",
+      "I don't mind waiting.",
+      "What's on your mind?",
+      "I don't mind the noise.",
+      "I can't read your mind.",
+      "Would you mind closing the door?"
+    ]
+  },
+  {
+    "id": "7978",
+    "ukrainian": "мати значення, бути важливим; справа",
+    "english": "matter",
+    "phrases": [
+      "It doesn't matter.",
+      "What's the matter?",
+      "Does it matter what I wear?",
+      "It's a personal matter.",
+      "Your health matters more than money.",
+      "It doesn't matter if we're a little late."
+    ]
+  },
+  {
+    "id": "7979",
+    "ukrainian": "припускати, гадати (не вгадувати)",
+    "english": "suppose",
+    "phrases": [
+      "I suppose you're right.",
+      "I suppose it's too late to call her.",
+      "I suppose he's still asleep.",
+      "What do you suppose she wants?",
+      "I suppose we could take the bus.",
+      "\"Is it far?\" \"I suppose so.\""
+    ]
+  },
+  {
+    "id": "7980",
+    "ukrainian": "здаватися (якимось)",
+    "english": "seem",
+    "phrases": [
+      "You seem tired today.",
+      "It seems like a good idea.",
+      "He seems nice.",
+      "They seem to know each other.",
+      "The test seemed easy at first.",
+      "It seems that nobody is home."
+    ]
+  },
+  {
+    "id": "7981",
+    "ukrainian": "факт",
+    "english": "fact",
+    "phrases": [
+      "That's a fact, not an opinion.",
+      "The fact is, we don't have enough time.",
+      "I learned an interesting fact about whales.",
+      "In fact, I've never been there.",
+      "Check your facts before you write.",
+      "He told us some fun facts about space."
+    ]
+  },
+  {
+    "id": "7982",
+    "ukrainian": "випадок, ситуація; справа (поліції, суду)",
+    "english": "case",
+    "phrases": [
+      "In that case, I'll stay home.",
+      "Take a sweater, just in case.",
+      "The police closed the case.",
+      "In most cases, it's nothing serious.",
+      "It was a difficult case for the detective.",
+      "In this case, you need a doctor."
+    ]
+  },
+  {
+    "id": "7983",
+    "ukrainian": "сенс, глузд; чуття",
+    "english": "sense",
+    "phrases": [
+      "It doesn't make sense.",
+      "He has a great sense of humor.",
+      "Dogs have a strong sense of smell.",
+      "Does this sentence make sense to you?",
+      "There's no sense in waiting any longer.",
+      "She has a good sense of direction."
+    ]
+  },
+  {
+    "id": "7984",
+    "ukrainian": "сюрприз, несподіванка; здивування",
+    "english": "surprise",
+    "phrases": [
+      "I have a surprise for you!",
+      "This is a lovely surprise!",
+      "Don't tell Emma. It's a surprise.",
+      "To my surprise, he said yes.",
+      "We're planning a surprise party for Jack.",
+      "Her visit was a complete surprise."
+    ]
+  },
+  {
+    "id": "7985",
+    "ukrainian": "увага",
+    "english": "attention",
+    "phrases": [
+      "Pay attention, please!",
+      "The baby needs a lot of attention.",
+      "May I have your attention, please?",
+      "He wasn't paying attention in class.",
+      "She loves being the center of attention.",
+      "Thank you for your attention."
+    ]
+  },
+  {
+    "id": "7986",
+    "ukrainian": "страх; боятися",
+    "english": "fear",
+    "phrases": [
+      "She has a fear of spiders.",
+      "He was shaking with fear.",
+      "There's nothing to fear.",
+      "My biggest fear is flying.",
+      "The dog showed no fear.",
+      "She couldn't hide her fear."
+    ]
+  },
+  {
+    "id": "7987",
+    "ukrainian": "зрозумілий, чіткий; ясний, прозорий",
+    "english": "clear",
+    "phrases": [
+      "Is everything clear?",
+      "The water is so clear!",
+      "Her instructions were very clear.",
+      "It's clear that he doesn't want to go.",
+      "The sky is clear tonight.",
+      "He gave me a clear answer."
+    ]
+  },
+  {
+    "id": "7988",
+    "ukrainian": "справедливий, чесний",
+    "english": "fair",
+    "phrases": [
+      "That's not fair!",
+      "It was a fair game.",
+      "The rules are the same for everyone, so it's fair.",
+      "It's only fair to share the work.",
+      "I think that's a fair price.",
+      "Be fair. He did his best."
+    ]
+  },
+  {
+    "id": "7989",
+    "ukrainian": "жахливий, препоганий (розмовно)",
+    "english": "awful",
+    "phrases": [
+      "The traffic was awful this morning.",
+      "What an awful smell!",
+      "I feel awful about what I said.",
+      "He looks awful. Is he sick?",
+      "The hotel was awful.",
+      "We had awful weather on our trip."
+    ]
+  },
+  {
+    "id": "7990",
+    "ukrainian": "більше (не), уже (не): у кінці заперечного речення",
+    "english": "anymore",
+    "british": [
+      "any more"
+    ],
+    "phrases": [
+      "I don't live there anymore.",
+      "She doesn't work here anymore.",
+      "He's not angry anymore.",
+      "He doesn't play tennis anymore.",
+      "We don't talk anymore.",
+      "It doesn't hurt anymore."
+    ]
+  },
+  {
+    "id": "7991",
+    "ukrainian": "радше, краще (про бажання)",
+    "english": "rather",
+    "phrases": [
+      "I'd rather stay home tonight.",
+      "I'd rather walk than wait for the bus.",
+      "Would you rather walk or drive?",
+      "I'd rather have tea than coffee.",
+      "He'd rather read than watch TV.",
+      "She'd rather not talk about it."
+    ]
+  },
+  {
+    "id": "7992",
+    "ukrainian": "десь, кудись",
+    "english": "somewhere",
+    "phrases": [
+      "I've seen him somewhere before.",
+      "Let's go somewhere warm.",
+      "My glasses are somewhere in this room.",
+      "She lives somewhere near the station.",
+      "Can we talk somewhere quiet?",
+      "I read about it somewhere."
+    ]
+  },
+  {
+    "id": "7993",
+    "ukrainian": "де завгодно; десь (у питанні); ніде, нікуди (із запереченням)",
+    "english": "anywhere",
+    "phrases": [
+      "You can sit anywhere.",
+      "I can't find my phone anywhere.",
+      "We didn't go anywhere last summer.",
+      "Is there a bank anywhere near here?",
+      "I'd know that voice anywhere.",
+      "I'm not going anywhere."
+    ]
+  },
+  {
+    "id": "7994",
+    "ukrainian": "вперед",
+    "english": "forward",
+    "phrases": [
+      "Please move forward.",
+      "She took a step forward.",
+      "Lean forward a little.",
+      "Take two steps forward, please.",
+      "I can't go forward or back.",
+      "He ran forward and caught the ball."
+    ]
+  },
+  {
+    "id": "7995",
+    "ukrainian": "ого, вау",
+    "english": "wow",
+    "phrases": [
+      "Wow, you look amazing!",
+      "Wow, that was fast!",
+      "Wow! Is this your house?",
+      "Wow, I didn't know that.",
+      "\"I got the job!\" \"Wow, congratulations!\"",
+      "Wow, what a view!"
+    ]
+  }
+]

@@ -22,6 +22,7 @@ recognisers understand it, and is the sound clean. If not, it is recorded again 
 | I want to | Go to |
 | --- | --- |
 | add, change or delete words or phrases | [Update the recordings](#update-the-recordings) |
+| record only some levels or tiles | [Only some levels or tiles](#only-some-levels-or-tiles) |
 | find and repair faults in finished recordings, without a person | [The automatic check](#the-automatic-check) |
 | let a person listen and answer | [Review recordings](#review-recordings) |
 | correct a recording that somebody complained about | [A recording sounds wrong](#a-recording-sounds-wrong) |
@@ -138,6 +139,26 @@ Do this after every change of English text in `src/data/`. Changes of Ukrainian 
 
 **If you change only `speech` of a verb or mix-up** (how a form is spoken), its set is not found as missing. Join it again
 with the forms as they are written: `npm run voices -- --again "read, read, read"`.
+
+## Only some levels or tiles
+
+"Add voice recordings only for A1 and C1, no Shadowing texts now" is:
+
+```bash
+npm run voices -- --check --level a1,c1 --without shadowing   # how many are missing
+npm run voices -- --level a1,c1 --without shadowing           # records them
+```
+
+| Option | Values |
+| --- | --- |
+| `--level` | `start`, `a1`, `a2`, `b1`, `b2`, `c1` |
+| `--tile` (only these), `--without` (all but these) | `words`, `phrases`, `phrasal`, `idioms`, `verbs`, `prepositions`, `mixups` (Word Traps), `shadowing`, `alphabet`, `grammar` |
+
+- Several values: with commas. The options can be combined with each other and with `--list`, `--voice` and `--part`. They work with `--check`, `--again`, `--audit`,
+  `--fix` and `--listen` too, but not with `--remove-old`.
+- The levels are those of the app, so `b1` includes the A2 texts of Shadowing. Typing has no texts of its own: it uses those of Shadowing.
+- A text that a chosen list shares with another one is recorded, also if the other one is left out.
+- Afterwards `--check` with the same options must show `0 not recorded`. Without them it still counts the rest: a device voice reads these until they are recorded.
 
 ## Review recordings
 
