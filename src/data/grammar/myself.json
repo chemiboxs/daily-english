@@ -1,0 +1,931 @@
+{
+  "id": "myself",
+  "title": "Myself and each other – by myself, on my own",
+  "group": "More",
+  "example": "I made it myself. We help each other.",
+  "keywords": "reflexive pronouns myself yourself himself herself itself ourselves themselves each other by myself себе сам самостійно одне одного",
+  "badge": [
+    "myself",
+    "each other"
+  ],
+  "explanation": {
+    "gist": "“Myself” means that I do it to me and to nobody else. “Each other” means: I to you, and you to me.",
+    "same": {
+      "ukrainian": "Вона порізалася.",
+      "english": "She cut {herself}."
+    },
+    "path": [
+      {
+        "when": "The same person",
+        "word": "myself, himself",
+        "example": "He hurt himself."
+      },
+      {
+        "when": "Without help",
+        "word": "(by) myself",
+        "example": "I painted the room myself."
+      },
+      {
+        "when": "Alone",
+        "word": "by myself, on my own",
+        "example": "She lives by herself."
+      },
+      {
+        "when": "One to the other",
+        "word": "each other",
+        "example": "They love each other."
+      }
+    ],
+    "uses": [
+      {
+        "title": "One: -self",
+        "examples": [
+          "myself, yourself, himself, herself, itself"
+        ]
+      },
+      {
+        "title": "More: -selves",
+        "examples": [
+          "ourselves, yourselves, themselves"
+        ]
+      },
+      {
+        "title": "Useful phrases",
+        "examples": [
+          "Help yourself!",
+          "Enjoy yourself!",
+          "Be yourself.",
+          "Make yourself at home."
+        ]
+      },
+      {
+        "title": "“By” needs “-self”, “on” needs “own”",
+        "examples": [
+          "I did it by myself. = I did it on my own."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "Often you don't need it",
+        "text": "In Ukrainian many verbs have “-ся”. In English we just say: I washed, got dressed and relaxed. I feel good."
+      },
+      {
+        "title": "Meet, feel, hurry, remember, concentrate",
+        "text": "These verbs take no “myself”: We met at six."
+      },
+      {
+        "title": "After a place word",
+        "text": "We say “with me”, “behind her”: I took my bag with me."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I feel myself good.",
+        "right": "I feel good.",
+        "why": "“Feel” takes no “myself”."
+      },
+      {
+        "wrong": "We met us at the station.",
+        "right": "We met at the station.",
+        "why": "“Meet” is enough: both people come."
+      },
+      {
+        "wrong": "He did it hisself.",
+        "right": "He did it himself.",
+        "why": "Him and -self: himself. Them and -selves: themselves."
+      },
+      {
+        "wrong": "They love themselves. They are getting married.",
+        "right": "They love each other. They are getting married.",
+        "why": "She loves him, and he loves her."
+      }
+    ],
+    "links": [
+      {
+        "topic": "pronouns",
+        "text": "I, me, my, mine"
+      },
+      {
+        "topic": "to-ing",
+        "text": "to do or doing"
+      }
+    ]
+  },
+  "rules": {
+    "self": "The person who does it and the person who gets it are the same.",
+    "form": "One person: -self. More people: -selves. Himself and themselves come from “him” and “them”.",
+    "help": "“Myself” after the action says: nobody helped me.",
+    "alone": "“By myself” and “on my own” mean alone or without help.",
+    "each": "“Each other”: one to the other, and back.",
+    "none": "This verb takes no “-self” in English: feel, meet, relax, rest, hurry, concentrate, remember.",
+    "other": "Two different people, so we need “him”, “her” or “them”."
+  },
+  "sort": [
+    {
+      "title": "The same person?",
+      "baskets": [
+        "The same person",
+        "Two people"
+      ],
+      "hints": [
+        "He does it to himself.",
+        "He does it to somebody else."
+      ],
+      "items": [
+        {
+          "text": "He looked at himself.",
+          "basket": 0
+        },
+        {
+          "text": "She cut herself.",
+          "basket": 0
+        },
+        {
+          "text": "I taught myself to swim.",
+          "basket": 0
+        },
+        {
+          "text": "They hurt themselves.",
+          "basket": 0
+        },
+        {
+          "text": "He looked at him.",
+          "basket": 1
+        },
+        {
+          "text": "She called her.",
+          "basket": 1
+        },
+        {
+          "text": "I taught them to swim.",
+          "basket": 1
+        },
+        {
+          "text": "They hurt us.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Themselves or each other?",
+      "baskets": [
+        "themselves",
+        "each other"
+      ],
+      "hints": [
+        "Each person does it alone, for one person.",
+        "One to the other, and back."
+      ],
+      "items": [
+        {
+          "text": "The kids got dressed by _.",
+          "basket": 0
+        },
+        {
+          "text": "They enjoyed _ at the beach.",
+          "basket": 0
+        },
+        {
+          "text": "They built the house _.",
+          "basket": 0
+        },
+        {
+          "text": "They can't see _ without a mirror.",
+          "basket": 0
+        },
+        {
+          "text": "They write to _ every day.",
+          "basket": 1
+        },
+        {
+          "text": "The twins look like _.",
+          "basket": 1
+        },
+        {
+          "text": "They shook hands and smiled at _.",
+          "basket": 1
+        },
+        {
+          "text": "They haven't spoken to _ since the argument.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Does English need “myself”?",
+      "baskets": [
+        "myself",
+        "no word"
+      ],
+      "hints": [
+        "I do it to me, or without help.",
+        "The verb is enough."
+      ],
+      "items": [
+        {
+          "text": "I hurt _ in the kitchen.",
+          "basket": 0
+        },
+        {
+          "text": "I made this cake _.",
+          "basket": 0
+        },
+        {
+          "text": "I live by _.",
+          "basket": 0
+        },
+        {
+          "text": "I introduced _ to the new teacher.",
+          "basket": 0
+        },
+        {
+          "text": "I feel _ great today.",
+          "basket": 1
+        },
+        {
+          "text": "I can't concentrate _ here.",
+          "basket": 1
+        },
+        {
+          "text": "I have to hurry _ now.",
+          "basket": 1
+        },
+        {
+          "text": "I don't remember _ his name.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "Be careful! Don't cut _.",
+        "answer": "yourself",
+        "rule": "self",
+        "wrong": [
+          {
+            "text": "you",
+            "rule": "self"
+          },
+          {
+            "text": "your",
+            "rule": "self"
+          },
+          {
+            "text": "himself",
+            "rule": "self"
+          }
+        ]
+      },
+      {
+        "text": "She made this dress _.",
+        "answer": "herself",
+        "rule": "help",
+        "wrong": [
+          {
+            "text": "her",
+            "rule": "help"
+          },
+          {
+            "text": "hers",
+            "rule": "help"
+          },
+          {
+            "text": "himself",
+            "rule": "form"
+          }
+        ]
+      },
+      {
+        "text": "Tom and Anna love _.",
+        "answer": "each other",
+        "rule": "each",
+        "wrong": [
+          {
+            "text": "himself",
+            "rule": "form"
+          },
+          {
+            "text": "they",
+            "rule": "each"
+          },
+          {
+            "text": "their",
+            "rule": "each"
+          }
+        ]
+      },
+      {
+        "text": "I _ great today.",
+        "answer": "feel",
+        "rule": "none",
+        "wrong": [
+          {
+            "text": "feel myself",
+            "rule": "none"
+          },
+          {
+            "text": "feel me",
+            "rule": "none"
+          },
+          {
+            "text": "am feel",
+            "rule": "none"
+          }
+        ]
+      },
+      {
+        "text": "He lives _.",
+        "answer": "by himself",
+        "rule": "alone",
+        "wrong": [
+          {
+            "text": "by him",
+            "rule": "alone"
+          },
+          {
+            "text": "on himself",
+            "rule": "alone"
+          },
+          {
+            "text": "by his own",
+            "rule": "alone"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "Kids, help _ to some cake!",
+        "answer": "yourselves",
+        "rule": "form",
+        "wrong": [
+          {
+            "text": "yourself",
+            "rule": "form"
+          },
+          {
+            "text": "you",
+            "rule": "form"
+          },
+          {
+            "text": "themselves",
+            "rule": "form"
+          }
+        ]
+      },
+      {
+        "text": "We _ at the station at six.",
+        "answer": "met",
+        "rule": "none",
+        "wrong": [
+          {
+            "text": "met us",
+            "rule": "none"
+          },
+          {
+            "text": "met ourselves",
+            "rule": "none"
+          },
+          {
+            "text": "met themselves",
+            "rule": "none"
+          }
+        ]
+      },
+      {
+        "text": "They did it on _.",
+        "answer": "their own",
+        "rule": "alone",
+        "wrong": [
+          {
+            "text": "themselves",
+            "rule": "alone"
+          },
+          {
+            "text": "them own",
+            "rule": "alone"
+          },
+          {
+            "text": "they own",
+            "rule": "alone"
+          }
+        ]
+      },
+      {
+        "text": "We've known _ since school.",
+        "answer": "each other",
+        "rule": "each",
+        "wrong": [
+          {
+            "text": "us",
+            "rule": "each"
+          },
+          {
+            "text": "ourselves",
+            "rule": "each"
+          },
+          {
+            "text": "one other",
+            "rule": "each"
+          }
+        ]
+      },
+      {
+        "text": "He taught _ to play the guitar.",
+        "answer": "himself",
+        "rule": "form",
+        "wrong": [
+          {
+            "text": "hisself",
+            "rule": "form"
+          },
+          {
+            "text": "him self",
+            "rule": "form"
+          },
+          {
+            "text": "themself",
+            "rule": "form"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "Anna was alone, so she talked to _.",
+        "answer": "herself",
+        "rule": "self",
+        "wrong": [
+          {
+            "text": "her",
+            "rule": "self"
+          },
+          {
+            "text": "each other",
+            "rule": "each"
+          },
+          {
+            "text": "hers",
+            "rule": "self"
+          }
+        ]
+      },
+      {
+        "text": "Jack can't swim. I'm teaching _.",
+        "answer": "him",
+        "rule": "other",
+        "wrong": [
+          {
+            "text": "himself",
+            "rule": "other"
+          },
+          {
+            "text": "his",
+            "rule": "other"
+          },
+          {
+            "text": "each other",
+            "rule": "each"
+          }
+        ]
+      },
+      {
+        "text": "I can't _. It's too loud.",
+        "answer": "concentrate",
+        "rule": "none",
+        "wrong": [
+          {
+            "text": "concentrate myself",
+            "rule": "none"
+          },
+          {
+            "text": "concentrate me",
+            "rule": "none"
+          },
+          {
+            "text": "to concentrate",
+            "rule": "none"
+          }
+        ]
+      },
+      {
+        "text": "The door closed by _. Nobody touched it!",
+        "answer": "itself",
+        "rule": "alone",
+        "wrong": [
+          {
+            "text": "it",
+            "rule": "alone"
+          },
+          {
+            "text": "its",
+            "rule": "alone"
+          },
+          {
+            "text": "himself",
+            "rule": "alone"
+          }
+        ]
+      },
+      {
+        "text": "My friend and I tell _ everything.",
+        "answer": "each other",
+        "rule": "each",
+        "wrong": [
+          {
+            "text": "us",
+            "rule": "each"
+          },
+          {
+            "text": "ourselves",
+            "rule": "each"
+          },
+          {
+            "text": "we",
+            "rule": "each"
+          }
+        ]
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "I feel myself tired.",
+        "wrong": "myself tired",
+        "right": [
+          "tired"
+        ],
+        "rule": "none"
+      },
+      {
+        "text": "She bought herself a new coat.",
+        "rule": "self"
+      },
+      {
+        "text": "He made it hisself.",
+        "wrong": "hisself",
+        "right": [
+          "himself"
+        ],
+        "rule": "form"
+      },
+      {
+        "text": "Tom called Anna, and Anna called Tom. They called themselves.",
+        "wrong": "themselves",
+        "right": [
+          "each other",
+          "one another"
+        ],
+        "rule": "each"
+      }
+    ],
+    [
+      {
+        "text": "We met us at the bus stop.",
+        "wrong": "us at",
+        "right": [
+          "at",
+          "each other at"
+        ],
+        "rule": "none"
+      },
+      {
+        "text": "The children can dress themself now.",
+        "wrong": "themself",
+        "right": [
+          "themselves"
+        ],
+        "rule": "form"
+      },
+      {
+        "text": "I did it all by my own.",
+        "wrong": "by my own",
+        "right": [
+          "by myself",
+          "on my own",
+          "myself"
+        ],
+        "rule": "alone"
+      },
+      {
+        "text": "Make yourselves at home, everybody!",
+        "rule": "form"
+      }
+    ],
+    [
+      {
+        "text": "Relax! You need to rest yourself.",
+        "wrong": "rest yourself",
+        "right": [
+          "rest",
+          "rest up",
+          "get some rest"
+        ],
+        "rule": "none"
+      },
+      {
+        "text": "We help each other with homework.",
+        "rule": "each"
+      },
+      {
+        "text": "She lives on herself.",
+        "wrong": "on herself",
+        "right": [
+          "on her own",
+          "by herself"
+        ],
+        "rule": "alone"
+      },
+      {
+        "text": "Don't cut you with that knife!",
+        "wrong": "you",
+        "right": [
+          "yourself",
+          "yourselves"
+        ],
+        "rule": "self"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "The new kitchen",
+        "options": [
+          "ourselves",
+          "myself",
+          "each other",
+          "himself"
+        ],
+        "lines": [
+          {
+            "text": "— Did somebody help you with the kitchen? — No, we did it _!",
+            "gaps": [
+              {
+                "answers": [
+                  "ourselves"
+                ],
+                "rule": "help"
+              }
+            ]
+          },
+          {
+            "text": "— Wow! — Jack put in the sink by _, and I painted the walls by _.",
+            "gaps": [
+              {
+                "answers": [
+                  "himself"
+                ],
+                "rule": "alone"
+              },
+              {
+                "answers": [
+                  "myself"
+                ],
+                "rule": "alone"
+              }
+            ]
+          },
+          {
+            "text": "— And you're still married? — Yes. But we didn't speak to _ for two days!",
+            "gaps": [
+              {
+                "answers": [
+                  "each other"
+                ],
+                "rule": "each"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "At the party",
+        "options": [
+          "yourself",
+          "yourselves",
+          "myself",
+          "each other"
+        ],
+        "lines": [
+          {
+            "text": "— Come in, come in! Hi, Tom, hi, Emma! Help _ to some food.",
+            "gaps": [
+              {
+                "answers": [
+                  "yourselves"
+                ],
+                "rule": "form"
+              }
+            ]
+          },
+          {
+            "text": "— Thanks! — Do you all know _ here? — No, not yet.",
+            "gaps": [
+              {
+                "answers": [
+                  "each other"
+                ],
+                "rule": "each"
+              }
+            ]
+          },
+          {
+            "text": "— Hi, let me introduce _. I'm Jack.",
+            "gaps": [
+              {
+                "answers": [
+                  "myself"
+                ],
+                "rule": "self"
+              }
+            ]
+          },
+          {
+            "text": "— Nice to meet you, Jack. Tell me about _.",
+            "gaps": [
+              {
+                "answers": [
+                  "yourself"
+                ],
+                "rule": "self"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A brave boy",
+        "lines": [
+          {
+            "text": "Leo fell off his bike and hurt _.",
+            "gaps": [
+              {
+                "verb": "he",
+                "answers": [
+                  "himself"
+                ],
+                "rule": "self"
+              }
+            ]
+          },
+          {
+            "text": "He didn't cry. He got up by _ and walked home.",
+            "gaps": [
+              {
+                "verb": "he",
+                "answers": [
+                  "himself"
+                ],
+                "rule": "alone"
+              }
+            ]
+          },
+          {
+            "text": "His parents looked at each other in surprise. “Did you wash your knee _?” asked his mom.",
+            "gaps": [
+              {
+                "verb": "you",
+                "answers": [
+                  "yourself"
+                ],
+                "rule": "help"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Learning alone",
+        "lines": [
+          {
+            "text": "— How did you learn Italian? — I taught _.",
+            "gaps": [
+              {
+                "verb": "I",
+                "answers": [
+                  "myself"
+                ],
+                "rule": "self"
+              }
+            ]
+          },
+          {
+            "text": "— All by _? — Well, almost. My sister and I practiced together, so we could correct each other.",
+            "gaps": [
+              {
+                "verb": "you",
+                "answers": [
+                  "yourself"
+                ],
+                "rule": "alone"
+              }
+            ]
+          },
+          {
+            "text": "— And now? — Now we can order pizza by _!",
+            "gaps": [
+              {
+                "verb": "we",
+                "answers": [
+                  "ourselves"
+                ],
+                "rule": "alone"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "First apartment, first problems",
+        "lines": [
+          {
+            "text": "When the twins moved out, they wanted to do everything _.",
+            "gaps": [
+              {
+                "verb": "they",
+                "answers": [
+                  "themselves"
+                ],
+                "rule": "help"
+              }
+            ]
+          },
+          {
+            "text": "On the first day Emma locked _ out, and Anna burned the soup.",
+            "gaps": [
+              {
+                "verb": "she",
+                "answers": [
+                  "herself"
+                ],
+                "rule": "self"
+              }
+            ]
+          },
+          {
+            "text": "“You need to look after _!” said their mother. “I won't always be there.”",
+            "gaps": [
+              {
+                "verb": "you",
+                "answers": [
+                  "yourselves"
+                ],
+                "rule": "form"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A clever cat",
+        "lines": [
+          {
+            "text": "— Who opened the door? — Nobody. It opened by _.",
+            "gaps": [
+              {
+                "verb": "it",
+                "answers": [
+                  "itself"
+                ],
+                "rule": "alone"
+              }
+            ]
+          },
+          {
+            "text": "— Doors don't do that! — OK, it was the cat. She taught _ to jump on the handle.",
+            "gaps": [
+              {
+                "verb": "she",
+                "answers": [
+                  "herself"
+                ],
+                "rule": "self"
+              }
+            ]
+          },
+          {
+            "text": "— Then she should feed _ too! — She does. Look at the fish on the floor.",
+            "gaps": [
+              {
+                "verb": "she",
+                "answers": [
+                  "herself"
+                ],
+                "rule": "self"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

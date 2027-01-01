@@ -1,0 +1,913 @@
+{
+  "id": "about-me",
+  "title": "About me – forms and first messages",
+  "group": "Writing and speaking",
+  "example": "My name is Anna. I'm from London.",
+  "keywords": "capital letters form writing email introduce punctuation велика літера анкета лист про себе",
+  "badge": [
+    "A",
+    "."
+  ],
+  "explanation": {
+    "gist": "Your name, your country and a few short sentences are enough for a first message.",
+    "same": {
+      "ukrainian": "Мене звати Анна, я говорю англійською.",
+      "english": "My name is Anna. I speak {E}nglish."
+    },
+    "path": [
+      {
+        "when": "Say hello",
+        "word": "Hi! / Hello!",
+        "example": "Hi Emma!"
+      },
+      {
+        "when": "Who you are",
+        "word": "My name is…",
+        "example": "My name is Tom, and I'm ten."
+      },
+      {
+        "when": "Where you live",
+        "word": "I'm from… / I live in…",
+        "example": "I'm from Rome, but I live in Paris."
+      },
+      {
+        "when": "What you like",
+        "word": "I like…",
+        "example": "I like music and dogs."
+      }
+    ],
+    "uses": [
+      {
+        "title": "Big letter: names, cities, countries",
+        "examples": [
+          "Tom lives in London.",
+          "She is from Italy."
+        ]
+      },
+      {
+        "title": "Big letter: languages, days, months",
+        "examples": [
+          "I speak English and Ukrainian.",
+          "My birthday is on a Monday in May."
+        ]
+      },
+      {
+        "title": "Big letter: “I”, and the first word",
+        "examples": [
+          "My dog and I are friends.",
+          "He likes fish."
+        ]
+      },
+      {
+        "title": "A form",
+        "examples": [
+          "First name: Anna. Last name: Brown.",
+          "Phone number: 555-0142"
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "Not like in Ukrainian",
+        "text": "In Ukrainian days, months and languages begin with a small letter. In English they begin with a big one."
+      },
+      {
+        "title": "Capital letters",
+        "text": "A big letter is also called a capital letter."
+      },
+      {
+        "title": "Small letter",
+        "text": "Seasons, jobs and school subjects like math are small: in summer, a doctor."
+      },
+      {
+        "title": "First name and last name",
+        "text": "Anna is the first name. Brown is the last name."
+      },
+      {
+        "title": "The end of a message",
+        "text": "A friend writes “See you!” or “Love, Anna”."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "My friend and i speak english.",
+        "right": "My friend and I speak English.",
+        "why": "“I” and languages always have a big letter."
+      },
+      {
+        "wrong": "My test is on monday, and my birthday is in march.",
+        "right": "My test is on Monday, and my birthday is in March.",
+        "why": "Days and months have a big letter."
+      },
+      {
+        "wrong": "I from Italy.",
+        "right": "I'm from Italy.",
+        "why": "There is no verb here, so we need “am”."
+      }
+    ],
+    "links": [
+      {
+        "topic": "to-be",
+        "text": "I am, you are"
+      },
+      {
+        "topic": "pronouns",
+        "text": "my, your, his"
+      }
+    ]
+  },
+  "rules": {
+    "name": "Names of people, cities and countries have a big letter.",
+    "lang": "Languages and words like “British” have a big letter.",
+    "day": "Days and months have a big letter.",
+    "i": "“I” is always big.",
+    "first": "The first word of a sentence has a big letter.",
+    "about": "Say it with a verb: I like, I live, I speak.",
+    "age": "For age we say “I'm thirty” or “I'm thirty years old”.",
+    "spell": "“Can you spell it?” asks for the letters.",
+    "small": "Seasons, jobs, animals and things have a small letter.",
+    "form": "A form asks with one or two words: name, age, address.",
+    "be": "We need “am” or “is”: I'm from Rome. My name is Tom.",
+    "hello": "A message begins with “Hi” and a name, and ends with “See you!” or your name.",
+    "join": "“And” adds something. “But” says that the other thing is different."
+  },
+  "sort": [
+    {
+      "title": "Big letter or small letter?",
+      "baskets": [
+        "Big letter",
+        "Small letter"
+      ],
+      "hints": [
+        "Names, cities, countries, languages.",
+        "Animals, food, things."
+      ],
+      "items": [
+        {
+          "text": "the city of _aris",
+          "basket": 0
+        },
+        {
+          "text": "my friend _om",
+          "basket": 0
+        },
+        {
+          "text": "the country _taly",
+          "basket": 0
+        },
+        {
+          "text": "the language _nglish",
+          "basket": 0
+        },
+        {
+          "text": "a _og",
+          "basket": 1
+        },
+        {
+          "text": "an _pple",
+          "basket": 1
+        },
+        {
+          "text": "a _able",
+          "basket": 1
+        },
+        {
+          "text": "a _chool",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Big letter or small letter?",
+      "baskets": [
+        "Big letter",
+        "Small letter"
+      ],
+      "hints": [
+        "Days, months, languages.",
+        "Seasons, jobs, colors."
+      ],
+      "items": [
+        {
+          "text": "on _unday",
+          "basket": 0
+        },
+        {
+          "text": "in _pril",
+          "basket": 0
+        },
+        {
+          "text": "on _riday",
+          "basket": 0
+        },
+        {
+          "text": "in _anuary",
+          "basket": 0
+        },
+        {
+          "text": "in _ummer",
+          "basket": 1
+        },
+        {
+          "text": "in _inter",
+          "basket": 1
+        },
+        {
+          "text": "a _octor",
+          "basket": 1
+        },
+        {
+          "text": "a _eacher",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "What does the form want?",
+      "baskets": [
+        "About the person",
+        "How to find the person"
+      ],
+      "hints": [
+        "Who he or she is.",
+        "Where he or she lives, or a number."
+      ],
+      "items": [
+        {
+          "text": "First name: Anna",
+          "basket": 0
+        },
+        {
+          "text": "Age: 25",
+          "basket": 0
+        },
+        {
+          "text": "Last name: Brown",
+          "basket": 0
+        },
+        {
+          "text": "Job: nurse",
+          "basket": 0
+        },
+        {
+          "text": "Phone number: 555-0142",
+          "basket": 1
+        },
+        {
+          "text": "Street: 12 Park Road",
+          "basket": 1
+        },
+        {
+          "text": "City: London",
+          "basket": 1
+        },
+        {
+          "text": "Email: anna@example.com",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "_",
+        "answer": "My name is Tom.",
+        "rule": "name",
+        "wrong": [
+          {
+            "text": "My name is tom.",
+            "rule": "name"
+          },
+          {
+            "text": "my name is Tom.",
+            "rule": "first"
+          },
+          {
+            "text": "my name is tom.",
+            "rule": "name"
+          }
+        ]
+      },
+      {
+        "text": "_",
+        "answer": "I live in London.",
+        "rule": "name",
+        "wrong": [
+          {
+            "text": "I live in london.",
+            "rule": "name"
+          },
+          {
+            "text": "i live in London.",
+            "rule": "i"
+          },
+          {
+            "text": "i live in london.",
+            "rule": "name"
+          }
+        ]
+      },
+      {
+        "text": "My sister and _ like cats.",
+        "answer": "I",
+        "rule": "i",
+        "wrong": [
+          {
+            "text": "i",
+            "rule": "i"
+          },
+          {
+            "text": "me and",
+            "rule": "i"
+          },
+          {
+            "text": "my",
+            "rule": "i"
+          }
+        ]
+      },
+      {
+        "text": "_",
+        "answer": "I speak English.",
+        "rule": "lang",
+        "wrong": [
+          {
+            "text": "I speak english.",
+            "rule": "lang"
+          },
+          {
+            "text": "i speak English.",
+            "rule": "i"
+          },
+          {
+            "text": "i speak english.",
+            "rule": "lang"
+          }
+        ]
+      },
+      {
+        "text": "_",
+        "answer": "See you on Monday!",
+        "rule": "day",
+        "wrong": [
+          {
+            "text": "See you on monday!",
+            "rule": "day"
+          },
+          {
+            "text": "see you on Monday!",
+            "rule": "first"
+          },
+          {
+            "text": "see you on monday!",
+            "rule": "day"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "My name _ Anna.",
+        "answer": "is",
+        "rule": "be",
+        "wrong": [
+          {
+            "text": "are",
+            "rule": "be"
+          },
+          {
+            "text": "am",
+            "rule": "be"
+          },
+          {
+            "text": "be",
+            "rule": "be"
+          }
+        ]
+      },
+      {
+        "text": "I _ from Italy.",
+        "answer": "am",
+        "rule": "be",
+        "wrong": [
+          {
+            "text": "is",
+            "rule": "be"
+          },
+          {
+            "text": "are",
+            "rule": "be"
+          },
+          {
+            "text": "be",
+            "rule": "be"
+          }
+        ]
+      },
+      {
+        "text": "_",
+        "answer": "It is cold in January.",
+        "rule": "day",
+        "wrong": [
+          {
+            "text": "It is cold in january.",
+            "rule": "day"
+          },
+          {
+            "text": "it is cold in January.",
+            "rule": "first"
+          },
+          {
+            "text": "it is cold in january.",
+            "rule": "day"
+          }
+        ]
+      },
+      {
+        "text": "My mom is a _.",
+        "answer": "doctor",
+        "rule": "small",
+        "wrong": [
+          {
+            "text": "Doctor",
+            "rule": "small"
+          },
+          {
+            "text": "DOCTOR",
+            "rule": "small"
+          }
+        ]
+      },
+      {
+        "text": "I like music, _ I can't sing.",
+        "answer": "but",
+        "rule": "join",
+        "wrong": [
+          {
+            "text": "and",
+            "rule": "join"
+          },
+          {
+            "text": "or",
+            "rule": "join"
+          },
+          {
+            "text": "with",
+            "rule": "join"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "We go to the beach in _.",
+        "answer": "summer",
+        "rule": "small",
+        "wrong": [
+          {
+            "text": "Summer",
+            "rule": "small"
+          },
+          {
+            "text": "SUMMER",
+            "rule": "small"
+          }
+        ]
+      },
+      {
+        "text": "_",
+        "answer": "She is British.",
+        "rule": "lang",
+        "wrong": [
+          {
+            "text": "She is british.",
+            "rule": "lang"
+          },
+          {
+            "text": "she is British.",
+            "rule": "first"
+          },
+          {
+            "text": "she is british.",
+            "rule": "lang"
+          }
+        ]
+      },
+      {
+        "text": "“Last name” in a form means _.",
+        "answer": "your family name",
+        "rule": "form",
+        "wrong": [
+          {
+            "text": "your first name",
+            "rule": "form"
+          },
+          {
+            "text": "your best friend's name",
+            "rule": "form"
+          },
+          {
+            "text": "the name of your city",
+            "rule": "form"
+          }
+        ]
+      },
+      {
+        "text": "“Age” in a form means _.",
+        "answer": "how old you are",
+        "rule": "form",
+        "wrong": [
+          {
+            "text": "where you live",
+            "rule": "form"
+          },
+          {
+            "text": "what you do",
+            "rule": "form"
+          },
+          {
+            "text": "who you are",
+            "rule": "form"
+          }
+        ]
+      },
+      {
+        "text": "A message to a friend can end with _",
+        "answer": "“See you!”",
+        "rule": "hello",
+        "wrong": [
+          {
+            "text": "“Hi!”",
+            "rule": "hello"
+          },
+          {
+            "text": "“My name is”",
+            "rule": "hello"
+          },
+          {
+            "text": "“What's your name?”",
+            "rule": "hello"
+          }
+        ]
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "A new friend",
+        "options": [
+          "hi",
+          "name",
+          "from",
+          "like",
+          "see you"
+        ],
+        "lines": [
+          {
+            "text": "_! My _ is Jack.",
+            "gaps": [
+              {
+                "answers": [
+                  "Hi"
+                ],
+                "rule": "hello"
+              },
+              {
+                "answers": [
+                  "name"
+                ],
+                "rule": "form"
+              }
+            ]
+          },
+          {
+            "text": "I'm _ London. I _ football and pizza.",
+            "gaps": [
+              {
+                "answers": [
+                  "from"
+                ],
+                "rule": "be"
+              },
+              {
+                "answers": [
+                  "like"
+                ],
+                "rule": "about"
+              }
+            ]
+          },
+          {
+            "text": "_ on Monday!",
+            "gaps": [
+              {
+                "answers": [
+                  "See you"
+                ],
+                "rule": "hello"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A form for the library",
+        "options": [
+          "name",
+          "age",
+          "city",
+          "phone"
+        ],
+        "lines": [
+          {
+            "text": "First _: Emma",
+            "gaps": [
+              {
+                "answers": [
+                  "name"
+                ],
+                "rule": "form"
+              }
+            ]
+          },
+          {
+            "text": "_: 9",
+            "gaps": [
+              {
+                "answers": [
+                  "Age"
+                ],
+                "rule": "form"
+              }
+            ]
+          },
+          {
+            "text": "_: Rome",
+            "gaps": [
+              {
+                "answers": [
+                  "City"
+                ],
+                "rule": "form"
+              }
+            ]
+          },
+          {
+            "text": "_ number: 555-0142",
+            "gaps": [
+              {
+                "answers": [
+                  "Phone"
+                ],
+                "rule": "form"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "My first email",
+        "options": [
+          "hi",
+          "am",
+          "is",
+          "and",
+          "but"
+        ],
+        "lines": [
+          {
+            "text": "_ Emma! My name _ Anna, and I _ eleven.",
+            "gaps": [
+              {
+                "answers": [
+                  "Hi"
+                ],
+                "rule": "hello"
+              },
+              {
+                "answers": [
+                  "is"
+                ],
+                "rule": "be"
+              },
+              {
+                "answers": [
+                  "am"
+                ],
+                "rule": "be"
+              }
+            ]
+          },
+          {
+            "text": "I have a brother _ a sister.",
+            "gaps": [
+              {
+                "answers": [
+                  "and"
+                ],
+                "rule": "join"
+              }
+            ]
+          },
+          {
+            "text": "I like dogs, _ we only have a cat.",
+            "gaps": [
+              {
+                "answers": [
+                  "but"
+                ],
+                "rule": "join"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "At the front desk",
+        "options": [
+          "last",
+          "first",
+          "spell",
+          "number",
+          "address"
+        ],
+        "lines": [
+          {
+            "text": "— What's your _ name? — Anna. — And your _ name? — Brown.",
+            "gaps": [
+              {
+                "answers": [
+                  "first"
+                ],
+                "rule": "form"
+              },
+              {
+                "answers": [
+                  "last"
+                ],
+                "rule": "form"
+              }
+            ]
+          },
+          {
+            "text": "— Can you _ it, please? — B, R, O, W, N.",
+            "gaps": [
+              {
+                "answers": [
+                  "spell"
+                ],
+                "rule": "spell"
+              }
+            ]
+          },
+          {
+            "text": "— Thank you. What's your phone _? — 555-0142.",
+            "gaps": [
+              {
+                "answers": [
+                  "number"
+                ],
+                "rule": "form"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A message to a host family",
+        "options": [
+          "hello",
+          "am",
+          "from",
+          "speak",
+          "but",
+          "see you",
+          "is"
+        ],
+        "lines": [
+          {
+            "text": "_! My name _ Tom. I _ sixteen, and I'm _ Rome.",
+            "gaps": [
+              {
+                "answers": [
+                  "Hello"
+                ],
+                "rule": "hello"
+              },
+              {
+                "answers": [
+                  "is"
+                ],
+                "rule": "be"
+              },
+              {
+                "answers": [
+                  "am"
+                ],
+                "rule": "be"
+              },
+              {
+                "answers": [
+                  "from"
+                ],
+                "rule": "be"
+              }
+            ]
+          },
+          {
+            "text": "I _ Italian and a little English.",
+            "gaps": [
+              {
+                "answers": [
+                  "speak"
+                ],
+                "rule": "about"
+              }
+            ]
+          },
+          {
+            "text": "I don't eat meat, _ I love fish. _ in July!",
+            "gaps": [
+              {
+                "answers": [
+                  "but"
+                ],
+                "rule": "join"
+              },
+              {
+                "answers": [
+                  "See you"
+                ],
+                "rule": "hello"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Looking for a friend to talk to",
+        "options": [
+          "years",
+          "live",
+          "job",
+          "because",
+          "and",
+          "but"
+        ],
+        "lines": [
+          {
+            "text": "I'm Emma. I'm thirty _ old, and I _ in Paris.",
+            "gaps": [
+              {
+                "answers": [
+                  "years"
+                ],
+                "rule": "age"
+              },
+              {
+                "answers": [
+                  "live"
+                ],
+                "rule": "about"
+              }
+            ]
+          },
+          {
+            "text": "My _ is not easy: I'm a nurse. I work at night _ on Sundays.",
+            "gaps": [
+              {
+                "answers": [
+                  "job"
+                ],
+                "rule": "form"
+              },
+              {
+                "answers": [
+                  "and"
+                ],
+                "rule": "join"
+              }
+            ]
+          },
+          {
+            "text": "I understand English, _ I can't speak it well. Write to me!",
+            "gaps": [
+              {
+                "answers": [
+                  "but"
+                ],
+                "rule": "join"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

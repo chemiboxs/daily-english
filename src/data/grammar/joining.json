@@ -1,0 +1,988 @@
+{
+  "id": "joining",
+  "title": "Joining ideas – and, but, because, so",
+  "group": "Writing and speaking",
+  "example": "I was tired, so I went to bed.",
+  "keywords": "linking words conjunctions and but or because so first then after that finally сполучники тому що тому спочатку потім",
+  "badge": [
+    "because",
+    "so"
+  ],
+  "explanation": {
+    "gist": "Small words join two short sentences and show how one idea goes with the other.",
+    "same": {
+      "ukrainian": "Йшов дощ, тому ми залишилися вдома.",
+      "english": "It was raining, {so} we stayed home."
+    },
+    "path": [
+      {
+        "when": "One more thing",
+        "word": "and",
+        "example": "I called Tom and told him."
+      },
+      {
+        "when": "Something different",
+        "word": "but",
+        "example": "I called Tom, but he didn't answer."
+      },
+      {
+        "when": "Why?",
+        "word": "because",
+        "example": "I called Tom because I needed help."
+      },
+      {
+        "when": "What happened because of it?",
+        "word": "so",
+        "example": "I needed help, so I called Tom."
+      }
+    ],
+    "uses": [
+      {
+        "title": "Or: you can choose",
+        "examples": [
+          "Do you want tea or juice?"
+        ]
+      },
+      {
+        "title": "When: at that time",
+        "examples": [
+          "It was dark when we got home."
+        ]
+      },
+      {
+        "title": "Tell it in order",
+        "examples": [
+          "First, I washed the potatoes. Then I cut them.",
+          "After that, I fried them. Finally, we ate!"
+        ]
+      },
+      {
+        "title": "Also, too",
+        "examples": [
+          "I speak French. I also speak a little Italian.",
+          "I speak Italian too."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "Because and so",
+        "text": "They look from two sides: I ate because I was hungry. I was hungry, so I ate."
+      },
+      {
+        "title": "One is enough",
+        "text": "We don't say “because… so” or “although… but” in one sentence."
+      },
+      {
+        "title": "Too much “and”",
+        "text": "Read your text. If every sentence has “and”, change some to “then”, “but” or “so”."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Because I was sick, so I stayed home.",
+        "right": "Because I was sick, I stayed home.",
+        "why": "One joining word is enough."
+      },
+      {
+        "wrong": "I like also pizza.",
+        "right": "I also like pizza.",
+        "why": "“Also” stands before the verb."
+      },
+      {
+        "wrong": "After I went home.",
+        "right": "After that, I went home.",
+        "why": "To go on with a story say “after that” or “then”."
+      }
+    ],
+    "links": [
+      {
+        "topic": "past-simple",
+        "text": "Tell what happened"
+      },
+      {
+        "topic": "although-despite",
+        "text": "Although, despite, however"
+      }
+    ]
+  },
+  "rules": {
+    "and": "“And” adds one more thing.",
+    "but": "“But” shows that the second part is different or a surprise.",
+    "because": "“Because” answers “Why?”.",
+    "so": "“So” shows the result: what happened because of it.",
+    "or": "“Or” is for a choice.",
+    "when": "“When” says at what time.",
+    "order": "First, then, after that, finally: they show the order.",
+    "also": "“Also” stands before the verb, but after “am”, “is” and “are”. “Too” stands at the end.",
+    "one": "One joining word is enough for two ideas."
+  },
+  "sort": [
+    {
+      "title": "Why, or what came of it?",
+      "baskets": [
+        "Why?",
+        "What came of it?"
+      ],
+      "hints": [
+        "“Because” gives the reason.",
+        "“So” gives the result."
+      ],
+      "items": [
+        {
+          "text": "because I was hungry",
+          "basket": 0
+        },
+        {
+          "text": "because it was late",
+          "basket": 0
+        },
+        {
+          "text": "because she loves music",
+          "basket": 0
+        },
+        {
+          "text": "because the bus didn't come",
+          "basket": 0
+        },
+        {
+          "text": "so I made a sandwich",
+          "basket": 1
+        },
+        {
+          "text": "so we went home",
+          "basket": 1
+        },
+        {
+          "text": "so she bought a guitar",
+          "basket": 1
+        },
+        {
+          "text": "so we walked",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Does “and” or “but” fit?",
+      "baskets": [
+        "and",
+        "but"
+      ],
+      "hints": [
+        "One more thing of the same kind.",
+        "The second part is a surprise."
+      ],
+      "items": [
+        {
+          "text": "She is kind _ funny.",
+          "basket": 0
+        },
+        {
+          "text": "I came home _ had dinner.",
+          "basket": 0
+        },
+        {
+          "text": "We sang _ danced.",
+          "basket": 0
+        },
+        {
+          "text": "He washed the car _ cleaned it inside.",
+          "basket": 0
+        },
+        {
+          "text": "He's only four _ he can read.",
+          "basket": 1
+        },
+        {
+          "text": "He studied hard _ didn't pass.",
+          "basket": 1
+        },
+        {
+          "text": "The phone is old _ it works well.",
+          "basket": 1
+        },
+        {
+          "text": "He's rich _ not happy.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Beginning or end of a story?",
+      "baskets": [
+        "The beginning",
+        "The end"
+      ],
+      "hints": [
+        "It comes before the other things.",
+        "It comes after all of them."
+      ],
+      "items": [
+        {
+          "text": "First, we bought the tickets.",
+          "basket": 0
+        },
+        {
+          "text": "At first, I was nervous.",
+          "basket": 0
+        },
+        {
+          "text": "In the morning we packed our bags.",
+          "basket": 0
+        },
+        {
+          "text": "First of all, read the recipe.",
+          "basket": 0
+        },
+        {
+          "text": "Finally, we got home.",
+          "basket": 1
+        },
+        {
+          "text": "In the end, everything was fine.",
+          "basket": 1
+        },
+        {
+          "text": "At last, the rain stopped.",
+          "basket": 1
+        },
+        {
+          "text": "Finally, put the cake on a plate.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "I'm tired, _ I'm going to bed.",
+        "answer": "so",
+        "rule": "so",
+        "wrong": [
+          {
+            "text": "because",
+            "rule": "so"
+          },
+          {
+            "text": "but",
+            "rule": "so"
+          },
+          {
+            "text": "or",
+            "rule": "so"
+          }
+        ]
+      },
+      {
+        "text": "I like him _ he's funny.",
+        "answer": "because",
+        "rule": "because",
+        "wrong": [
+          {
+            "text": "so",
+            "rule": "because"
+          },
+          {
+            "text": "but",
+            "rule": "because"
+          },
+          {
+            "text": "or",
+            "rule": "because"
+          }
+        ]
+      },
+      {
+        "text": "Do you want rice _ potatoes? You can have only one.",
+        "answer": "or",
+        "rule": "or",
+        "wrong": [
+          {
+            "text": "but",
+            "rule": "or"
+          },
+          {
+            "text": "so",
+            "rule": "or"
+          },
+          {
+            "text": "because",
+            "rule": "or"
+          }
+        ]
+      },
+      {
+        "text": "The test was hard, _ I passed it.",
+        "answer": "but",
+        "rule": "but",
+        "wrong": [
+          {
+            "text": "so",
+            "rule": "but"
+          },
+          {
+            "text": "because",
+            "rule": "but"
+          },
+          {
+            "text": "or",
+            "rule": "but"
+          }
+        ]
+      },
+      {
+        "text": "Anna has a cat _ two dogs.",
+        "answer": "and",
+        "rule": "and",
+        "wrong": [
+          {
+            "text": "but",
+            "rule": "and"
+          },
+          {
+            "text": "so",
+            "rule": "and"
+          },
+          {
+            "text": "because",
+            "rule": "and"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "We stayed home _ it was raining.",
+        "answer": "because",
+        "rule": "because",
+        "wrong": [
+          {
+            "text": "so",
+            "rule": "because"
+          },
+          {
+            "text": "but",
+            "rule": "because"
+          },
+          {
+            "text": "then",
+            "rule": "because"
+          }
+        ]
+      },
+      {
+        "text": "The store was closed, _ we ordered a pizza.",
+        "answer": "so",
+        "rule": "so",
+        "wrong": [
+          {
+            "text": "because",
+            "rule": "so"
+          },
+          {
+            "text": "or",
+            "rule": "so"
+          },
+          {
+            "text": "when",
+            "rule": "so"
+          }
+        ]
+      },
+      {
+        "text": "It was dark _ we got home.",
+        "answer": "when",
+        "rule": "when",
+        "wrong": [
+          {
+            "text": "so",
+            "rule": "when"
+          },
+          {
+            "text": "or",
+            "rule": "when"
+          },
+          {
+            "text": "then",
+            "rule": "when"
+          }
+        ]
+      },
+      {
+        "text": "First, wash the apples. _ cut them.",
+        "answer": "Then",
+        "rule": "order",
+        "wrong": [
+          {
+            "text": "Because",
+            "rule": "order"
+          },
+          {
+            "text": "But",
+            "rule": "order"
+          },
+          {
+            "text": "When",
+            "rule": "order"
+          }
+        ]
+      },
+      {
+        "text": "I play tennis, and I _ chess.",
+        "answer": "also play",
+        "rule": "also",
+        "wrong": [
+          {
+            "text": "play also",
+            "rule": "also"
+          },
+          {
+            "text": "too play",
+            "rule": "also"
+          },
+          {
+            "text": "also playing",
+            "rule": "also"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "_ took a taxi.",
+        "answer": "Because it was late, we",
+        "rule": "one",
+        "wrong": [
+          {
+            "text": "Because it was late, so we",
+            "rule": "one"
+          },
+          {
+            "text": "So it was late, we",
+            "rule": "one"
+          },
+          {
+            "text": "But it was late, because we",
+            "rule": "one"
+          }
+        ]
+      },
+      {
+        "text": "We walked for hours. _, we saw a house.",
+        "answer": "Finally",
+        "rule": "order",
+        "wrong": [
+          {
+            "text": "First",
+            "rule": "order"
+          },
+          {
+            "text": "Because",
+            "rule": "order"
+          },
+          {
+            "text": "But",
+            "rule": "order"
+          }
+        ]
+      },
+      {
+        "text": "We visited the castle. _, we had lunch.",
+        "answer": "After that",
+        "rule": "order",
+        "wrong": [
+          {
+            "text": "After",
+            "rule": "order"
+          },
+          {
+            "text": "Because",
+            "rule": "order"
+          },
+          {
+            "text": "When",
+            "rule": "order"
+          }
+        ]
+      },
+      {
+        "text": "I knew the answer, _ I was too shy to say it.",
+        "answer": "but",
+        "rule": "but",
+        "wrong": [
+          {
+            "text": "so",
+            "rule": "but"
+          },
+          {
+            "text": "because",
+            "rule": "but"
+          },
+          {
+            "text": "or",
+            "rule": "but"
+          }
+        ]
+      },
+      {
+        "text": "My sister speaks Italian, and I speak it _.",
+        "answer": "too",
+        "rule": "also",
+        "wrong": [
+          {
+            "text": "also do",
+            "rule": "also"
+          },
+          {
+            "text": "and",
+            "rule": "also"
+          },
+          {
+            "text": "so",
+            "rule": "also"
+          }
+        ]
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "I was hungry, because I ate an apple.",
+        "wrong": "because",
+        "right": [
+          "so"
+        ],
+        "rule": "so"
+      },
+      {
+        "text": "I like tea, but I don't like milk in it.",
+        "rule": "but"
+      },
+      {
+        "text": "He is happy so he passed the test.",
+        "wrong": "so",
+        "right": [
+          "because",
+          "that"
+        ],
+        "rule": "because"
+      },
+      {
+        "text": "We can go by bus but by train. Choose one!",
+        "wrong": "but",
+        "right": [
+          "or"
+        ],
+        "rule": "or"
+      }
+    ],
+    [
+      {
+        "text": "I like also green tea.",
+        "wrong": "like also",
+        "right": [
+          "also like"
+        ],
+        "rule": "also"
+      },
+      {
+        "text": "We had dinner. After we watched a movie.",
+        "wrong": "After",
+        "right": [
+          "After that,",
+          "After that",
+          "Then",
+          "Then,",
+          "Afterward,",
+          "Afterwards,"
+        ],
+        "rule": "order"
+      },
+      {
+        "text": "It was cold, so I took a hat.",
+        "rule": "so"
+      },
+      {
+        "text": "She's little, so she's very strong.",
+        "wrong": "so",
+        "right": [
+          "but"
+        ],
+        "rule": "but"
+      }
+    ],
+    [
+      {
+        "text": "Because I was sick so I stayed home.",
+        "wrong": "Because I was sick so I stayed",
+        "right": [
+          "Because I was sick, I stayed",
+          "I was sick, so I stayed"
+        ],
+        "rule": "one"
+      },
+      {
+        "text": "I was reading when the phone rang.",
+        "rule": "when"
+      },
+      {
+        "text": "The hotel was cheap because very nice.",
+        "wrong": "because",
+        "right": [
+          "but",
+          "and"
+        ],
+        "rule": "but"
+      },
+      {
+        "text": "First, we packed our bags. Then we called a taxi.",
+        "rule": "order"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "A bad morning",
+        "options": [
+          "because",
+          "so",
+          "but",
+          "and"
+        ],
+        "lines": [
+          {
+            "text": "I got up late _ my alarm didn't ring.",
+            "gaps": [
+              {
+                "answers": [
+                  "because"
+                ],
+                "rule": "because"
+              }
+            ]
+          },
+          {
+            "text": "I ran to the bus stop, _ the bus wasn't there.",
+            "gaps": [
+              {
+                "answers": [
+                  "but",
+                  "and"
+                ],
+                "rule": "but"
+              }
+            ]
+          },
+          {
+            "text": "It was cold _ dark, _ I went back home. It was Sunday!",
+            "gaps": [
+              {
+                "answers": [
+                  "and"
+                ],
+                "rule": "and"
+              },
+              {
+                "answers": [
+                  "so",
+                  "and"
+                ],
+                "rule": "so"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Which movie?",
+        "options": [
+          "because",
+          "or",
+          "but",
+          "so"
+        ],
+        "lines": [
+          {
+            "text": "— A comedy _ a cartoon? — A comedy, _ I want to laugh.",
+            "gaps": [
+              {
+                "answers": [
+                  "or"
+                ],
+                "rule": "or"
+              },
+              {
+                "answers": [
+                  "because"
+                ],
+                "rule": "because"
+              }
+            ]
+          },
+          {
+            "text": "— OK. It starts at six, _ we have an hour. — Good. I want popcorn, _ I don't have any money!",
+            "gaps": [
+              {
+                "answers": [
+                  "so"
+                ],
+                "rule": "so"
+              },
+              {
+                "answers": [
+                  "but"
+                ],
+                "rule": "but"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "How to make a salad",
+        "options": [
+          "first",
+          "then",
+          "finally",
+          "or",
+          "because"
+        ],
+        "lines": [
+          {
+            "text": "_, wash the vegetables. _ cut them and put them in a bowl.",
+            "gaps": [
+              {
+                "answers": [
+                  "First"
+                ],
+                "rule": "order"
+              },
+              {
+                "answers": [
+                  "Then"
+                ],
+                "rule": "order"
+              }
+            ]
+          },
+          {
+            "text": "Use oil _ yogurt. You don't need both.",
+            "gaps": [
+              {
+                "answers": [
+                  "or"
+                ],
+                "rule": "or"
+              }
+            ]
+          },
+          {
+            "text": "Don't add too much salt, _ the cheese is salty. _, mix everything and enjoy!",
+            "gaps": [
+              {
+                "answers": [
+                  "because"
+                ],
+                "rule": "because"
+              },
+              {
+                "answers": [
+                  "Finally",
+                  "Then"
+                ],
+                "rule": "order"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A new friend",
+        "options": [
+          "when",
+          "but",
+          "so",
+          "because",
+          "also"
+        ],
+        "lines": [
+          {
+            "text": "— How did you meet Emma? — We met one evening _ I was leaving work in the rain. I had no umbrella, _ she had a big one.",
+            "gaps": [
+              {
+                "answers": [
+                  "when"
+                ],
+                "rule": "when"
+              },
+              {
+                "answers": [
+                  "but"
+                ],
+                "rule": "but"
+              }
+            ]
+          },
+          {
+            "text": "— And? — We both live on Park Street, _ we walked together.",
+            "gaps": [
+              {
+                "answers": [
+                  "so"
+                ],
+                "rule": "so"
+              }
+            ]
+          },
+          {
+            "text": "— Do you like her? — Yes, _ she makes me laugh. She _ loves old films, like me.",
+            "gaps": [
+              {
+                "answers": [
+                  "because"
+                ],
+                "rule": "because"
+              },
+              {
+                "answers": [
+                  "also"
+                ],
+                "rule": "also"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Our trip to the lake",
+        "options": [
+          "first",
+          "then",
+          "so",
+          "but",
+          "when",
+          "finally"
+        ],
+        "lines": [
+          {
+            "text": "We wanted to swim, _ everything went wrong. _, the car didn't start.",
+            "gaps": [
+              {
+                "answers": [
+                  "but"
+                ],
+                "rule": "but"
+              },
+              {
+                "answers": [
+                  "First"
+                ],
+                "rule": "order"
+              }
+            ]
+          },
+          {
+            "text": "_ it began to rain, _ we sat in a café.",
+            "gaps": [
+              {
+                "answers": [
+                  "Then"
+                ],
+                "rule": "order"
+              },
+              {
+                "answers": [
+                  "so"
+                ],
+                "rule": "so"
+              }
+            ]
+          },
+          {
+            "text": "It was five o'clock _ we _ saw the lake. The water was beautiful and very, very cold!",
+            "gaps": [
+              {
+                "answers": [
+                  "when"
+                ],
+                "rule": "when"
+              },
+              {
+                "answers": [
+                  "finally",
+                  "first"
+                ],
+                "rule": "order"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Why are you late?",
+        "options": [
+          "because",
+          "so",
+          "but",
+          "then",
+          "or"
+        ],
+        "lines": [
+          {
+            "text": "— Why are you late? — _ I lost my ticket.",
+            "gaps": [
+              {
+                "answers": [
+                  "Because"
+                ],
+                "rule": "because"
+              }
+            ]
+          },
+          {
+            "text": "— And you bought a new one? — I wanted to, _ the machine was broken.",
+            "gaps": [
+              {
+                "answers": [
+                  "but"
+                ],
+                "rule": "but"
+              }
+            ]
+          },
+          {
+            "text": "— What did you do _? — I had to walk _ wait an hour, _ I walked.",
+            "gaps": [
+              {
+                "answers": [
+                  "then"
+                ],
+                "rule": "order"
+              },
+              {
+                "answers": [
+                  "or"
+                ],
+                "rule": "or"
+              },
+              {
+                "answers": [
+                  "so"
+                ],
+                "rule": "so"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

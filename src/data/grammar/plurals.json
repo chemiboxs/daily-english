@@ -1,0 +1,961 @@
+{
+  "id": "plurals",
+  "title": "Plurals – cats, boxes, children",
+  "group": "Basics",
+  "example": "I have one child. She has three children.",
+  "keywords": "plural singular nouns irregular множина однина іменник діти люди",
+  "badge": [
+    "cats",
+    "men"
+  ],
+  "explanation": {
+    "gist": "For two or more things, most words take -s. Some words change completely.",
+    "same": {
+      "ukrainian": "У мене двоє дітей і три коти.",
+      "english": "I have two {children} and three {cats}."
+    },
+    "path": [
+      {
+        "when": "Most words",
+        "word": "-s",
+        "example": "one book, two books"
+      },
+      {
+        "when": "After s, sh, ch, x",
+        "word": "-es",
+        "example": "one box, two boxes"
+      },
+      {
+        "when": "A consonant and y",
+        "word": "-ies",
+        "example": "one baby, two babies"
+      },
+      {
+        "when": "Special words",
+        "word": "a new form",
+        "example": "one child, two children"
+      }
+    ],
+    "uses": [
+      {
+        "title": "Special words: people",
+        "examples": [
+          "one man, two men",
+          "one woman, two women",
+          "one person, two people"
+        ]
+      },
+      {
+        "title": "Special words: body and animals",
+        "examples": [
+          "one foot, two feet",
+          "one tooth, two teeth",
+          "one mouse, two mice"
+        ]
+      },
+      {
+        "title": "F becomes v",
+        "examples": [
+          "one knife, two knives",
+          "one leaf, two leaves"
+        ]
+      },
+      {
+        "title": "Two parts: always with -s",
+        "examples": [
+          "My jeans are blue.",
+          "Where are your glasses?"
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "No -s",
+        "text": "One sheep, two sheep. One fish, two fish."
+      },
+      {
+        "title": "Only one in English",
+        "text": "“News”, “hair”, “money” and “advice” take “is”: The news is good. Her hair is long."
+      },
+      {
+        "title": "Words like “big” never change",
+        "text": "We say “big houses”, not “bigs houses”."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I have two childs.",
+        "right": "I have two children.",
+        "why": "“Child” is special: children."
+      },
+      {
+        "wrong": "There are three peoples.",
+        "right": "There are three people.",
+        "why": "“People” already means more than one."
+      },
+      {
+        "wrong": "I like reds apples.",
+        "right": "I like red apples.",
+        "why": "Only the thing takes -s, not its color."
+      },
+      {
+        "wrong": "The news are bad.",
+        "right": "The news is bad.",
+        "why": "“News” has -s, but it takes “is”."
+      }
+    ],
+    "links": [
+      {
+        "topic": "quantity",
+        "text": "How many? How much?"
+      },
+      {
+        "topic": "articles",
+        "text": "a, an, the"
+      }
+    ]
+  },
+  "rules": {
+    "s": "Two or more: add -s.",
+    "es": "After s, sh, ch and x add -es. “Potato” and “tomato” take it too.",
+    "ies": "A consonant and y: the y becomes -ies. After a, e, o the y stays: days, keys.",
+    "ves": "The f becomes v: knives, leaves, wives.",
+    "special": "This word is special. It gets no -s: men, children, feet, teeth, mice.",
+    "same": "This word is the same for one and for many: sheep, fish.",
+    "one": "English thinks it is one thing, so it takes “is”: news, hair, money.",
+    "pair": "It has two parts, so it takes -s and “are”: jeans, glasses, scissors.",
+    "adj": "Words like “big” and “red” never take -s."
+  },
+  "sort": [
+    {
+      "title": "One or more?",
+      "baskets": [
+        "One",
+        "Two or more"
+      ],
+      "hints": [
+        "One thing or one person.",
+        "More than one."
+      ],
+      "items": [
+        {
+          "text": "a child",
+          "basket": 0
+        },
+        {
+          "text": "a foot",
+          "basket": 0
+        },
+        {
+          "text": "a man",
+          "basket": 0
+        },
+        {
+          "text": "a mouse",
+          "basket": 0
+        },
+        {
+          "text": "children",
+          "basket": 1
+        },
+        {
+          "text": "feet",
+          "basket": 1
+        },
+        {
+          "text": "men",
+          "basket": 1
+        },
+        {
+          "text": "mice",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "-s or -es?",
+      "baskets": [
+        "-s",
+        "-es"
+      ],
+      "hints": [
+        "Most words.",
+        "After s, sh, ch, x."
+      ],
+      "items": [
+        {
+          "text": "cat",
+          "basket": 0
+        },
+        {
+          "text": "table",
+          "basket": 0
+        },
+        {
+          "text": "book",
+          "basket": 0
+        },
+        {
+          "text": "apple",
+          "basket": 0
+        },
+        {
+          "text": "box",
+          "basket": 1
+        },
+        {
+          "text": "watch",
+          "basket": 1
+        },
+        {
+          "text": "bus",
+          "basket": 1
+        },
+        {
+          "text": "dress",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Is or are?",
+      "baskets": [
+        "is",
+        "are"
+      ],
+      "hints": [
+        "English thinks it is one thing.",
+        "Two parts, or many."
+      ],
+      "items": [
+        {
+          "text": "The news _ good.",
+          "basket": 0
+        },
+        {
+          "text": "Her hair _ long.",
+          "basket": 0
+        },
+        {
+          "text": "My money _ in the bag.",
+          "basket": 0
+        },
+        {
+          "text": "The advice _ good.",
+          "basket": 0
+        },
+        {
+          "text": "My jeans _ new.",
+          "basket": 1
+        },
+        {
+          "text": "His glasses _ on the table.",
+          "basket": 1
+        },
+        {
+          "text": "The people _ nice.",
+          "basket": 1
+        },
+        {
+          "text": "The scissors _ in the box.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "I have two _.",
+        "answer": "cats",
+        "rule": "s",
+        "wrong": [
+          {
+            "text": "cat",
+            "rule": "s"
+          },
+          {
+            "text": "cates",
+            "rule": "s"
+          },
+          {
+            "text": "cat's",
+            "rule": "s"
+          }
+        ]
+      },
+      {
+        "text": "There are five _ here.",
+        "answer": "boxes",
+        "rule": "es",
+        "wrong": [
+          {
+            "text": "boxs",
+            "rule": "es"
+          },
+          {
+            "text": "box",
+            "rule": "es"
+          },
+          {
+            "text": "boxies",
+            "rule": "es"
+          }
+        ]
+      },
+      {
+        "text": "She has three _.",
+        "answer": "children",
+        "rule": "special",
+        "wrong": [
+          {
+            "text": "childs",
+            "rule": "special"
+          },
+          {
+            "text": "childrens",
+            "rule": "special"
+          },
+          {
+            "text": "child",
+            "rule": "special"
+          }
+        ]
+      },
+      {
+        "text": "Two _ are in the car.",
+        "answer": "men",
+        "rule": "special",
+        "wrong": [
+          {
+            "text": "mans",
+            "rule": "special"
+          },
+          {
+            "text": "mens",
+            "rule": "special"
+          },
+          {
+            "text": "man",
+            "rule": "special"
+          }
+        ]
+      },
+      {
+        "text": "The _ are asleep.",
+        "answer": "babies",
+        "rule": "ies",
+        "wrong": [
+          {
+            "text": "babys",
+            "rule": "ies"
+          },
+          {
+            "text": "babyes",
+            "rule": "ies"
+          },
+          {
+            "text": "baby",
+            "rule": "ies"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "My _ are cold.",
+        "answer": "feet",
+        "rule": "special",
+        "wrong": [
+          {
+            "text": "foots",
+            "rule": "special"
+          },
+          {
+            "text": "feets",
+            "rule": "special"
+          },
+          {
+            "text": "foot",
+            "rule": "special"
+          }
+        ]
+      },
+      {
+        "text": "How many _ are there?",
+        "answer": "people",
+        "rule": "special",
+        "wrong": [
+          {
+            "text": "peoples",
+            "rule": "special"
+          },
+          {
+            "text": "persones",
+            "rule": "special"
+          },
+          {
+            "text": "person",
+            "rule": "special"
+          }
+        ]
+      },
+      {
+        "text": "I like _ apples.",
+        "answer": "red",
+        "rule": "adj",
+        "wrong": [
+          {
+            "text": "reds",
+            "rule": "adj"
+          },
+          {
+            "text": "redes",
+            "rule": "adj"
+          },
+          {
+            "text": "the reds",
+            "rule": "adj"
+          }
+        ]
+      },
+      {
+        "text": "The news _ good!",
+        "answer": "is",
+        "rule": "one",
+        "wrong": [
+          {
+            "text": "are",
+            "rule": "one"
+          },
+          {
+            "text": "am",
+            "rule": "one"
+          },
+          {
+            "text": "be",
+            "rule": "one"
+          }
+        ]
+      },
+      {
+        "text": "Her hair _ very long.",
+        "answer": "is",
+        "rule": "one",
+        "wrong": [
+          {
+            "text": "are",
+            "rule": "one"
+          },
+          {
+            "text": "am",
+            "rule": "one"
+          },
+          {
+            "text": "be",
+            "rule": "one"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "There are six _ on the table.",
+        "answer": "knives",
+        "rule": "ves",
+        "wrong": [
+          {
+            "text": "knifes",
+            "rule": "ves"
+          },
+          {
+            "text": "knife",
+            "rule": "ves"
+          },
+          {
+            "text": "knifves",
+            "rule": "ves"
+          }
+        ]
+      },
+      {
+        "text": "Where _ my glasses?",
+        "answer": "are",
+        "rule": "pair",
+        "wrong": [
+          {
+            "text": "is",
+            "rule": "pair"
+          },
+          {
+            "text": "am",
+            "rule": "pair"
+          },
+          {
+            "text": "be",
+            "rule": "pair"
+          }
+        ]
+      },
+      {
+        "text": "The farmer has fifty _.",
+        "answer": "sheep",
+        "rule": "same",
+        "wrong": [
+          {
+            "text": "sheeps",
+            "rule": "same"
+          },
+          {
+            "text": "sheepes",
+            "rule": "same"
+          },
+          {
+            "text": "ship",
+            "rule": "same"
+          }
+        ]
+      },
+      {
+        "text": "Brush your _!",
+        "answer": "teeth",
+        "rule": "special",
+        "wrong": [
+          {
+            "text": "tooths",
+            "rule": "special"
+          },
+          {
+            "text": "teeths",
+            "rule": "special"
+          },
+          {
+            "text": "toothes",
+            "rule": "special"
+          }
+        ]
+      },
+      {
+        "text": "We are open seven _ a week.",
+        "answer": "days",
+        "rule": "ies",
+        "wrong": [
+          {
+            "text": "daies",
+            "rule": "ies"
+          },
+          {
+            "text": "day",
+            "rule": "ies"
+          },
+          {
+            "text": "dayes",
+            "rule": "ies"
+          }
+        ]
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "I have three brother.",
+        "wrong": "brother",
+        "right": [
+          "brothers"
+        ],
+        "rule": "s"
+      },
+      {
+        "text": "The childs are in the garden.",
+        "wrong": "childs",
+        "right": [
+          "children"
+        ],
+        "rule": "special"
+      },
+      {
+        "text": "There are two buses.",
+        "rule": "es"
+      },
+      {
+        "text": "She has two babys.",
+        "wrong": "babys",
+        "right": [
+          "babies"
+        ],
+        "rule": "ies"
+      }
+    ],
+    [
+      {
+        "text": "There are ten peoples in the room.",
+        "wrong": "peoples",
+        "right": [
+          "people"
+        ],
+        "rule": "special"
+      },
+      {
+        "text": "Her hair are black.",
+        "wrong": "are",
+        "right": [
+          "is"
+        ],
+        "rule": "one"
+      },
+      {
+        "text": "These news shoes are nice.",
+        "wrong": "news",
+        "right": [
+          "new"
+        ],
+        "rule": "adj"
+      },
+      {
+        "text": "My feet are big.",
+        "rule": "special"
+      }
+    ],
+    [
+      {
+        "text": "The news are on TV.",
+        "wrong": "are",
+        "right": [
+          "is"
+        ],
+        "rule": "one"
+      },
+      {
+        "text": "I see two mouses!",
+        "wrong": "mouses",
+        "right": [
+          "mice"
+        ],
+        "rule": "special"
+      },
+      {
+        "text": "We need four knifes.",
+        "wrong": "knifes",
+        "right": [
+          "knives"
+        ],
+        "rule": "ves"
+      },
+      {
+        "text": "The jeans are too long.",
+        "rule": "pair"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "On the farm",
+        "lines": [
+          {
+            "text": "My uncle has two _ and five _.",
+            "gaps": [
+              {
+                "verb": "dog",
+                "answers": [
+                  "dogs"
+                ],
+                "rule": "s"
+              },
+              {
+                "verb": "horse",
+                "answers": [
+                  "horses"
+                ],
+                "rule": "s"
+              }
+            ]
+          },
+          {
+            "text": "He has ten _ too.",
+            "gaps": [
+              {
+                "verb": "sheep",
+                "answers": [
+                  "sheep"
+                ],
+                "rule": "same"
+              }
+            ]
+          },
+          {
+            "text": "His three _ love the farm.",
+            "gaps": [
+              {
+                "verb": "child",
+                "answers": [
+                  "children"
+                ],
+                "rule": "special"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "My family",
+        "lines": [
+          {
+            "text": "I have two _ and three _.",
+            "gaps": [
+              {
+                "verb": "brother",
+                "answers": [
+                  "brothers"
+                ],
+                "rule": "s"
+              },
+              {
+                "verb": "sister",
+                "answers": [
+                  "sisters"
+                ],
+                "rule": "s"
+              }
+            ]
+          },
+          {
+            "text": "My sisters have four _!",
+            "gaps": [
+              {
+                "verb": "baby",
+                "answers": [
+                  "babies"
+                ],
+                "rule": "ies"
+              }
+            ]
+          },
+          {
+            "text": "So there are many _ in our house.",
+            "gaps": [
+              {
+                "verb": "person",
+                "answers": [
+                  "people"
+                ],
+                "rule": "special"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "At the store",
+        "lines": [
+          {
+            "text": "— Hello! I need two _ of tea and six _, please.",
+            "gaps": [
+              {
+                "verb": "box",
+                "answers": [
+                  "boxes"
+                ],
+                "rule": "es"
+              },
+              {
+                "verb": "egg",
+                "answers": [
+                  "eggs"
+                ],
+                "rule": "s"
+              }
+            ]
+          },
+          {
+            "text": "— Here you are. — And three _.",
+            "gaps": [
+              {
+                "verb": "tomato",
+                "answers": [
+                  "tomatoes"
+                ],
+                "rule": "es"
+              }
+            ]
+          },
+          {
+            "text": "— OK. — Do you have _? — Yes, they are next to the _.",
+            "gaps": [
+              {
+                "verb": "glass",
+                "answers": [
+                  "glasses"
+                ],
+                "rule": "es"
+              },
+              {
+                "verb": "knife",
+                "answers": [
+                  "knives"
+                ],
+                "rule": "ves"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "At the dentist",
+        "lines": [
+          {
+            "text": "— How old is your son? — He's six _ old.",
+            "gaps": [
+              {
+                "verb": "year",
+                "answers": [
+                  "years"
+                ],
+                "rule": "s"
+              }
+            ]
+          },
+          {
+            "text": "— How many _ does he have? — Twenty.",
+            "gaps": [
+              {
+                "verb": "tooth",
+                "answers": [
+                  "teeth"
+                ],
+                "rule": "special"
+              }
+            ]
+          },
+          {
+            "text": "— And how many times a day does he brush them? — Two _ a day, after _.",
+            "gaps": [
+              {
+                "verb": "time",
+                "answers": [
+                  "times"
+                ],
+                "rule": "s"
+              },
+              {
+                "verb": "meal",
+                "answers": [
+                  "meals"
+                ],
+                "rule": "s"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A noisy building",
+        "lines": [
+          {
+            "text": "Four _ live in our building.",
+            "gaps": [
+              {
+                "verb": "family",
+                "answers": [
+                  "families"
+                ],
+                "rule": "ies"
+              }
+            ]
+          },
+          {
+            "text": "The _ next door have a piano. The two _ upstairs dance at night.",
+            "gaps": [
+              {
+                "verb": "woman",
+                "answers": [
+                  "women"
+                ],
+                "rule": "special"
+              },
+              {
+                "verb": "man",
+                "answers": [
+                  "men"
+                ],
+                "rule": "special"
+              }
+            ]
+          },
+          {
+            "text": "And there are _ in the kitchen! But we love it here.",
+            "gaps": [
+              {
+                "verb": "mouse",
+                "answers": [
+                  "mice"
+                ],
+                "rule": "special"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Autumn",
+        "lines": [
+          {
+            "text": "In autumn the _ are red and yellow.",
+            "gaps": [
+              {
+                "verb": "leaf",
+                "answers": [
+                  "leaves"
+                ],
+                "rule": "ves"
+              }
+            ]
+          },
+          {
+            "text": "The _ are short, and my _ are always cold.",
+            "gaps": [
+              {
+                "verb": "day",
+                "answers": [
+                  "days"
+                ],
+                "rule": "ies"
+              },
+              {
+                "verb": "foot",
+                "answers": [
+                  "feet"
+                ],
+                "rule": "special"
+              }
+            ]
+          },
+          {
+            "text": "But we make pies with _ and _!",
+            "gaps": [
+              {
+                "verb": "apple",
+                "answers": [
+                  "apples"
+                ],
+                "rule": "s"
+              },
+              {
+                "verb": "berry",
+                "answers": [
+                  "berries"
+                ],
+                "rule": "ies"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

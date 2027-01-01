@@ -1,0 +1,982 @@
+{
+  "id": "unless-so-that",
+  "title": "More joining words – unless, so that, in case",
+  "group": "Writing and speaking",
+  "example": "Take a jacket in case it gets cold.",
+  "keywords": "linking words unless so that in case as soon as because of while conjunctions якщо не щоб на випадок якщо щойно через",
+  "badge": [
+    "unless",
+    "in case"
+  ],
+  "explanation": {
+    "gist": "These words say more exactly how two ideas go together: a condition, a goal, a precaution, a moment.",
+    "same": {
+      "ukrainian": "Ми запізнимося, якщо не поспішимо.",
+      "english": "We'll be late {unless} we hurry."
+    },
+    "path": [
+      {
+        "when": "If not",
+        "word": "unless",
+        "example": "I won't go unless you come too."
+      },
+      {
+        "when": "The goal",
+        "word": "so that",
+        "example": "I write things down so that I don't forget them."
+      },
+      {
+        "when": "To be ready: maybe it will happen",
+        "word": "in case",
+        "example": "Take some water in case you get thirsty."
+      },
+      {
+        "when": "Right after that",
+        "word": "as soon as",
+        "example": "I'll call as soon as I land."
+      }
+    ],
+    "uses": [
+      {
+        "title": "Because of: before a thing, not a sentence",
+        "examples": [
+          "We stayed in because of the rain.",
+          "We stayed in because it was raining."
+        ]
+      },
+      {
+        "title": "While: two things at the same time",
+        "examples": [
+          "She read while I cooked."
+        ]
+      },
+      {
+        "title": "To: the same person, a short way",
+        "examples": [
+          "I called to say thank you."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "No “will” after them",
+        "text": "After “unless”, “in case” and “as soon as” we use the present for the future: as soon as I get home."
+      },
+      {
+        "title": "Unless has “not” inside",
+        "text": "Say “unless you hurry”, not “unless you don't hurry”."
+      },
+      {
+        "title": "If or in case?",
+        "text": "“Take an umbrella if it rains” means: wait and see. “Take an umbrella in case it rains” means: take it now."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I'll call you as soon as I will arrive.",
+        "right": "I'll call you as soon as I arrive.",
+        "why": "After “as soon as” there is no “will”."
+      },
+      {
+        "wrong": "We'll be late unless we don't hurry.",
+        "right": "We'll be late unless we hurry.",
+        "why": "“Unless” already means “if not”."
+      },
+      {
+        "wrong": "We were late because of it was snowing.",
+        "right": "We were late because of the snow.",
+        "why": "After “because of” comes a thing, not a sentence."
+      },
+      {
+        "wrong": "I called for to ask about the job.",
+        "right": "I called to ask about the job.",
+        "why": "For a goal “to” is enough, without “for”."
+      }
+    ],
+    "links": [
+      {
+        "topic": "if-when",
+        "text": "If and when"
+      },
+      {
+        "topic": "joining",
+        "text": "And, but, because, so"
+      },
+      {
+        "topic": "although-despite",
+        "text": "Although, despite, however"
+      }
+    ]
+  },
+  "rules": {
+    "unless": "“Unless” means “if not”. There is no second “not” after it.",
+    "sothat": "“So that” shows a goal. A new sentence with its own person follows.",
+    "to": "For a goal with the same person, “to” and a verb are enough.",
+    "incase": "“In case”: we do it now, because something may happen later.",
+    "soon": "“As soon as” means right after that.",
+    "will": "After “unless”, “in case”, “as soon as” and “until” we use the present, without “will”.",
+    "of": "“Because of” stands before a thing. “Because” stands before a sentence.",
+    "while": "“While” joins two things that go on at the same time.",
+    "iff": "“If” is for a condition: first it happens, then we do it."
+  },
+  "sort": [
+    {
+      "title": "Because or because of?",
+      "baskets": [
+        "because",
+        "because of"
+      ],
+      "hints": [
+        "A sentence follows, with its own verb.",
+        "A thing follows."
+      ],
+      "items": [
+        {
+          "text": "_ it was cold",
+          "basket": 0
+        },
+        {
+          "text": "_ the train was late",
+          "basket": 0
+        },
+        {
+          "text": "_ I felt ill",
+          "basket": 0
+        },
+        {
+          "text": "_ nobody called",
+          "basket": 0
+        },
+        {
+          "text": "_ the cold",
+          "basket": 1
+        },
+        {
+          "text": "_ the late train",
+          "basket": 1
+        },
+        {
+          "text": "_ my illness",
+          "basket": 1
+        },
+        {
+          "text": "_ her job",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "A goal, or to be ready?",
+      "baskets": [
+        "A goal",
+        "To be ready"
+      ],
+      "hints": [
+        "We want this to happen.",
+        "It may happen, and we prepare for it."
+      ],
+      "items": [
+        {
+          "text": "I spoke slowly so that he could understand.",
+          "basket": 0
+        },
+        {
+          "text": "Turn it up so that we can hear.",
+          "basket": 0
+        },
+        {
+          "text": "She saves money so that she can travel.",
+          "basket": 0
+        },
+        {
+          "text": "I left early so that I could get a seat.",
+          "basket": 0
+        },
+        {
+          "text": "Take a map in case you get lost.",
+          "basket": 1
+        },
+        {
+          "text": "I'll buy more bread in case they come.",
+          "basket": 1
+        },
+        {
+          "text": "Write down my number in case you need it.",
+          "basket": 1
+        },
+        {
+          "text": "Keep the receipt in case it breaks.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Will he come?",
+      "baskets": [
+        "He will probably come",
+        "He probably won't come"
+      ],
+      "hints": [
+        "Nothing stops him, or only something small can.",
+        "Something big must happen first."
+      ],
+      "items": [
+        {
+          "text": "He'll come unless he's ill.",
+          "basket": 0
+        },
+        {
+          "text": "He'll come as soon as he's free.",
+          "basket": 0
+        },
+        {
+          "text": "He'll come unless the bus is late.",
+          "basket": 0
+        },
+        {
+          "text": "He'll come as soon as he finishes work.",
+          "basket": 0
+        },
+        {
+          "text": "He won't come unless we pay him.",
+          "basket": 1
+        },
+        {
+          "text": "He won't come unless she says sorry.",
+          "basket": 1
+        },
+        {
+          "text": "He won't come unless we beg him.",
+          "basket": 1
+        },
+        {
+          "text": "He won't come unless somebody drives him.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "You can't come in _ you have a ticket.",
+        "answer": "unless",
+        "rule": "unless",
+        "wrong": [
+          {
+            "text": "if",
+            "rule": "unless"
+          },
+          {
+            "text": "because",
+            "rule": "unless"
+          },
+          {
+            "text": "in case",
+            "rule": "unless"
+          }
+        ]
+      },
+      {
+        "text": "Take an umbrella _ it rains later.",
+        "answer": "in case",
+        "rule": "incase",
+        "wrong": [
+          {
+            "text": "unless",
+            "rule": "incase"
+          },
+          {
+            "text": "so that",
+            "rule": "incase"
+          },
+          {
+            "text": "because of",
+            "rule": "incase"
+          }
+        ]
+      },
+      {
+        "text": "The game was canceled _ the storm.",
+        "answer": "because of",
+        "rule": "of",
+        "wrong": [
+          {
+            "text": "because",
+            "rule": "of"
+          },
+          {
+            "text": "so that",
+            "rule": "of"
+          },
+          {
+            "text": "unless",
+            "rule": "of"
+          }
+        ]
+      },
+      {
+        "text": "I'll text you _ I get home.",
+        "answer": "as soon as",
+        "rule": "soon",
+        "wrong": [
+          {
+            "text": "unless",
+            "rule": "soon"
+          },
+          {
+            "text": "so that",
+            "rule": "soon"
+          },
+          {
+            "text": "because of",
+            "rule": "soon"
+          }
+        ]
+      },
+      {
+        "text": "I turned down the music _ the baby could sleep.",
+        "answer": "so that",
+        "rule": "sothat",
+        "wrong": [
+          {
+            "text": "unless",
+            "rule": "sothat"
+          },
+          {
+            "text": "in case",
+            "rule": "sothat"
+          },
+          {
+            "text": "because of",
+            "rule": "sothat"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "We'll start as soon as everybody _ here.",
+        "answer": "is",
+        "rule": "will",
+        "wrong": [
+          {
+            "text": "will be",
+            "rule": "will"
+          },
+          {
+            "text": "was",
+            "rule": "will"
+          },
+          {
+            "text": "be",
+            "rule": "will"
+          }
+        ]
+      },
+      {
+        "text": "I won't tell him unless he _ me.",
+        "answer": "asks",
+        "rule": "unless",
+        "wrong": [
+          {
+            "text": "doesn't ask",
+            "rule": "unless"
+          },
+          {
+            "text": "will ask",
+            "rule": "will"
+          },
+          {
+            "text": "won't ask",
+            "rule": "unless"
+          }
+        ]
+      },
+      {
+        "text": "She went to London _ art.",
+        "answer": "to study",
+        "rule": "to",
+        "wrong": [
+          {
+            "text": "for study",
+            "rule": "to"
+          },
+          {
+            "text": "for to study",
+            "rule": "to"
+          },
+          {
+            "text": "so that study",
+            "rule": "to"
+          }
+        ]
+      },
+      {
+        "text": "I'll leave you a key in case you _ home early.",
+        "answer": "come",
+        "rule": "will",
+        "wrong": [
+          {
+            "text": "will come",
+            "rule": "will"
+          },
+          {
+            "text": "would come",
+            "rule": "will"
+          },
+          {
+            "text": "to come",
+            "rule": "will"
+          }
+        ]
+      },
+      {
+        "text": "We couldn't sleep _ the neighbors were having a party.",
+        "answer": "because",
+        "rule": "of",
+        "wrong": [
+          {
+            "text": "because of",
+            "rule": "of"
+          },
+          {
+            "text": "unless",
+            "rule": "of"
+          },
+          {
+            "text": "so that",
+            "rule": "of"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "I'll pack some sandwiches _ we get hungry on the train.",
+        "answer": "in case",
+        "rule": "incase",
+        "wrong": [
+          {
+            "text": "unless",
+            "rule": "incase"
+          },
+          {
+            "text": "so that",
+            "rule": "sothat"
+          },
+          {
+            "text": "because of",
+            "rule": "of"
+          }
+        ]
+      },
+      {
+        "text": "He studied _ his little sister was sleeping.",
+        "answer": "while",
+        "rule": "while",
+        "wrong": [
+          {
+            "text": "unless",
+            "rule": "while"
+          },
+          {
+            "text": "so that",
+            "rule": "while"
+          },
+          {
+            "text": "because of",
+            "rule": "while"
+          }
+        ]
+      },
+      {
+        "text": "Speak louder _ everyone can hear you.",
+        "answer": "so that",
+        "rule": "sothat",
+        "wrong": [
+          {
+            "text": "unless",
+            "rule": "sothat"
+          },
+          {
+            "text": "because of",
+            "rule": "sothat"
+          },
+          {
+            "text": "in case",
+            "rule": "incase"
+          }
+        ]
+      },
+      {
+        "text": "I never eat fast food _ there's really nothing else.",
+        "answer": "unless",
+        "rule": "unless",
+        "wrong": [
+          {
+            "text": "so that",
+            "rule": "unless"
+          },
+          {
+            "text": "in case",
+            "rule": "unless"
+          },
+          {
+            "text": "because of",
+            "rule": "unless"
+          }
+        ]
+      },
+      {
+        "text": "Call the doctor _ the pain doesn't stop by tomorrow.",
+        "answer": "if",
+        "rule": "iff",
+        "wrong": [
+          {
+            "text": "because of",
+            "rule": "iff"
+          },
+          {
+            "text": "unless",
+            "rule": "iff"
+          },
+          {
+            "text": "so that",
+            "rule": "iff"
+          }
+        ]
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "I'll call you as soon as I will get home.",
+        "wrong": "will get",
+        "right": [
+          "get"
+        ],
+        "rule": "will"
+      },
+      {
+        "text": "We moved here because of my job.",
+        "rule": "of"
+      },
+      {
+        "text": "You can't drive unless you don't have a license.",
+        "wrong": "unless you don't have",
+        "right": [
+          "unless you have",
+          "if you don't have"
+        ],
+        "rule": "unless"
+      },
+      {
+        "text": "I came here for learn English.",
+        "wrong": "for learn",
+        "right": [
+          "to learn",
+          "in order to learn"
+        ],
+        "rule": "to"
+      }
+    ],
+    [
+      {
+        "text": "We stayed home because the snow.",
+        "wrong": "because",
+        "right": [
+          "because of"
+        ],
+        "rule": "of"
+      },
+      {
+        "text": "Take my number in case you will need help.",
+        "wrong": "will need",
+        "right": [
+          "need"
+        ],
+        "rule": "will"
+      },
+      {
+        "text": "He whispered so that nobody could hear him.",
+        "rule": "sothat"
+      },
+      {
+        "text": "I'm not going unless you aren't coming with me.",
+        "wrong": "unless you aren't coming",
+        "right": [
+          "unless you are coming",
+          "unless you come",
+          "if you aren't coming",
+          "if you don't come"
+        ],
+        "rule": "unless"
+      }
+    ],
+    [
+      {
+        "text": "I'll wait here until you will finish.",
+        "wrong": "will finish",
+        "right": [
+          "finish",
+          "have finished",
+          "are finished"
+        ],
+        "rule": "will"
+      },
+      {
+        "text": "She opened the window for to let some air in.",
+        "wrong": "for to let",
+        "right": [
+          "to let",
+          "in order to let"
+        ],
+        "rule": "to"
+      },
+      {
+        "text": "I always carry a charger in case my phone dies.",
+        "rule": "incase"
+      },
+      {
+        "text": "The flight was delayed because of the fog was too thick.",
+        "wrong": "because of",
+        "right": [
+          "because"
+        ],
+        "rule": "of"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "Going on a hike",
+        "options": [
+          "in case",
+          "so that",
+          "as soon as",
+          "unless",
+          "because of"
+        ],
+        "lines": [
+          {
+            "text": "— We'll leave _ the sun comes up. — So early? — Yes, _ we can be back before dark.",
+            "gaps": [
+              {
+                "answers": [
+                  "as soon as"
+                ],
+                "rule": "soon"
+              },
+              {
+                "answers": [
+                  "so that"
+                ],
+                "rule": "sothat"
+              }
+            ]
+          },
+          {
+            "text": "— Shall I bring a raincoat? — Yes, _ the weather changes.",
+            "gaps": [
+              {
+                "answers": [
+                  "in case"
+                ],
+                "rule": "incase"
+              }
+            ]
+          },
+          {
+            "text": "— And if it snows? — We'll go anyway, _ the road is closed _ the snow.",
+            "gaps": [
+              {
+                "answers": [
+                  "unless"
+                ],
+                "rule": "unless"
+              },
+              {
+                "answers": [
+                  "because of"
+                ],
+                "rule": "of"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A note for the babysitter",
+        "options": [
+          "in case",
+          "as soon as",
+          "unless",
+          "because"
+        ],
+        "lines": [
+          {
+            "text": "Dinner is in the fridge. Leo can't have ice cream _ he eats his vegetables first.",
+            "gaps": [
+              {
+                "answers": [
+                  "unless"
+                ],
+                "rule": "unless"
+              }
+            ]
+          },
+          {
+            "text": "Leave the light on. He can't sleep without it _ he's afraid of the dark.",
+            "gaps": [
+              {
+                "answers": [
+                  "because"
+                ],
+                "rule": "of"
+              }
+            ]
+          },
+          {
+            "text": "My number is on the table _ you need me. I'll come home _ the meeting ends.",
+            "gaps": [
+              {
+                "answers": [
+                  "in case"
+                ],
+                "rule": "incase"
+              },
+              {
+                "answers": [
+                  "as soon as"
+                ],
+                "rule": "soon"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "At the airport",
+        "options": [
+          "unless",
+          "because of",
+          "in case",
+          "as soon as"
+        ],
+        "lines": [
+          {
+            "text": "— Why is everybody waiting? — The flight is late _ the wind.",
+            "gaps": [
+              {
+                "answers": [
+                  "because of"
+                ],
+                "rule": "of"
+              }
+            ]
+          },
+          {
+            "text": "— When do we leave? — _ it gets better.",
+            "gaps": [
+              {
+                "answers": [
+                  "As soon as"
+                ],
+                "rule": "soon"
+              }
+            ]
+          },
+          {
+            "text": "— Can I go and get a coffee? — Sure, but take your phone _ they call our flight.",
+            "gaps": [
+              {
+                "answers": [
+                  "in case"
+                ],
+                "rule": "incase"
+              }
+            ]
+          },
+          {
+            "text": "And don't go far _ you want to stay here forever!",
+            "gaps": [
+              {
+                "answers": [
+                  "unless"
+                ],
+                "rule": "unless"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Learning a language",
+        "options": [
+          "so that",
+          "unless",
+          "while",
+          "because of"
+        ],
+        "lines": [
+          {
+            "text": "Jack learned ten new words yesterday _ he was cooking dinner.",
+            "gaps": [
+              {
+                "answers": [
+                  "while"
+                ],
+                "rule": "while"
+              }
+            ]
+          },
+          {
+            "text": "He puts small notes on things at home _ he sees the words every day.",
+            "gaps": [
+              {
+                "answers": [
+                  "so that"
+                ],
+                "rule": "sothat"
+              }
+            ]
+          },
+          {
+            "text": "He knows that he won't learn to speak _ he speaks. His first friend in Paris understood him _ his hands, not his French!",
+            "gaps": [
+              {
+                "answers": [
+                  "unless"
+                ],
+                "rule": "unless"
+              },
+              {
+                "answers": [
+                  "because of"
+                ],
+                "rule": "of"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A new phone",
+        "options": [
+          "unless",
+          "so that",
+          "in case",
+          "because"
+        ],
+        "lines": [
+          {
+            "text": "— You should save your photos online _ you lose your phone.",
+            "gaps": [
+              {
+                "answers": [
+                  "in case"
+                ],
+                "rule": "incase"
+              }
+            ]
+          },
+          {
+            "text": "— I never lose anything. — You said that last year, and then you called me from a stranger's phone _ yours was in a taxi.",
+            "gaps": [
+              {
+                "answers": [
+                  "because"
+                ],
+                "rule": "of"
+              }
+            ]
+          },
+          {
+            "text": "— OK. Show me how to do it _ I don't lose them again.",
+            "gaps": [
+              {
+                "answers": [
+                  "so that"
+                ],
+                "rule": "sothat"
+              }
+            ]
+          },
+          {
+            "text": "— Fine. But I won't help you next time _ you do it today!",
+            "gaps": [
+              {
+                "answers": [
+                  "unless"
+                ],
+                "rule": "unless"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Dear neighbors",
+        "options": [
+          "as soon as",
+          "so that",
+          "because of",
+          "unless"
+        ],
+        "lines": [
+          {
+            "text": "We're sorry about the noise. We're repairing the kitchen _ a broken pipe.",
+            "gaps": [
+              {
+                "answers": [
+                  "because of"
+                ],
+                "rule": "of"
+              }
+            ]
+          },
+          {
+            "text": "We only work until six, _ your kids can sleep.",
+            "gaps": [
+              {
+                "answers": [
+                  "so that"
+                ],
+                "rule": "sothat"
+              }
+            ]
+          },
+          {
+            "text": "We won't work on the weekend _ something goes very wrong.",
+            "gaps": [
+              {
+                "answers": [
+                  "unless"
+                ],
+                "rule": "unless"
+              }
+            ]
+          },
+          {
+            "text": "We'll let you know _ everything is ready. And then you're all invited for cake!",
+            "gaps": [
+              {
+                "answers": [
+                  "as soon as"
+                ],
+                "rule": "soon"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

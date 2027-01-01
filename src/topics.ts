@@ -37,6 +37,7 @@ export const STAGES: Stage[] = [
       8: 'Food and cooking',
       9: 'School and computers',
       10: 'City and transport',
+      46: 'First conversations, numbers, home',
     },
   },
   {
@@ -62,6 +63,8 @@ export const STAGES: Stage[] = [
       17: 'Travel and the world',
       18: 'Wildlife, food, shapes, space',
       19: 'Messages and study',
+      47: 'Jobs, family, looks',
+      48: 'In town, at home, sizes',
     },
   },
   {
@@ -89,6 +92,8 @@ export const STAGES: Stage[] = [
       31: 'News and society',
       35: 'Around the house',
       36: 'Body, nature, movement',
+      49: 'Useful verbs',
+      50: 'Ideas and descriptions',
     },
   },
   {
@@ -145,7 +150,7 @@ export const STAGES: Stage[] = [
     name: 'Everyday talk',
     mode: 'talk',
     label: 'talk',
-    level: { 1: 'B1', 2: 'B1', 3: 'B1', 4: 'B1', 5: 'B1', 6: 'A2', 7: 'A2', 8: 'A2', 9: 'A2', 10: 'B1', 11: 'B2', 12: 'B2', 13: 'B2', 14: 'B2', 15: 'B2', 16: 'B2', 17: 'B2', 18: 'B2' },
+    level: { 1: 'B1', 2: 'B1', 3: 'B1', 4: 'B1', 5: 'B1', 6: 'A2', 7: 'A2', 8: 'A2', 9: 'A2', 10: 'B1', 11: 'B2', 12: 'B2', 13: 'B2', 14: 'B2', 15: 'B2', 16: 'B2', 17: 'B2', 18: 'B2', 19: 'A1', 20: 'A1', 21: 'A2', 22: 'B1' },
     topics: {
       1: 'Quick replies',
       2: 'At the doctor’s',
@@ -165,6 +170,10 @@ export const STAGES: Stage[] = [
       16: 'Discussing ideas',
       17: 'Say it another way',
       18: 'Solving a problem by phone',
+      19: 'First meeting',
+      20: 'In a shop, time to go',
+      21: 'Invitations and phone calls',
+      22: 'Telling a story, travel trouble',
     },
   },
   {

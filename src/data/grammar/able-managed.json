@@ -1,0 +1,1013 @@
+{
+  "id": "able-managed",
+  "title": "Ability in the past – could, managed to",
+  "group": "More",
+  "example": "It was hard, but I managed to open the door.",
+  "keywords": "ability past could was able to managed to couldn't зміг вдалося вмів здатність минуле",
+  "badge": [
+    "could",
+    "managed"
+  ],
+  "explanation": {
+    "gist": "“Could” is for what someone knew how to do in general. For one time when it worked, say “was able to” or “managed to”.",
+    "same": {
+      "ukrainian": "Мені вдалося знайти ключі.",
+      "english": "I {managed to} find my keys."
+    },
+    "path": [
+      {
+        "when": "In general, for a long time",
+        "word": "could",
+        "example": "I could swim when I was five."
+      },
+      {
+        "when": "One time, and it worked",
+        "word": "was able to",
+        "example": "The door was open, so we were able to get in."
+      },
+      {
+        "when": "One time, it worked, but it was hard",
+        "word": "managed to",
+        "example": "After an hour he managed to start the car."
+      },
+      {
+        "when": "It didn't work",
+        "word": "couldn't",
+        "example": "I couldn't find your street."
+      }
+    ],
+    "uses": [
+      {
+        "title": "Other times need “be able to”",
+        "examples": [
+          "I'll be able to help you tomorrow.",
+          "I haven't been able to sleep this week.",
+          "It's nice to be able to work from home."
+        ]
+      },
+      {
+        "title": "See, hear, feel, remember: “could” is fine for one time",
+        "examples": [
+          "I could hear music downstairs."
+        ]
+      },
+      {
+        "title": "Didn't manage to: you tried",
+        "examples": [
+          "We didn't manage to get tickets."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "Couldn't is always right",
+        "text": "For “no” there is no difference: I couldn't open it. I wasn't able to open it."
+      },
+      {
+        "title": "Two meanings of “could”",
+        "text": "“I could help you” often speaks about now or the future: it is an offer."
+      },
+      {
+        "title": "After “managed”",
+        "text": "“To” and the verb: managed to find, not “managed find” or “managed finding”."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "After two hours I could fix it.",
+        "right": "After two hours I managed to fix it.",
+        "why": "It worked one time, after trying, so not “could”."
+      },
+      {
+        "wrong": "I will can come tomorrow.",
+        "right": "I will be able to come tomorrow.",
+        "why": "“Can” never stands after “will”."
+      },
+      {
+        "wrong": "She managed finding a room.",
+        "right": "She managed to find a room.",
+        "why": "After “managed” comes “to”."
+      }
+    ],
+    "links": [
+      {
+        "topic": "modals",
+        "text": "can, must, should"
+      },
+      {
+        "topic": "used-to",
+        "text": "I used to live there"
+      }
+    ]
+  },
+  "rules": {
+    "general": "It was true for a long time: “could”.",
+    "once": "It worked one time: “was able to” or “managed to”, not “could”.",
+    "hard": "“Managed to” says that it was not easy.",
+    "neg": "For something that did not work, “couldn't” is always fine.",
+    "will": "After “will”, “have” and “to” we say “be able to” and not “can”.",
+    "sense": "With “see”, “hear”, “feel” and “remember” we use “could” for one time too.",
+    "to": "After “managed” and “able” comes “to” and the verb."
+  },
+  "sort": [
+    {
+      "title": "In general or one time?",
+      "baskets": [
+        "In general",
+        "One time"
+      ],
+      "hints": [
+        "It was true for years.",
+        "It happened on one day."
+      ],
+      "items": [
+        {
+          "text": "I could read when I was four.",
+          "basket": 0
+        },
+        {
+          "text": "My grandpa could speak five languages.",
+          "basket": 0
+        },
+        {
+          "text": "She could run fast as a child.",
+          "basket": 0
+        },
+        {
+          "text": "We could walk to school then.",
+          "basket": 0
+        },
+        {
+          "text": "I managed to catch the last bus.",
+          "basket": 1
+        },
+        {
+          "text": "He was able to fix it in an hour.",
+          "basket": 1
+        },
+        {
+          "text": "We managed to find a table.",
+          "basket": 1
+        },
+        {
+          "text": "They were able to leave early that day.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Did it work?",
+      "baskets": [
+        "It worked",
+        "It didn't work"
+      ],
+      "hints": [
+        "In the end it was done.",
+        "In the end it was not done."
+      ],
+      "items": [
+        {
+          "text": "I managed to open the jar.",
+          "basket": 0
+        },
+        {
+          "text": "We were able to get a refund.",
+          "basket": 0
+        },
+        {
+          "text": "He finally managed to call her.",
+          "basket": 0
+        },
+        {
+          "text": "She was able to finish on time.",
+          "basket": 0
+        },
+        {
+          "text": "I couldn't open the jar.",
+          "basket": 1
+        },
+        {
+          "text": "We weren't able to get a refund.",
+          "basket": 1
+        },
+        {
+          "text": "He didn't manage to call her.",
+          "basket": 1
+        },
+        {
+          "text": "She tried, but the test was too long.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Is “could” right here?",
+      "baskets": [
+        "could is right",
+        "could is wrong"
+      ],
+      "hints": [
+        "In general, or with “see” and “hear”.",
+        "It worked one time."
+      ],
+      "items": [
+        {
+          "text": "I _ hear the sea from my room.",
+          "basket": 0
+        },
+        {
+          "text": "She _ play chess at the age of six.",
+          "basket": 0
+        },
+        {
+          "text": "As a boy he _ climb any tree.",
+          "basket": 0
+        },
+        {
+          "text": "We _ see the lights of the city.",
+          "basket": 0
+        },
+        {
+          "text": "After an hour I _ solve the puzzle.",
+          "basket": 1
+        },
+        {
+          "text": "Luckily, we _ catch the last train.",
+          "basket": 1
+        },
+        {
+          "text": "In the end they _ sell the house.",
+          "basket": 1
+        },
+        {
+          "text": "Yesterday I _ finish the whole report.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "When she was young, my grandmother _ speak four languages.",
+        "answer": "could",
+        "rule": "general",
+        "wrong": [
+          {
+            "text": "can",
+            "rule": "general"
+          },
+          {
+            "text": "managed",
+            "rule": "general"
+          },
+          {
+            "text": "was able",
+            "rule": "general"
+          }
+        ]
+      },
+      {
+        "text": "It was hard, but we _ find a room.",
+        "answer": "managed to",
+        "rule": "hard",
+        "wrong": [
+          {
+            "text": "could",
+            "rule": "once"
+          },
+          {
+            "text": "managed",
+            "rule": "hard"
+          },
+          {
+            "text": "can",
+            "rule": "hard"
+          }
+        ]
+      },
+      {
+        "text": "I was so nervous that I _ sleep last night.",
+        "answer": "couldn't",
+        "rule": "neg",
+        "wrong": [
+          {
+            "text": "can't",
+            "rule": "neg"
+          },
+          {
+            "text": "could",
+            "rule": "neg"
+          },
+          {
+            "text": "not managed to",
+            "rule": "neg"
+          }
+        ]
+      },
+      {
+        "text": "Next year I'll _ drive.",
+        "answer": "be able to",
+        "rule": "will",
+        "wrong": [
+          {
+            "text": "can",
+            "rule": "will"
+          },
+          {
+            "text": "could",
+            "rule": "will"
+          },
+          {
+            "text": "able to",
+            "rule": "will"
+          }
+        ]
+      },
+      {
+        "text": "We managed _ the last two tickets.",
+        "answer": "to get",
+        "rule": "to",
+        "wrong": [
+          {
+            "text": "get",
+            "rule": "to"
+          },
+          {
+            "text": "getting",
+            "rule": "to"
+          },
+          {
+            "text": "got",
+            "rule": "to"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "I have never _ whistle.",
+        "answer": "been able to",
+        "rule": "will",
+        "wrong": [
+          {
+            "text": "could",
+            "rule": "will"
+          },
+          {
+            "text": "can",
+            "rule": "will"
+          },
+          {
+            "text": "be able to",
+            "rule": "will"
+          }
+        ]
+      },
+      {
+        "text": "The path was icy, but everybody _ home safely.",
+        "answer": "managed to get",
+        "rule": "once",
+        "wrong": [
+          {
+            "text": "could get",
+            "rule": "once"
+          },
+          {
+            "text": "managed get",
+            "rule": "to"
+          },
+          {
+            "text": "can get",
+            "rule": "once"
+          }
+        ]
+      },
+      {
+        "text": "I _ somebody in the garden.",
+        "answer": "could hear",
+        "rule": "sense",
+        "wrong": [
+          {
+            "text": "managed hear",
+            "rule": "to"
+          },
+          {
+            "text": "can heard",
+            "rule": "sense"
+          },
+          {
+            "text": "was able hear",
+            "rule": "to"
+          }
+        ]
+      },
+      {
+        "text": "He looked everywhere, but he _ find his passport.",
+        "answer": "couldn't",
+        "rule": "neg",
+        "wrong": [
+          {
+            "text": "could",
+            "rule": "neg"
+          },
+          {
+            "text": "managed to",
+            "rule": "neg"
+          },
+          {
+            "text": "was able to",
+            "rule": "neg"
+          }
+        ]
+      },
+      {
+        "text": "It's great to _ work from home.",
+        "answer": "be able to",
+        "rule": "will",
+        "wrong": [
+          {
+            "text": "can",
+            "rule": "will"
+          },
+          {
+            "text": "could",
+            "rule": "will"
+          },
+          {
+            "text": "been able to",
+            "rule": "will"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "After three attempts, she _ pass the exam.",
+        "answer": "was able to",
+        "rule": "once",
+        "wrong": [
+          {
+            "text": "could",
+            "rule": "once"
+          },
+          {
+            "text": "can",
+            "rule": "once"
+          },
+          {
+            "text": "was able",
+            "rule": "once"
+          }
+        ]
+      },
+      {
+        "text": "We didn't _ see the whole museum. It's huge!",
+        "answer": "manage to",
+        "rule": "to",
+        "wrong": [
+          {
+            "text": "managed to",
+            "rule": "to"
+          },
+          {
+            "text": "manage",
+            "rule": "to"
+          },
+          {
+            "text": "could",
+            "rule": "neg"
+          }
+        ]
+      },
+      {
+        "text": "When I was little, I _ eat ice cream all day.",
+        "answer": "could",
+        "rule": "general",
+        "wrong": [
+          {
+            "text": "managed",
+            "rule": "general"
+          },
+          {
+            "text": "am able to",
+            "rule": "general"
+          },
+          {
+            "text": "can",
+            "rule": "general"
+          }
+        ]
+      },
+      {
+        "text": "_ come on Friday?",
+        "answer": "Will you be able to",
+        "rule": "will",
+        "wrong": [
+          {
+            "text": "Will you can",
+            "rule": "will"
+          },
+          {
+            "text": "Will you could",
+            "rule": "will"
+          },
+          {
+            "text": "Do you can",
+            "rule": "will"
+          }
+        ]
+      },
+      {
+        "text": "The firefighters _ rescue all three cats.",
+        "answer": "managed to",
+        "rule": "once",
+        "wrong": [
+          {
+            "text": "could",
+            "rule": "once"
+          },
+          {
+            "text": "managed",
+            "rule": "once"
+          },
+          {
+            "text": "were able",
+            "rule": "once"
+          }
+        ]
+      }
+    ]
+  ],
+  "change": [
+    [
+      {
+        "task": "negative",
+        "from": "I could see the road.",
+        "to": [
+          "I couldn't see the road.",
+          "I could not see the road."
+        ],
+        "rule": "neg"
+      },
+      {
+        "task": "question",
+        "from": "She managed to find a job.",
+        "to": [
+          "Did she manage to find a job?"
+        ],
+        "rule": "to"
+      },
+      {
+        "task": "negative",
+        "from": "We were able to help.",
+        "to": [
+          "We weren't able to help.",
+          "We were not able to help."
+        ],
+        "rule": "neg"
+      }
+    ],
+    [
+      {
+        "task": "question",
+        "from": "They were able to fix it.",
+        "to": [
+          "Were they able to fix it?"
+        ],
+        "rule": "once"
+      },
+      {
+        "task": "negative",
+        "from": "He managed to sleep.",
+        "to": [
+          "He didn't manage to sleep.",
+          "He did not manage to sleep."
+        ],
+        "rule": "to"
+      },
+      {
+        "task": "question",
+        "from": "You will be able to come.",
+        "to": [
+          "Will you be able to come?"
+        ],
+        "rule": "will"
+      }
+    ],
+    [
+      {
+        "task": "negative",
+        "from": "She'll be able to drive.",
+        "to": [
+          "She won't be able to drive.",
+          "She will not be able to drive."
+        ],
+        "rule": "will"
+      },
+      {
+        "task": "ask",
+        "from": "He managed to save half of the money.",
+        "about": "half of the money",
+        "to": [
+          "How much did he manage to save?",
+          "How much money did he manage to save?",
+          "How much of the money did he manage to save?",
+          "What did he manage to save?"
+        ],
+        "rule": "to"
+      },
+      {
+        "task": "positive",
+        "from": "I haven't been able to call them.",
+        "to": [
+          "I have been able to call them.",
+          "I've been able to call them."
+        ],
+        "rule": "will"
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "I managed find my phone under the bed.",
+        "wrong": "find",
+        "right": [
+          "to find"
+        ],
+        "rule": "to"
+      },
+      {
+        "text": "As a child I could draw very well.",
+        "rule": "general"
+      },
+      {
+        "text": "She will can help us tomorrow.",
+        "wrong": "can",
+        "right": [
+          "be able to"
+        ],
+        "rule": "will"
+      },
+      {
+        "text": "I can't sleep last night.",
+        "wrong": "can't",
+        "right": [
+          "couldn't",
+          "could not",
+          "wasn't able to",
+          "was not able to",
+          "didn't",
+          "did not"
+        ],
+        "rule": "neg"
+      }
+    ],
+    [
+      {
+        "text": "After an hour we could open the window.",
+        "wrong": "could",
+        "right": [
+          "managed to",
+          "were able to"
+        ],
+        "rule": "once"
+      },
+      {
+        "text": "I could smell the coffee from the street.",
+        "rule": "sense"
+      },
+      {
+        "text": "They were able get a refund.",
+        "wrong": "get",
+        "right": [
+          "to get"
+        ],
+        "rule": "to"
+      },
+      {
+        "text": "He hasn't been able to work since May.",
+        "rule": "will"
+      }
+    ],
+    [
+      {
+        "text": "In the end, I could persuade him.",
+        "wrong": "could",
+        "right": [
+          "managed to",
+          "was able to"
+        ],
+        "rule": "once"
+      },
+      {
+        "text": "It's useful to can cook.",
+        "wrong": "can",
+        "right": [
+          "be able to",
+          "know how to"
+        ],
+        "rule": "will"
+      },
+      {
+        "text": "We didn't manage to see everything.",
+        "rule": "to"
+      },
+      {
+        "text": "Have you could talk to her yet?",
+        "wrong": "could",
+        "right": [
+          "been able to",
+          "managed to"
+        ],
+        "rule": "will"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "The broken car",
+        "options": [
+          "managed to",
+          "couldn't",
+          "could",
+          "be able to"
+        ],
+        "lines": [
+          {
+            "text": "Our car stopped in the middle of nowhere, and Dad _ start it.",
+            "gaps": [
+              {
+                "answers": [
+                  "couldn't"
+                ],
+                "rule": "neg"
+              }
+            ]
+          },
+          {
+            "text": "We _ hear dogs somewhere near, so we walked that way and found a farm.",
+            "gaps": [
+              {
+                "answers": [
+                  "could"
+                ],
+                "rule": "sense"
+              }
+            ]
+          },
+          {
+            "text": "The farmer was great. He worked for two hours and finally _ fix it.",
+            "gaps": [
+              {
+                "answers": [
+                  "managed to"
+                ],
+                "rule": "once"
+              }
+            ]
+          },
+          {
+            "text": "“Now you'll _ get home,” he said.",
+            "gaps": [
+              {
+                "answers": [
+                  "be able to"
+                ],
+                "rule": "will"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "My grandfather",
+        "options": [
+          "could",
+          "couldn't",
+          "managed to"
+        ],
+        "lines": [
+          {
+            "text": "My grandfather _ play six instruments, but he _ read music.",
+            "gaps": [
+              {
+                "answers": [
+                  "could"
+                ],
+                "rule": "general"
+              },
+              {
+                "answers": [
+                  "couldn't"
+                ],
+                "rule": "neg"
+              }
+            ]
+          },
+          {
+            "text": "Once he _ learn a long song in one evening.",
+            "gaps": [
+              {
+                "answers": [
+                  "managed to"
+                ],
+                "rule": "once"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Did you get the tickets?",
+        "options": [
+          "managed to",
+          "couldn't",
+          "be able to"
+        ],
+        "lines": [
+          {
+            "text": "— Did you get the tickets? — It wasn't easy. The site was so slow that I _ even log in.",
+            "gaps": [
+              {
+                "answers": [
+                  "couldn't"
+                ],
+                "rule": "neg"
+              }
+            ]
+          },
+          {
+            "text": "— Oh no. — But at midnight I finally _ buy two!",
+            "gaps": [
+              {
+                "answers": [
+                  "managed to"
+                ],
+                "rule": "once"
+              }
+            ]
+          },
+          {
+            "text": "— You're the best! — Will you _ leave work early on Friday?",
+            "gaps": [
+              {
+                "answers": [
+                  "be able to"
+                ],
+                "rule": "will"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A new city",
+        "options": [
+          "couldn't",
+          "could",
+          "be able to",
+          "managed to"
+        ],
+        "lines": [
+          {
+            "text": "When I moved to Paris, I _ even say “thank you” in French.",
+            "gaps": [
+              {
+                "answers": [
+                  "couldn't"
+                ],
+                "rule": "neg"
+              }
+            ]
+          },
+          {
+            "text": "From my window I _ see the river, and that helped on bad days.",
+            "gaps": [
+              {
+                "answers": [
+                  "could"
+                ],
+                "rule": "sense"
+              }
+            ]
+          },
+          {
+            "text": "After many phone calls I _ find a job.",
+            "gaps": [
+              {
+                "answers": [
+                  "managed to"
+                ],
+                "rule": "once"
+              }
+            ]
+          },
+          {
+            "text": "And it's great to _ understand my neighbors now.",
+            "gaps": [
+              {
+                "answers": [
+                  "be able to"
+                ],
+                "rule": "will"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Lost in the mountains",
+        "options": [
+          "couldn't",
+          "could",
+          "managed to"
+        ],
+        "lines": [
+          {
+            "text": "The fog was so thick that we _ see the path.",
+            "gaps": [
+              {
+                "answers": [
+                  "couldn't"
+                ],
+                "rule": "neg"
+              }
+            ]
+          },
+          {
+            "text": "Anna _ hear water somewhere, so we followed the sound.",
+            "gaps": [
+              {
+                "answers": [
+                  "could"
+                ],
+                "rule": "sense"
+              }
+            ]
+          },
+          {
+            "text": "It took hours, but we _ reach the river. From there it was easy.",
+            "gaps": [
+              {
+                "answers": [
+                  "managed to"
+                ],
+                "rule": "hard"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Back from the doctor",
+        "options": [
+          "be able to",
+          "couldn't",
+          "managed to"
+        ],
+        "lines": [
+          {
+            "text": "— How's your knee? — Better. Last week I _ even walk down the stairs.",
+            "gaps": [
+              {
+                "answers": [
+                  "couldn't"
+                ],
+                "rule": "neg"
+              }
+            ]
+          },
+          {
+            "text": "— And now? — Yesterday I _ walk to the store and back!",
+            "gaps": [
+              {
+                "answers": [
+                  "managed to"
+                ],
+                "rule": "once"
+              }
+            ]
+          },
+          {
+            "text": "— Will you _ play on Sunday? — No. The doctor says I should wait.",
+            "gaps": [
+              {
+                "answers": [
+                  "be able to"
+                ],
+                "rule": "will"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

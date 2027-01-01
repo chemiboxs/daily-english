@@ -1,0 +1,381 @@
+[
+  {
+    "id": "7565",
+    "ukrainian": "шеф-кухар",
+    "english": "chef",
+    "phrases": [
+      "The chef makes great soup.",
+      "My uncle is a chef in Rome.",
+      "I want to be a chef.",
+      "The chef came out to say hello.",
+      "Our new chef is very young.",
+      "A good chef uses fresh food."
+    ]
+  },
+  {
+    "id": "7566",
+    "ukrainian": "адвокат, юрист",
+    "english": "lawyer",
+    "alternatives": [
+      "attorney"
+    ],
+    "phrases": [
+      "She works as a lawyer.",
+      "You should talk to a lawyer.",
+      "My lawyer helped me a lot.",
+      "A good lawyer is expensive.",
+      "He is studying to be a lawyer.",
+      "The lawyer read every page."
+    ]
+  },
+  {
+    "id": "7567",
+    "ukrainian": "інженер",
+    "english": "engineer",
+    "phrases": [
+      "My mother is an engineer.",
+      "The engineer checked the bridge.",
+      "He works as an engineer in Germany.",
+      "She wants to become an engineer.",
+      "They need three new engineers.",
+      "An engineer must be good at math."
+    ]
+  },
+  {
+    "id": "7568",
+    "ukrainian": "прибиральник, прибиральниця",
+    "english": "cleaner",
+    "alternatives": [
+      "janitor"
+    ],
+    "phrases": [
+      "The cleaner comes on Mondays.",
+      "She works as a cleaner in a hotel.",
+      "The cleaner found my ring.",
+      "We pay our cleaner well.",
+      "The office needs a new cleaner.",
+      "The cleaner starts at six in the morning."
+    ]
+  },
+  {
+    "id": "7569",
+    "ukrainian": "перукар",
+    "english": "hairdresser",
+    "alternatives": [
+      "hairstylist"
+    ],
+    "phrases": [
+      "My hairdresser is very funny.",
+      "I'm going to the hairdresser tomorrow.",
+      "She is a hairdresser, and she cuts my hair.",
+      "The hairdresser washed my hair first.",
+      "Can you recommend a good hairdresser?",
+      "My hairdresser loves to talk."
+    ]
+  },
+  {
+    "id": "7570",
+    "ukrainian": "механік",
+    "english": "mechanic",
+    "phrases": [
+      "The mechanic fixed our car.",
+      "He works as a mechanic.",
+      "I need a mechanic. My car won't start.",
+      "The mechanic found the problem.",
+      "My sister is a mechanic.",
+      "Ask the mechanic how much it costs."
+    ]
+  },
+  {
+    "id": "7571",
+    "ukrainian": "солдат, військовий",
+    "english": "soldier",
+    "phrases": [
+      "His grandfather was a soldier.",
+      "The soldier carried a heavy bag.",
+      "The soldiers helped people after the storm.",
+      "My brother is a soldier.",
+      "The soldier wrote a letter to his wife.",
+      "Two soldiers stood at the gate."
+    ]
+  },
+  {
+    "id": "7572",
+    "ukrainian": "племінник",
+    "english": "nephew",
+    "phrases": [
+      "My nephew is three years old.",
+      "I'm buying a toy for my nephew.",
+      "Her nephew lives in London.",
+      "My nephew wants to be a pilot.",
+      "I taught my nephew to swim.",
+      "He has two nephews and a niece."
+    ]
+  },
+  {
+    "id": "7573",
+    "ukrainian": "племінниця",
+    "english": "niece",
+    "phrases": [
+      "My niece started school this year.",
+      "We made a cake for my niece.",
+      "His niece plays the piano.",
+      "I read stories to my niece.",
+      "My niece looks like my sister.",
+      "How old is your niece?"
+    ]
+  },
+  {
+    "id": "7574",
+    "ukrainian": "онук",
+    "english": "grandson",
+    "phrases": [
+      "Their grandson visits them every week.",
+      "Her grandson taught her to use the phone.",
+      "He goes fishing with his grandson.",
+      "My grandson was born in May.",
+      "She has one grandson.",
+      "Our grandson loves dinosaurs."
+    ]
+  },
+  {
+    "id": "7575",
+    "ukrainian": "онучка",
+    "english": "granddaughter",
+    "phrases": [
+      "Their granddaughter is five.",
+      "She made a dress for her granddaughter.",
+      "My granddaughter calls me every evening.",
+      "He walks his granddaughter to school.",
+      "Our granddaughter sings very well.",
+      "I got a letter from my granddaughter."
+    ]
+  },
+  {
+    "id": "7576",
+    "ukrainian": "близнюк, близнючка",
+    "english": "twin",
+    "phrases": [
+      "My twin sister is taller than me.",
+      "Are they twins?",
+      "The twins have the same birthday.",
+      "He has a twin brother.",
+      "The twins look the same.",
+      "My aunt had twins last month."
+    ]
+  },
+  {
+    "id": "7577",
+    "ukrainian": "розлучений",
+    "english": "divorced",
+    "phrases": [
+      "My parents are divorced.",
+      "They got divorced last year.",
+      "She is divorced and has two kids.",
+      "Are you married or divorced?",
+      "He has been divorced for five years.",
+      "They are divorced, but they are still friends."
+    ]
+  },
+  {
+    "id": "7578",
+    "ukrainian": "весілля",
+    "english": "wedding",
+    "phrases": [
+      "We went to my cousin's wedding.",
+      "The wedding is on Saturday.",
+      "What did you wear to the wedding?",
+      "It was a small wedding.",
+      "Everybody danced at the wedding.",
+      "Their wedding was in June."
+    ]
+  },
+  {
+    "id": "7579",
+    "ukrainian": "запрошення",
+    "english": "invitation",
+    "phrases": [
+      "Thank you for the invitation!",
+      "I got an invitation to a party.",
+      "She made the invitations herself.",
+      "Did you get our invitation?",
+      "I forgot to reply to the invitation.",
+      "The invitation says seven o'clock."
+    ]
+  },
+  {
+    "id": "7580",
+    "ukrainian": "річниця",
+    "english": "anniversary",
+    "phrases": [
+      "Today is our wedding anniversary.",
+      "Happy anniversary!",
+      "It's their tenth anniversary.",
+      "He forgot their anniversary.",
+      "We had dinner for our anniversary.",
+      "What did you do for your anniversary?"
+    ]
+  },
+  {
+    "id": "7581",
+    "ukrainian": "святкувати",
+    "english": "celebrate",
+    "phrases": [
+      "We celebrate New Year's with friends.",
+      "How do you celebrate your birthday?",
+      "Let's celebrate!",
+      "They celebrated with a big cake.",
+      "I want to celebrate at home.",
+      "She is celebrating her new job."
+    ]
+  },
+  {
+    "id": "7582",
+    "ukrainian": "відвідувач",
+    "english": "visitor",
+    "phrases": [
+      "The museum has many visitors.",
+      "Every visitor gets a map.",
+      "Visitors must leave at six.",
+      "The park is free for visitors.",
+      "The office had only one visitor today.",
+      "The castle gets a thousand visitors a day."
+    ]
+  },
+  {
+    "id": "7583",
+    "ukrainian": "незнайомець, незнайомка",
+    "english": "stranger",
+    "phrases": [
+      "A stranger helped me with my bags.",
+      "Don't open the door to strangers.",
+      "A kind stranger found my phone.",
+      "I asked a stranger for help.",
+      "The dog barks at strangers.",
+      "She smiled at a stranger on the bus."
+    ]
+  },
+  {
+    "id": "7584",
+    "ukrainian": "вродливий (про чоловіка)",
+    "english": "handsome",
+    "phrases": [
+      "He is tall and handsome.",
+      "The handsome actor lives near us.",
+      "Your brother is very handsome.",
+      "What a handsome man!",
+      "You look handsome in that suit.",
+      "My grandfather was a handsome young man."
+    ]
+  },
+  {
+    "id": "7585",
+    "ukrainian": "білявий",
+    "english": "blond",
+    "alternatives": [
+      "blonde"
+    ],
+    "phrases": [
+      "She has long blond hair.",
+      "My son is blond, and my daughter has dark hair.",
+      "His hair is blond in summer.",
+      "The blond boy is my cousin.",
+      "Is her hair really blond?",
+      "He was blond when he was little."
+    ]
+  },
+  {
+    "id": "7586",
+    "ukrainian": "кучерявий",
+    "english": "curly",
+    "phrases": [
+      "I have curly hair.",
+      "The baby has curly hair.",
+      "Her hair is short and curly.",
+      "My hair gets curly in the rain.",
+      "The dog has curly brown hair.",
+      "Is your hair curly or straight?"
+    ]
+  },
+  {
+    "id": "7587",
+    "ukrainian": "лисий",
+    "english": "bald",
+    "phrases": [
+      "My uncle is bald.",
+      "He is bald, but he has a beard.",
+      "My father went bald at thirty.",
+      "The bald man is our coach.",
+      "The baby was bald for a year.",
+      "I don't mind being bald."
+    ]
+  },
+  {
+    "id": "7588",
+    "ukrainian": "голос",
+    "english": "voice",
+    "phrases": [
+      "Your voice sounds different today.",
+      "I heard a voice in the next room.",
+      "Don't raise your voice.",
+      "I knew his voice right away.",
+      "The singer lost her voice.",
+      "He spoke in a quiet voice."
+    ]
+  },
+  {
+    "id": "7589",
+    "ukrainian": "який спить",
+    "english": "asleep",
+    "alternatives": [
+      "sleeping"
+    ],
+    "phrases": [
+      "The baby is asleep.",
+      "She was asleep by nine.",
+      "Are the kids asleep?",
+      "The cat is asleep on my bed.",
+      "He was asleep in front of the TV.",
+      "Be quiet, everybody is asleep."
+    ]
+  },
+  {
+    "id": "7590",
+    "ukrainian": "мертвий; засохлий (про рослину); розряджений (про телефон, батарею)",
+    "english": "dead",
+    "phrases": [
+      "My phone is dead.",
+      "The plant is dead because nobody watered it.",
+      "Is the fish dead?",
+      "The battery is dead.",
+      "There are dead leaves on the ground.",
+      "These flowers are dead. Let's buy new ones."
+    ]
+  },
+  {
+    "id": "7591",
+    "ukrainian": "смерть",
+    "english": "death",
+    "phrases": [
+      "The book begins with a death.",
+      "He became king after his father's death.",
+      "She was sad after her cat's death.",
+      "The film is about life and death.",
+      "People still talk about his death.",
+      "After her death the house was sold."
+    ]
+  },
+  {
+    "id": "7592",
+    "ukrainian": "галасливий, шумний (про місце, людей)",
+    "english": "noisy",
+    "phrases": [
+      "Our neighbors are very noisy.",
+      "The café was too noisy.",
+      "It's a noisy street.",
+      "The kids are noisy today.",
+      "This washing machine is so noisy!",
+      "I can't work in a noisy room."
+    ]
+  }
+]

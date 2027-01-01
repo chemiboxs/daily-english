@@ -6,19 +6,21 @@ import { findTopicProblems, findWords } from './utils/grammarSchema';
 
 /** The order of the list, one file in src/data/grammar for each. A new topic is added here. */
 const ORDER = [
-  ...['articles', 'to-be', 'pronouns', 'quantity', 'word-order'],
+  ...['articles', 'to-be', 'pronouns', 'plurals', 'quantity', 'word-order', 'imperatives', 'time-dates'],
   ...['present-simple', 'present-continuous', 'present-perfect', 'present-perfect-continuous', 'past-simple', 'past-continuous', 'past-perfect', 'future', 'future-plans', 'future-perfect'],
   ...['used-to', 'modals', 'comparisons', 'too-enough', 'to-ing', 'if-when', 'if-had', 'passive', 'reported-speech', 'relative-clauses'],
   ...['must-be', 'question-tags', 'polite-questions', 'so-such', 'both-neither'],
+  ...['adverbs', 'somebody', 'myself', 'able-managed'],
   ...['if-had-known', 'i-wish', 'should-have', 'have-done'],
   ...['ing-or-to', 'passive-more', 'reporting-verbs', 'participle-clauses', 'which-clauses', 'articles-more', 'comparisons-more', 'word-building'],
+  ...['about-me', 'short-messages', 'joining', 'unless-so-that', 'tell-a-story'],
   ...['what-i-need', 'although-despite', 'argument', 'careful-claims', 'formal-informal', 'between-the-lines'],
 ];
 
 /** The other topics are A2. */
 const TOPIC_LEVELS: Partial<Record<StudyLevel, string[]>> = {
-  A1: ['articles', 'to-be', 'pronouns', 'quantity', 'word-order', 'present-simple', 'present-continuous'],
-  B1: ['present-perfect-continuous', 'past-perfect', 'used-to', 'if-when', 'if-had', 'passive', 'reported-speech', 'relative-clauses', 'must-be', 'question-tags', 'polite-questions', 'so-such', 'both-neither'],
+  A1: ['articles', 'to-be', 'pronouns', 'plurals', 'quantity', 'word-order', 'imperatives', 'time-dates', 'present-simple', 'present-continuous', 'about-me'],
+  B1: ['present-perfect-continuous', 'past-perfect', 'used-to', 'if-when', 'if-had', 'passive', 'reported-speech', 'relative-clauses', 'must-be', 'question-tags', 'polite-questions', 'so-such', 'both-neither', 'myself', 'able-managed', 'unless-so-that', 'tell-a-story'],
   B2: [
     ...['future-perfect', 'if-had-known', 'i-wish', 'should-have', 'have-done'],
     ...['ing-or-to', 'passive-more', 'reporting-verbs', 'participle-clauses', 'which-clauses', 'articles-more', 'comparisons-more', 'word-building'],

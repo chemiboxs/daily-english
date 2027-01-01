@@ -1,0 +1,239 @@
+[
+  {
+    "id": "6821",
+    "items": [
+      {
+        "english": "Would you like to",
+        "ukrainian": "хочеш…? хотіли б…? (запрошення)",
+        "tip": "Це ввічливе запрошення. Друзям можна сказати й Do you want to…?",
+        "meaning": "I invite you to do something.",
+        "wrongMeanings": [
+          "You like this thing.",
+          "You have to do it."
+        ],
+        "choice": {
+          "situation": "You have two tickets for a concert. You want to go with Emma.",
+          "line": "You look happy. What's up?",
+          "reply": "I have two tickets for a concert. Would you like to come?",
+          "wrongReplies": [
+            "I'm afraid I can't. I'm busy.",
+            "Nothing. I'm staying home tonight."
+          ]
+        },
+        "talks": [
+          {
+            "line": "I have nothing to do tonight.",
+            "reply": "Would you like to come over?"
+          },
+          {
+            "line": "It's so hot today!",
+            "reply": "Would you like to go swimming?",
+            "ukrainian": "Хочеш піти поплавати?"
+          },
+          {
+            "line": "This is my favorite café.",
+            "reply": "Would you like to have lunch here?"
+          },
+          {
+            "line": "I love old movies.",
+            "reply": "Me too! Would you like to watch one?"
+          }
+        ]
+      },
+      {
+        "english": "I'm afraid I can't",
+        "ukrainian": "на жаль, не можу",
+        "tip": "Тут afraid — це не «боюся», а «на жаль».",
+        "meaning": "I'm sorry, but it's not possible.",
+        "wrongMeanings": [
+          "I'm scared of it.",
+          "I don't know how to do it."
+        ],
+        "choice": {
+          "situation": "Your friend invites you to dinner, but you have to work tonight.",
+          "line": "Would you like to come to dinner tonight?",
+          "reply": "I'm afraid I can't. I'm working late.",
+          "wrongReplies": [
+            "How about pizza? I'm hungry.",
+            "I'd love to! What time?"
+          ]
+        },
+        "talks": [
+          {
+            "line": "Can you help me on Saturday?",
+            "reply": "I'm afraid I can't. I'll be away."
+          },
+          {
+            "line": "Come to the beach with us!",
+            "reply": "Thanks, but I'm afraid I can't.",
+            "ukrainian": "Дякую, але, на жаль, не можу."
+          },
+          {
+            "line": "Could you lend me some money?",
+            "reply": "I'm afraid I can't this month."
+          },
+          {
+            "line": "Can you stay another hour?",
+            "reply": "I'm afraid I can't. My bus leaves at six."
+          }
+        ]
+      },
+      {
+        "english": "How about",
+        "ukrainian": "а як щодо? може…",
+        "tip": "Далі річ або дієслово з -ing: How about going out?",
+        "meaning": "I have an idea. Do you like it?",
+        "wrongMeanings": [
+          "How does it work?",
+          "What is it about?"
+        ],
+        "choice": {
+          "situation": "You and Tom want to meet. He can't meet on Friday.",
+          "line": "I'm busy on Friday.",
+          "reply": "OK. How about Saturday?",
+          "wrongReplies": [
+            "Great! See you on Friday.",
+            "Would you like to come on Friday?"
+          ]
+        },
+        "talks": [
+          {
+            "line": "What shall we eat tonight?",
+            "reply": "How about pizza?"
+          },
+          {
+            "line": "I'm bored.",
+            "reply": "How about going for a walk?",
+            "ukrainian": "Може, підемо прогуляємося?"
+          },
+          {
+            "line": "Where can we meet?",
+            "reply": "How about the café on the corner?"
+          },
+          {
+            "line": "What can I give Anna for her birthday?",
+            "reply": "How about a book?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6822",
+    "items": [
+      {
+        "english": "Is Tom there",
+        "ukrainian": "Том удома? можна Тома? (по телефону)",
+        "tip": "Замість Tom — ім'я людини, яка вам потрібна.",
+        "meaning": "I want to talk to Tom.",
+        "wrongMeanings": [
+          "I can see Tom over there.",
+          "I don't know who Tom is."
+        ],
+        "choice": {
+          "situation": "You call Tom's house. His mother answers.",
+          "line": "Hello?",
+          "reply": "Hello, it's Jack. Is Tom there?",
+          "wrongReplies": [
+            "Just a moment, I'll get him.",
+            "He isn't home. Can I take a message?"
+          ]
+        },
+        "talks": [
+          {
+            "line": "Hello?",
+            "reply": "Hi, Mrs. Brown. Is Tom there?"
+          },
+          {
+            "line": "Good evening. Who's calling?",
+            "reply": "It's Emma. Is Tom there, please?",
+            "ukrainian": "Це Емма. Можна Тома, будь ласка?"
+          },
+          {
+            "line": "Hi, this is Tom's brother.",
+            "reply": "Oh, hi, it's Jack. Is Tom there, or is he out?"
+          },
+          {
+            "line": "Yes, hello?",
+            "reply": "Hello. Is Tom there? I need to talk to him."
+          }
+        ]
+      },
+      {
+        "english": "Just a moment",
+        "ukrainian": "хвилинку, зачекай(те) трохи",
+        "meaning": "Wait a little, please.",
+        "wrongMeanings": [
+          "It's a great day.",
+          "Call me tomorrow."
+        ],
+        "choice": {
+          "situation": "Somebody calls and wants to talk to your sister. She's in her room.",
+          "line": "Hi! Is Anna there?",
+          "reply": "Just a moment. I'll get her.",
+          "wrongReplies": [
+            "Can I leave a message for Anna?",
+            "Is Anna there? I'd like to talk to her."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Can I talk to Dad?",
+            "reply": "Just a moment, he's in the garden."
+          },
+          {
+            "line": "Are you ready to write down the address?",
+            "reply": "Just a moment, I need a pen.",
+            "ukrainian": "Хвилинку, мені потрібна ручка."
+          },
+          {
+            "line": "Let's go!",
+            "reply": "Just a moment! I can't find my keys."
+          },
+          {
+            "line": "What's Emma's number?",
+            "reply": "Just a moment, I'll check."
+          }
+        ]
+      },
+      {
+        "english": "Can I leave a message",
+        "ukrainian": "можна залишити повідомлення?",
+        "tip": "Слово message — те, що ви просите передати.",
+        "meaning": "Please tell him something from me.",
+        "wrongMeanings": [
+          "Please send me an email.",
+          "Can I go home now?"
+        ],
+        "choice": {
+          "situation": "You call your doctor, but she isn't there. You want to tell her something.",
+          "line": "I'm sorry, the doctor isn't here today.",
+          "reply": "Oh. Can I leave a message for her?",
+          "wrongReplies": [
+            "Just a moment, I'll get her.",
+            "Is the doctor there?"
+          ]
+        },
+        "talks": [
+          {
+            "line": "Jack isn't home yet.",
+            "reply": "OK. Can I leave a message?"
+          },
+          {
+            "line": "Ms. Brown is in a meeting.",
+            "reply": "Can I leave a message for her?",
+            "ukrainian": "Можна залишити для неї повідомлення?"
+          },
+          {
+            "line": "She's not answering her phone.",
+            "reply": "Can I leave a message with you?"
+          },
+          {
+            "line": "He'll be back after lunch.",
+            "reply": "Can I leave a message, please?"
+          }
+        ]
+      }
+    ]
+  }
+]

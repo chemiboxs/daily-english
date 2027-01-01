@@ -1,0 +1,1112 @@
+{
+  "id": "imperatives",
+  "title": "Requests – open, don't run, let's go",
+  "group": "Basics",
+  "example": "Sit down, please. Don't run! Let's go!",
+  "keywords": "imperative let's don't please order request наказовий спосіб наказ прохання давай",
+  "badge": [
+    "Go!",
+    "Let's"
+  ],
+  "explanation": {
+    "gist": "To ask or tell someone to do something, begin with the verb.",
+    "same": {
+      "ukrainian": "Зачекай тут, будь ласка.",
+      "english": "{Wait} here, please."
+    },
+    "path": [
+      {
+        "when": "Do it",
+        "word": "the verb",
+        "example": "Open your books."
+      },
+      {
+        "when": "Don't do it",
+        "word": "don't + the verb",
+        "example": "Don't open the window."
+      },
+      {
+        "when": "We do it together",
+        "word": "let's + the verb",
+        "example": "Let's eat!"
+      },
+      {
+        "when": "Better not, all of us",
+        "word": "let's not + the verb",
+        "example": "Let's not go out."
+      }
+    ],
+    "uses": [
+      {
+        "title": "Help and directions",
+        "examples": [
+          "Turn left at the bank.",
+          "Mix the eggs and the milk."
+        ]
+      },
+      {
+        "title": "Ask nicely: add “please”",
+        "examples": [
+          "Please sit down.",
+          "Help me, please."
+        ]
+      },
+      {
+        "title": "Good wishes",
+        "examples": [
+          "Have a nice day!",
+          "Get well soon!"
+        ]
+      },
+      {
+        "title": "Be: for how someone is",
+        "examples": [
+          "Be careful!",
+          "Don't be late."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "One person or many",
+        "text": "The verb is the same: Come in, Tom! Come in, everybody!"
+      },
+      {
+        "title": "No “you”",
+        "text": "We don't say “you”: “Wait here”, not “You wait here”."
+      },
+      {
+        "title": "Let's",
+        "text": "“Let's” means “let us”: you and me."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "You open the window, please.",
+        "right": "Open the window, please.",
+        "why": "We begin with the verb, without “you”."
+      },
+      {
+        "wrong": "Not run!",
+        "right": "Don't run!",
+        "why": "“Don't” stands before the verb."
+      },
+      {
+        "wrong": "Let's to go home.",
+        "right": "Let's go home.",
+        "why": "After “let's” there is no “to”."
+      },
+      {
+        "wrong": "Don't late!",
+        "right": "Don't be late!",
+        "why": "“Late” is not a verb, so we need “be”."
+      }
+    ],
+    "links": [
+      {
+        "topic": "modals",
+        "text": "can, must, should"
+      },
+      {
+        "topic": "to-be",
+        "text": "am, is, are"
+      }
+    ]
+  },
+  "rules": {
+    "verb": "Begin with the verb. No “you”, no “to”.",
+    "dont": "For “no”, put “don't” before the verb.",
+    "lets": "“Let's” means you and me together. The verb comes next, without “to”.",
+    "not": "For “no” after “let's”, say “let's not”.",
+    "be": "Words like “quiet”, “careful” and “late” need “be”."
+  },
+  "sort": [
+    {
+      "title": "Do it or don't do it?",
+      "baskets": [
+        "Do it",
+        "Don't do it"
+      ],
+      "hints": [
+        "The sentence begins with the verb.",
+        "The sentence begins with “don't”."
+      ],
+      "items": [
+        {
+          "text": "Close the door.",
+          "basket": 0
+        },
+        {
+          "text": "Listen to me.",
+          "basket": 0
+        },
+        {
+          "text": "Come here, please.",
+          "basket": 0
+        },
+        {
+          "text": "Wash your hands.",
+          "basket": 0
+        },
+        {
+          "text": "Don't open the box.",
+          "basket": 1
+        },
+        {
+          "text": "Don't touch the cat.",
+          "basket": 1
+        },
+        {
+          "text": "Don't be late.",
+          "basket": 1
+        },
+        {
+          "text": "Don't eat in bed.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Who does it?",
+      "baskets": [
+        "You",
+        "You and me"
+      ],
+      "hints": [
+        "Somebody asks you to do it.",
+        "“Let's”: we do it together."
+      ],
+      "items": [
+        {
+          "text": "Call me tonight.",
+          "basket": 0
+        },
+        {
+          "text": "Help your sister.",
+          "basket": 0
+        },
+        {
+          "text": "Turn off the TV.",
+          "basket": 0
+        },
+        {
+          "text": "Wait for the bus here.",
+          "basket": 0
+        },
+        {
+          "text": "Let's play tennis.",
+          "basket": 1
+        },
+        {
+          "text": "Let's have lunch.",
+          "basket": 1
+        },
+        {
+          "text": "Let's watch a movie.",
+          "basket": 1
+        },
+        {
+          "text": "Let's not be late.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Where can you hear it?",
+      "baskets": [
+        "In the kitchen",
+        "In the street"
+      ],
+      "hints": [
+        "It is about food.",
+        "It is about the way."
+      ],
+      "items": [
+        {
+          "text": "Cut the onion.",
+          "basket": 0
+        },
+        {
+          "text": "Add some salt.",
+          "basket": 0
+        },
+        {
+          "text": "Mix the eggs and sugar.",
+          "basket": 0
+        },
+        {
+          "text": "Put the cake in the oven.",
+          "basket": 0
+        },
+        {
+          "text": "Turn right at the bank.",
+          "basket": 1
+        },
+        {
+          "text": "Cross the road here.",
+          "basket": 1
+        },
+        {
+          "text": "Go straight for five minutes.",
+          "basket": 1
+        },
+        {
+          "text": "Take the second street on the left.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "_ down, please.",
+        "answer": "Sit",
+        "rule": "verb",
+        "wrong": [
+          {
+            "text": "Sits",
+            "rule": "verb"
+          },
+          {
+            "text": "To sit",
+            "rule": "verb"
+          },
+          {
+            "text": "Sitting",
+            "rule": "verb"
+          }
+        ]
+      },
+      {
+        "text": "_ touch it! It's hot.",
+        "answer": "Don't",
+        "rule": "dont",
+        "wrong": [
+          {
+            "text": "Not",
+            "rule": "dont"
+          },
+          {
+            "text": "No",
+            "rule": "dont"
+          },
+          {
+            "text": "Doesn't",
+            "rule": "dont"
+          }
+        ]
+      },
+      {
+        "text": "I'm hungry. _ eat!",
+        "answer": "Let's",
+        "rule": "lets",
+        "wrong": [
+          {
+            "text": "Let's to",
+            "rule": "lets"
+          },
+          {
+            "text": "We's",
+            "rule": "lets"
+          },
+          {
+            "text": "Lets we",
+            "rule": "lets"
+          }
+        ]
+      },
+      {
+        "text": "Please _ quiet. The baby is asleep.",
+        "answer": "be",
+        "rule": "be",
+        "wrong": [
+          {
+            "text": "are",
+            "rule": "be"
+          },
+          {
+            "text": "is",
+            "rule": "be"
+          },
+          {
+            "text": "do",
+            "rule": "be"
+          }
+        ]
+      },
+      {
+        "text": "_ your books, everybody.",
+        "answer": "Open",
+        "rule": "verb",
+        "wrong": [
+          {
+            "text": "Opens",
+            "rule": "verb"
+          },
+          {
+            "text": "You opens",
+            "rule": "verb"
+          },
+          {
+            "text": "Opening",
+            "rule": "verb"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "It's cold. Let's _ home.",
+        "answer": "go",
+        "rule": "lets",
+        "wrong": [
+          {
+            "text": "to go",
+            "rule": "lets"
+          },
+          {
+            "text": "going",
+            "rule": "lets"
+          },
+          {
+            "text": "goes",
+            "rule": "lets"
+          }
+        ]
+      },
+      {
+        "text": "Don't _ late for school!",
+        "answer": "be",
+        "rule": "be",
+        "wrong": [
+          {
+            "text": "are",
+            "rule": "be"
+          },
+          {
+            "text": "is",
+            "rule": "be"
+          },
+          {
+            "text": "do",
+            "rule": "be"
+          }
+        ]
+      },
+      {
+        "text": "_ an umbrella. It's raining.",
+        "answer": "Take",
+        "rule": "verb",
+        "wrong": [
+          {
+            "text": "Taking",
+            "rule": "verb"
+          },
+          {
+            "text": "Takes",
+            "rule": "verb"
+          },
+          {
+            "text": "To take",
+            "rule": "verb"
+          }
+        ]
+      },
+      {
+        "text": "Don't _. Everything is OK.",
+        "answer": "worry",
+        "rule": "dont",
+        "wrong": [
+          {
+            "text": "to worry",
+            "rule": "dont"
+          },
+          {
+            "text": "worrying",
+            "rule": "dont"
+          },
+          {
+            "text": "worries",
+            "rule": "dont"
+          }
+        ]
+      },
+      {
+        "text": "It's late. Let's _ go out tonight.",
+        "answer": "not",
+        "rule": "not",
+        "wrong": [
+          {
+            "text": "don't",
+            "rule": "not"
+          },
+          {
+            "text": "no",
+            "rule": "not"
+          },
+          {
+            "text": "doesn't",
+            "rule": "not"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "_ a good trip!",
+        "answer": "Have",
+        "rule": "verb",
+        "wrong": [
+          {
+            "text": "Has",
+            "rule": "verb"
+          },
+          {
+            "text": "Be",
+            "rule": "verb"
+          },
+          {
+            "text": "To have",
+            "rule": "verb"
+          }
+        ]
+      },
+      {
+        "text": "Please _ me after ten. I go to bed early.",
+        "answer": "don't call",
+        "rule": "dont",
+        "wrong": [
+          {
+            "text": "no call",
+            "rule": "dont"
+          },
+          {
+            "text": "not call",
+            "rule": "dont"
+          },
+          {
+            "text": "don't calling",
+            "rule": "dont"
+          }
+        ]
+      },
+      {
+        "text": "_ careful! The floor is wet.",
+        "answer": "Be",
+        "rule": "be",
+        "wrong": [
+          {
+            "text": "Do",
+            "rule": "be"
+          },
+          {
+            "text": "Are",
+            "rule": "be"
+          },
+          {
+            "text": "Have",
+            "rule": "be"
+          }
+        ]
+      },
+      {
+        "text": "It's a beautiful day! _ for a walk.",
+        "answer": "Let's go",
+        "rule": "lets",
+        "wrong": [
+          {
+            "text": "Let's to go",
+            "rule": "lets"
+          },
+          {
+            "text": "Let's going",
+            "rule": "lets"
+          },
+          {
+            "text": "Let go",
+            "rule": "lets"
+          }
+        ]
+      },
+      {
+        "text": "_ two eggs and mix well.",
+        "answer": "Add",
+        "rule": "verb",
+        "wrong": [
+          {
+            "text": "Adds",
+            "rule": "verb"
+          },
+          {
+            "text": "Adding",
+            "rule": "verb"
+          },
+          {
+            "text": "You adding",
+            "rule": "verb"
+          }
+        ]
+      }
+    ]
+  ],
+  "change": [
+    [
+      {
+        "task": "negative",
+        "from": "Open the window.",
+        "to": [
+          "Don't open the window.",
+          "Do not open the window."
+        ],
+        "rule": "dont"
+      },
+      {
+        "task": "negative",
+        "from": "Wait for me.",
+        "to": [
+          "Don't wait for me.",
+          "Do not wait for me."
+        ],
+        "rule": "dont"
+      },
+      {
+        "task": "negative",
+        "from": "Be funny.",
+        "to": [
+          "Don't be funny.",
+          "Do not be funny."
+        ],
+        "rule": "be"
+      },
+      {
+        "task": "positive",
+        "from": "Don't come in.",
+        "to": [
+          "Come in."
+        ],
+        "rule": "verb"
+      }
+    ],
+    [
+      {
+        "task": "positive",
+        "from": "Don't turn left.",
+        "to": [
+          "Turn left."
+        ],
+        "rule": "verb"
+      },
+      {
+        "task": "negative",
+        "from": "Let's go by bus.",
+        "to": [
+          "Let's not go by bus."
+        ],
+        "rule": "not"
+      },
+      {
+        "task": "negative",
+        "from": "Buy milk.",
+        "to": [
+          "Don't buy milk.",
+          "Do not buy milk."
+        ],
+        "rule": "dont"
+      },
+      {
+        "task": "positive",
+        "from": "Let's not take a taxi.",
+        "to": [
+          "Let's take a taxi."
+        ],
+        "rule": "lets"
+      }
+    ],
+    [
+      {
+        "task": "negative",
+        "from": "Be nice to him.",
+        "to": [
+          "Don't be nice to him.",
+          "Do not be nice to him."
+        ],
+        "rule": "be"
+      },
+      {
+        "task": "negative",
+        "from": "Let's tell Mom.",
+        "to": [
+          "Let's not tell Mom."
+        ],
+        "rule": "not"
+      },
+      {
+        "task": "positive",
+        "from": "Don't be quiet.",
+        "to": [
+          "Be quiet."
+        ],
+        "rule": "be"
+      },
+      {
+        "task": "negative",
+        "from": "Put the cheese in the bag.",
+        "to": [
+          "Don't put the cheese in the bag.",
+          "Do not put the cheese in the bag."
+        ],
+        "rule": "dont"
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "Not run in the house!",
+        "wrong": "Not",
+        "right": [
+          "Don't",
+          "Do not"
+        ],
+        "rule": "dont"
+      },
+      {
+        "text": "Let's to play chess.",
+        "wrong": "to play",
+        "right": [
+          "play"
+        ],
+        "rule": "lets"
+      },
+      {
+        "text": "Close the window, please.",
+        "rule": "verb"
+      },
+      {
+        "text": "To come here, please.",
+        "wrong": "To come",
+        "right": [
+          "Come"
+        ],
+        "rule": "verb"
+      }
+    ],
+    [
+      {
+        "text": "Don't late!",
+        "wrong": "late",
+        "right": [
+          "be late"
+        ],
+        "rule": "be"
+      },
+      {
+        "text": "Let's have a party!",
+        "rule": "lets"
+      },
+      {
+        "text": "You sit down, please.",
+        "wrong": "You sit",
+        "right": [
+          "Sit"
+        ],
+        "rule": "verb"
+      },
+      {
+        "text": "Please no open the box.",
+        "wrong": "no open",
+        "right": [
+          "don't open",
+          "do not open"
+        ],
+        "rule": "dont"
+      }
+    ],
+    [
+      {
+        "text": "Let's don't go to the beach today.",
+        "wrong": "don't go",
+        "right": [
+          "not go"
+        ],
+        "rule": "not"
+      },
+      {
+        "text": "Don't be afraid of the dog.",
+        "rule": "be"
+      },
+      {
+        "text": "Doesn't forget your keys!",
+        "wrong": "Doesn't",
+        "right": [
+          "Don't",
+          "Do not"
+        ],
+        "rule": "dont"
+      },
+      {
+        "text": "Let's watching TV.",
+        "wrong": "watching",
+        "right": [
+          "watch"
+        ],
+        "rule": "lets"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "Lunch at home",
+        "options": [
+          "let's",
+          "don't",
+          "be",
+          "wash",
+          "sit"
+        ],
+        "lines": [
+          {
+            "text": "— I'm hungry, Mom! — _ have lunch. First, _ your hands.",
+            "gaps": [
+              {
+                "answers": [
+                  "Let's"
+                ],
+                "rule": "lets"
+              },
+              {
+                "answers": [
+                  "wash"
+                ],
+                "rule": "verb"
+              }
+            ]
+          },
+          {
+            "text": "— OK. — Now _ down. _ careful, the soup is hot.",
+            "gaps": [
+              {
+                "answers": [
+                  "sit"
+                ],
+                "rule": "verb"
+              },
+              {
+                "answers": [
+                  "Be"
+                ],
+                "rule": "be"
+              }
+            ]
+          },
+          {
+            "text": "— Can the dog have some? — No! _ give him soup!",
+            "gaps": [
+              {
+                "answers": [
+                  "Don't"
+                ],
+                "rule": "dont"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The way to school",
+        "options": [
+          "go",
+          "turn",
+          "cross",
+          "wait",
+          "don't"
+        ],
+        "lines": [
+          {
+            "text": "_ straight and _ left at the park.",
+            "gaps": [
+              {
+                "answers": [
+                  "Go"
+                ],
+                "rule": "verb"
+              },
+              {
+                "answers": [
+                  "turn",
+                  "go"
+                ],
+                "rule": "verb"
+              }
+            ]
+          },
+          {
+            "text": "_ for the green light and _ the road.",
+            "gaps": [
+              {
+                "answers": [
+                  "Wait"
+                ],
+                "rule": "verb"
+              },
+              {
+                "answers": [
+                  "cross"
+                ],
+                "rule": "verb"
+              }
+            ]
+          },
+          {
+            "text": "_ be late!",
+            "gaps": [
+              {
+                "answers": [
+                  "Don't"
+                ],
+                "rule": "dont"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A day in the park",
+        "options": [
+          "let's",
+          "take",
+          "bring",
+          "don't",
+          "be"
+        ],
+        "lines": [
+          {
+            "text": "— It's sunny! _ go to the park! — Good idea. _ the ball.",
+            "gaps": [
+              {
+                "answers": [
+                  "Let's"
+                ],
+                "rule": "lets"
+              },
+              {
+                "answers": [
+                  "Bring",
+                  "Take"
+                ],
+                "rule": "verb"
+              }
+            ]
+          },
+          {
+            "text": "— And the dog? — Yes, _ him too.",
+            "gaps": [
+              {
+                "answers": [
+                  "take",
+                  "bring"
+                ],
+                "rule": "verb"
+              }
+            ]
+          },
+          {
+            "text": "— OK. — And _ forget your hat. And please, _ careful on the road.",
+            "gaps": [
+              {
+                "answers": [
+                  "don't"
+                ],
+                "rule": "dont"
+              },
+              {
+                "answers": [
+                  "be"
+                ],
+                "rule": "be"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Pancakes",
+        "options": [
+          "mix",
+          "add",
+          "don't",
+          "put",
+          "have"
+        ],
+        "lines": [
+          {
+            "text": "_ two eggs and some flour with a fork.",
+            "gaps": [
+              {
+                "answers": [
+                  "Mix"
+                ],
+                "rule": "verb"
+              }
+            ]
+          },
+          {
+            "text": "_ milk, but _ use too much.",
+            "gaps": [
+              {
+                "answers": [
+                  "Add"
+                ],
+                "rule": "verb"
+              },
+              {
+                "answers": [
+                  "don't"
+                ],
+                "rule": "dont"
+              }
+            ]
+          },
+          {
+            "text": "_ the pancakes on a plate. _ a nice breakfast!",
+            "gaps": [
+              {
+                "answers": [
+                  "Put"
+                ],
+                "rule": "verb"
+              },
+              {
+                "answers": [
+                  "Have"
+                ],
+                "rule": "verb"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Notes on the fridge",
+        "options": [
+          "buy",
+          "call",
+          "don't",
+          "let's",
+          "be"
+        ],
+        "lines": [
+          {
+            "text": "Tom, please _ bread and milk. And _ Grandma, it's her birthday!",
+            "gaps": [
+              {
+                "answers": [
+                  "buy"
+                ],
+                "rule": "verb"
+              },
+              {
+                "answers": [
+                  "call"
+                ],
+                "rule": "verb"
+              }
+            ]
+          },
+          {
+            "text": "_ eat the cake. It's for tonight.",
+            "gaps": [
+              {
+                "answers": [
+                  "Don't"
+                ],
+                "rule": "dont"
+              }
+            ]
+          },
+          {
+            "text": "_ all have dinner together at seven. Please _ on time. Mom",
+            "gaps": [
+              {
+                "answers": [
+                  "Let's"
+                ],
+                "rule": "lets"
+              },
+              {
+                "answers": [
+                  "be"
+                ],
+                "rule": "be"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "On the bus",
+        "options": [
+          "let's not",
+          "let's",
+          "don't",
+          "hold",
+          "be"
+        ],
+        "lines": [
+          {
+            "text": "— The bus is very full. _ stand here, it's a good place. _ my hand.",
+            "gaps": [
+              {
+                "answers": [
+                  "Let's"
+                ],
+                "rule": "lets"
+              },
+              {
+                "answers": [
+                  "Hold"
+                ],
+                "rule": "verb"
+              }
+            ]
+          },
+          {
+            "text": "— Let's sit there! — No, _. An old man wants that seat.",
+            "gaps": [
+              {
+                "answers": [
+                  "let's not"
+                ],
+                "rule": "not"
+              }
+            ]
+          },
+          {
+            "text": "— OK. — _ careful with your bag. _ leave it on the floor.",
+            "gaps": [
+              {
+                "answers": [
+                  "Be"
+                ],
+                "rule": "be"
+              },
+              {
+                "answers": [
+                  "Don't",
+                  "Let's not"
+                ],
+                "rule": "dont"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

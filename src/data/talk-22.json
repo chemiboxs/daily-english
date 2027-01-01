@@ -1,0 +1,237 @@
+[
+  {
+    "id": "6823",
+    "items": [
+      {
+        "english": "You'll never believe",
+        "ukrainian": "ти нізащо не повіриш",
+        "tip": "Так починають цікаву історію: what happened, who I saw.",
+        "meaning": "I want to tell you something surprising.",
+        "wrongMeanings": [
+          "You never trust me.",
+          "I don't believe in stories."
+        ],
+        "choice": {
+          "situation": "You met your favorite singer on the bus. You call a friend.",
+          "line": "Hey! How was your day?",
+          "reply": "You'll never believe who I met on the bus!",
+          "wrongReplies": [
+            "It was boring. Nothing happened.",
+            "I don't know any singers."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Why are you smiling?",
+            "reply": "You'll never believe what happened at work!"
+          },
+          {
+            "line": "How was the trip?",
+            "reply": "You'll never believe how cold it was!",
+            "ukrainian": "Ти нізащо не повіриш, як там було холодно!"
+          },
+          {
+            "line": "You're home early.",
+            "reply": "You'll never believe why!"
+          },
+          {
+            "line": "Any news?",
+            "reply": "You'll never believe who called me today."
+          }
+        ]
+      },
+      {
+        "english": "It turned out",
+        "ukrainian": "виявилося, що",
+        "meaning": "In the end we learned something we didn't expect.",
+        "wrongMeanings": [
+          "We turned to the right.",
+          "We switched it off."
+        ],
+        "choice": {
+          "situation": "You thought your wallet was stolen. Later you found it at home.",
+          "line": "Did the police find your wallet?",
+          "reply": "No. It turned out it was in my other jacket.",
+          "wrongReplies": [
+            "You'll never believe who stole it!",
+            "Yes, they caught the man who stole it."
+          ]
+        },
+        "talks": [
+          {
+            "line": "So who was the strange man?",
+            "reply": "It turned out he was our new neighbor."
+          },
+          {
+            "line": "Did you get lost?",
+            "reply": "Yes, but it turned out we were very close.",
+            "ukrainian": "Так, але виявилося, що ми були зовсім близько."
+          },
+          {
+            "line": "Was the exam hard?",
+            "reply": "No, it turned out to be easy."
+          },
+          {
+            "line": "Why didn't she answer?",
+            "reply": "It turned out she had a new number."
+          }
+        ]
+      },
+      {
+        "english": "The best part was",
+        "ukrainian": "найкраще було; найбільше сподобалося",
+        "meaning": "I liked this more than everything else.",
+        "wrongMeanings": [
+          "It was the largest piece.",
+          "I was the best on the team."
+        ],
+        "choice": {
+          "situation": "You were on a weekend trip. Your friend asks about it. One thing was better than the rest.",
+          "line": "So how was the mountain trip?",
+          "reply": "Great! The best part was breakfast at the top, above the clouds.",
+          "wrongReplies": [
+            "It turned out the trip was next week.",
+            "I missed my bus, so I stayed home."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Did you like the wedding?",
+            "reply": "It was lovely. The best part was the dancing."
+          },
+          {
+            "line": "How was your first day at work?",
+            "reply": "Good! The best part was lunch with the team.",
+            "ukrainian": "Добре! Найкращим був обід з командою."
+          },
+          {
+            "line": "So the hotel was free?",
+            "reply": "Yes, but the best part was the view."
+          },
+          {
+            "line": "Was the concert good?",
+            "reply": "Amazing. The best part was when everybody sang together."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6824",
+    "items": [
+      {
+        "english": "I missed my",
+        "ukrainian": "я запізнився на, я пропустив",
+        "tip": "Далі: flight, train, connection, stop.",
+        "meaning": "I was late for it, or I didn't get off in time.",
+        "wrongMeanings": [
+          "I'm sad because it isn't here.",
+          "I can't find it."
+        ],
+        "choice": {
+          "situation": "Your first plane was late, so the second one left without you. You go to the airline desk.",
+          "line": "Good evening. How can I help?",
+          "reply": "I missed my connection to Paris. Is there another flight tonight?",
+          "wrongReplies": [
+            "My suitcase hasn't arrived.",
+            "How long will it take to fix my car?"
+          ]
+        },
+        "talks": [
+          {
+            "line": "Why are you still at the station?",
+            "reply": "I missed my train."
+          },
+          {
+            "line": "You look lost.",
+            "reply": "I am. I think I missed my stop.",
+            "ukrainian": "Так. Здається, я проїхав свою зупинку."
+          },
+          {
+            "line": "Your ticket is for the morning flight.",
+            "reply": "I know. I missed my flight."
+          },
+          {
+            "line": "Aren't you supposed to be in Rome?",
+            "reply": "I missed my plane, believe it or not."
+          }
+        ]
+      },
+      {
+        "english": "hasn't arrived",
+        "ukrainian": "(ще) не прибув, не прийшов",
+        "tip": "Про багаж, посилку, людину. Часто з yet або still.",
+        "meaning": "It should be here, but it isn't.",
+        "wrongMeanings": [
+          "It came too early.",
+          "It doesn't live here."
+        ],
+        "choice": {
+          "situation": "You are at the airport. Everybody has their bags, but not you.",
+          "line": "Is everything OK?",
+          "reply": "No. My suitcase hasn't arrived.",
+          "wrongReplies": [
+            "I missed my suitcase by two minutes.",
+            "Yes, thanks. I have everything."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Did you get the package?",
+            "reply": "No, it hasn't arrived yet."
+          },
+          {
+            "line": "Can we start?",
+            "reply": "Not yet. Anna hasn't arrived.",
+            "ukrainian": "Ще ні. Анна ще не прийшла."
+          },
+          {
+            "line": "Where's the bus to the city?",
+            "reply": "It hasn't arrived yet. We're all waiting."
+          },
+          {
+            "line": "How's your new couch?",
+            "reply": "It still hasn't arrived!"
+          }
+        ]
+      },
+      {
+        "english": "How long will it take",
+        "ukrainian": "скільки часу це займе?",
+        "meaning": "I want to know how much time we need.",
+        "wrongMeanings": [
+          "How far is it from here?",
+          "How long is this thing in meters?"
+        ],
+        "choice": {
+          "situation": "Your car broke down on a trip. The mechanic says he can fix it.",
+          "line": "Don't worry, I can fix it.",
+          "reply": "Great. How long will it take?",
+          "wrongReplies": [
+            "I missed my train yesterday.",
+            "No, thanks. My car is fine."
+          ]
+        },
+        "talks": [
+          {
+            "line": "We're looking for your bag.",
+            "reply": "Thank you. How long will it take?"
+          },
+          {
+            "line": "I have to check your documents.",
+            "reply": "Sure. How long will it take?",
+            "ukrainian": "Звісно. Скільки часу це займе?"
+          },
+          {
+            "line": "We can send you a new card.",
+            "reply": "How long will it take to get here?"
+          },
+          {
+            "line": "The next ferry is slower.",
+            "reply": "How long will it take?"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,976 @@
+{
+  "id": "adverbs",
+  "title": "Adverbs – quick or quickly",
+  "group": "More",
+  "example": "She is a quick runner. She runs quickly.",
+  "keywords": "adverb adjective well good badly slowly carefully прислівник прикметник як добре повільно",
+  "badge": [
+    "slow",
+    "slowly"
+  ],
+  "explanation": {
+    "gist": "“Quick” tells us about a thing or a person. “Quickly” tells us how someone does it.",
+    "same": {
+      "ukrainian": "Він повільно говорить.",
+      "english": "He speaks {slowly}."
+    },
+    "path": [
+      {
+        "when": "What is it like? Before a thing, or after “be”",
+        "word": "quick, careful",
+        "example": "He is a careful driver."
+      },
+      {
+        "when": "How does he do it?",
+        "word": "quickly, carefully",
+        "example": "He drives carefully."
+      },
+      {
+        "when": "How? Special words",
+        "word": "well, fast, hard",
+        "example": "You swim well."
+      }
+    ],
+    "uses": [
+      {
+        "title": "Most words: add -ly",
+        "examples": [
+          "slow, slowly",
+          "quiet, quietly"
+        ]
+      },
+      {
+        "title": "The y becomes i",
+        "examples": [
+          "easy, easily",
+          "happy, happily"
+        ]
+      },
+      {
+        "title": "Good becomes well",
+        "examples": [
+          "Her English is good.",
+          "She speaks English well."
+        ]
+      },
+      {
+        "title": "No change",
+        "examples": [
+          "a fast car; he drives fast",
+          "a hard job; she works hard"
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "Where does it stand?",
+        "text": "After the verb and its object: She closed the door quietly."
+      },
+      {
+        "title": "Look, feel, taste, smell, sound",
+        "text": "After these verbs say what something is like: The soup tastes good. You look happy."
+      },
+      {
+        "title": "Not every -ly word is like this",
+        "text": "“Friendly” and “lovely” tell us about a person or a thing: a friendly dog."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "She sings beautiful.",
+        "right": "She sings beautifully.",
+        "why": "How does she sing? We need -ly."
+      },
+      {
+        "wrong": "He speaks English good.",
+        "right": "He speaks English well.",
+        "why": "After a verb, “good” becomes “well”."
+      },
+      {
+        "wrong": "He speaks well English.",
+        "right": "He speaks English well.",
+        "why": "The word for “how” stands after the object."
+      },
+      {
+        "wrong": "The soup smells well.",
+        "right": "The soup smells good.",
+        "why": "It tells us about the soup, so “good”."
+      }
+    ],
+    "links": [
+      {
+        "topic": "comparisons",
+        "text": "bigger, more interesting"
+      },
+      {
+        "topic": "word-order",
+        "text": "The order of words"
+      }
+    ]
+  },
+  "rules": {
+    "thing": "It tells us about a person or a thing, so no -ly.",
+    "how": "How does someone do it? Add -ly.",
+    "well": "“Good” is for things and people. “Well” says how someone does it.",
+    "same": "“Fast”, “hard” and “late” do not change.",
+    "sense": "After “look”, “feel”, “taste”, “smell” and “sound” we say what something is like: good, happy.",
+    "place": "The word for “how” stands after the verb and its object.",
+    "spell": "Easy, easily: the y becomes i."
+  },
+  "sort": [
+    {
+      "title": "What is it like, or how?",
+      "baskets": [
+        "What is it like?",
+        "How?"
+      ],
+      "hints": [
+        "It stands with a thing or a person.",
+        "It stands with a verb: run, speak, open."
+      ],
+      "items": [
+        {
+          "text": "a quiet room",
+          "basket": 0
+        },
+        {
+          "text": "a slow bus",
+          "basket": 0
+        },
+        {
+          "text": "a careful driver",
+          "basket": 0
+        },
+        {
+          "text": "an easy test",
+          "basket": 0
+        },
+        {
+          "text": "speak quietly",
+          "basket": 1
+        },
+        {
+          "text": "walk slowly",
+          "basket": 1
+        },
+        {
+          "text": "drive carefully",
+          "basket": 1
+        },
+        {
+          "text": "win easily",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Good or well?",
+      "baskets": [
+        "good",
+        "well"
+      ],
+      "hints": [
+        "It tells us about a thing or a person.",
+        "It tells us how someone does it."
+      ],
+      "items": [
+        {
+          "text": "a _ idea",
+          "basket": 0
+        },
+        {
+          "text": "a _ teacher",
+          "basket": 0
+        },
+        {
+          "text": "The cake is _.",
+          "basket": 0
+        },
+        {
+          "text": "That sounds _!",
+          "basket": 0
+        },
+        {
+          "text": "She sings _.",
+          "basket": 1
+        },
+        {
+          "text": "I didn't sleep _.",
+          "basket": 1
+        },
+        {
+          "text": "He cooks very _.",
+          "basket": 1
+        },
+        {
+          "text": "They play _.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Does it take -ly?",
+      "baskets": [
+        "With -ly",
+        "No -ly"
+      ],
+      "hints": [
+        "How does someone do it?",
+        "About a thing, or a special word."
+      ],
+      "items": [
+        {
+          "text": "She read the letter careful_.",
+          "basket": 0
+        },
+        {
+          "text": "He answered polite_.",
+          "basket": 0
+        },
+        {
+          "text": "Close the door quiet_.",
+          "basket": 0
+        },
+        {
+          "text": "She smiled nervous_.",
+          "basket": 0
+        },
+        {
+          "text": "You look tired_.",
+          "basket": 1
+        },
+        {
+          "text": "Don't drive so fast_.",
+          "basket": 1
+        },
+        {
+          "text": "We worked hard_.",
+          "basket": 1
+        },
+        {
+          "text": "The music is loud_.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "Please listen _.",
+        "answer": "carefully",
+        "rule": "how",
+        "wrong": [
+          {
+            "text": "careful",
+            "rule": "how"
+          },
+          {
+            "text": "carefuly",
+            "rule": "how"
+          },
+          {
+            "text": "care",
+            "rule": "how"
+          }
+        ]
+      },
+      {
+        "text": "He is a _ driver.",
+        "answer": "careful",
+        "rule": "thing",
+        "wrong": [
+          {
+            "text": "carefully",
+            "rule": "thing"
+          },
+          {
+            "text": "careful's",
+            "rule": "thing"
+          },
+          {
+            "text": "care",
+            "rule": "thing"
+          }
+        ]
+      },
+      {
+        "text": "She speaks English very _.",
+        "answer": "well",
+        "rule": "well",
+        "wrong": [
+          {
+            "text": "good",
+            "rule": "well"
+          },
+          {
+            "text": "goodly",
+            "rule": "well"
+          },
+          {
+            "text": "best",
+            "rule": "well"
+          }
+        ]
+      },
+      {
+        "text": "It's an _ question.",
+        "answer": "easy",
+        "rule": "thing",
+        "wrong": [
+          {
+            "text": "easily",
+            "rule": "thing"
+          },
+          {
+            "text": "easyly",
+            "rule": "thing"
+          },
+          {
+            "text": "ease",
+            "rule": "thing"
+          }
+        ]
+      },
+      {
+        "text": "They were _ all day.",
+        "answer": "quiet",
+        "rule": "thing",
+        "wrong": [
+          {
+            "text": "quietly",
+            "rule": "thing"
+          },
+          {
+            "text": "quietness",
+            "rule": "thing"
+          },
+          {
+            "text": "quiets",
+            "rule": "thing"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "He runs very _.",
+        "answer": "fast",
+        "rule": "same",
+        "wrong": [
+          {
+            "text": "fastly",
+            "rule": "same"
+          },
+          {
+            "text": "faster",
+            "rule": "same"
+          },
+          {
+            "text": "a fast",
+            "rule": "same"
+          }
+        ]
+      },
+      {
+        "text": "She smiled _.",
+        "answer": "happily",
+        "rule": "spell",
+        "wrong": [
+          {
+            "text": "happy",
+            "rule": "how"
+          },
+          {
+            "text": "happyly",
+            "rule": "spell"
+          },
+          {
+            "text": "happiness",
+            "rule": "spell"
+          }
+        ]
+      },
+      {
+        "text": "This soup tastes _!",
+        "answer": "good",
+        "rule": "sense",
+        "wrong": [
+          {
+            "text": "well",
+            "rule": "sense"
+          },
+          {
+            "text": "goodly",
+            "rule": "sense"
+          },
+          {
+            "text": "best",
+            "rule": "sense"
+          }
+        ]
+      },
+      {
+        "text": "He _.",
+        "answer": "speaks English well",
+        "rule": "place",
+        "wrong": [
+          {
+            "text": "speaks well English",
+            "rule": "place"
+          },
+          {
+            "text": "well speaks English",
+            "rule": "place"
+          },
+          {
+            "text": "speaks English good",
+            "rule": "well"
+          }
+        ]
+      },
+      {
+        "text": "You look _. What happened?",
+        "answer": "sad",
+        "rule": "sense",
+        "wrong": [
+          {
+            "text": "sadly",
+            "rule": "sense"
+          },
+          {
+            "text": "sadness",
+            "rule": "sense"
+          },
+          {
+            "text": "saddy",
+            "rule": "sense"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "We all worked _ to finish on time.",
+        "answer": "hard",
+        "rule": "same",
+        "wrong": [
+          {
+            "text": "hardly",
+            "rule": "same"
+          },
+          {
+            "text": "harder than",
+            "rule": "same"
+          },
+          {
+            "text": "hardily",
+            "rule": "same"
+          }
+        ]
+      },
+      {
+        "text": "She _.",
+        "answer": "opened the box carefully",
+        "rule": "place",
+        "wrong": [
+          {
+            "text": "opened carefully the box",
+            "rule": "place"
+          },
+          {
+            "text": "opened the box careful",
+            "rule": "how"
+          },
+          {
+            "text": "the box carefully opened",
+            "rule": "place"
+          }
+        ]
+      },
+      {
+        "text": "Your plan sounds _.",
+        "answer": "great",
+        "rule": "sense",
+        "wrong": [
+          {
+            "text": "greatly",
+            "rule": "sense"
+          },
+          {
+            "text": "greater than",
+            "rule": "sense"
+          },
+          {
+            "text": "well",
+            "rule": "sense"
+          }
+        ]
+      },
+      {
+        "text": "He is a good player, but yesterday he played _.",
+        "answer": "badly",
+        "rule": "how",
+        "wrong": [
+          {
+            "text": "bad",
+            "rule": "how"
+          },
+          {
+            "text": "worse than",
+            "rule": "how"
+          },
+          {
+            "text": "the bad",
+            "rule": "how"
+          }
+        ]
+      },
+      {
+        "text": "She answered every question _.",
+        "answer": "easily",
+        "rule": "spell",
+        "wrong": [
+          {
+            "text": "easy",
+            "rule": "spell"
+          },
+          {
+            "text": "easyly",
+            "rule": "spell"
+          },
+          {
+            "text": "ease",
+            "rule": "spell"
+          }
+        ]
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "She dances beautiful.",
+        "wrong": "beautiful",
+        "right": [
+          "beautifully"
+        ],
+        "rule": "how"
+      },
+      {
+        "text": "He plays the guitar very good.",
+        "wrong": "good",
+        "right": [
+          "well"
+        ],
+        "rule": "well"
+      },
+      {
+        "text": "That is a quick answer.",
+        "rule": "thing"
+      },
+      {
+        "text": "He answered me very polite.",
+        "wrong": "polite",
+        "right": [
+          "politely"
+        ],
+        "rule": "how"
+      }
+    ],
+    [
+      {
+        "text": "He drives too fastly.",
+        "wrong": "fastly",
+        "right": [
+          "fast"
+        ],
+        "rule": "same"
+      },
+      {
+        "text": "My sister cooks well.",
+        "rule": "well"
+      },
+      {
+        "text": "It's a really problem.",
+        "wrong": "really",
+        "right": [
+          "real"
+        ],
+        "rule": "thing"
+      },
+      {
+        "text": "The flowers smell beautifully.",
+        "wrong": "beautifully",
+        "right": [
+          "beautiful"
+        ],
+        "rule": "sense"
+      }
+    ],
+    [
+      {
+        "text": "She speaks well French.",
+        "wrong": "speaks well French",
+        "right": [
+          "speaks French well",
+          "speaks good French"
+        ],
+        "rule": "place"
+      },
+      {
+        "text": "I passed the test easy.",
+        "wrong": "easy",
+        "right": [
+          "easily"
+        ],
+        "rule": "spell"
+      },
+      {
+        "text": "You look tired today.",
+        "rule": "sense"
+      },
+      {
+        "text": "She hardly works, so she's always tired.",
+        "wrong": "hardly works",
+        "right": [
+          "works hard"
+        ],
+        "rule": "same"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "The school concert",
+        "lines": [
+          {
+            "text": "Emma is a _ singer. She sings very _.",
+            "gaps": [
+              {
+                "verb": "good",
+                "answers": [
+                  "good"
+                ],
+                "rule": "thing"
+              },
+              {
+                "verb": "good",
+                "answers": [
+                  "well"
+                ],
+                "rule": "well"
+              }
+            ]
+          },
+          {
+            "text": "Jack plays the drums very _.",
+            "gaps": [
+              {
+                "verb": "loud",
+                "answers": [
+                  "loudly",
+                  "loud"
+                ],
+                "rule": "how"
+              }
+            ]
+          },
+          {
+            "text": "At the end Grandma smiled _.",
+            "gaps": [
+              {
+                "verb": "happy",
+                "answers": [
+                  "happily"
+                ],
+                "rule": "spell"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A phone call at night",
+        "lines": [
+          {
+            "text": "— Please speak _. The baby is asleep.",
+            "gaps": [
+              {
+                "verb": "quiet",
+                "answers": [
+                  "quietly"
+                ],
+                "rule": "how"
+              }
+            ]
+          },
+          {
+            "text": "— Sorry! Can you hear me _? — Yes, but you speak so _!",
+            "gaps": [
+              {
+                "verb": "good",
+                "answers": [
+                  "well"
+                ],
+                "rule": "well"
+              },
+              {
+                "verb": "fast",
+                "answers": [
+                  "fast"
+                ],
+                "rule": "same"
+              }
+            ]
+          },
+          {
+            "text": "— OK. I'll tell you everything _.",
+            "gaps": [
+              {
+                "verb": "slow",
+                "answers": [
+                  "slowly"
+                ],
+                "rule": "how"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A driving lesson",
+        "lines": [
+          {
+            "text": "— Was I _ today? — No! You drove very _.",
+            "gaps": [
+              {
+                "verb": "bad",
+                "answers": [
+                  "bad"
+                ],
+                "rule": "thing"
+              },
+              {
+                "verb": "careful",
+                "answers": [
+                  "carefully"
+                ],
+                "rule": "how"
+              }
+            ]
+          },
+          {
+            "text": "— But I parked _. — It's a _ parking lot.",
+            "gaps": [
+              {
+                "verb": "terrible",
+                "answers": [
+                  "terribly"
+                ],
+                "rule": "how"
+              },
+              {
+                "verb": "small",
+                "answers": [
+                  "small"
+                ],
+                "rule": "thing"
+              }
+            ]
+          },
+          {
+            "text": "— So am I ready for the test? — Yes. You will pass it _.",
+            "gaps": [
+              {
+                "verb": "easy",
+                "answers": [
+                  "easily"
+                ],
+                "rule": "spell"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The cake",
+        "lines": [
+          {
+            "text": "The cake looks _ and smells _.",
+            "gaps": [
+              {
+                "verb": "beautiful",
+                "answers": [
+                  "beautiful"
+                ],
+                "rule": "sense"
+              },
+              {
+                "verb": "good",
+                "answers": [
+                  "good"
+                ],
+                "rule": "sense"
+              }
+            ]
+          },
+          {
+            "text": "Dad cut it _.",
+            "gaps": [
+              {
+                "verb": "careful",
+                "answers": [
+                  "carefully"
+                ],
+                "rule": "how"
+              }
+            ]
+          },
+          {
+            "text": "We ate it so _ that there was none for him!",
+            "gaps": [
+              {
+                "verb": "quick",
+                "answers": [
+                  "quickly"
+                ],
+                "rule": "how"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A new job",
+        "lines": [
+          {
+            "text": "— How's the new job? — Great! My boss explains everything _.",
+            "gaps": [
+              {
+                "verb": "clear",
+                "answers": [
+                  "clearly"
+                ],
+                "rule": "how"
+              }
+            ]
+          },
+          {
+            "text": "— And the people? — They're _. They answer all my questions _.",
+            "gaps": [
+              {
+                "verb": "nice",
+                "answers": [
+                  "nice"
+                ],
+                "rule": "thing"
+              },
+              {
+                "verb": "patient",
+                "answers": [
+                  "patiently"
+                ],
+                "rule": "how"
+              }
+            ]
+          },
+          {
+            "text": "— You sound _. — I am. I work _, but I sleep _.",
+            "gaps": [
+              {
+                "verb": "happy",
+                "answers": [
+                  "happy"
+                ],
+                "rule": "sense"
+              },
+              {
+                "verb": "hard",
+                "answers": [
+                  "hard"
+                ],
+                "rule": "same"
+              },
+              {
+                "verb": "good",
+                "answers": [
+                  "well"
+                ],
+                "rule": "well"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Lost in the forest",
+        "lines": [
+          {
+            "text": "It got dark very _, and we felt _.",
+            "gaps": [
+              {
+                "verb": "quick",
+                "answers": [
+                  "quickly"
+                ],
+                "rule": "how"
+              },
+              {
+                "verb": "nervous",
+                "answers": [
+                  "nervous"
+                ],
+                "rule": "sense"
+              }
+            ]
+          },
+          {
+            "text": "Tom looked at the map _ and found the _ path.",
+            "gaps": [
+              {
+                "verb": "careful",
+                "answers": [
+                  "carefully"
+                ],
+                "rule": "how"
+              },
+              {
+                "verb": "right",
+                "answers": [
+                  "right"
+                ],
+                "rule": "thing"
+              }
+            ]
+          },
+          {
+            "text": "We walked _ and got home _.",
+            "gaps": [
+              {
+                "verb": "fast",
+                "answers": [
+                  "fast"
+                ],
+                "rule": "same"
+              },
+              {
+                "verb": "safe",
+                "answers": [
+                  "safely",
+                  "safe"
+                ],
+                "rule": "how"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

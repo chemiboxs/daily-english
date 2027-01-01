@@ -1,0 +1,995 @@
+{
+  "id": "somebody",
+  "title": "Somebody, anything – some-, any-, no-",
+  "group": "More",
+  "example": "Somebody called. Did anybody answer? No, nobody was home.",
+  "keywords": "somebody someone anybody anyone nobody something anything nothing everywhere хтось ніхто щось нічого ніде всюди",
+  "badge": [
+    "some-",
+    "no-"
+  ],
+  "explanation": {
+    "gist": "“Some-” is for “yes” sentences, “any-” is for questions and after “not”, and “no-” already means “not”.",
+    "same": {
+      "ukrainian": "Я нічого не бачу.",
+      "english": "I can't see {anything}."
+    },
+    "path": [
+      {
+        "when": "We don't say who or what",
+        "word": "somebody, something",
+        "example": "Somebody is at the door."
+      },
+      {
+        "when": "A question, or after “not”",
+        "word": "anybody, anything",
+        "example": "I didn't see anybody."
+      },
+      {
+        "when": "Not one person or thing",
+        "word": "nobody, nothing",
+        "example": "Nobody knows."
+      },
+      {
+        "when": "All people or things",
+        "word": "everybody, everything",
+        "example": "Everybody is here."
+      }
+    ],
+    "uses": [
+      {
+        "title": "People: -body or -one, the same",
+        "examples": [
+          "Somebody called you.",
+          "Someone called you."
+        ]
+      },
+      {
+        "title": "Things: -thing",
+        "examples": [
+          "There's something in my shoe.",
+          "Is there anything in the box?"
+        ]
+      },
+      {
+        "title": "Places: -where",
+        "examples": [
+          "Let's go somewhere warm.",
+          "I can't find my keys anywhere."
+        ]
+      },
+      {
+        "title": "A word like “nice” stands after it",
+        "examples": [
+          "I want something cold.",
+          "Did you meet anybody interesting?"
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "Only one “no”",
+        "text": "In Ukrainian we say “ніхто не знає”. In English one “no” is enough: Nobody knows."
+      },
+      {
+        "title": "One person",
+        "text": "“Everybody”, “somebody” and “nobody” take “is” and “has”: Everybody is happy."
+      },
+      {
+        "title": "Offer or ask",
+        "text": "When we offer or ask for something, we use “some-”: Would you like something to eat?"
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Nobody didn't come.",
+        "right": "Nobody came.",
+        "why": "“Nobody” already means “not”."
+      },
+      {
+        "wrong": "I don't know nothing.",
+        "right": "I don't know anything.",
+        "why": "After “don't” we need “any-”."
+      },
+      {
+        "wrong": "Everybody are here.",
+        "right": "Everybody is here.",
+        "why": "“Everybody” takes “is”."
+      },
+      {
+        "wrong": "I want cold something.",
+        "right": "I want something cold.",
+        "why": "“Cold” stands after “something”."
+      }
+    ],
+    "links": [
+      {
+        "topic": "quantity",
+        "text": "some and any"
+      },
+      {
+        "topic": "pronouns",
+        "text": "I, me, my"
+      }
+    ]
+  },
+  "rules": {
+    "some": "In a “yes” sentence we use “some-”.",
+    "any": "In a question and after “not” we use “any-”.",
+    "no": "“Nobody”, “nothing” and “nowhere” already mean “not”. The verb has no “not”.",
+    "every": "“Every-” means all of them.",
+    "is": "These words take “is”, “has” and “knows”, like one person.",
+    "offer": "When we offer something, we use “some-” in the question.",
+    "kind": "-body is for people, -thing is for things, -where is for places.",
+    "after": "Words like “cold” and “nice” stand after “something”."
+  },
+  "sort": [
+    {
+      "title": "Person, or thing?",
+      "baskets": [
+        "A person",
+        "A thing"
+      ],
+      "hints": [
+        "-body, -one",
+        "-thing"
+      ],
+      "items": [
+        {
+          "text": "somebody",
+          "basket": 0
+        },
+        {
+          "text": "everyone",
+          "basket": 0
+        },
+        {
+          "text": "nobody",
+          "basket": 0
+        },
+        {
+          "text": "anyone",
+          "basket": 0
+        },
+        {
+          "text": "something",
+          "basket": 1
+        },
+        {
+          "text": "everything",
+          "basket": 1
+        },
+        {
+          "text": "nothing",
+          "basket": 1
+        },
+        {
+          "text": "anything",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Some- or any-?",
+      "baskets": [
+        "some-",
+        "any-"
+      ],
+      "hints": [
+        "A “yes” sentence.",
+        "A question, or after “not”."
+      ],
+      "items": [
+        {
+          "text": "There's _body at the door.",
+          "basket": 0
+        },
+        {
+          "text": "I have _thing for you.",
+          "basket": 0
+        },
+        {
+          "text": "He lives _where near the sea.",
+          "basket": 0
+        },
+        {
+          "text": "_body left this bag here.",
+          "basket": 0
+        },
+        {
+          "text": "I don't know _body here.",
+          "basket": 1
+        },
+        {
+          "text": "She didn't eat _thing.",
+          "basket": 1
+        },
+        {
+          "text": "I can't hear _thing.",
+          "basket": 1
+        },
+        {
+          "text": "We didn't go _where.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Is the room empty?",
+      "baskets": [
+        "Empty",
+        "Not empty"
+      ],
+      "hints": [
+        "Not one person is there.",
+        "One person or more."
+      ],
+      "items": [
+        {
+          "text": "Nobody is in the room.",
+          "basket": 0
+        },
+        {
+          "text": "There isn't anybody in the room.",
+          "basket": 0
+        },
+        {
+          "text": "No one is there.",
+          "basket": 0
+        },
+        {
+          "text": "Everybody has left the room.",
+          "basket": 0
+        },
+        {
+          "text": "Somebody is in the room.",
+          "basket": 1
+        },
+        {
+          "text": "There's someone in there.",
+          "basket": 1
+        },
+        {
+          "text": "Everybody is in the room.",
+          "basket": 1
+        },
+        {
+          "text": "I can hear somebody in the room.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "_ called you. She didn't say her name.",
+        "answer": "Somebody",
+        "rule": "some",
+        "wrong": [
+          {
+            "text": "Anybody",
+            "rule": "some"
+          },
+          {
+            "text": "Something",
+            "rule": "kind"
+          },
+          {
+            "text": "Somewhere",
+            "rule": "kind"
+          }
+        ]
+      },
+      {
+        "text": "I don't know _ here.",
+        "answer": "anybody",
+        "rule": "any",
+        "wrong": [
+          {
+            "text": "nobody",
+            "rule": "any"
+          },
+          {
+            "text": "somebody",
+            "rule": "any"
+          },
+          {
+            "text": "nothing",
+            "rule": "any"
+          }
+        ]
+      },
+      {
+        "text": "There is _ in the box. It's empty.",
+        "answer": "nothing",
+        "rule": "no",
+        "wrong": [
+          {
+            "text": "anything",
+            "rule": "no"
+          },
+          {
+            "text": "nobody",
+            "rule": "kind"
+          },
+          {
+            "text": "something",
+            "rule": "no"
+          }
+        ]
+      },
+      {
+        "text": "Everybody _ happy today.",
+        "answer": "is",
+        "rule": "is",
+        "wrong": [
+          {
+            "text": "are",
+            "rule": "is"
+          },
+          {
+            "text": "am",
+            "rule": "is"
+          },
+          {
+            "text": "be",
+            "rule": "is"
+          }
+        ]
+      },
+      {
+        "text": "Let's go _ warm.",
+        "answer": "somewhere",
+        "rule": "kind",
+        "wrong": [
+          {
+            "text": "something",
+            "rule": "kind"
+          },
+          {
+            "text": "somebody",
+            "rule": "kind"
+          },
+          {
+            "text": "anybody",
+            "rule": "kind"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "Nobody _ his name.",
+        "answer": "knows",
+        "rule": "no",
+        "wrong": [
+          {
+            "text": "doesn't know",
+            "rule": "no"
+          },
+          {
+            "text": "don't know",
+            "rule": "no"
+          },
+          {
+            "text": "know",
+            "rule": "is"
+          }
+        ]
+      },
+      {
+        "text": "I'm thirsty. I want _.",
+        "answer": "something cold",
+        "rule": "after",
+        "wrong": [
+          {
+            "text": "cold something",
+            "rule": "after"
+          },
+          {
+            "text": "anything cold",
+            "rule": "some"
+          },
+          {
+            "text": "somebody cold",
+            "rule": "kind"
+          }
+        ]
+      },
+      {
+        "text": "Are you hungry? Would you like _ to eat?",
+        "answer": "something",
+        "rule": "offer",
+        "wrong": [
+          {
+            "text": "nothing",
+            "rule": "offer"
+          },
+          {
+            "text": "somebody",
+            "rule": "kind"
+          },
+          {
+            "text": "somewhere",
+            "rule": "kind"
+          }
+        ]
+      },
+      {
+        "text": "I can't find my glasses _!",
+        "answer": "anywhere",
+        "rule": "any",
+        "wrong": [
+          {
+            "text": "nowhere",
+            "rule": "any"
+          },
+          {
+            "text": "somewhere",
+            "rule": "any"
+          },
+          {
+            "text": "anything",
+            "rule": "kind"
+          }
+        ]
+      },
+      {
+        "text": "Did _ see my keys?",
+        "answer": "anybody",
+        "rule": "any",
+        "wrong": [
+          {
+            "text": "everywhere",
+            "rule": "kind"
+          },
+          {
+            "text": "anything",
+            "rule": "kind"
+          },
+          {
+            "text": "anywhere",
+            "rule": "kind"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "We looked for him _, in every room.",
+        "answer": "everywhere",
+        "rule": "every",
+        "wrong": [
+          {
+            "text": "nowhere",
+            "rule": "every"
+          },
+          {
+            "text": "anything",
+            "rule": "kind"
+          },
+          {
+            "text": "everybody",
+            "rule": "kind"
+          }
+        ]
+      },
+      {
+        "text": "It was dark, and I _.",
+        "answer": "couldn't see anything",
+        "rule": "any",
+        "wrong": [
+          {
+            "text": "couldn't see nothing",
+            "rule": "any"
+          },
+          {
+            "text": "could see anything",
+            "rule": "any"
+          },
+          {
+            "text": "couldn't see something",
+            "rule": "any"
+          }
+        ]
+      },
+      {
+        "text": "_ called you today.",
+        "answer": "No one",
+        "rule": "no",
+        "wrong": [
+          {
+            "text": "Anyone",
+            "rule": "no"
+          },
+          {
+            "text": "Not anybody",
+            "rule": "no"
+          },
+          {
+            "text": "Anything",
+            "rule": "kind"
+          }
+        ]
+      },
+      {
+        "text": "The party is great. _ dancing!",
+        "answer": "Everyone is",
+        "rule": "is",
+        "wrong": [
+          {
+            "text": "Everyone are",
+            "rule": "is"
+          },
+          {
+            "text": "Anyone is",
+            "rule": "every"
+          },
+          {
+            "text": "Everything is",
+            "rule": "kind"
+          }
+        ]
+      },
+      {
+        "text": "He told me _, so I was surprised.",
+        "answer": "nothing",
+        "rule": "no",
+        "wrong": [
+          {
+            "text": "anything",
+            "rule": "no"
+          },
+          {
+            "text": "nobody",
+            "rule": "kind"
+          },
+          {
+            "text": "not anything",
+            "rule": "no"
+          }
+        ]
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "I don't want nothing.",
+        "wrong": "don't want nothing",
+        "right": [
+          "don't want anything",
+          "want nothing"
+        ],
+        "rule": "any"
+      },
+      {
+        "text": "Somebody is in the garden.",
+        "rule": "some"
+      },
+      {
+        "text": "Nobody aren't home.",
+        "wrong": "aren't",
+        "right": [
+          "is"
+        ],
+        "rule": "no"
+      },
+      {
+        "text": "Everybody have a ticket.",
+        "wrong": "have",
+        "right": [
+          "has"
+        ],
+        "rule": "is"
+      }
+    ],
+    [
+      {
+        "text": "I want to do fun something.",
+        "wrong": "fun something",
+        "right": [
+          "something fun"
+        ],
+        "rule": "after"
+      },
+      {
+        "text": "There isn't anything in the fridge.",
+        "rule": "any"
+      },
+      {
+        "text": "I have anything for you. Open it!",
+        "wrong": "anything",
+        "right": [
+          "something"
+        ],
+        "rule": "some"
+      },
+      {
+        "text": "She didn't say nothing and left.",
+        "wrong": "didn't say nothing",
+        "right": [
+          "said nothing",
+          "didn't say anything"
+        ],
+        "rule": "no"
+      }
+    ],
+    [
+      {
+        "text": "Nobody didn't help me.",
+        "wrong": "didn't help",
+        "right": [
+          "helped"
+        ],
+        "rule": "no"
+      },
+      {
+        "text": "Would you like something to drink?",
+        "rule": "offer"
+      },
+      {
+        "text": "I can't find my phone nowhere.",
+        "wrong": "nowhere",
+        "right": [
+          "anywhere"
+        ],
+        "rule": "any"
+      },
+      {
+        "text": "Everyone in my class speak two languages.",
+        "wrong": "speak",
+        "right": [
+          "speaks"
+        ],
+        "rule": "is"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "A noise in the night",
+        "options": [
+          "somebody",
+          "nobody",
+          "anybody",
+          "something",
+          "nothing"
+        ],
+        "lines": [
+          {
+            "text": "— Dad, I can hear _ in the kitchen! What is it? — Is _ there? Hello?",
+            "gaps": [
+              {
+                "answers": [
+                  "something"
+                ],
+                "rule": "some"
+              },
+              {
+                "answers": [
+                  "anybody",
+                  "somebody"
+                ],
+                "rule": "any"
+              }
+            ]
+          },
+          {
+            "text": "— Who is it? — _! The kitchen is empty.",
+            "gaps": [
+              {
+                "answers": [
+                  "Nobody"
+                ],
+                "rule": "no"
+              }
+            ]
+          },
+          {
+            "text": "— Look, _ ate the cheese! Who was it? — It wasn't me. I ate _ last night.",
+            "gaps": [
+              {
+                "answers": [
+                  "somebody"
+                ],
+                "rule": "some"
+              },
+              {
+                "answers": [
+                  "nothing"
+                ],
+                "rule": "no"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The empty fridge",
+        "options": [
+          "something",
+          "nothing",
+          "anything",
+          "somebody"
+        ],
+        "lines": [
+          {
+            "text": "— There isn't _ in the fridge. — Really? _ at all?",
+            "gaps": [
+              {
+                "answers": [
+                  "anything"
+                ],
+                "rule": "any"
+              },
+              {
+                "answers": [
+                  "Nothing"
+                ],
+                "rule": "no"
+              }
+            ]
+          },
+          {
+            "text": "— No. I think _ was very hungry.",
+            "gaps": [
+              {
+                "answers": [
+                  "somebody"
+                ],
+                "rule": "some"
+              }
+            ]
+          },
+          {
+            "text": "— Let's go out and buy _.",
+            "gaps": [
+              {
+                "answers": [
+                  "something"
+                ],
+                "rule": "some"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "The first day",
+        "options": [
+          "everybody",
+          "nobody",
+          "anybody",
+          "somebody",
+          "something"
+        ],
+        "lines": [
+          {
+            "text": "It was Jack's first day, and he didn't know _.",
+            "gaps": [
+              {
+                "answers": [
+                  "anybody"
+                ],
+                "rule": "any"
+              }
+            ]
+          },
+          {
+            "text": "At lunch _ sat next to him, and he felt sad. Then _ said, “Hi! Are you new?”",
+            "gaps": [
+              {
+                "answers": [
+                  "nobody"
+                ],
+                "rule": "no"
+              },
+              {
+                "answers": [
+                  "somebody"
+                ],
+                "rule": "some"
+              }
+            ]
+          },
+          {
+            "text": "By Friday _ in the class knew his name. He had _ to tell his mom!",
+            "gaps": [
+              {
+                "answers": [
+                  "everybody"
+                ],
+                "rule": "every"
+              },
+              {
+                "answers": [
+                  "something"
+                ],
+                "rule": "some"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Lost keys",
+        "options": [
+          "everywhere",
+          "anywhere",
+          "somewhere",
+          "nobody",
+          "something"
+        ],
+        "lines": [
+          {
+            "text": "— I can't find my keys _! — Did you look in the car?",
+            "gaps": [
+              {
+                "answers": [
+                  "anywhere"
+                ],
+                "rule": "any"
+              }
+            ]
+          },
+          {
+            "text": "— I looked _: the car, the kitchen, the bathroom. — They must be _.",
+            "gaps": [
+              {
+                "answers": [
+                  "everywhere"
+                ],
+                "rule": "every"
+              },
+              {
+                "answers": [
+                  "somewhere"
+                ],
+                "rule": "some"
+              }
+            ]
+          },
+          {
+            "text": "— Wait. There's _ in my pocket… Please tell _!",
+            "gaps": [
+              {
+                "answers": [
+                  "something"
+                ],
+                "rule": "some"
+              },
+              {
+                "answers": [
+                  "nobody"
+                ],
+                "rule": "no"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Plans for Saturday",
+        "options": [
+          "anything",
+          "something",
+          "somewhere",
+          "nowhere",
+          "everybody"
+        ],
+        "lines": [
+          {
+            "text": "— Are you doing _ on Saturday? — No. Why?",
+            "gaps": [
+              {
+                "answers": [
+                  "anything",
+                  "something"
+                ],
+                "rule": "any"
+              }
+            ]
+          },
+          {
+            "text": "— Let's go _! — In this rain? There's _ to go.",
+            "gaps": [
+              {
+                "answers": [
+                  "somewhere"
+                ],
+                "rule": "some"
+              },
+              {
+                "answers": [
+                  "nowhere"
+                ],
+                "rule": "no"
+              }
+            ]
+          },
+          {
+            "text": "— The museum is open. — But then _ will be there. Let's cook _ at home.",
+            "gaps": [
+              {
+                "answers": [
+                  "everybody"
+                ],
+                "rule": "every"
+              },
+              {
+                "answers": [
+                  "something"
+                ],
+                "rule": "some"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A strange message",
+        "options": [
+          "anyone",
+          "no one",
+          "someone",
+          "nothing",
+          "everything"
+        ],
+        "lines": [
+          {
+            "text": "_ sent me a message: “I know _!”",
+            "gaps": [
+              {
+                "answers": [
+                  "Someone"
+                ],
+                "rule": "some"
+              },
+              {
+                "answers": [
+                  "everything"
+                ],
+                "rule": "every"
+              }
+            ]
+          },
+          {
+            "text": "I asked my friends, but _ knew the number. I didn't tell _ else.",
+            "gaps": [
+              {
+                "answers": [
+                  "no one"
+                ],
+                "rule": "no"
+              },
+              {
+                "answers": [
+                  "anyone"
+                ],
+                "rule": "any"
+              }
+            ]
+          },
+          {
+            "text": "It was my sister. She knew _! She just wanted to scare me.",
+            "gaps": [
+              {
+                "answers": [
+                  "nothing"
+                ],
+                "rule": "no"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

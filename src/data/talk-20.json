@@ -1,0 +1,238 @@
+[
+  {
+    "id": "6819",
+    "items": [
+      {
+        "english": "How much is",
+        "ukrainian": "скільки коштує?",
+        "tip": "Про кілька речей кажемо How much are.",
+        "meaning": "I want to know the price.",
+        "wrongMeanings": [
+          "How many things do you have?",
+          "How big is this?"
+        ],
+        "choice": {
+          "situation": "You like a hat in a shop. You don't see the price.",
+          "line": "Hello! Do you need help?",
+          "reply": "Yes, please. How much is this hat?",
+          "wrongReplies": [
+            "Here you are. Two dollars, please.",
+            "I'd like a cup of tea, please."
+          ]
+        },
+        "talks": [
+          {
+            "line": "We have apples and oranges today.",
+            "reply": "How much is one orange?"
+          },
+          {
+            "line": "This is our new bag.",
+            "reply": "It's nice. How much is it?",
+            "ukrainian": "Гарна. Скільки вона коштує?"
+          },
+          {
+            "line": "Two teas? OK.",
+            "reply": "Thank you. How much is that?"
+          },
+          {
+            "line": "Look, a red bike!",
+            "reply": "Wow! How much is it?"
+          }
+        ]
+      },
+      {
+        "english": "I'd like",
+        "ukrainian": "я хотів би, я хотіла б; мені, будь ласка…",
+        "tip": "I'd like = I would like. Ввічливіше, ніж I want.",
+        "meaning": "I want it, and I say it politely.",
+        "wrongMeanings": [
+          "I like it every day.",
+          "I don't want it."
+        ],
+        "choice": {
+          "situation": "You are in a café. The waiter comes to your table.",
+          "line": "Hello! What can I get you?",
+          "reply": "I'd like a cup of tea, please.",
+          "wrongReplies": [
+            "How much is this table?",
+            "Here you are. This is my table."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Good morning!",
+            "reply": "Good morning. I'd like two rolls, please."
+          },
+          {
+            "line": "Coffee or tea?",
+            "reply": "I'd like a coffee, please.",
+            "ukrainian": "Мені каву, будь ласка."
+          },
+          {
+            "line": "What would you like to eat?",
+            "reply": "I'd like some soup."
+          },
+          {
+            "line": "Anything to drink?",
+            "reply": "Yes, I'd like some water, please."
+          }
+        ]
+      },
+      {
+        "english": "Here you are",
+        "ukrainian": "ось, будь ласка (коли щось даємо)",
+        "tip": "Please у цьому місці не кажемо.",
+        "meaning": "I give you this thing.",
+        "wrongMeanings": [
+          "You are in this place.",
+          "You are late."
+        ],
+        "choice": {
+          "situation": "Anna needs a pen. You have one and give it to her.",
+          "line": "Can I have your pen, please?",
+          "reply": "Sure. Here you are.",
+          "wrongReplies": [
+            "How much is this pen?",
+            "I'd like a pen too, please."
+          ]
+        },
+        "talks": [
+          {
+            "line": "One ticket, please.",
+            "reply": "Here you are."
+          },
+          {
+            "line": "Can I have the salt, please?",
+            "reply": "Sure, here you are.",
+            "ukrainian": "Звісно, ось, будь ласка."
+          },
+          {
+            "line": "Your passport, please.",
+            "reply": "Here you are."
+          },
+          {
+            "line": "I need an umbrella!",
+            "reply": "Here you are. Take mine."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6820",
+    "items": [
+      {
+        "english": "What time is it",
+        "ukrainian": "котра година?",
+        "meaning": "I don't know the time. Please tell me.",
+        "wrongMeanings": [
+          "How long is the lesson?",
+          "What day is it today?"
+        ],
+        "choice": {
+          "situation": "You don't have a watch. You ask a friend.",
+          "line": "Is it late?",
+          "reply": "I don't know. What time is it?",
+          "wrongReplies": [
+            "Are you ready? Let's start.",
+            "Yes, it's a new watch."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Let's play one more game!",
+            "reply": "Wait, what time is it?"
+          },
+          {
+            "line": "We need to go!",
+            "reply": "Why? What time is it?",
+            "ukrainian": "Чому? Котра година?"
+          },
+          {
+            "line": "Good morning! Get up!",
+            "reply": "Mom, what time is it?"
+          },
+          {
+            "line": "I have to call Dad at six.",
+            "reply": "And what time is it now?"
+          }
+        ]
+      },
+      {
+        "english": "Are you ready",
+        "ukrainian": "ти готовий? ви готові?",
+        "meaning": "Can we go or start now?",
+        "wrongMeanings": [
+          "Do you read books?",
+          "Are you tired?"
+        ],
+        "choice": {
+          "situation": "You and Tom want to go out. You wait at the door.",
+          "line": "One minute! Where are my shoes?",
+          "reply": "Here they are. Are you ready now?",
+          "wrongReplies": [
+            "It's ten o'clock. Good night!",
+            "No, thank you. I'm not hungry."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Is it time to go?",
+            "reply": "Yes. Are you ready?"
+          },
+          {
+            "line": "The taxi is here!",
+            "reply": "OK! Are you ready?",
+            "ukrainian": "Добре! Ти готова?"
+          },
+          {
+            "line": "Let's start the lesson.",
+            "reply": "Good. Are you ready, everybody?"
+          },
+          {
+            "line": "I have my bag and my hat.",
+            "reply": "Great! Are you ready to go?"
+          }
+        ]
+      },
+      {
+        "english": "See you tomorrow",
+        "ukrainian": "до завтра",
+        "tip": "Так само: See you on Monday! See you later!",
+        "meaning": "Goodbye. We meet again the next day.",
+        "wrongMeanings": [
+          "I can see you now.",
+          "Tomorrow is a holiday."
+        ],
+        "choice": {
+          "situation": "The lesson is over. You have a lesson with the same teacher the next day.",
+          "line": "Goodbye! That's all for today.",
+          "reply": "Bye! See you tomorrow.",
+          "wrongReplies": [
+            "Are you ready? Let's start!",
+            "Hello! Nice to meet you."
+          ]
+        },
+        "talks": [
+          {
+            "line": "I have to go home now.",
+            "reply": "OK. See you tomorrow!"
+          },
+          {
+            "line": "Thanks for your help today.",
+            "reply": "No problem. See you tomorrow!",
+            "ukrainian": "Нема за що. До завтра!"
+          },
+          {
+            "line": "Good night, Anna.",
+            "reply": "Good night! See you tomorrow."
+          },
+          {
+            "line": "The next lesson is on Tuesday.",
+            "reply": "That's tomorrow! See you tomorrow, then."
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,997 @@
+{
+  "id": "short-messages",
+  "title": "Short messages – invite, thank, say sorry",
+  "group": "Writing and speaking",
+  "example": "Hi Tom! Are you free on Saturday? Love, Anna",
+  "keywords": "email message note invitation thank you sorry sign notice reading writing лист записка запрошення оголошення",
+  "badge": [
+    "Hi Tom!",
+    "Love,"
+  ],
+  "explanation": {
+    "gist": "Say hello, say what you want in one or two sentences, ask a question, and say goodbye.",
+    "same": {
+      "ukrainian": "Дякую за запрошення!",
+      "english": "{Thank you for} the invitation!"
+    },
+    "path": [
+      {
+        "when": "Say hello",
+        "word": "Hi / Hello",
+        "example": "Hi Emma,"
+      },
+      {
+        "when": "Say why you write",
+        "word": "Thank you for… / I'm sorry, but…",
+        "example": "Thank you for the invitation!"
+      },
+      {
+        "when": "Ask or suggest",
+        "word": "Would you like to…? / Can you…?",
+        "example": "Would you like to come?"
+      },
+      {
+        "when": "Say goodbye",
+        "word": "See you… / Love, / Best,",
+        "example": "See you on Friday! Tom"
+      }
+    ],
+    "uses": [
+      {
+        "title": "Invite",
+        "examples": [
+          "Would you like to come to my party on Saturday?",
+          "It starts at six at my house."
+        ]
+      },
+      {
+        "title": "Say yes",
+        "examples": [
+          "I'd love to come! What can I bring?"
+        ]
+      },
+      {
+        "title": "Say no nicely, with a reason",
+        "examples": [
+          "I'd love to, but I'm working that day."
+        ]
+      },
+      {
+        "title": "Signs and notices are short",
+        "examples": [
+          "No dogs = you can't bring a dog.",
+          "Closed on Mondays = it isn't open on Mondays."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "An invitation needs three things",
+        "text": "What? When? Where? Check them before you send it."
+      },
+      {
+        "title": "Thank you for",
+        "text": "After “for” put a thing or a verb with -ing: Thank you for the book. Thank you for helping me."
+      },
+      {
+        "title": "Who reads it?",
+        "text": "“Love,” is for family and close friends. “Best,” is right for everybody."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Thank you for help me.",
+        "right": "Thank you for helping me.",
+        "why": "After “for” the verb takes -ing."
+      },
+      {
+        "wrong": "Do you like to come on Friday?",
+        "right": "Would you like to come on Friday?",
+        "why": "For an invitation say “would you like”."
+      },
+      {
+        "wrong": "I can't come. Bye.",
+        "right": "I'm sorry, I can't come. I have to work.",
+        "why": "Say sorry and give a reason."
+      }
+    ],
+    "links": [
+      {
+        "topic": "about-me",
+        "text": "Write about yourself"
+      },
+      {
+        "topic": "joining",
+        "text": "And, but, because, so"
+      },
+      {
+        "topic": "formal-informal",
+        "text": "Formal or friendly?"
+      }
+    ]
+  },
+  "rules": {
+    "start": "Begin with “Hi” or “Hello” and the name.",
+    "end": "Say goodbye at the end: See you! Love, Best,",
+    "would": "We invite with “Would you like to…?”.",
+    "thank": "After “thank you for” and “sorry for” comes a thing or a verb with -ing.",
+    "sorry": "Say “I'm sorry” and give a reason.",
+    "love": "“I'd love to” says yes. “I'd love to, but…” says no nicely.",
+    "info": "An invitation says what, when and where.",
+    "sign": "A sign has few words. Say it in a full sentence to check what it means.",
+    "ask": "“Can you” or “Could you” asks somebody to do something. “Can I” asks if it's OK."
+  },
+  "sort": [
+    {
+      "title": "Hello or goodbye?",
+      "baskets": [
+        "The beginning",
+        "The end"
+      ],
+      "hints": [
+        "It opens a message.",
+        "It closes a message."
+      ],
+      "items": [
+        {
+          "text": "Hi Anna,",
+          "basket": 0
+        },
+        {
+          "text": "Hello everyone!",
+          "basket": 0
+        },
+        {
+          "text": "Dear Grandma,",
+          "basket": 0
+        },
+        {
+          "text": "Good morning, Tom!",
+          "basket": 0
+        },
+        {
+          "text": "See you soon!",
+          "basket": 1
+        },
+        {
+          "text": "Love, Emma",
+          "basket": 1
+        },
+        {
+          "text": "Best, Jack",
+          "basket": 1
+        },
+        {
+          "text": "Write back soon!",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Yes or no?",
+      "baskets": [
+        "I'm coming",
+        "I'm not coming"
+      ],
+      "hints": [
+        "They say yes.",
+        "They say no, but nicely."
+      ],
+      "items": [
+        {
+          "text": "I'd love to! What can I bring?",
+          "basket": 0
+        },
+        {
+          "text": "Great idea! See you at six.",
+          "basket": 0
+        },
+        {
+          "text": "Thanks, I'll be there.",
+          "basket": 0
+        },
+        {
+          "text": "Yes, please! When does it start?",
+          "basket": 0
+        },
+        {
+          "text": "I'd love to, but I have to work.",
+          "basket": 1
+        },
+        {
+          "text": "I'm sorry, I'm away that week.",
+          "basket": 1
+        },
+        {
+          "text": "Sorry, I can't. Have fun!",
+          "basket": 1
+        },
+        {
+          "text": "Thanks, but I already have plans.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "You can, or you can't?",
+      "baskets": [
+        "You can",
+        "You can't"
+      ],
+      "hints": [
+        "The sign says it's OK.",
+        "The sign says no."
+      ],
+      "items": [
+        {
+          "text": "Free parking",
+          "basket": 0
+        },
+        {
+          "text": "Open every day",
+          "basket": 0
+        },
+        {
+          "text": "Please take one",
+          "basket": 0
+        },
+        {
+          "text": "Dogs welcome",
+          "basket": 0
+        },
+        {
+          "text": "No entry",
+          "basket": 1
+        },
+        {
+          "text": "Keep off the grass",
+          "basket": 1
+        },
+        {
+          "text": "Staff only",
+          "basket": 1
+        },
+        {
+          "text": "No food or drinks",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "_ how are you?",
+        "answer": "Hi Tom,",
+        "rule": "start",
+        "wrong": [
+          {
+            "text": "Goodbye Tom,",
+            "rule": "start"
+          },
+          {
+            "text": "Love, Tom",
+            "rule": "start"
+          },
+          {
+            "text": "Best, Tom",
+            "rule": "start"
+          }
+        ]
+      },
+      {
+        "text": "_ to come to my party?",
+        "answer": "Would you like",
+        "rule": "would",
+        "wrong": [
+          {
+            "text": "Do you like",
+            "rule": "would"
+          },
+          {
+            "text": "Are you like",
+            "rule": "would"
+          },
+          {
+            "text": "Did you like",
+            "rule": "would"
+          }
+        ]
+      },
+      {
+        "text": "Thank you for the _!",
+        "answer": "present",
+        "rule": "thank",
+        "wrong": [
+          {
+            "text": "give",
+            "rule": "thank"
+          },
+          {
+            "text": "to help",
+            "rule": "thank"
+          },
+          {
+            "text": "helped",
+            "rule": "thank"
+          }
+        ]
+      },
+      {
+        "text": "A sign says “Closed on Sundays”. You want to go in on Sunday. You _.",
+        "answer": "can't",
+        "rule": "sign",
+        "wrong": [
+          {
+            "text": "can",
+            "rule": "sign"
+          },
+          {
+            "text": "must",
+            "rule": "sign"
+          },
+          {
+            "text": "should",
+            "rule": "sign"
+          }
+        ]
+      },
+      {
+        "text": "See you on Friday! _",
+        "answer": "Love, Anna",
+        "rule": "end",
+        "wrong": [
+          {
+            "text": "Hi Anna",
+            "rule": "end"
+          },
+          {
+            "text": "Dear Anna",
+            "rule": "end"
+          },
+          {
+            "text": "Hello, Anna",
+            "rule": "end"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "Thank you for _ me yesterday.",
+        "answer": "helping",
+        "rule": "thank",
+        "wrong": [
+          {
+            "text": "help",
+            "rule": "thank"
+          },
+          {
+            "text": "to help",
+            "rule": "thank"
+          },
+          {
+            "text": "helped",
+            "rule": "thank"
+          }
+        ]
+      },
+      {
+        "text": "I'd love to come, _ I have an exam that day.",
+        "answer": "but",
+        "rule": "love",
+        "wrong": [
+          {
+            "text": "so",
+            "rule": "love"
+          },
+          {
+            "text": "because",
+            "rule": "love"
+          },
+          {
+            "text": "or",
+            "rule": "love"
+          }
+        ]
+      },
+      {
+        "text": "_, I can't come. I'm sick.",
+        "answer": "I'm sorry",
+        "rule": "sorry",
+        "wrong": [
+          {
+            "text": "I'm happy",
+            "rule": "sorry"
+          },
+          {
+            "text": "Thank you for",
+            "rule": "sorry"
+          },
+          {
+            "text": "I'd love to",
+            "rule": "sorry"
+          }
+        ]
+      },
+      {
+        "text": "_ buy some bread on your way home, please?",
+        "answer": "Can you",
+        "rule": "ask",
+        "wrong": [
+          {
+            "text": "Would you like",
+            "rule": "ask"
+          },
+          {
+            "text": "Do you",
+            "rule": "ask"
+          },
+          {
+            "text": "Are you",
+            "rule": "ask"
+          }
+        ]
+      },
+      {
+        "text": "The sign on the door says “Push”. You open it _.",
+        "answer": "away from you",
+        "rule": "sign",
+        "wrong": [
+          {
+            "text": "with a key",
+            "rule": "sign"
+          },
+          {
+            "text": "toward you",
+            "rule": "sign"
+          },
+          {
+            "text": "in the evening",
+            "rule": "sign"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "“Party at my house on Saturday!” What is missing? _",
+        "answer": "The time.",
+        "rule": "info",
+        "wrong": [
+          {
+            "text": "The day.",
+            "rule": "info"
+          },
+          {
+            "text": "The place.",
+            "rule": "info"
+          },
+          {
+            "text": "Nothing.",
+            "rule": "info"
+          }
+        ]
+      },
+      {
+        "text": "“Please turn off your phone.” Your phone must be _.",
+        "answer": "off",
+        "rule": "sign",
+        "wrong": [
+          {
+            "text": "on",
+            "rule": "sign"
+          },
+          {
+            "text": "new",
+            "rule": "sign"
+          },
+          {
+            "text": "in your hand",
+            "rule": "sign"
+          }
+        ]
+      },
+      {
+        "text": "Which answer is the nicest? _",
+        "answer": "I'd love to, but I'm away.",
+        "rule": "love",
+        "wrong": [
+          {
+            "text": "No.",
+            "rule": "love"
+          },
+          {
+            "text": "I don't want to.",
+            "rule": "love"
+          },
+          {
+            "text": "I can't.",
+            "rule": "love"
+          }
+        ]
+      },
+      {
+        "text": "A note on the machine says “Out of order”. It _.",
+        "answer": "doesn't work",
+        "rule": "sign",
+        "wrong": [
+          {
+            "text": "is for sale",
+            "rule": "sign"
+          },
+          {
+            "text": "is very clean",
+            "rule": "sign"
+          },
+          {
+            "text": "is free",
+            "rule": "sign"
+          }
+        ]
+      },
+      {
+        "text": "_ send me the address, please?",
+        "answer": "Could you",
+        "rule": "ask",
+        "wrong": [
+          {
+            "text": "Would you like",
+            "rule": "ask"
+          },
+          {
+            "text": "Do you",
+            "rule": "ask"
+          },
+          {
+            "text": "Should you",
+            "rule": "ask"
+          }
+        ]
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "Hi Emma! How are you?",
+        "rule": "start"
+      },
+      {
+        "text": "Thank you for come to my party.",
+        "wrong": "come",
+        "right": [
+          "coming"
+        ],
+        "rule": "thank"
+      },
+      {
+        "text": "Do you like to go to the movies tonight?",
+        "wrong": "Do you like",
+        "right": [
+          "Would you like",
+          "Do you want"
+        ],
+        "rule": "would"
+      },
+      {
+        "text": "I'm sorry, but I can come.",
+        "wrong": "but I can come",
+        "right": [
+          "but I can't come",
+          "I can't come",
+          "but I cannot come",
+          "I cannot come"
+        ],
+        "rule": "sorry"
+      }
+    ],
+    [
+      {
+        "text": "Thanks for the lovely flowers!",
+        "rule": "thank"
+      },
+      {
+        "text": "I like to invite you to dinner on Friday.",
+        "wrong": "I like",
+        "right": [
+          "I'd like",
+          "I would like",
+          "I want",
+          "I'd love",
+          "I would love"
+        ],
+        "rule": "would"
+      },
+      {
+        "text": "Can you to bring some juice?",
+        "wrong": "to bring",
+        "right": [
+          "bring"
+        ],
+        "rule": "ask"
+      },
+      {
+        "text": "Sorry for be late yesterday!",
+        "wrong": "be",
+        "right": [
+          "being"
+        ],
+        "rule": "thank"
+      }
+    ],
+    [
+      {
+        "text": "I'd love to, because I have to work that day.",
+        "wrong": "because",
+        "right": [
+          "but"
+        ],
+        "rule": "love"
+      },
+      {
+        "text": "The party is on Sunday at five, at my house.",
+        "rule": "info"
+      },
+      {
+        "text": "Could you calling me tonight?",
+        "wrong": "calling",
+        "right": [
+          "call"
+        ],
+        "rule": "ask"
+      },
+      {
+        "text": "Thank you for invite us!",
+        "wrong": "invite",
+        "right": [
+          "inviting"
+        ],
+        "rule": "thank"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "An invitation",
+        "options": [
+          "hi",
+          "would",
+          "at",
+          "on",
+          "see you"
+        ],
+        "lines": [
+          {
+            "text": "_ Jack! It's my birthday! _ you like to come to my party?",
+            "gaps": [
+              {
+                "answers": [
+                  "Hi"
+                ],
+                "rule": "start"
+              },
+              {
+                "answers": [
+                  "Would"
+                ],
+                "rule": "would"
+              }
+            ]
+          },
+          {
+            "text": "It's _ Saturday _ five. We'll be in the garden.",
+            "gaps": [
+              {
+                "answers": [
+                  "on"
+                ],
+                "rule": "info"
+              },
+              {
+                "answers": [
+                  "at"
+                ],
+                "rule": "info"
+              }
+            ]
+          },
+          {
+            "text": "_ there! Emma",
+            "gaps": [
+              {
+                "answers": [
+                  "See you"
+                ],
+                "rule": "end"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The answer",
+        "options": [
+          "thank you",
+          "love",
+          "bring",
+          "sorry"
+        ],
+        "lines": [
+          {
+            "text": "Hi Emma! _ for the invitation. I'd _ to come!",
+            "gaps": [
+              {
+                "answers": [
+                  "Thank you"
+                ],
+                "rule": "thank"
+              },
+              {
+                "answers": [
+                  "love"
+                ],
+                "rule": "love"
+              }
+            ]
+          },
+          {
+            "text": "Can I _ my little brother?",
+            "gaps": [
+              {
+                "answers": [
+                  "bring"
+                ],
+                "rule": "ask"
+              }
+            ]
+          },
+          {
+            "text": "He's only three. _ for asking so late! Jack",
+            "gaps": [
+              {
+                "answers": [
+                  "Sorry"
+                ],
+                "rule": "sorry"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Saying no",
+        "options": [
+          "thanks",
+          "but",
+          "because",
+          "sorry",
+          "have"
+        ],
+        "lines": [
+          {
+            "text": "Hi Anna! _ for inviting me to dinner.",
+            "gaps": [
+              {
+                "answers": [
+                  "Thanks"
+                ],
+                "rule": "thank"
+              }
+            ]
+          },
+          {
+            "text": "I'd love to come, _ I can't. I'm _!",
+            "gaps": [
+              {
+                "answers": [
+                  "but"
+                ],
+                "rule": "love"
+              },
+              {
+                "answers": [
+                  "sorry"
+                ],
+                "rule": "sorry"
+              }
+            ]
+          },
+          {
+            "text": "I can't come _ I'm working late. _ a great evening! Tom",
+            "gaps": [
+              {
+                "answers": [
+                  "because"
+                ],
+                "rule": "sorry"
+              },
+              {
+                "answers": [
+                  "Have"
+                ],
+                "rule": "end"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Messages to a neighbor",
+        "options": [
+          "can",
+          "water",
+          "thank you",
+          "sorry",
+          "of course"
+        ],
+        "lines": [
+          {
+            "text": "— Hi! We're away next week. _ you help us? Could you _ our plants?",
+            "gaps": [
+              {
+                "answers": [
+                  "Can"
+                ],
+                "rule": "ask"
+              },
+              {
+                "answers": [
+                  "water"
+                ],
+                "rule": "ask"
+              }
+            ]
+          },
+          {
+            "text": "— _! How often? — Twice is enough. _ so much!",
+            "gaps": [
+              {
+                "answers": [
+                  "Of course"
+                ],
+                "rule": "ask"
+              },
+              {
+                "answers": [
+                  "Thank you"
+                ],
+                "rule": "thank"
+              }
+            ]
+          },
+          {
+            "text": "— _, one question: where's the key?",
+            "gaps": [
+              {
+                "answers": [
+                  "Sorry"
+                ],
+                "rule": "sorry"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A thank-you note",
+        "options": [
+          "dear",
+          "for",
+          "helping",
+          "hope",
+          "best"
+        ],
+        "lines": [
+          {
+            "text": "_ Mrs. Brown,",
+            "gaps": [
+              {
+                "answers": [
+                  "Dear"
+                ],
+                "rule": "start"
+              }
+            ]
+          },
+          {
+            "text": "Thank you _ the books and for _ me with my English.",
+            "gaps": [
+              {
+                "answers": [
+                  "for"
+                ],
+                "rule": "thank"
+              },
+              {
+                "answers": [
+                  "helping"
+                ],
+                "rule": "thank"
+              }
+            ]
+          },
+          {
+            "text": "I passed the exam! I _ to see you soon. _, Anna",
+            "gaps": [
+              {
+                "answers": [
+                  "hope"
+                ],
+                "rule": "end"
+              },
+              {
+                "answers": [
+                  "Best"
+                ],
+                "rule": "end"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A change of plan",
+        "options": [
+          "sorry",
+          "could",
+          "instead",
+          "free",
+          "see you"
+        ],
+        "lines": [
+          {
+            "text": "— Hi Tom, I'm really _, but I can't meet you at six. My train is late. _ we meet at seven _?",
+            "gaps": [
+              {
+                "answers": [
+                  "sorry"
+                ],
+                "rule": "sorry"
+              },
+              {
+                "answers": [
+                  "Could"
+                ],
+                "rule": "ask"
+              },
+              {
+                "answers": [
+                  "instead"
+                ],
+                "rule": "info"
+              }
+            ]
+          },
+          {
+            "text": "— No problem! I'm _ all evening. Same place?",
+            "gaps": [
+              {
+                "answers": [
+                  "free"
+                ],
+                "rule": "info"
+              }
+            ]
+          },
+          {
+            "text": "— Yes, the café near the station. _ there!",
+            "gaps": [
+              {
+                "answers": [
+                  "See you"
+                ],
+                "rule": "end"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

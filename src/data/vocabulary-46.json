@@ -1,0 +1,413 @@
+[
+  {
+    "id": "7535",
+    "ukrainian": "будь ласка (коли просимо)",
+    "english": "please",
+    "phrases": [
+      "Two teas, please.",
+      "A glass of water, please.",
+      "Can you help me, please?",
+      "Come in, please.",
+      "One more, please.",
+      "Please don't run!"
+    ]
+  },
+  {
+    "id": "7536",
+    "ukrainian": "дякую",
+    "english": "thank you",
+    "alternatives": [
+      "thanks"
+    ],
+    "phrases": [
+      "Thank you for the tea.",
+      "No, thank you.",
+      "Thank you, Grandma!",
+      "I want to say thank you.",
+      "Thank you for the flowers.",
+      "It's beautiful, thank you!"
+    ]
+  },
+  {
+    "id": "7537",
+    "ukrainian": "вибач(те) (коли просимо вибачення)",
+    "english": "sorry",
+    "phrases": [
+      "I'm sorry I'm late.",
+      "Sorry, I don't understand.",
+      "I'm so sorry!",
+      "Sorry, what's your name?",
+      "Say sorry to your sister.",
+      "Sorry, we are closed."
+    ]
+  },
+  {
+    "id": "7538",
+    "ukrainian": "перепрошую (щоб звернутися до людини)",
+    "english": "excuse me",
+    "phrases": [
+      "Excuse me, where is the station?",
+      "Excuse me, is this your bag?",
+      "Excuse me, can I ask a question?",
+      "Excuse me, how much is this?",
+      "Excuse me, is this seat taken?",
+      "Excuse me, can you help me?"
+    ]
+  },
+  {
+    "id": "7539",
+    "ukrainian": "ім'я; назва",
+    "english": "name",
+    "phrases": [
+      "My name is Emma.",
+      "Is your name Tom?",
+      "His name is Jack.",
+      "Write your name here.",
+      "That's a beautiful name.",
+      "What's the name of this street?"
+    ]
+  },
+  {
+    "id": "7540",
+    "ukrainian": "прізвище",
+    "english": "last name",
+    "alternatives": [
+      "family name"
+    ],
+    "british": [
+      "surname"
+    ],
+    "phrases": [
+      "My last name is Brown.",
+      "What's your last name?",
+      "How do you spell your last name?",
+      "Please write your last name here.",
+      "We have the same last name.",
+      "Her last name is very long."
+    ]
+  },
+  {
+    "id": "7541",
+    "ukrainian": "число; номер",
+    "english": "number",
+    "phrases": [
+      "What's your phone number?",
+      "My favorite number is seven.",
+      "What number is your house?",
+      "Write the number here.",
+      "This is the wrong number.",
+      "Our room number is twelve."
+    ]
+  },
+  {
+    "id": "7542",
+    "ukrainian": "сорок",
+    "english": "forty",
+    "phrases": [
+      "My dad is forty.",
+      "There are forty people in the room.",
+      "It costs forty dollars.",
+      "We have forty minutes.",
+      "Forty and ten is fifty.",
+      "The bus has forty seats."
+    ]
+  },
+  {
+    "id": "7543",
+    "ukrainian": "шістдесят",
+    "english": "sixty",
+    "phrases": [
+      "I have sixty minutes for lunch.",
+      "My grandma is sixty.",
+      "It costs sixty dollars.",
+      "Sixty people work here.",
+      "The book has sixty pages.",
+      "Thirty and thirty is sixty."
+    ]
+  },
+  {
+    "id": "7544",
+    "ukrainian": "сімдесят",
+    "english": "seventy",
+    "phrases": [
+      "My grandpa is seventy.",
+      "The shoes cost seventy dollars.",
+      "There are seventy houses here.",
+      "Seventy people live here.",
+      "Sixty and ten is seventy.",
+      "I have seventy photos."
+    ]
+  },
+  {
+    "id": "7545",
+    "ukrainian": "вісімдесят",
+    "english": "eighty",
+    "phrases": [
+      "She is eighty and very strong.",
+      "It costs eighty dollars.",
+      "There are eighty rooms in the hotel.",
+      "The book has eighty pages.",
+      "Forty and forty is eighty.",
+      "We need eighty chairs."
+    ]
+  },
+  {
+    "id": "7546",
+    "ukrainian": "дев'яносто",
+    "english": "ninety",
+    "phrases": [
+      "My great-grandmother is ninety.",
+      "A movie is often ninety minutes long.",
+      "It costs ninety dollars.",
+      "There are ninety students here.",
+      "Eighty and ten is ninety.",
+      "We have ninety tickets."
+    ]
+  },
+  {
+    "id": "7547",
+    "ukrainian": "година (рівно, про час)",
+    "english": "o'clock",
+    "phrases": [
+      "It's five o'clock.",
+      "I get up at seven o'clock.",
+      "The lesson starts at nine o'clock.",
+      "Is it ten o'clock already?",
+      "Come at two o'clock.",
+      "We have lunch at one o'clock."
+    ]
+  },
+  {
+    "id": "7548",
+    "ukrainian": "вихідні",
+    "english": "weekend",
+    "phrases": [
+      "I don't work on the weekend.",
+      "Have a nice weekend!",
+      "What do you do on the weekend?",
+      "We go to the park every weekend.",
+      "It's the weekend! Let's sleep.",
+      "See you after the weekend."
+    ]
+  },
+  {
+    "id": "7549",
+    "ukrainian": "сьогодні ввечері",
+    "english": "tonight",
+    "alternatives": [
+      "this evening"
+    ],
+    "phrases": [
+      "What are you doing tonight?",
+      "There's a good movie on TV tonight.",
+      "I'm very tired tonight.",
+      "Let's eat pizza tonight.",
+      "It's very cold tonight.",
+      "Can you call me tonight?"
+    ]
+  },
+  {
+    "id": "7550",
+    "ukrainian": "улюблений",
+    "english": "favorite",
+    "british": [
+      "favourite"
+    ],
+    "phrases": [
+      "Blue is my favorite color.",
+      "What's your favorite food?",
+      "This is my favorite book.",
+      "Winter is her favorite season.",
+      "Who is your favorite singer?",
+      "He is my favorite teacher."
+    ]
+  },
+  {
+    "id": "7551",
+    "ukrainian": "чудовий",
+    "english": "great",
+    "phrases": [
+      "That's a great idea!",
+      "The food is great here.",
+      "We had a great day.",
+      "You look great!",
+      "She is a great cook.",
+      "It's a great game."
+    ]
+  },
+  {
+    "id": "7552",
+    "ukrainian": "радий",
+    "english": "glad",
+    "phrases": [
+      "I'm glad to see you.",
+      "I'm glad you like it.",
+      "We are glad that you are here.",
+      "She is glad it's Friday.",
+      "I'm so glad!",
+      "Are you glad to be home?"
+    ]
+  },
+  {
+    "id": "7553",
+    "ukrainian": "відвідувати",
+    "english": "visit",
+    "phrases": [
+      "We visit Grandma every Sunday.",
+      "I want to visit London.",
+      "Visit us soon!",
+      "They often visit their friends.",
+      "We can visit the museum tomorrow.",
+      "My cousins visit us in summer."
+    ]
+  },
+  {
+    "id": "7554",
+    "ukrainian": "залишатися",
+    "english": "stay",
+    "phrases": [
+      "Let's stay home today.",
+      "Please stay here.",
+      "We can stay in a hotel.",
+      "Stay with me!",
+      "I want to stay in bed.",
+      "You can stay for dinner."
+    ]
+  },
+  {
+    "id": "7555",
+    "ukrainian": "угору, вгорі",
+    "english": "up",
+    "phrases": [
+      "Look up! There's a plane.",
+      "The cat is up in the tree.",
+      "We walk up the hill.",
+      "Put your hands up.",
+      "Go up the stairs.",
+      "The balloon goes up."
+    ]
+  },
+  {
+    "id": "7556",
+    "ukrainian": "униз, внизу",
+    "english": "down",
+    "phrases": [
+      "Don't look down!",
+      "The elevator is going down.",
+      "Put the box down.",
+      "The ball rolls down the hill.",
+      "Come down from the tree!",
+      "Go down the stairs, please."
+    ]
+  },
+  {
+    "id": "7557",
+    "ukrainian": "бабуся й дідусь",
+    "english": "grandparents",
+    "phrases": [
+      "My grandparents live on a farm.",
+      "I love my grandparents.",
+      "We visit our grandparents in summer.",
+      "Her grandparents have a big garden.",
+      "My grandparents are very kind.",
+      "Do your grandparents live near you?"
+    ]
+  },
+  {
+    "id": "7558",
+    "ukrainian": "хлопець (у стосунках)",
+    "english": "boyfriend",
+    "phrases": [
+      "Her boyfriend is tall.",
+      "My boyfriend cooks very well.",
+      "Do you have a boyfriend?",
+      "This is Jack, my boyfriend.",
+      "Anna's boyfriend works in a bank.",
+      "Her boyfriend has a dog."
+    ]
+  },
+  {
+    "id": "7559",
+    "ukrainian": "дівчина (у стосунках)",
+    "english": "girlfriend",
+    "phrases": [
+      "His girlfriend is a nurse.",
+      "My girlfriend lives in Paris.",
+      "Does Tom have a girlfriend?",
+      "This is Emma, my girlfriend.",
+      "His girlfriend plays the guitar.",
+      "My girlfriend likes old movies."
+    ]
+  },
+  {
+    "id": "7560",
+    "ukrainian": "вітальня",
+    "english": "living room",
+    "british": [
+      "sitting room"
+    ],
+    "phrases": [
+      "The TV is in the living room.",
+      "We have a big living room.",
+      "Dad is in the living room.",
+      "There are two chairs in the living room.",
+      "The cat sleeps in the living room.",
+      "Our living room is very warm."
+    ]
+  },
+  {
+    "id": "7561",
+    "ukrainian": "письмовий стіл",
+    "english": "desk",
+    "phrases": [
+      "My laptop is on the desk.",
+      "There is a lamp on my desk.",
+      "I need a new desk.",
+      "Her desk is always clean.",
+      "Your book is under the desk.",
+      "He sits at his desk all day."
+    ]
+  },
+  {
+    "id": "7562",
+    "ukrainian": "таксі",
+    "english": "taxi",
+    "alternatives": [
+      "cab"
+    ],
+    "phrases": [
+      "Let's take a taxi.",
+      "The taxi is here.",
+      "A taxi is expensive here.",
+      "We go home by taxi.",
+      "Where can I find a taxi?",
+      "The taxi driver is very friendly."
+    ]
+  },
+  {
+    "id": "7563",
+    "ukrainian": "кредитна картка",
+    "english": "credit card",
+    "phrases": [
+      "Can I pay by credit card?",
+      "I don't have a credit card.",
+      "Here is my credit card.",
+      "Where is my credit card?",
+      "It's a new credit card.",
+      "Her credit card is in her bag."
+    ]
+  },
+  {
+    "id": "7564",
+    "ukrainian": "вид спорту",
+    "english": "sport",
+    "phrases": [
+      "What's your favorite sport?",
+      "Tennis is a fun sport.",
+      "Football is a popular sport.",
+      "Swimming is a good sport for everyone.",
+      "What sport do you play?",
+      "This sport isn't easy."
+    ]
+  }
+]

@@ -1,0 +1,1026 @@
+{
+  "id": "tell-a-story",
+  "title": "Stories and emails – one day, in the end",
+  "group": "Writing and speaking",
+  "example": "It was getting dark when we heard a strange noise.",
+  "keywords": "story email writing narrative tell experience beginning ending розповідь історія лист написати",
+  "badge": [
+    "One day…",
+    "In the end…"
+  ],
+  "explanation": {
+    "gist": "A good story shows when and where it was, what happened, what went wrong, and how it ended. An email to a friend answers every question.",
+    "same": {
+      "ukrainian": "Одного дня я йшов додому, коли почув дивний звук.",
+      "english": "One day I was walking home {when} I heard a strange sound."
+    },
+    "path": [
+      {
+        "when": "The scene: what was going on",
+        "word": "was doing",
+        "example": "It was raining, and I was waiting for the bus."
+      },
+      {
+        "when": "What happened",
+        "word": "did",
+        "example": "Suddenly a car stopped."
+      },
+      {
+        "when": "What had happened before that",
+        "word": "had done",
+        "example": "I had left my phone at home."
+      },
+      {
+        "when": "The end: how you felt",
+        "word": "in the end",
+        "example": "In the end we all laughed."
+      }
+    ],
+    "uses": [
+      {
+        "title": "Begin",
+        "examples": [
+          "It happened last summer.",
+          "One day…"
+        ]
+      },
+      {
+        "title": "Go on",
+        "examples": [
+          "A few minutes later…",
+          "Suddenly…"
+        ]
+      },
+      {
+        "title": "Email: begin",
+        "examples": [
+          "It was great to hear from you!",
+          "Sorry I haven't written for so long."
+        ]
+      },
+      {
+        "title": "Email: answer and suggest",
+        "examples": [
+          "You asked about the food.",
+          "Why don't we meet at the station?"
+        ]
+      },
+      {
+        "title": "Email: end",
+        "examples": [
+          "I can't wait to see you!",
+          "Write soon!"
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "Plan first",
+        "text": "Write four words: where, what, problem, end. Then write two or three sentences for each."
+      },
+      {
+        "title": "Answer everything",
+        "text": "In an exam the email has questions or notes. Answer each of them, or you lose marks."
+      },
+      {
+        "title": "Show how you felt",
+        "text": "“I was so nervous that I couldn't speak” is better than “It was bad”."
+      },
+      {
+        "title": "Use paragraphs",
+        "text": "One idea, one paragraph. A text in one piece is hard to read."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I walked home when I was hearing a noise.",
+        "right": "I was walking home when I heard a noise.",
+        "why": "The long action takes “was -ing”, the short one takes the past."
+      },
+      {
+        "wrong": "Suddenly the lights go out, and we were scared.",
+        "right": "Suddenly the lights went out, and we were scared.",
+        "why": "Keep the whole story in the past."
+      },
+      {
+        "wrong": "I wait for your answer.",
+        "right": "I look forward to hearing from you. / Write soon!",
+        "why": "This is how we end an email in English."
+      }
+    ],
+    "links": [
+      {
+        "topic": "past-continuous",
+        "text": "I was reading when…"
+      },
+      {
+        "topic": "past-perfect",
+        "text": "It had already started"
+      },
+      {
+        "topic": "formal-informal",
+        "text": "Formal or friendly?"
+      }
+    ]
+  },
+  "rules": {
+    "scene": "The scene: what was going on. “Was” or “were” and -ing.",
+    "event": "The next thing in the story: the simple past.",
+    "before": "It happened before the other thing in the past: “had” and the third form.",
+    "time": "This word leads the reader through time.",
+    "feel": "Say how you felt, and why.",
+    "start": "A friendly email begins with something warm.",
+    "answer": "Answer the question and add one detail.",
+    "suggest": "For ideas: “Why don't we…?”, “How about…?”, “We could…”.",
+    "end": "The ending closes the story or the email."
+  },
+  "sort": [
+    {
+      "title": "Beginning or end?",
+      "baskets": [
+        "The beginning",
+        "The end"
+      ],
+      "hints": [
+        "It sets the scene.",
+        "It closes the story."
+      ],
+      "items": [
+        {
+          "text": "It happened two years ago.",
+          "basket": 0
+        },
+        {
+          "text": "One cold morning I was waiting for a train.",
+          "basket": 0
+        },
+        {
+          "text": "When I was ten, we lived by the sea.",
+          "basket": 0
+        },
+        {
+          "text": "Last summer we rented a small boat.",
+          "basket": 0
+        },
+        {
+          "text": "In the end, we found him asleep in the car.",
+          "basket": 1
+        },
+        {
+          "text": "I'll never forget that day.",
+          "basket": 1
+        },
+        {
+          "text": "We still laugh about it.",
+          "basket": 1
+        },
+        {
+          "text": "Since then I always check my ticket twice.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "The scene or what happened?",
+      "baskets": [
+        "The scene",
+        "What happened"
+      ],
+      "hints": [
+        "It was going on for some time.",
+        "One thing that moves the story on."
+      ],
+      "items": [
+        {
+          "text": "The sun was shining.",
+          "basket": 0
+        },
+        {
+          "text": "People were sitting outside.",
+          "basket": 0
+        },
+        {
+          "text": "A man was playing the guitar.",
+          "basket": 0
+        },
+        {
+          "text": "We were having lunch.",
+          "basket": 0
+        },
+        {
+          "text": "Suddenly it began to rain.",
+          "basket": 1
+        },
+        {
+          "text": "Everybody ran inside.",
+          "basket": 1
+        },
+        {
+          "text": "A waiter dropped a plate.",
+          "basket": 1
+        },
+        {
+          "text": "I saw my old teacher.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "To a friend or to a company?",
+      "baskets": [
+        "To a friend",
+        "To a company"
+      ],
+      "hints": [
+        "Warm, short forms, questions.",
+        "Polite, full forms."
+      ],
+      "items": [
+        {
+          "text": "It was great to hear from you!",
+          "basket": 0
+        },
+        {
+          "text": "Why don't we go camping?",
+          "basket": 0
+        },
+        {
+          "text": "Can't wait to see you!",
+          "basket": 0
+        },
+        {
+          "text": "Say hi to your sister!",
+          "basket": 0
+        },
+        {
+          "text": "I am writing to ask about the course.",
+          "basket": 1
+        },
+        {
+          "text": "Could you please send me the prices?",
+          "basket": 1
+        },
+        {
+          "text": "I look forward to hearing from you.",
+          "basket": 1
+        },
+        {
+          "text": "Thank you for your time.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "I was walking home when I _ a small dog.",
+        "answer": "saw",
+        "rule": "event",
+        "wrong": [
+          {
+            "text": "was seeing",
+            "rule": "event"
+          },
+          {
+            "text": "see",
+            "rule": "event"
+          },
+          {
+            "text": "have seen",
+            "rule": "event"
+          }
+        ]
+      },
+      {
+        "text": "It _, and people were running home.",
+        "answer": "was raining",
+        "rule": "scene",
+        "wrong": [
+          {
+            "text": "rains",
+            "rule": "scene"
+          },
+          {
+            "text": "is raining",
+            "rule": "scene"
+          },
+          {
+            "text": "has rained",
+            "rule": "scene"
+          }
+        ]
+      },
+      {
+        "text": "We were watching a movie when _ the lights went out.",
+        "answer": "suddenly",
+        "rule": "time",
+        "wrong": [
+          {
+            "text": "usually",
+            "rule": "time"
+          },
+          {
+            "text": "tomorrow",
+            "rule": "time"
+          },
+          {
+            "text": "ever",
+            "rule": "time"
+          }
+        ]
+      },
+      {
+        "text": "“Do you like your new school?” The best answer in an email is: _",
+        "answer": "I do! My class is small and friendly.",
+        "rule": "answer",
+        "wrong": [
+          {
+            "text": "It was great to hear from you.",
+            "rule": "answer"
+          },
+          {
+            "text": "Yes.",
+            "rule": "answer"
+          },
+          {
+            "text": "Do you like your school?",
+            "rule": "answer"
+          }
+        ]
+      },
+      {
+        "text": "_ meet at the café at six?",
+        "answer": "Why don't we",
+        "rule": "suggest",
+        "wrong": [
+          {
+            "text": "Why we don't",
+            "rule": "suggest"
+          },
+          {
+            "text": "How about",
+            "rule": "suggest"
+          },
+          {
+            "text": "Why not we",
+            "rule": "suggest"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "When I got to the station, the train _.",
+        "answer": "had already left",
+        "rule": "before",
+        "wrong": [
+          {
+            "text": "already leaves",
+            "rule": "before"
+          },
+          {
+            "text": "has already left",
+            "rule": "before"
+          },
+          {
+            "text": "was already leave",
+            "rule": "before"
+          }
+        ]
+      },
+      {
+        "text": "How about _ to the lake?",
+        "answer": "going",
+        "rule": "suggest",
+        "wrong": [
+          {
+            "text": "go",
+            "rule": "suggest"
+          },
+          {
+            "text": "to go",
+            "rule": "suggest"
+          },
+          {
+            "text": "we going",
+            "rule": "suggest"
+          }
+        ]
+      },
+      {
+        "text": "I was so nervous that _.",
+        "answer": "my hands were shaking",
+        "rule": "feel",
+        "wrong": [
+          {
+            "text": "it was a Monday",
+            "rule": "feel"
+          },
+          {
+            "text": "I was nervous",
+            "rule": "feel"
+          },
+          {
+            "text": "I like Mondays",
+            "rule": "feel"
+          }
+        ]
+      },
+      {
+        "text": "A friendly email can begin with: _",
+        "answer": "It was great to hear from you!",
+        "rule": "start",
+        "wrong": [
+          {
+            "text": "Dear Sir or Madam,",
+            "rule": "start"
+          },
+          {
+            "text": "I look forward to your reply.",
+            "rule": "start"
+          },
+          {
+            "text": "To the manager:",
+            "rule": "start"
+          }
+        ]
+      },
+      {
+        "text": "We waited for an hour. _, a taxi came.",
+        "answer": "In the end",
+        "rule": "time",
+        "wrong": [
+          {
+            "text": "At the end of",
+            "rule": "time"
+          },
+          {
+            "text": "First",
+            "rule": "time"
+          },
+          {
+            "text": "Before",
+            "rule": "time"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "We _ dinner when somebody knocked on the door.",
+        "answer": "were having",
+        "rule": "scene",
+        "wrong": [
+          {
+            "text": "had had",
+            "rule": "scene"
+          },
+          {
+            "text": "have",
+            "rule": "scene"
+          },
+          {
+            "text": "are having",
+            "rule": "scene"
+          }
+        ]
+      },
+      {
+        "text": "I opened my bag and saw that I _ the wrong one.",
+        "answer": "had taken",
+        "rule": "before",
+        "wrong": [
+          {
+            "text": "take",
+            "rule": "before"
+          },
+          {
+            "text": "have taken",
+            "rule": "before"
+          },
+          {
+            "text": "was taking",
+            "rule": "before"
+          }
+        ]
+      },
+      {
+        "text": "Which sentence tells how the writer felt? _",
+        "answer": "I couldn't stop smiling.",
+        "rule": "feel",
+        "wrong": [
+          {
+            "text": "The bus was blue.",
+            "rule": "feel"
+          },
+          {
+            "text": "It was four o'clock.",
+            "rule": "feel"
+          },
+          {
+            "text": "We sat in the third row.",
+            "rule": "feel"
+          }
+        ]
+      },
+      {
+        "text": "Which sentence is a good ending for a story? _",
+        "answer": "I never saw him again, but I still have his hat.",
+        "rule": "end",
+        "wrong": [
+          {
+            "text": "One day I met a strange man.",
+            "rule": "end"
+          },
+          {
+            "text": "He was sitting on a bench.",
+            "rule": "end"
+          },
+          {
+            "text": "Then he took off his hat.",
+            "rule": "end"
+          }
+        ]
+      },
+      {
+        "text": "Your friend asks, “What should I bring?” You answer: _",
+        "answer": "Bring warm clothes because it's cold at night.",
+        "rule": "answer",
+        "wrong": [
+          {
+            "text": "The house has three rooms.",
+            "rule": "answer"
+          },
+          {
+            "text": "See you next week!",
+            "rule": "answer"
+          },
+          {
+            "text": "I bring it.",
+            "rule": "answer"
+          }
+        ]
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "I was reading when the phone was ringing.",
+        "wrong": "was ringing",
+        "right": [
+          "rang",
+          "started ringing"
+        ],
+        "rule": "event"
+      },
+      {
+        "text": "One day we were walking in the forest.",
+        "rule": "scene"
+      },
+      {
+        "text": "Suddenly a big dog runs out of the house and barked at us.",
+        "wrong": "runs",
+        "right": [
+          "ran"
+        ],
+        "rule": "event"
+      },
+      {
+        "text": "Why don't we going to the beach?",
+        "wrong": "going",
+        "right": [
+          "go"
+        ],
+        "rule": "suggest"
+      }
+    ],
+    [
+      {
+        "text": "When we arrived, the movie has already started.",
+        "wrong": "has",
+        "right": [
+          "had"
+        ],
+        "rule": "before"
+      },
+      {
+        "text": "It was great to heard from you!",
+        "wrong": "heard",
+        "right": [
+          "hear"
+        ],
+        "rule": "start"
+      },
+      {
+        "text": "We could meet on Friday after work.",
+        "rule": "suggest"
+      },
+      {
+        "text": "It snows when we left the house yesterday.",
+        "wrong": "snows",
+        "right": [
+          "was snowing",
+          "snowed"
+        ],
+        "rule": "scene"
+      }
+    ],
+    [
+      {
+        "text": "I was so tired that I fell asleep on the bus.",
+        "rule": "feel"
+      },
+      {
+        "text": "I can't wait seeing you!",
+        "wrong": "can't wait seeing",
+        "right": [
+          "can't wait to see",
+          "look forward to seeing",
+          "am looking forward to seeing"
+        ],
+        "rule": "end"
+      },
+      {
+        "text": "I ran back, but somebody has taken my bag.",
+        "wrong": "has",
+        "right": [
+          "had"
+        ],
+        "rule": "before"
+      },
+      {
+        "text": "How about to go by train?",
+        "wrong": "to go",
+        "right": [
+          "going",
+          "we go"
+        ],
+        "rule": "suggest"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "The wrong suitcase",
+        "lines": [
+          {
+            "text": "Last summer I flew to Rome. Everybody _ for their bags when I saw my blue suitcase.",
+            "gaps": [
+              {
+                "verb": "wait",
+                "answers": [
+                  "was waiting"
+                ],
+                "rule": "scene"
+              }
+            ]
+          },
+          {
+            "text": "I took it and _ to the hotel.",
+            "gaps": [
+              {
+                "verb": "go",
+                "answers": [
+                  "went"
+                ],
+                "rule": "event"
+              }
+            ]
+          },
+          {
+            "text": "When I opened it, I saw ten pairs of children's shoes. I _ the wrong suitcase!",
+            "gaps": [
+              {
+                "verb": "take",
+                "answers": [
+                  "had taken",
+                  "took"
+                ],
+                "rule": "before"
+              }
+            ]
+          },
+          {
+            "text": "In the end, I _ the owner. We still send each other postcards.",
+            "gaps": [
+              {
+                "verb": "find",
+                "answers": [
+                  "found"
+                ],
+                "rule": "event"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Hi Emma!",
+        "options": [
+          "hear",
+          "why don't",
+          "how about",
+          "wait",
+          "because"
+        ],
+        "lines": [
+          {
+            "text": "Hi Emma! It was great to _ from you!",
+            "gaps": [
+              {
+                "answers": [
+                  "hear"
+                ],
+                "rule": "start"
+              }
+            ]
+          },
+          {
+            "text": "You asked about July. It's the best time to come, _ the sea is warm.",
+            "gaps": [
+              {
+                "answers": [
+                  "because"
+                ],
+                "rule": "answer"
+              }
+            ]
+          },
+          {
+            "text": "_ you stay with us for a week? And _ going to the mountains for a day?",
+            "gaps": [
+              {
+                "answers": [
+                  "Why don't"
+                ],
+                "rule": "suggest"
+              },
+              {
+                "answers": [
+                  "how about"
+                ],
+                "rule": "suggest"
+              }
+            ]
+          },
+          {
+            "text": "I can't _ to see you! Anna",
+            "gaps": [
+              {
+                "answers": [
+                  "wait"
+                ],
+                "rule": "end"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "The surprise party",
+        "lines": [
+          {
+            "text": "— How was your birthday? — Strange! When I _ home, the house was dark.",
+            "gaps": [
+              {
+                "verb": "get",
+                "answers": [
+                  "got"
+                ],
+                "rule": "event"
+              }
+            ]
+          },
+          {
+            "text": "— Was nobody there? — I thought everybody _ my birthday.",
+            "gaps": [
+              {
+                "verb": "forget",
+                "answers": [
+                  "had forgotten",
+                  "forgot"
+                ],
+                "rule": "before"
+              }
+            ]
+          },
+          {
+            "text": "— Oh no! — Then I could hear that somebody _ quietly in the kitchen!",
+            "gaps": [
+              {
+                "verb": "laugh",
+                "answers": [
+                  "was laughing"
+                ],
+                "rule": "scene"
+              }
+            ]
+          },
+          {
+            "text": "— Ah, so they _ there all that time! — All twenty of them. I was so happy that I _.",
+            "gaps": [
+              {
+                "verb": "hide",
+                "answers": [
+                  "were hiding",
+                  "had been hiding"
+                ],
+                "rule": "scene"
+              },
+              {
+                "verb": "cry",
+                "answers": [
+                  "cried",
+                  "was crying"
+                ],
+                "rule": "event"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "An email about a trip",
+        "options": [
+          "sorry",
+          "asked",
+          "brought",
+          "lost",
+          "in the end",
+          "suddenly"
+        ],
+        "lines": [
+          {
+            "text": "Hi Jack! _ I haven't written for so long.",
+            "gaps": [
+              {
+                "answers": [
+                  "Sorry"
+                ],
+                "rule": "start"
+              }
+            ]
+          },
+          {
+            "text": "You _ about our camping trip. The first day was perfect. Then, _, a storm began, and we _ our tent!",
+            "gaps": [
+              {
+                "answers": [
+                  "asked"
+                ],
+                "rule": "answer"
+              },
+              {
+                "answers": [
+                  "suddenly"
+                ],
+                "rule": "time"
+              },
+              {
+                "answers": [
+                  "lost"
+                ],
+                "rule": "event"
+              }
+            ]
+          },
+          {
+            "text": "_, we slept in the car. Luckily, Tom had _ enough chocolate for everybody.",
+            "gaps": [
+              {
+                "answers": [
+                  "In the end"
+                ],
+                "rule": "time"
+              },
+              {
+                "answers": [
+                  "brought"
+                ],
+                "rule": "before"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "The last train",
+        "lines": [
+          {
+            "text": "It was almost midnight. I _ to the station when it began to rain.",
+            "gaps": [
+              {
+                "verb": "run",
+                "answers": [
+                  "was running"
+                ],
+                "rule": "scene"
+              }
+            ]
+          },
+          {
+            "text": "When I got there, the platform was empty. The last train _.",
+            "gaps": [
+              {
+                "verb": "leave",
+                "answers": [
+                  "had left",
+                  "had just left",
+                  "had already left"
+                ],
+                "rule": "before"
+              }
+            ]
+          },
+          {
+            "text": "I _ on a bench when an old man came up to me. “My son is driving to London,” he _. “Come with us.”",
+            "gaps": [
+              {
+                "verb": "sit",
+                "answers": [
+                  "was sitting"
+                ],
+                "rule": "scene"
+              },
+              {
+                "verb": "say",
+                "answers": [
+                  "said"
+                ],
+                "rule": "event"
+              }
+            ]
+          },
+          {
+            "text": "We sang all the way. I'll never forget that night.",
+            "gaps": []
+          }
+        ]
+      },
+      {
+        "title": "Planning by email",
+        "options": [
+          "why don't",
+          "answer",
+          "how about",
+          "looking",
+          "let me know"
+        ],
+        "lines": [
+          {
+            "text": "Hi Tom! Thanks for your email. Here's the _ to your question: yes, I'm free that weekend!",
+            "gaps": [
+              {
+                "answers": [
+                  "answer"
+                ],
+                "rule": "answer"
+              }
+            ]
+          },
+          {
+            "text": "_ we rent bikes? Or, if the weather is bad, _ visiting the science museum?",
+            "gaps": [
+              {
+                "answers": [
+                  "Why don't"
+                ],
+                "rule": "suggest"
+              },
+              {
+                "answers": [
+                  "how about"
+                ],
+                "rule": "suggest"
+              }
+            ]
+          },
+          {
+            "text": "_ what you think. I'm _ forward to it! Emma",
+            "gaps": [
+              {
+                "answers": [
+                  "Let me know"
+                ],
+                "rule": "end"
+              },
+              {
+                "answers": [
+                  "looking"
+                ],
+                "rule": "end"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

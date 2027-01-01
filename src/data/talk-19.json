@@ -1,0 +1,239 @@
+[
+  {
+    "id": "6817",
+    "items": [
+      {
+        "english": "Nice to meet you",
+        "ukrainian": "приємно познайомитися",
+        "tip": "Кажемо, коли бачимо людину вперше.",
+        "meaning": "I see you for the first time, and I'm happy.",
+        "wrongMeanings": [
+          "We are old friends.",
+          "I want to go home now."
+        ],
+        "choice": {
+          "situation": "You see Emma for the first time. She tells you her name.",
+          "line": "Hi, I'm Emma.",
+          "reply": "Hi, Emma! Nice to meet you. I'm Jack.",
+          "wrongReplies": [
+            "This is my bag, Emma.",
+            "I'm fine, thanks. And you?"
+          ]
+        },
+        "talks": [
+          {
+            "line": "Hello, my name is Tom.",
+            "reply": "Hi, Tom. Nice to meet you!"
+          },
+          {
+            "line": "This is my sister Anna.",
+            "reply": "Hi, Anna! Nice to meet you.",
+            "ukrainian": "Привіт, Анно! Приємно познайомитися."
+          },
+          {
+            "line": "I'm your new teacher.",
+            "reply": "Nice to meet you. My name is Jack."
+          },
+          {
+            "line": "Mom, this is my friend Emma.",
+            "reply": "Hello, Emma. Nice to meet you!"
+          }
+        ]
+      },
+      {
+        "english": "And you",
+        "ukrainian": "а ти? а ви?",
+        "tip": "Відповідаємо і ставимо те саме запитання.",
+        "meaning": "I ask you the same question.",
+        "wrongMeanings": [
+          "You and I are here.",
+          "I like you."
+        ],
+        "choice": {
+          "situation": "Somebody asks how you are. You answer and ask the same question.",
+          "line": "How are you?",
+          "reply": "I'm fine, thanks. And you?",
+          "wrongReplies": [
+            "This is my friend. He is tall.",
+            "Nice to meet you. Bye!"
+          ]
+        },
+        "talks": [
+          {
+            "line": "What's your name?",
+            "reply": "I'm Tom. And you?"
+          },
+          {
+            "line": "Where are you from?",
+            "reply": "I'm from Paris. And you?",
+            "ukrainian": "Я з Парижа. А ти?"
+          },
+          {
+            "line": "Do you like music?",
+            "reply": "Yes, I love it. And you?"
+          },
+          {
+            "line": "How old are you?",
+            "reply": "I'm ten. And you?"
+          }
+        ]
+      },
+      {
+        "english": "This is my friend",
+        "ukrainian": "це мій друг, це моя подруга",
+        "tip": "Так ми знайомимо людей. He is чи she is тут не кажемо.",
+        "meaning": "I want you to know this person.",
+        "wrongMeanings": [
+          "I have a lot of friends.",
+          "My friend is at home."
+        ],
+        "choice": {
+          "situation": "You are in the park with Tom. You meet Anna. She doesn't know Tom.",
+          "line": "Hi! Who is this?",
+          "reply": "Anna, this is my friend Tom.",
+          "wrongReplies": [
+            "I'm fine, thanks. And you?",
+            "Yes, I like the park."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Who is this boy?",
+            "reply": "This is my friend Jack."
+          },
+          {
+            "line": "Hi! Is she with you?",
+            "reply": "Yes, this is my friend Emma.",
+            "ukrainian": "Так, це моя подруга Емма."
+          },
+          {
+            "line": "Hello! And who are you?",
+            "reply": "Mom, this is my friend Tom."
+          },
+          {
+            "line": "Who is the girl in the photo?",
+            "reply": "This is my friend Anna. She lives in Rome."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6818",
+    "items": [
+      {
+        "english": "I don't understand",
+        "ukrainian": "я не розумію",
+        "meaning": "This is not clear to me.",
+        "wrongMeanings": [
+          "I don't like you.",
+          "I don't know this person."
+        ],
+        "choice": {
+          "situation": "A man speaks to you very fast, and you don't know these words.",
+          "line": "Turn left here, then go straight!",
+          "reply": "Sorry, I don't understand.",
+          "wrongReplies": [
+            "Yes, I like this street.",
+            "Nice to meet you. I'm Tom."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Please fill in this form.",
+            "reply": "Sorry, I don't understand."
+          },
+          {
+            "line": "Read this, please.",
+            "reply": "I don't understand this word.",
+            "ukrainian": "Я не розумію цього слова."
+          },
+          {
+            "line": "Is the exercise OK?",
+            "reply": "No, I don't understand it."
+          },
+          {
+            "line": "Do you know what he wants?",
+            "reply": "No, I don't understand him."
+          }
+        ]
+      },
+      {
+        "english": "What does it mean",
+        "ukrainian": "що це означає?",
+        "tip": "Після does дієслово без -s: mean, не means.",
+        "meaning": "I don't know this word. Please explain it.",
+        "wrongMeanings": [
+          "How do you write this word?",
+          "Where is the dictionary?"
+        ],
+        "choice": {
+          "situation": "You see a new word on a door. You ask your friend.",
+          "line": "Look, this door says “Exit”.",
+          "reply": "What does it mean?",
+          "wrongReplies": [
+            "It's ten o'clock.",
+            "No, thank you. I'm not hungry."
+          ]
+        },
+        "talks": [
+          {
+            "line": "The sign says “Closed”.",
+            "reply": "I can read it, but what does it mean?"
+          },
+          {
+            "line": "This word is “soup”.",
+            "reply": "Soup? What does it mean?",
+            "ukrainian": "Soup? Що це означає?"
+          },
+          {
+            "line": "She says “See you!”.",
+            "reply": "She says it every day. What does it mean?"
+          },
+          {
+            "line": "“Sale” is a good word!",
+            "reply": "Why? What does it mean?"
+          }
+        ]
+      },
+      {
+        "english": "Can you say it again",
+        "ukrainian": "можеш повторити? можете повторити?",
+        "tip": "З please ще ввічливіше.",
+        "meaning": "I didn't hear you well. Please repeat.",
+        "wrongMeanings": [
+          "Can you be quiet?",
+          "Can you write it down?"
+        ],
+        "choice": {
+          "situation": "It's loud in the café. You don't hear the number.",
+          "line": "It's twelve dollars.",
+          "reply": "Sorry, can you say it again?",
+          "wrongReplies": [
+            "It's twelve o'clock, thank you.",
+            "I'm from Rome. And you?"
+          ]
+        },
+        "talks": [
+          {
+            "line": "My name is Anna Brown.",
+            "reply": "Can you say it again, please?"
+          },
+          {
+            "line": "My number is 555-0142.",
+            "reply": "Sorry, can you say it again?",
+            "ukrainian": "Вибач, можеш повторити?"
+          },
+          {
+            "line": "The bus leaves at ten past nine.",
+            "reply": "Can you say it again? It's loud here."
+          },
+          {
+            "line": "It's in room fifteen.",
+            "reply": "Fifteen or fifty? Can you say it again?"
+          }
+        ]
+      }
+    ]
+  }
+]

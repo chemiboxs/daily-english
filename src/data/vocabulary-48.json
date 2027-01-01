@@ -1,0 +1,396 @@
+[
+  {
+    "id": "7593",
+    "ukrainian": "пошта (відділення)",
+    "english": "post office",
+    "phrases": [
+      "The post office is next to the bank.",
+      "I need to go to the post office.",
+      "The post office closes at five.",
+      "She works at the post office.",
+      "Is there a post office near here?",
+      "He sent the box from the post office."
+    ]
+  },
+  {
+    "id": "7594",
+    "ukrainian": "автобусна зупинка",
+    "english": "bus stop",
+    "phrases": [
+      "Where is the nearest bus stop?",
+      "I met her at the bus stop.",
+      "The bus stop is across the street.",
+      "We waited at the bus stop for an hour.",
+      "There's a bus stop in front of our house.",
+      "Walk to the bus stop and turn left."
+    ]
+  },
+  {
+    "id": "7595",
+    "ukrainian": "у центрі міста; у центр міста",
+    "english": "downtown",
+    "phrases": [
+      "We live downtown.",
+      "Let's go downtown tonight.",
+      "Parking downtown is expensive.",
+      "My office is downtown.",
+      "They opened a new store downtown.",
+      "This bus goes downtown."
+    ]
+  },
+  {
+    "id": "7596",
+    "ukrainian": "стоянка, паркінг",
+    "english": "parking lot",
+    "british": [
+      "car park"
+    ],
+    "phrases": [
+      "The parking lot is full.",
+      "Our car is in the parking lot.",
+      "The hotel has a free parking lot.",
+      "I can't find the car in this huge parking lot.",
+      "Meet me in the parking lot.",
+      "The parking lot is behind the store."
+    ]
+  },
+  {
+    "id": "7597",
+    "ukrainian": "тротуар",
+    "english": "sidewalk",
+    "british": [
+      "pavement"
+    ],
+    "phrases": [
+      "Walk on the sidewalk, not in the street.",
+      "There's ice on the sidewalk.",
+      "He left his bike on the sidewalk.",
+      "The sidewalk is very narrow here.",
+      "The kids drew on the sidewalk with chalk.",
+      "Cars can't park on the sidewalk."
+    ]
+  },
+  {
+    "id": "7598",
+    "ukrainian": "поліційний відділок",
+    "english": "police station",
+    "phrases": [
+      "Where is the police station?",
+      "He took the wallet to the police station.",
+      "The police station is open all night.",
+      "We went to the police station after the accident.",
+      "There's a police station on this street.",
+      "She called from the police station."
+    ]
+  },
+  {
+    "id": "7599",
+    "ukrainian": "нагорі, нагору (поверхом вище)",
+    "english": "upstairs",
+    "phrases": [
+      "The bedrooms are upstairs.",
+      "She went upstairs to sleep.",
+      "Who lives upstairs?",
+      "I left my phone upstairs.",
+      "Can you carry this upstairs?",
+      "I can hear music upstairs."
+    ]
+  },
+  {
+    "id": "7600",
+    "ukrainian": "внизу, вниз (поверхом нижче)",
+    "english": "downstairs",
+    "phrases": [
+      "The kitchen is downstairs.",
+      "Come downstairs, dinner is ready!",
+      "There's a café downstairs.",
+      "I heard a noise downstairs.",
+      "He ran downstairs to open the door.",
+      "My parents sleep downstairs."
+    ]
+  },
+  {
+    "id": "7601",
+    "ukrainian": "шафа (для посуду, продуктів)",
+    "english": "cupboard",
+    "alternatives": [
+      "cabinet"
+    ],
+    "phrases": [
+      "The cups are in the cupboard.",
+      "There's some rice in the cupboard.",
+      "Close the cupboard, please.",
+      "The cupboard is empty.",
+      "The mugs are in the top cupboard.",
+      "She put the plates back in the cupboard."
+    ]
+  },
+  {
+    "id": "7602",
+    "ukrainian": "плита (кухонна)",
+    "english": "stove",
+    "british": [
+      "cooker"
+    ],
+    "phrases": [
+      "The soup is on the stove.",
+      "Turn off the stove!",
+      "Don't touch the stove, it's hot.",
+      "We have a gas stove.",
+      "He put the pan on the stove.",
+      "The stove isn't working."
+    ]
+  },
+  {
+    "id": "7603",
+    "ukrainian": "пральна машина",
+    "english": "washing machine",
+    "alternatives": [
+      "washer"
+    ],
+    "phrases": [
+      "The washing machine is broken.",
+      "Put your socks in the washing machine.",
+      "We need a new washing machine.",
+      "How do I turn on the washing machine?",
+      "The washing machine is in the bathroom.",
+      "I found a coin in the washing machine."
+    ]
+  },
+  {
+    "id": "7604",
+    "ukrainian": "морозилка",
+    "english": "freezer",
+    "phrases": [
+      "There's ice cream in the freezer.",
+      "Put the fish in the freezer.",
+      "The freezer is full.",
+      "Close the freezer, please.",
+      "Take the bread out of the freezer.",
+      "We have a big freezer in the garage."
+    ]
+  },
+  {
+    "id": "7605",
+    "ukrainian": "балкон",
+    "english": "balcony",
+    "phrases": [
+      "We have breakfast on the balcony.",
+      "The room has a balcony.",
+      "There are flowers on the balcony.",
+      "You can see the sea from the balcony.",
+      "The cat likes to sit on the balcony.",
+      "Our balcony is small but sunny."
+    ]
+  },
+  {
+    "id": "7606",
+    "ukrainian": "гараж",
+    "english": "garage",
+    "phrases": [
+      "The car is in the garage.",
+      "He works in his garage every weekend.",
+      "There's an old bike in the garage.",
+      "We keep our tools in the garage.",
+      "The garage door is open.",
+      "They turned the garage into a bedroom."
+    ]
+  },
+  {
+    "id": "7607",
+    "ukrainian": "вузький",
+    "english": "narrow",
+    "phrases": [
+      "The street is very narrow.",
+      "We walked down a narrow path.",
+      "The bed is too narrow for two.",
+      "The stairs are old and narrow.",
+      "The river is narrow here.",
+      "This door is too narrow for the couch."
+    ]
+  },
+  {
+    "id": "7608",
+    "ukrainian": "широкий",
+    "english": "wide",
+    "phrases": [
+      "The river is very wide.",
+      "It's a long, wide beach.",
+      "How wide is the table?",
+      "The road is wide enough for two trucks.",
+      "The table is one meter wide.",
+      "She gave me a wide smile."
+    ]
+  },
+  {
+    "id": "7609",
+    "ukrainian": "м'який",
+    "english": "soft",
+    "phrases": [
+      "This blanket is so soft!",
+      "The bed is too soft.",
+      "The kitten has soft fur.",
+      "I like soft bread.",
+      "These towels are soft and warm.",
+      "Her voice was soft and quiet."
+    ]
+  },
+  {
+    "id": "7610",
+    "ukrainian": "товстий (про речі); густий",
+    "english": "thick",
+    "phrases": [
+      "It's a very thick book.",
+      "You need thick socks for the mountains.",
+      "The ice isn't thick enough to walk on.",
+      "The soup is too thick.",
+      "I ate a thick slice of bread.",
+      "There was thick fog in the morning."
+    ]
+  },
+  {
+    "id": "7611",
+    "ukrainian": "гострий (про ніж, кут)",
+    "english": "sharp",
+    "phrases": [
+      "Be careful, the knife is sharp.",
+      "Cats have sharp teeth.",
+      "I need a sharp pencil.",
+      "These scissors aren't sharp.",
+      "The stone has a sharp edge.",
+      "Watch out for the sharp corner of the table."
+    ]
+  },
+  {
+    "id": "7612",
+    "ukrainian": "гострий, з перцем (про їжу)",
+    "english": "spicy",
+    "phrases": [
+      "I love spicy food.",
+      "Is this soup spicy?",
+      "It's too spicy for the kids.",
+      "This sauce is very spicy.",
+      "Can I have something that isn't spicy?",
+      "I drank a lot of water after the spicy noodles."
+    ]
+  },
+  {
+    "id": "7613",
+    "ukrainian": "кислий",
+    "english": "sour",
+    "phrases": [
+      "Lemons are sour.",
+      "The milk is sour.",
+      "These apples are a bit sour.",
+      "I like sour candy.",
+      "The soup tastes sour.",
+      "Add sugar if it's too sour."
+    ]
+  },
+  {
+    "id": "7614",
+    "ukrainian": "метр",
+    "english": "meter",
+    "british": [
+      "metre"
+    ],
+    "phrases": [
+      "The room is four meters long.",
+      "The snow was a meter deep.",
+      "The pool is two meters deep.",
+      "The door is two meters high.",
+      "The store is a hundred meters from here.",
+      "I need three meters of this fabric."
+    ]
+  },
+  {
+    "id": "7615",
+    "ukrainian": "кілометр",
+    "english": "kilometer",
+    "british": [
+      "kilometre"
+    ],
+    "phrases": [
+      "The beach is a kilometer from here.",
+      "She runs five kilometers every morning.",
+      "How many kilometers is it to Paris?",
+      "We walked ten kilometers.",
+      "The next gas station is twenty kilometers away.",
+      "A kilometer is a thousand meters."
+    ]
+  },
+  {
+    "id": "7616",
+    "ukrainian": "кілограм",
+    "english": "kilo",
+    "alternatives": [
+      "kilogram"
+    ],
+    "phrases": [
+      "Two kilos of potatoes, please.",
+      "My suitcase weighs twenty kilos.",
+      "How much is a kilo of apples?",
+      "The baby weighs four kilos.",
+      "We need half a kilo of rice.",
+      "I bought a kilo of oranges."
+    ]
+  },
+  {
+    "id": "7617",
+    "ukrainian": "літр",
+    "english": "liter",
+    "british": [
+      "litre"
+    ],
+    "phrases": [
+      "I drink two liters of water a day.",
+      "Buy a liter of milk.",
+      "The bottle holds one liter.",
+      "How much is a liter of gas?",
+      "We need half a liter of juice.",
+      "This bucket holds ten liters."
+    ]
+  },
+  {
+    "id": "7618",
+    "ukrainian": "швидкість",
+    "english": "speed",
+    "phrases": [
+      "What's the top speed of this train?",
+      "He was driving at high speed.",
+      "What's the speed of light?",
+      "Watch your speed, please.",
+      "The internet speed here is good.",
+      "What's the wind speed today?"
+    ]
+  },
+  {
+    "id": "7619",
+    "ukrainian": "століття",
+    "english": "century",
+    "phrases": [
+      "The castle is from the 15th century.",
+      "A century is a hundred years.",
+      "This house was built in the 19th century.",
+      "We live in the 21st century.",
+      "People lived here many centuries ago.",
+      "The church is four centuries old."
+    ]
+  },
+  {
+    "id": "7620",
+    "ukrainian": "поспішати; поспіх",
+    "english": "hurry",
+    "alternatives": [
+      "rush"
+    ],
+    "phrases": [
+      "We have to hurry.",
+      "Don't hurry, we have time.",
+      "I'm in a hurry.",
+      "She hurried to the station.",
+      "Why are you always in a hurry?",
+      "If we hurry, we'll catch the train."
+    ]
+  }
+]

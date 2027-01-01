@@ -1,0 +1,989 @@
+{
+  "id": "time-dates",
+  "title": "Time and date – half past six, May 5",
+  "group": "Basics",
+  "example": "It's half past six. It's May 5.",
+  "keywords": "time date clock half past quarter to o'clock ordinal first second third котра година дата пів на чверть",
+  "badge": [
+    "6:30",
+    "May 5"
+  ],
+  "explanation": {
+    "gist": "For the time we say “it's”. “Past” is after the hour, “to” is before the next hour.",
+    "same": {
+      "ukrainian": "Зараз пів на сьому.",
+      "english": "It's {half past six}."
+    },
+    "path": [
+      {
+        "when": "6:00",
+        "word": "o'clock",
+        "example": "It's six o'clock."
+      },
+      {
+        "when": "6:10",
+        "word": "ten past six",
+        "example": "It's ten past six."
+      },
+      {
+        "when": "6:30",
+        "word": "half past six",
+        "example": "It's half past six."
+      },
+      {
+        "when": "6:45",
+        "word": "a quarter to seven",
+        "example": "It's a quarter to seven."
+      }
+    ],
+    "uses": [
+      {
+        "title": "The easy way: just read the numbers",
+        "examples": [
+          "6:10 is “six ten”.",
+          "7:45 is “seven forty-five”."
+        ]
+      },
+      {
+        "title": "Ask about the time",
+        "examples": [
+          "What time is it?",
+          "What time does the movie start?"
+        ]
+      },
+      {
+        "title": "The date",
+        "examples": [
+          "It's May 5. We say “May fifth”.",
+          "My birthday is on June 21. We say “June twenty-first”."
+        ]
+      },
+      {
+        "title": "First, second, third",
+        "examples": [
+          "one: first; two: second; three: third",
+          "four: fourth; five: fifth; twelve: twelfth"
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "Be careful with “half”",
+        "text": "“Пів на сьому” is “half past six”, not “half seven”. In Britain “half seven” means 7:30."
+      },
+      {
+        "title": "After",
+        "text": "Americans also say “ten after six” and “a quarter after six”."
+      },
+      {
+        "title": "a.m. and p.m.",
+        "text": "A.m. is from midnight to noon. P.m. is from noon to midnight: 3 p.m. is 15:00."
+      },
+      {
+        "title": "The month comes first",
+        "text": "In America 5/10 is May 10. In Britain it is 5 October."
+      },
+      {
+        "title": "The year",
+        "text": "We say 1995 as “nineteen ninety-five” and 2027 as “twenty twenty-seven”."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "It's half seven. (6:30)",
+        "right": "It's half past six.",
+        "why": "In English we count from six, not to seven."
+      },
+      {
+        "wrong": "It's seven hours.",
+        "right": "It's seven o'clock.",
+        "why": "“Hours” says how long something is."
+      },
+      {
+        "wrong": "My birthday is five May.",
+        "right": "My birthday is on May fifth.",
+        "why": "For a date we say “first”, “second”, “fifth”."
+      }
+    ],
+    "links": [
+      {
+        "topic": "to-be",
+        "text": "It's late. It's five."
+      },
+      {
+        "section": "prepositions",
+        "text": "at six, on Monday, in May"
+      }
+    ]
+  },
+  "rules": {
+    "it": "For the time and the date we begin with “it's”.",
+    "past": "Minutes after the hour: “past”.",
+    "to": "Minutes before the next hour: “to”.",
+    "half": "30 minutes after the hour: “half past” and this hour.",
+    "quarter": "15 minutes is “a quarter”.",
+    "clock": "“O'clock” is only for a full hour.",
+    "hour": "“Hour” says how long: two hours. “O'clock” says when.",
+    "ord": "A date takes “first”, “second”, “third”, “fifth”.",
+    "ampm": "A.m. is before noon, p.m. is after noon.",
+    "ask": "We ask “What time…?” about the clock, “What's the date?” about today, and “When…?” about both."
+  },
+  "sort": [
+    {
+      "title": "Before or after seven?",
+      "baskets": [
+        "Before seven",
+        "After seven"
+      ],
+      "hints": [
+        "“To seven”: it is not seven yet.",
+        "“Past seven”: it is later than seven."
+      ],
+      "items": [
+        {
+          "text": "ten to seven",
+          "basket": 0
+        },
+        {
+          "text": "a quarter to seven",
+          "basket": 0
+        },
+        {
+          "text": "five to seven",
+          "basket": 0
+        },
+        {
+          "text": "twenty to seven",
+          "basket": 0
+        },
+        {
+          "text": "ten past seven",
+          "basket": 1
+        },
+        {
+          "text": "half past seven",
+          "basket": 1
+        },
+        {
+          "text": "a quarter past seven",
+          "basket": 1
+        },
+        {
+          "text": "five past seven",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "a.m. or p.m.?",
+      "baskets": [
+        "a.m.",
+        "p.m."
+      ],
+      "hints": [
+        "From midnight to noon.",
+        "From noon to midnight."
+      ],
+      "items": [
+        {
+          "text": "I wake up at 7 _",
+          "basket": 0
+        },
+        {
+          "text": "We have breakfast at 8 _",
+          "basket": 0
+        },
+        {
+          "text": "The sun comes up at 6 _",
+          "basket": 0
+        },
+        {
+          "text": "School starts at 9 _",
+          "basket": 0
+        },
+        {
+          "text": "We have dinner at 7 _",
+          "basket": 1
+        },
+        {
+          "text": "The kids go to bed at 9 _",
+          "basket": 1
+        },
+        {
+          "text": "I get home from work at 6 _",
+          "basket": 1
+        },
+        {
+          "text": "We have lunch at 1 _",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "When or how long?",
+      "baskets": [
+        "o'clock",
+        "hours"
+      ],
+      "hints": [
+        "It says when.",
+        "It says how long."
+      ],
+      "items": [
+        {
+          "text": "It's five _.",
+          "basket": 0
+        },
+        {
+          "text": "Come at three _.",
+          "basket": 0
+        },
+        {
+          "text": "Dinner is at seven _.",
+          "basket": 0
+        },
+        {
+          "text": "The train leaves at nine _.",
+          "basket": 0
+        },
+        {
+          "text": "I work eight _ a day.",
+          "basket": 1
+        },
+        {
+          "text": "The trip takes two _.",
+          "basket": 1
+        },
+        {
+          "text": "She sleeps ten _.",
+          "basket": 1
+        },
+        {
+          "text": "We waited for three _.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "_ five o'clock.",
+        "answer": "It's",
+        "rule": "it",
+        "wrong": [
+          {
+            "text": "Is",
+            "rule": "it"
+          },
+          {
+            "text": "There's",
+            "rule": "it"
+          },
+          {
+            "text": "He's",
+            "rule": "it"
+          }
+        ]
+      },
+      {
+        "text": "8:30 is _.",
+        "answer": "half past eight",
+        "rule": "half",
+        "wrong": [
+          {
+            "text": "half to nine",
+            "rule": "half"
+          },
+          {
+            "text": "half to eight",
+            "rule": "half"
+          },
+          {
+            "text": "half past nine",
+            "rule": "half"
+          }
+        ]
+      },
+      {
+        "text": "4:10 is ten _ four.",
+        "answer": "past",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "to",
+            "rule": "past"
+          },
+          {
+            "text": "at",
+            "rule": "past"
+          },
+          {
+            "text": "for",
+            "rule": "past"
+          }
+        ]
+      },
+      {
+        "text": "9:50 is ten _ ten.",
+        "answer": "to",
+        "rule": "to",
+        "wrong": [
+          {
+            "text": "past",
+            "rule": "to"
+          },
+          {
+            "text": "at",
+            "rule": "to"
+          },
+          {
+            "text": "for",
+            "rule": "to"
+          }
+        ]
+      },
+      {
+        "text": "_ is it? — It's six.",
+        "answer": "What time",
+        "rule": "ask",
+        "wrong": [
+          {
+            "text": "How time",
+            "rule": "ask"
+          },
+          {
+            "text": "What hour",
+            "rule": "ask"
+          },
+          {
+            "text": "What clock",
+            "rule": "ask"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "7:15 is a _ past seven.",
+        "answer": "quarter",
+        "rule": "quarter",
+        "wrong": [
+          {
+            "text": "half",
+            "rule": "quarter"
+          },
+          {
+            "text": "four",
+            "rule": "quarter"
+          },
+          {
+            "text": "hour",
+            "rule": "quarter"
+          }
+        ]
+      },
+      {
+        "text": "The lesson is two _ long.",
+        "answer": "hours",
+        "rule": "hour",
+        "wrong": [
+          {
+            "text": "o'clock",
+            "rule": "hour"
+          },
+          {
+            "text": "hour",
+            "rule": "hour"
+          },
+          {
+            "text": "times",
+            "rule": "hour"
+          }
+        ]
+      },
+      {
+        "text": "Today is May _.",
+        "answer": "third",
+        "rule": "ord",
+        "wrong": [
+          {
+            "text": "three",
+            "rule": "ord"
+          },
+          {
+            "text": "the three",
+            "rule": "ord"
+          },
+          {
+            "text": "threeth",
+            "rule": "ord"
+          }
+        ]
+      },
+      {
+        "text": "11:40 is twenty to _.",
+        "answer": "twelve",
+        "rule": "to",
+        "wrong": [
+          {
+            "text": "eleven",
+            "rule": "to"
+          },
+          {
+            "text": "ten",
+            "rule": "to"
+          },
+          {
+            "text": "one",
+            "rule": "to"
+          }
+        ]
+      },
+      {
+        "text": "It's 10 _ I'm going to bed.",
+        "answer": "p.m.",
+        "rule": "ampm",
+        "wrong": [
+          {
+            "text": "a.m.",
+            "rule": "ampm"
+          },
+          {
+            "text": "past",
+            "rule": "ampm"
+          },
+          {
+            "text": "hours",
+            "rule": "ampm"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "— _ today? — It's June 2.",
+        "answer": "What's the date",
+        "rule": "ask",
+        "wrong": [
+          {
+            "text": "What time is it",
+            "rule": "ask"
+          },
+          {
+            "text": "How much is the date",
+            "rule": "ask"
+          },
+          {
+            "text": "What's the hour",
+            "rule": "ask"
+          }
+        ]
+      },
+      {
+        "text": "5:45 is a quarter to _.",
+        "answer": "six",
+        "rule": "to",
+        "wrong": [
+          {
+            "text": "five",
+            "rule": "to"
+          },
+          {
+            "text": "seven",
+            "rule": "to"
+          },
+          {
+            "text": "four",
+            "rule": "to"
+          }
+        ]
+      },
+      {
+        "text": "My birthday is on August _.",
+        "answer": "twelfth",
+        "rule": "ord",
+        "wrong": [
+          {
+            "text": "twelve",
+            "rule": "ord"
+          },
+          {
+            "text": "twelveth",
+            "rule": "ord"
+          },
+          {
+            "text": "the twelve",
+            "rule": "ord"
+          }
+        ]
+      },
+      {
+        "text": "The bus comes at six _.",
+        "answer": "o'clock",
+        "rule": "clock",
+        "wrong": [
+          {
+            "text": "hours",
+            "rule": "hour"
+          },
+          {
+            "text": "times",
+            "rule": "clock"
+          },
+          {
+            "text": "o'clocks",
+            "rule": "clock"
+          }
+        ]
+      },
+      {
+        "text": "15:00 is three _",
+        "answer": "p.m.",
+        "rule": "ampm",
+        "wrong": [
+          {
+            "text": "a.m.",
+            "rule": "ampm"
+          },
+          {
+            "text": "past",
+            "rule": "ampm"
+          },
+          {
+            "text": "hours",
+            "rule": "ampm"
+          }
+        ]
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "It's seven hours. Get up!",
+        "wrong": "hours",
+        "right": [
+          "o'clock"
+        ],
+        "rule": "hour"
+      },
+      {
+        "text": "Is half past nine.",
+        "wrong": "Is",
+        "right": [
+          "It's",
+          "It is"
+        ],
+        "rule": "it"
+      },
+      {
+        "text": "It's ten to three.",
+        "rule": "to"
+      },
+      {
+        "text": "Lunch is at half to one. (12:30)",
+        "wrong": "half to one",
+        "right": [
+          "half past twelve",
+          "12:30",
+          "twelve thirty"
+        ],
+        "rule": "half"
+      }
+    ],
+    [
+      {
+        "text": "Today is April two.",
+        "wrong": "two",
+        "right": [
+          "second",
+          "the second",
+          "2nd",
+          "2"
+        ],
+        "rule": "ord"
+      },
+      {
+        "text": "I work eight o'clock a day.",
+        "wrong": "o'clock",
+        "right": [
+          "hours"
+        ],
+        "rule": "hour"
+      },
+      {
+        "text": "It's a quarter past four.",
+        "rule": "quarter"
+      },
+      {
+        "text": "What hour does the store open?",
+        "wrong": "What hour",
+        "right": [
+          "What time",
+          "When"
+        ],
+        "rule": "ask"
+      }
+    ],
+    [
+      {
+        "text": "The film is three hours long.",
+        "rule": "hour"
+      },
+      {
+        "text": "It's ten past six, so it's not six yet.",
+        "wrong": "past",
+        "right": [
+          "to"
+        ],
+        "rule": "to"
+      },
+      {
+        "text": "The lesson is at half to nine. (8:30)",
+        "wrong": "half to nine",
+        "right": [
+          "half past eight",
+          "8:30",
+          "eight thirty"
+        ],
+        "rule": "half"
+      },
+      {
+        "text": "She was born on May five.",
+        "wrong": "five",
+        "right": [
+          "fifth",
+          "the fifth",
+          "5th",
+          "5"
+        ],
+        "rule": "ord"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "What time is it?",
+        "options": [
+          "o'clock",
+          "half",
+          "past",
+          "to",
+          "it's"
+        ],
+        "lines": [
+          {
+            "text": "— Mom, what time is it? — _ seven _ in the morning.",
+            "gaps": [
+              {
+                "answers": [
+                  "It's"
+                ],
+                "rule": "it"
+              },
+              {
+                "answers": [
+                  "o'clock"
+                ],
+                "rule": "clock"
+              }
+            ]
+          },
+          {
+            "text": "— When do we go? — At _ past seven.",
+            "gaps": [
+              {
+                "answers": [
+                  "half"
+                ],
+                "rule": "half"
+              }
+            ]
+          },
+          {
+            "text": "— And the lesson? — It starts at ten _ eight: 7:50. Not at ten _ eight! Be quick!",
+            "gaps": [
+              {
+                "answers": [
+                  "to"
+                ],
+                "rule": "to"
+              },
+              {
+                "answers": [
+                  "past"
+                ],
+                "rule": "past"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "My day",
+        "options": [
+          "hours",
+          "o'clock",
+          "half",
+          "quarter"
+        ],
+        "lines": [
+          {
+            "text": "I get up at six _.",
+            "gaps": [
+              {
+                "answers": [
+                  "o'clock"
+                ],
+                "rule": "clock"
+              }
+            ]
+          },
+          {
+            "text": "I have breakfast at _ past six (6:30) and leave at a _ to seven.",
+            "gaps": [
+              {
+                "answers": [
+                  "half"
+                ],
+                "rule": "half"
+              },
+              {
+                "answers": [
+                  "quarter"
+                ],
+                "rule": "quarter"
+              }
+            ]
+          },
+          {
+            "text": "I work eight _ a day.",
+            "gaps": [
+              {
+                "answers": [
+                  "hours"
+                ],
+                "rule": "hour"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "At the station",
+        "options": [
+          "time",
+          "hours",
+          "past",
+          "to",
+          "quarter"
+        ],
+        "lines": [
+          {
+            "text": "— Excuse me, what _ does the train to London leave? — At a _ past nine.",
+            "gaps": [
+              {
+                "answers": [
+                  "time"
+                ],
+                "rule": "ask"
+              },
+              {
+                "answers": [
+                  "quarter"
+                ],
+                "rule": "quarter"
+              }
+            ]
+          },
+          {
+            "text": "— What time is it now? — It's five _ nine. You have twenty minutes.",
+            "gaps": [
+              {
+                "answers": [
+                  "to"
+                ],
+                "rule": "to"
+              }
+            ]
+          },
+          {
+            "text": "— Thank you. And how long is the trip? — Two _.",
+            "gaps": [
+              {
+                "answers": [
+                  "hours"
+                ],
+                "rule": "hour"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Birthdays",
+        "options": [
+          "first",
+          "second",
+          "third",
+          "date",
+          "when"
+        ],
+        "lines": [
+          {
+            "text": "— _ is your birthday? — It's on January _. New Year's Day!",
+            "gaps": [
+              {
+                "answers": [
+                  "When"
+                ],
+                "rule": "ask"
+              },
+              {
+                "answers": [
+                  "first"
+                ],
+                "rule": "ord"
+              }
+            ]
+          },
+          {
+            "text": "— Wow! Mine is the next day, January _.",
+            "gaps": [
+              {
+                "answers": [
+                  "second"
+                ],
+                "rule": "ord"
+              }
+            ]
+          },
+          {
+            "text": "— And what's the _ today? — January _. Oh no, we missed them both!",
+            "gaps": [
+              {
+                "answers": [
+                  "date"
+                ],
+                "rule": "ask"
+              },
+              {
+                "answers": [
+                  "third"
+                ],
+                "rule": "ord"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A call to the doctor",
+        "options": [
+          "a.m.",
+          "p.m.",
+          "half",
+          "time"
+        ],
+        "lines": [
+          {
+            "text": "— Hello. Can I see the doctor on Monday? — Yes. Is the morning OK? At 9 _?",
+            "gaps": [
+              {
+                "answers": [
+                  "a.m."
+                ],
+                "rule": "ampm"
+              }
+            ]
+          },
+          {
+            "text": "— Sorry, I work in the morning. — Then come after work, at 5 _.",
+            "gaps": [
+              {
+                "answers": [
+                  "p.m."
+                ],
+                "rule": "ampm"
+              }
+            ]
+          },
+          {
+            "text": "— What _ do you close? — At six. — Can I come at _ past five? — OK.",
+            "gaps": [
+              {
+                "answers": [
+                  "time"
+                ],
+                "rule": "ask"
+              },
+              {
+                "answers": [
+                  "half"
+                ],
+                "rule": "half"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The wrong clock",
+        "options": [
+          "past",
+          "to",
+          "hour",
+          "half",
+          "it's"
+        ],
+        "lines": [
+          {
+            "text": "My old clock is one _ fast.",
+            "gaps": [
+              {
+                "answers": [
+                  "hour"
+                ],
+                "rule": "hour"
+              }
+            ]
+          },
+          {
+            "text": "It says ten _ eight, but _ only ten past seven.",
+            "gaps": [
+              {
+                "answers": [
+                  "past"
+                ],
+                "rule": "past"
+              },
+              {
+                "answers": [
+                  "it's"
+                ],
+                "rule": "it"
+              }
+            ]
+          },
+          {
+            "text": "At _ past eight I have a test. So I have time for breakfast!",
+            "gaps": [
+              {
+                "answers": [
+                  "half"
+                ],
+                "rule": "half"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}
