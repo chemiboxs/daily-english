@@ -46,12 +46,38 @@ const EMPTY_DAY: Day = { answered: [], learned: [], reviewed: 0, remembered: 0, 
 /** Monday of the week of this day. Day 0, 1 January 1970, was a Thursday. */
 const getMonday = (day: number): number => day - ((day + 3) % 7);
 
+const isRecord = (value: unknown): value is Record<string, unknown> => !!value && typeof value === 'object' && !Array.isArray(value);
+const toNumber = (value: unknown): number => (typeof value === 'number' && value > 0 && Number.isFinite(value) ? value : 0);
+const toKeys = <T extends string>(value: unknown): T[] => (Array.isArray(value) ? value.filter((key): key is T => typeof key === 'string') : []);
+const toCounts = (value: unknown): Record<string, number> =>
+  isRecord(value) ? Object.fromEntries(Object.entries(value).filter(([, count]) => toNumber(count) > 0) as [string, number][]) : {};
+
+/** A damaged part counts as empty: otherwise the home screen could not open any more. */
+const parseDay = (value: unknown): Day => {
+  const day = isRecord(value) ? value : {};
+  const exercises = Object.entries(isRecord(day.exercises) ? day.exercises : {});
+  return {
+    answered: toKeys(day.answered),
+    learned: toKeys(day.learned),
+    reviewed: toNumber(day.reviewed),
+    remembered: toNumber(day.remembered),
+    missed: toCounts(day.missed),
+    wrong: toCounts(day.wrong),
+    known: toKeys(day.known),
+    mixes: toNumber(day.mixes),
+    heard: toCounts(day.heard),
+    exercises: Object.fromEntries(
+      exercises.map(([list, own]) => [list, Object.fromEntries(Object.entries(isRecord(own) ? own : {}).map(([name, ids]) => [name, toKeys<string>(ids)]))])
+    ),
+    time: toCounts(day.time),
+  };
+};
+
 const load = (): History => {
   try {
     const saved = JSON.parse(readStorage(KEY) ?? 'null');
-    if (Number.isInteger(saved?.since) && saved.days && typeof saved.days === 'object') {
-      const days = Object.entries(saved.days as Record<string, Partial<Day>>);
-      return { since: saved.since, days: Object.fromEntries(days.map(([day, data]) => [day, { ...EMPTY_DAY, ...data }])) };
+    if (Number.isInteger(saved?.since) && isRecord(saved.days)) {
+      return { since: saved.since, days: Object.fromEntries(Object.entries(saved.days).map(([day, data]) => [day, parseDay(data)])) };
     }
   } catch {
     // Not readable: start again

@@ -153,7 +153,7 @@ export const WeeklySummary: React.FC<WeeklySummaryProps> = ({ level, onOpenList,
                       >
                         {name}
                         <span className="block text-xs font-medium">
-                          {day ? (getSeconds(day) < 30 ? '<1 min' : `${Math.round(getSeconds(day) / 60)} min`) : <span aria-label="no practice">–</span>}
+                          {day ? (getSeconds(day) < 30 ? '<1 min' : formatTime(getSeconds(day))) : <span aria-label="no practice">–</span>}
                         </span>
                       </li>
                     );
@@ -174,7 +174,7 @@ export const WeeklySummary: React.FC<WeeklySummaryProps> = ({ level, onOpenList,
               <li>
                 <b>Review:</b> {reviewed > 0 ? `remembered ${remembered} of ${reviewed}` : 'nothing was reviewed'}
               </li>
-              {practiced.length > 0 && (
+              {listened > 0 && (
                 <li>
                   <b>Listening:</b> listened to {listened} of {practiced.length} practiced
                 </li>

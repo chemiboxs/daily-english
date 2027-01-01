@@ -154,9 +154,12 @@ export const pressKey = (run: Run, pieces: string[], isRight: boolean, now: numb
 export const getSpeed = ({ typed, time }: Run): number | undefined =>
   typed < MIN_TYPED || time === 0 ? undefined : Math.round(((typed - 1) * 60_000) / time);
 
-/** In per cent. 100 only without a single mistake. */
-export const getAccuracy = ({ typed, mistakes }: Run): number | undefined =>
-  typed + mistakes === 0 ? undefined : Math.floor((100 * typed) / (typed + mistakes));
+/** How many characters were right at once, in per cent. 100 only without a single mistake. */
+export const getAccuracy = ({ typed, mistakes, slips, position }: Run): number | undefined => {
+  // The one that waits for the right key counts too
+  const begun = typed + (slips.includes(position) ? 1 : 0);
+  return begun === 0 ? undefined : Math.floor((100 * (begun - mistakes)) / begun);
+};
 
 /** A "word" is five characters, as in every typing test. */
 export const toWords = (speed: number): number => Math.round(speed / 5);

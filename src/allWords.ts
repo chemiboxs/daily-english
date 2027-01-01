@@ -5,7 +5,7 @@ import type { EntryKey } from './progress/history';
 import { ListEntry, Mode } from './types/vocabulary';
 import { acceptedAnswers } from './utils/answer';
 import { splitWords } from './utils/lookup';
-import { hasFromWordStart, hasWholeWords, normalize } from './utils/search';
+import { getDistance, hasFromWordStart, hasWholeWords, normalize, switchKeyboard } from './utils/search';
 
 export interface AnyEntry {
   /** Missing for a word that only stands in the sentences: it is not practiced. */
@@ -114,18 +114,25 @@ const collect = (): { entries: AnyEntry[]; sentences: AnySentence[] } => {
   };
 };
 
+/** The separate meanings or forms: "дивитися" for "watch", "went" for "go / went / gone". */
+const getParts = ({ english, ukrainian }: ListEntry): string[] => [
+  ...english.split('/').map(normalize),
+  ...ukrainian.replace(/\([^)]*\)/g, ' ').split(/[;,/]/).filter(part => !/[a-z]/i.test(part)).map(normalize).filter(Boolean),
+];
+
 /** Everything as it is compared. It is made once, when the search is opened for the first time. */
 const createIndex = () => {
   const { entries, sentences } = collect();
   const index = {
     entries: entries.map(item => {
-      const own = [item.entry.english, item.entry.ukrainian].map(normalize);
+      // A translation can explain with English words, "give up — здаватися", which are not its own
+      const translation = normalize(item.entry.ukrainian).split(' ').filter(word => !/[a-z]/.test(word)).join(' ');
+      const own = [normalize(item.entry.english), translation].filter(Boolean);
       const others = [...(item.entry.alternatives ?? []), ...(item.entry.british ?? [])].map(name => ({ name, text: normalize(name) }));
       // "give me a chance" for "give someone a chance"
       const names = [...new Set([...own, ...acceptedAnswers(item.entry).map(normalize)])];
-      // A translation can explain with English words, "give up — здаватися", which are not its own
-      const words = names.map(name => name.split(' ').filter(word => name !== own[1] || !/[a-z]/.test(word)));
-      return { item, own, others, names, words };
+      const words = names.map(name => name.split(' '));
+      return { item, own, others, names, words, parts: getParts(item.entry) };
     }),
     sentences: sentences.map(sentence => {
       const text = normalize(sentence.phrase);
@@ -155,11 +162,13 @@ const hasForms = (words: string[], forms: Set<string>[]): boolean => forms.every
 
 /** How well an entry fits, the best first. */
 const EXACT = 0;
-const WHOLE_WORDS = 1;
-const BEGINNING = 2;
-const OTHER_FORMS = 3;
-const INSIDE_WORDS = 4;
-const NONE = 5;
+/** One of its meanings or forms is the text. */
+const PART = 1;
+const WHOLE_WORDS = 2;
+const BEGINNING = 3;
+const OTHER_FORMS = 4;
+const INSIDE_WORDS = 5;
+const NONE = 6;
 /** "in" stands inside hundreds of words. */
 const MIN_INSIDE = 3;
 
@@ -193,7 +202,30 @@ export interface Found {
   /** Only a part of another word: "location" for "cat", and "caterpillar" too if there is a "cat". */
   inside: FoundEntry[];
   sentences: FoundSentence[];
+  /** Words that look like the text, if the text itself was not found. */
+  closest: AnyEntry[];
+  /** The same keys on the other keyboard, if only that was found. */
+  switched?: string;
 }
+
+const MAX_CLOSEST = 8;
+
+const findClosest = (query: string): AnyEntry[] => {
+  const typed = query.split(' ');
+  return getIndex()
+    .entries.map(({ item, own, others, parts }) => {
+      const texts = [own[0], ...others.map(({ text }) => text), ...parts];
+      // "дякую тобі": one of the words is there
+      const isOneWord = typed.length > 1 && typed.some(word => word.length > 3 && texts.includes(word));
+      const distance = Math.min(isOneWord ? 3 : Infinity, ...texts.map(text => getDistance(query, text)));
+      // What is taught comes before words that only stand in sentences
+      return { item, distance: item.key ? distance : distance + 0.5 };
+    })
+    .filter(({ distance }) => distance < Infinity)
+    .sort((a, b) => a.distance - b.distance)
+    .slice(0, MAX_CLOSEST)
+    .map(({ item }) => item);
+};
 
 /** The place of each found word: the words that stand together, or else each word of the search in any form. */
 const findMarked = (phrase: string, query: string, forms: Set<string>[]): number[] => {
@@ -248,32 +280,51 @@ const searchSentences = (query: string, forms: Set<string>[]): FoundSentence[] =
   }));
 };
 
-/** Finds words, phrases and sentences. Without a text it is the list of all words. */
-export const searchEverything = (search: string): Found => {
-  const query = normalize(search);
-  if (query === '') return { exact: [], others: search.trim() === '' ? getIndex().entries.map(({ item }) => item) : [], inside: [], sentences: [] };
-  // "a dog" and "to go" find "dog" and "go"
-  const queries = [query, query.replace(/^(?:to|an?|the) (?=.)/, '')]
+/** What stands between the parts of a phrasal verb: "take it off". */
+const BETWEEN = / (?:it|them|him|her|me|you|us|this|that)(?= .)/;
+
+const search = (text: string): Found => {
+  const query = normalize(text);
+  if (query === '') return { exact: [], others: text.trim() === '' ? getIndex().entries.map(({ item }) => item) : [], inside: [], sentences: [], closest: [] };
+  // "a dog" and "to go" find "dog" and "go", "listen to" finds "listen", and "take it off" finds "take off"
+  const queries = [query, query.replace(/^(?:to|an?|the) (?=.)/, ''), query.replace(/ to$/, ''), query.replace(BETWEEN, '')]
     .filter((text, i, texts) => texts.indexOf(text) === i)
     .map(text => ({ text, forms: findForms(text) }));
 
   const found = getIndex()
-    .entries.map(({ item, own, others, names, words }) => {
-      const place = Math.min(...queries.map(({ text, forms }) => rank(names, words, text, forms)));
+    .entries.map(({ item, own, others, names, words, parts }) => {
+      const first = Math.min(...queries.map(({ text }) => parts.indexOf(text)).filter(position => position >= 0));
+      const ranked = Math.min(...queries.map(({ text, forms }) => rank(names, words, text, forms)));
+      const place = first < Infinity ? Math.min(ranked, PART) : ranked;
       const isNamed = (texts: string[]) => queries.some(({ text, forms }) => rank(texts, texts.map(name => name.split(' ')), text, forms) <= place);
-      const via = place === NONE || isNamed(own) ? undefined : others.find(({ text }) => isNamed([text]))?.name;
-      return { place, item: via ? { ...item, via } : item };
+      const via = place === NONE || place === PART || isNamed(own) ? undefined : others.find(({ text }) => isNamed([text]))?.name;
+      return { place, first, item: via ? { ...item, via } : item };
     })
     .filter(({ place }) => place !== NONE)
-    .sort((a, b) => a.place - b.place);
+    // The first meaning says the most, and what is taught comes before words that only stand in sentences
+    .sort((a, b) => a.place - b.place || (a.place === PART ? a.first - b.first : 0) || Number(!a.item.key) - Number(!b.item.key));
   const isFound = found[0]?.place === EXACT;
   const isPart = (place: number) => place === INSIDE_WORDS || (isFound && place === BEGINNING);
   const pick = (isPicked: (place: number) => boolean) => found.filter(({ place }) => isPicked(place)).map(({ item }) => item);
 
+  const sentences = searchSentences(query, queries[0].forms);
+  const isMissing = sentences.length === 0 && found.every(({ place }) => place === INSIDE_WORDS);
   return {
     exact: pick(place => place === EXACT),
     others: pick(place => place !== EXACT && !isPart(place)),
     inside: pick(isPart),
-    sentences: searchSentences(query, queries[0].forms),
+    sentences,
+    closest: isMissing ? findClosest(query) : [],
   };
+};
+
+const isEmpty = ({ exact, others, inside, sentences }: Found) => exact.length + others.length + inside.length + sentences.length === 0;
+
+/** Finds words, phrases and sentences. Without a text it is the list of all words. */
+export const searchEverything = (text: string): Found => {
+  const found = search(text);
+  if (!isEmpty(found) || found.closest.length > 0) return found;
+  const switched = switchKeyboard(text.trim());
+  const other = search(switched);
+  return isEmpty(other) ? found : { ...other, switched };
 };

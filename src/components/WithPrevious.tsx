@@ -3,6 +3,8 @@ import { EntryContext } from '../context/EntryContext';
 import { Dictionary } from '../dictionaries';
 import { canFocusField } from '../hooks/useQuietFocus';
 import useSpeech from '../hooks/useSpeech';
+import { learnAfterAll } from '../progress/exercises';
+import { loadProgress } from '../progress/progress';
 import { getNoun } from '../sections';
 import { Button } from './Button';
 import { EntryCard, findEntry } from './EntryCard';
@@ -14,6 +16,8 @@ interface WithPreviousProps {
   dictionary: Dictionary;
   /** The entry that is asked now. */
   currentId: string | null;
+  /** "I know it" was undone for an entry asked before. */
+  onChange?: () => void;
   /** "2 of 15 done" */
   count: string;
   /** A line under the count. */
@@ -22,7 +26,7 @@ interface WithPreviousProps {
 }
 
 /** The count with a way back to the entries asked before. They are only shown: nothing is asked or marked again. */
-export const WithPrevious: React.FC<WithPreviousProps> = ({ dictionary, currentId, count, note, children }) => {
+export const WithPrevious: React.FC<WithPreviousProps> = ({ dictionary, currentId, onChange, count, note, children }) => {
   const [stored, setTrail] = useState({ currentId, before: [] as string[], shown: null as number | null });
   let trail = stored;
   if (stored.currentId !== currentId) {
@@ -80,9 +84,24 @@ export const WithPrevious: React.FC<WithPreviousProps> = ({ dictionary, currentI
             <div className="mt-3 read-card px-4 py-4 md:px-6">
               <EntryCard key={shownId} dictionary={dictionary} id={shownId} />
             </div>
-            <Button autoFocus className="mt-5" onClick={() => show(null)}>
-              Back to the question
-            </Button>
+            <div className="mt-5 flex flex-wrap items-center gap-2">
+              <Button autoFocus onClick={() => show(null)}>
+                Back to the question
+              </Button>
+              {onChange && loadProgress(dictionary.name).known.includes(shownId) && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    learnAfterAll(dictionary, shownId);
+                    show(null);
+                    onChange();
+                  }}
+                  className="text-button"
+                >
+                  Learn it after all
+                </button>
+              )}
+            </div>
             <LookupHint />
           </EntryContext.Provider>
         )}

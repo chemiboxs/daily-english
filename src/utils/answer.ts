@@ -34,10 +34,10 @@ const FILLERS = ['', 'somebody', 'me', 'you', 'him', 'her', 'it', 'us', 'them'];
 const POSSESSIVE_FILLERS = ["somebody's", 'my', 'your', 'his', 'her', 'our', 'their'];
 
 const fillPlaceholder = (answer: string): string[] => {
-  if (answer.includes("someone's")) {
+  // Only inside a phrase: "someone's" and "someone" are also words of their own
+  if (/ someone's|someone's /.test(answer)) {
     return [answer, ...POSSESSIVE_FILLERS.map(filler => answer.replace("someone's", filler))];
   }
-  // Only inside a phrase: "someone" is also a word of its own
   const placeholder = / (?:someone|something)\b/;
   if (!placeholder.test(answer)) return [answer];
   return [answer, ...FILLERS.map(filler => answer.replace(placeholder, filler && ` ${filler}`))];

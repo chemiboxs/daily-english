@@ -61,12 +61,14 @@ export const LookupProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     // Phone keyboards do not always report their keys
     window.addEventListener('input', close, true);
     window.addEventListener('resize', close);
+    window.addEventListener('popstate', close);
     return () => {
       window.removeEventListener('pointerdown', closeOutside, true);
       window.removeEventListener('scroll', closeOutside, true);
       window.removeEventListener('keydown', closeOnKey, true);
       window.removeEventListener('input', close, true);
       window.removeEventListener('resize', close);
+      window.removeEventListener('popstate', close);
     };
   }, [isOpen]);
 

@@ -5,6 +5,22 @@
 // The first name of the app. It must stay, or everything learned would be lost
 const PREFIX = 'english-learner-app:';
 const memory = new Map<string, string>();
+const watchers = new Set<() => void>();
+
+/** False while something could not be saved, so that the learner is told before the page is closed. */
+export const isStorageWorking = (): boolean => memory.size === 0;
+
+/** Calls `listener` when that changes. Returns the unsubscribe function. */
+export const onStorageWorking = (listener: () => void): (() => void) => {
+  watchers.add(listener);
+  return () => watchers.delete(listener);
+};
+
+const changeMemory = (change: () => void): void => {
+  const before = isStorageWorking();
+  change();
+  if (isStorageWorking() !== before) watchers.forEach(watcher => watcher());
+};
 
 export const readStorage = (key: string): string | null => {
   const unsaved = memory.get(key);
@@ -19,14 +35,21 @@ export const readStorage = (key: string): string | null => {
 export const writeStorage = (key: string, value: string): void => {
   try {
     localStorage.setItem(PREFIX + key, value);
-    memory.delete(key);
+    changeMemory(() => {
+      memory.delete(key);
+      // There is room again: what had to wait is saved too
+      for (const [other, waiting] of memory) {
+        localStorage.setItem(PREFIX + other, waiting);
+        memory.delete(other);
+      }
+    });
   } catch {
-    memory.set(key, value);
+    changeMemory(() => memory.set(key, value));
   }
 };
 
 export const removeStorage = (key: string): void => {
-  memory.delete(key);
+  changeMemory(() => memory.delete(key));
   try {
     localStorage.removeItem(PREFIX + key);
   } catch {

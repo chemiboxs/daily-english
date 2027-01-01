@@ -167,6 +167,7 @@ export const learnAfterAll = (dictionary: Dictionary, id: string): void => {
   setKnown(dictionary.name, id, false);
   if (!asksOnlyMet(dictionary.mode) || getStartedIds(dictionary).includes(id)) return;
   mergeExercises(dictionary.name, { meet: [id] });
+  recordExercise(dictionary.name, 'meet', id);
   startAfresh(dictionary.name);
 };
 

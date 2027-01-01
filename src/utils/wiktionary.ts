@@ -30,6 +30,8 @@ export const WIKTIONARIES = { word: 'Simple English Wiktionary', phrase: 'Wiktio
 interface Found {
   explanations: Explanation[];
   url: string;
+  /** Set for a form that is explained only as "plural of child". */
+  base?: string;
 }
 
 const getText = (element: Element): string => (element.textContent ?? '').replace(/\s+/g, ' ').trim();
@@ -69,8 +71,27 @@ export const parseExplanations = (html: string): Explanation[] => {
 const loaded = new Map<string, Found>();
 const load = (url: string) => fetch(url, { signal: AbortSignal.timeout(TIMEOUT), referrerPolicy: 'no-referrer' });
 
-/** Throws if the dictionary cannot be reached. */
+/** "Plural of child" -> "child" */
+const findBaseName = (html: string, word: string): string | undefined => {
+  const page = new DOMParser().parseFromString(html, 'text/html');
+  const names = [...page.querySelectorAll('ol > li')].map(item => parseSense(item).full.replace(GRAMMAR_NOTE, ''));
+  const name = names.find(text => FORM_OF.test(text))?.match(/\bof (?:the (?:word|verb|noun|adjective) )?["“]?([a-z]+)/i)?.[1];
+  return name !== word ? name : undefined;
+};
+
+/** The word, or else its name with a capital letter, "London", or its basic form. Throws if the dictionary cannot be reached. */
 export const loadExplanations = async (word: string): Promise<Found> => {
+  const found = await loadPage(word);
+  if (found.explanations.length > 0) return found;
+  const others = [word[0].toUpperCase() + word.slice(1), ...(found.base ? [found.base] : [])].filter(name => name !== word);
+  for (const name of others) {
+    const other = await loadPage(name);
+    if (other.explanations.length > 0) return other;
+  }
+  return found;
+};
+
+const loadPage = async (word: string): Promise<Found> => {
   const known = loaded.get(word);
   if (known) return known;
   const query = new URLSearchParams({
@@ -91,6 +112,7 @@ export const loadExplanations = async (word: string): Promise<Found> => {
   const found = {
     explanations: parseExplanations(answer.parse?.text ?? ''),
     url: `https://simple.wiktionary.org/wiki/${encodeURIComponent(word)}`,
+    base: findBaseName(answer.parse?.text ?? '', word),
   };
   loaded.set(word, found);
   return found;

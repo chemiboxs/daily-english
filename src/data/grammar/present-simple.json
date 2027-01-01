@@ -4,7 +4,7 @@
   "group": "Tenses",
   "part": "Present",
   "example": "I work every day.",
-  "keywords": "tenses verbs",
+  "keywords": "tenses verbs теперішній простий час часи",
   "explanation": {
     "gist": "For habits, facts and things that are true in general.",
     "line": { "dots": [10, 30, 50, 70, 90] },

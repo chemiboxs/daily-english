@@ -3,7 +3,7 @@ import { EntryContext } from '../context/EntryContext';
 import { useSound } from '../hooks/useSound';
 import { PrepositionQuestion, PrepositionStep, createQuestions } from '../prepositions';
 import { markHelped } from '../progress/difficult';
-import { recordWrong } from '../progress/history';
+import { recordAnswered, recordWrong } from '../progress/history';
 import { usePending } from '../progress/pending';
 import { stepsKey, useSteps } from '../progress/savedRound';
 import { PracticeActions } from '../progress/usePractice';
@@ -63,6 +63,8 @@ const PrepositionRound: React.FC<PrepositionAppProps> = ({ group, practice, isRe
     setAnswer({ ...answer, hint: '', ...change });
     if (change.result) play(RESULT_SOUNDS[change.result]);
     if (change.result === 'wrong' && entry) recordWrong(entry);
+    // It is practiced even if the last step is never reached
+    if (change.result === 'correct') recordAnswered('prepositions', group.id);
     if (change.result !== 'correct') setMissed(change.result === 'shown');
   };
 

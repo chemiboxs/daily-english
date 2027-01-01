@@ -30,6 +30,8 @@ interface PracticeScreenProps {
   onPracticeAgain: () => void;
   /** The button of the next exercise that has something to ask. */
   nextStep?: React.ReactNode;
+  /** An exercise of a finished list that still has something to do. */
+  leftExercise?: React.ReactNode;
   /** How many were chosen in "New". Missing if the list has none: then the whole list is asked. */
   met?: number;
   /** Set while the example sentences show the answer: nothing is marked as learned then. */
@@ -66,6 +68,7 @@ export const PracticeScreen: React.FC<PracticeScreenProps> = ({
   back,
   onPracticeAgain,
   nextStep,
+  leftExercise,
   met,
   onHideAnswers,
   exercise,
@@ -114,6 +117,7 @@ export const PracticeScreen: React.FC<PracticeScreenProps> = ({
               key={`${dictionary.name} ${exercise}`}
               dictionary={dictionary}
               currentId={words.currentId}
+              onChange={practice.refresh}
               count={`${isRepeating ? 'Again: ' : ''}${words.done + answered} of ${words.total} done`}
             >
               {children}
@@ -130,6 +134,7 @@ export const PracticeScreen: React.FC<PracticeScreenProps> = ({
           </p>
           <div className="flex flex-wrap gap-2.5">
             <Button takesEnter onClick={next ? onOpenNext : back.onClick}>{next ? nextLabel : `Back to ${back.label}`}</Button>
+            {leftExercise}
             {learned > 0 && (
               <Button onClick={onPracticeAgain} variant="outline">
                 Practice {learned > AGAIN_LIMIT && `${AGAIN_LIMIT} `}again
@@ -147,6 +152,7 @@ export const PracticeScreen: React.FC<PracticeScreenProps> = ({
           key={`${dictionary.name} ${exercise}`}
           dictionary={dictionary}
           currentId={practice.currentId}
+          onChange={practice.refresh}
           count={met === undefined ? counts : `${learned + answered} of ${met} done`}
           note={
             TYPED.includes(dictionary.mode) && !onHideAnswers

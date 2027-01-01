@@ -2,7 +2,7 @@ import { Dictionary, getGroups } from './dictionaries';
 import { LevelChoice, STUDY_LEVELS, compareLevels } from './levels';
 import { loadProgress } from './progress/progress';
 import { Mode } from './types/vocabulary';
-import { hasFromWordStart, normalize } from './utils/search';
+import { hasFromWordStart, hasWholeWords, normalize } from './utils/search';
 
 interface Section {
   id: string;
@@ -103,17 +103,17 @@ export const getPath = (list: Dictionary): string[] => {
 
 export const joinPath = (path: string[]): string => path.join(' → ');
 
-/** Lists with a word in their name, or in the name of their group, that begins with the text. */
+/** Lists with a word in their name, or in the name of their group, that begins with the text. The name of a section or a level finds all its lists. */
 export const searchLists = (search: string): { dictionary: Dictionary; place: string }[] => {
   const query = normalize(search);
   if (query === '') return [];
   // "go" would find every list of "Words that go together"
   const isShort = query.length < 3;
-  const matches = (name: string) => hasFromWordStart(normalize(name), query);
-  return SECTIONS.flatMap(({ id }) =>
+  const matches = (name: string) => (isShort ? hasWholeWords : hasFromWordStart)(normalize(name), query);
+  return SECTIONS.flatMap(({ id, title }) =>
     getSectionGroups(id).flatMap(group =>
       group.dictionaries
-        .filter(dictionary => matches(dictionary.title) || (!isShort && matches(group.name)))
+        .filter(dictionary => normalize(title) === query || dictionary.level.toLowerCase() === query || matches(dictionary.title) || (!isShort && matches(group.name)))
         .map(dictionary => ({ dictionary, place: joinPath(getPath(dictionary).slice(0, -1)) }))
     )
   );

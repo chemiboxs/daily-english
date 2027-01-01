@@ -3,6 +3,8 @@ import { getDictionaryMode } from '../utils/dictionarySchema';
 import { readStorage, writeStorage } from '../utils/storage';
 import { DifficultWords, dropKnownDifficult, loadDifficult, mergeDifficult, parseDifficult } from './difficult';
 import { Done, loadDone, mergeExercises } from './exercises';
+import { keepLastList, loadLastList } from './lastList';
+import { loadLevel, restoreLevel } from './level';
 import { GrammarProgress, loadGrammar, mergeGrammar, parseGrammar } from './grammar';
 import { TypingResults, loadTyping, mergeTyping, parseTyping } from './typing';
 import { EMPTY, Progress, loadProgress, mergeProgress, parseProgress, progressKey, saveProgress } from './progress';
@@ -29,6 +31,9 @@ export interface Backup {
   typing: TypingResults;
   /** The finished levels in Grammar. Files from before it have none. */
   grammar: GrammarProgress;
+  /** The chosen level and the list for "Continue". Files from before January 2027 have none. */
+  level: unknown;
+  lastList: unknown;
 }
 
 const hasMarks = ({ learned, known }: Progress): boolean => learned.length > 0 || known.length > 0;
@@ -44,6 +49,8 @@ const createBackup = (): string => {
     difficult: loadDifficult(),
     typing: loadTyping(),
     grammar: loadGrammar(),
+    level: loadLevel(),
+    lastList: loadLastList(),
   });
 };
 
@@ -102,7 +109,7 @@ const findList = (name: string, id: string): Dictionary | undefined => {
 export const readBackup = async (file: File): Promise<Backup> => {
   const wrongFile = new Error('This is not a progress file of this app.');
   if (file.size > MAX_SIZE) throw wrongFile;
-  let data: { app?: unknown; format?: unknown; savedAt?: unknown; progress?: unknown; exercises?: unknown; difficult?: unknown; typing?: unknown; grammar?: unknown } | null;
+  let data: { app?: unknown; format?: unknown; savedAt?: unknown; progress?: unknown; exercises?: unknown; difficult?: unknown; typing?: unknown; grammar?: unknown; level?: unknown; lastList?: unknown } | null;
   try {
     data = JSON.parse(await file.text());
   } catch {
@@ -133,8 +140,9 @@ export const readBackup = async (file: File): Promise<Backup> => {
     const lists = Object.entries(value).filter(([, ids]) => Array.isArray(ids) && ids.every(id => typeof id === 'string'));
     if (lists.length > 0) exercises.set(name, Object.fromEntries(lists));
   }
+  // A letter stands in several lists, but it is counted once
   const count = (field: 'learned' | 'known') =>
-    [...progress.values()].reduce((total, list) => total + list[field].length, 0);
+    new Set([...progress].flatMap(([name, list]) => list[field].map(id => `${getDictionaryMode(name)}:${id}`))).size;
   const backup = {
     savedAt: toDate(data.savedAt),
     progress,
@@ -144,13 +152,18 @@ export const readBackup = async (file: File): Promise<Backup> => {
     difficult: parseDifficult(data.difficult),
     typing: parseTyping(data.typing),
     grammar: parseGrammar(data.grammar),
+    level: data.level,
+    lastList: data.lastList,
   };
   if (backup.learned + backup.known + exercises.size + Object.keys(backup.typing).length + Object.keys(backup.grammar).length === 0) throw new Error('There is no progress in this file.');
   return backup;
 };
 
 /** Adds the progress of the file to the progress on this device. Nothing that is learned here is lost. */
-export const restoreBackup = ({ progress, exercises, difficult, typing, grammar }: Backup): void => {
+export const restoreBackup = ({ progress, exercises, difficult, typing, grammar, level, lastList }: Backup): void => {
+  // What was chosen on this device stays
+  if (typeof lastList === 'string' && dictionaries.some(({ name }) => name === lastList)) keepLastList(lastList);
+  restoreLevel(level);
   exercises.forEach((done, name) => mergeExercises(name, done));
   mergeDifficult(difficult);
   mergeTyping(typing);

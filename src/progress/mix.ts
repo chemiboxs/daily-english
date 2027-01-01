@@ -195,7 +195,10 @@ export const loadMix = (): Mix | null => {
 /** Some of its words were marked with "I know it" or reset since the mix was started. */
 export const dropFromMix = (mix: Mix, isDropped: (question: MixQuestion) => boolean): Mix => {
   const queue = mix.queue.filter(question => !isDropped(question));
-  return queue.length === mix.queue.length ? mix : { ...mix, queue, total: mix.total - mix.queue.length + queue.length };
+  if (queue.length === mix.queue.length) return mix;
+  // It is out of the total, so it must not count as missed either
+  const gone = new Set(mix.queue.filter(isDropped).map(keyOf));
+  return { ...mix, queue, total: mix.total - mix.queue.length + queue.length, missed: mix.missed.filter(({ mode, id }) => !gone.has(`${mode}:${id}`)) };
 };
 
 export const isKnownNow = ({ dictionary, id }: MixQuestion): boolean => loadProgress(dictionary.name).known.includes(id);

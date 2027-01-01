@@ -104,7 +104,9 @@ export const MeetScreen: React.FC<MeetScreenProps> = ({ dictionary, noun, metIds
 
   const { verb } = findEntry(dictionary, id);
   const keepKeyboardClosed = (e: React.MouseEvent) => e.preventDefault();
-  const choose = (isKnown: boolean) => {
+  const choose = (isKnown: boolean, { detail }: React.MouseEvent) => {
+    // The second click of a double click would choose the next card, which nobody has read
+    if (detail > 1) return;
     // "I know it" has a sound of its own
     if (!isKnown) play('next');
     (isKnown ? onKnow : onMeet)(id);
@@ -154,8 +156,8 @@ export const MeetScreen: React.FC<MeetScreenProps> = ({ dictionary, noun, metIds
           </Button>
         ) : (
           <>
-            <Button onClick={() => choose(false)}>Learn it</Button>
-            <Button variant="outline" onClick={() => choose(true)}>
+            <Button onClick={e => choose(false, e)}>Learn it</Button>
+            <Button variant="outline" onClick={e => choose(true, e)}>
               I know it
             </Button>
           </>

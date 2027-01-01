@@ -12,6 +12,12 @@ const KEY = 'studyLevel';
 
 export const saveLevel = (level: LevelChoice): void => writeStorage(KEY, level);
 
+/** From a progress file, if none was chosen on this device. */
+export const restoreLevel = (level: unknown): void => {
+  const saved = (['All', ...STUDY_LEVELS] as const).find(value => value === level);
+  if (saved && readStorage(KEY) === null) saveLevel(saved);
+};
+
 const isBegun = (list: Dictionary): boolean => getStartedIds(list).length > 0 || loadProgress(list.name).known.length > 0;
 
 /** The chosen level. Who began before there were levels gets the one of the last list. Undefined for a new learner, who is asked. */

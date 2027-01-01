@@ -45,7 +45,7 @@ export const PracticeControls: React.FC<PracticeControlsProps> = ({ canPutOff, o
         </button>
       )}
       {onKnow && (
-        <button type="button" onMouseDown={keepFocus} onClick={onKnow} title="It will not be asked any more" className="text-button">
+        <button type="button" onMouseDown={keepFocus} onClick={e => e.detail < 2 && onKnow()} title="It will not be asked any more" className="text-button">
           I know it
         </button>
       )}

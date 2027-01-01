@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useState, useSyncExternalStore } from 'react';
 import { AllWords } from './components/AllWords';
 import { AppHeader } from './components/AppHeader';
 import { describeBackup } from './components/BackupSection';
@@ -68,7 +68,7 @@ import { GRAMMAR, getTopicLevel } from './grammar';
 import { Word } from './types/vocabulary';
 import { TYPING_TEXTS, hasKeyboard } from './typing';
 import { shuffle } from './utils/shuffle';
-import { onStorageChange, readStorage, writeStorage } from './utils/storage';
+import { isStorageWorking, onStorageChange, onStorageWorking, readStorage, writeStorage } from './utils/storage';
 
 const NO_IDS: string[] = [];
 const TYPING_TEXT_KEY = 'typingText';
@@ -177,7 +177,10 @@ function App() {
   /** A right answer on the screen that waits for "Next". */
   const [isRight, setIsRight] = useState(false);
   const [notice, setNotice] = useState('');
+  const isSaving = useSyncExternalStore(onStorageWorking, isStorageWorking);
   const [open, setOpen] = useState<'all' | 'list' | 'settings' | 'reset' | null>(null);
+  /** Kept after a result was followed, so that the learner can go on with the others. */
+  const [lastSearch, setLastSearch] = useState('');
   /** Changes with a reset, so that no old round stays on the screen. */
   const [resets, setResets] = useState(0);
   const exerciseProgress = useExerciseProgress(dictionary, exercise, practice, resets, metIds);
@@ -221,6 +224,12 @@ function App() {
   // After the page is loaded again there is no review or mix to go on with
   const isGone =
     (address === 'review' && !review.isOpen) || (address === 'mix' && !mix.isOpen) || (address === 'practice' && !dictionary);
+  const isReviewGone = isGone && address !== 'practice';
+  useEffect(() => {
+    if (isReviewGone) goUp('home');
+    // Only when the page was loaded
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
   const typingIndex = TYPING_TEXTS.findIndex(({ text }) => text.id === typingId);
   const hasNoTyping = (address === 'typing-text' && typingIndex < 0) || (address === 'typing-keys' && !typingKeys);
   const topic = GRAMMAR.find(({ id }) => id === topicId);
@@ -443,6 +452,11 @@ function App() {
 
   return (
     <>
+      {!isSaving && (
+        <p role="alert" className="bar shrink-0 bg-bar px-5 py-2.5 text-center text-[15px] font-semibold text-on-bar">
+          This browser can’t save your progress: its storage is blocked or full. Keep this page open, and save your progress to a file in Settings.
+        </p>
+      )}
       {isMixing ? (
         <>
           <AppHeader
@@ -520,6 +534,7 @@ function App() {
             isRepeating={exerciseProgress.isRepeating}
             answered={isRight ? 1 : 0}
             nextStep={nextStep}
+            leftExercise={nextExercise && <Button variant="outline" onClick={openNextExercise}>{nextExercise.label}</Button>}
             met={asksOnlyMet(mode) ? metIds.length : undefined}
             onHideAnswers={settings.sentenceMode === 'full' ? () => settings.setSentenceMode('gap') : undefined}
             game={game}
@@ -667,7 +682,7 @@ function App() {
         />
       )}
 
-      {open === 'all' && <AllWords onOpenList={openList} onOpenTopic={openTopic} onClose={close} />}
+      {open === 'all' && <AllWords lastSearch={lastSearch} onSearch={setLastSearch} onOpenList={openList} onOpenTopic={openTopic} onClose={close} />}
 
       {open === 'settings' && (
         <SettingsPanel
