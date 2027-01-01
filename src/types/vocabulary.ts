@@ -17,7 +17,7 @@ export interface Word {
 /** A letter with its name in Ukrainian letters. */
 export interface Letter extends Word {
   tip?: string;
-  /** The recorded text, see `getLetterSpeech`. */
+  /** What the voice says. A change needs new recordings. */
   speech: string;
 }
 

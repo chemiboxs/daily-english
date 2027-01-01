@@ -12,6 +12,7 @@ export interface TypingText {
 export const TYPING_TEXTS: TypingText[] = getSectionGroups('shadowing').flatMap(({ name, dictionaries }) =>
   dictionaries.flatMap(list => (list.mode === 'shadowing' ? list.items.map(text => ({ title: list.title, book: name, text })) : []))
 );
+export const TYPING_IDS = TYPING_TEXTS.map(({ text }) => text.id);
 
 /** Phones and tablets have no keys to learn, so Typing is offered only where a mouse or a touchpad is the main pointer. */
 export const hasKeyboard = (): boolean => window.matchMedia('(hover: hover) and (pointer: fine)').matches;

@@ -4,7 +4,7 @@ import { SentencePart } from './utils/gap';
 import { shuffle } from './utils/shuffle';
 import { scramble } from './utils/wordOrder';
 
-export type TalkStep = 'choose' | 'build' | 'write';
+type TalkStep = 'choose' | 'build' | 'write';
 
 export interface TalkQuestion {
   step: TalkStep;

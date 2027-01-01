@@ -9,8 +9,8 @@ interface InputFieldProps {
   onChange: (value: string) => void;
   onSubmit: () => void;
   state: 'neutral' | 'wrong' | 'correct';
-  /** Text of the button: "Check" or "Next". */
-  action: string;
+  /** The button is "Next" instead of "Check". */
+  isAnswered: boolean;
 }
 
 const STATES = {
@@ -19,8 +19,7 @@ const STATES = {
   correct: 'border-ok-ink bg-ok',
 };
 
-export const InputField: React.FC<InputFieldProps> = ({ value, onChange, onSubmit, state, action }) => {
-  const isAnswered = action === 'Next';
+export const InputField: React.FC<InputFieldProps> = ({ value, onChange, onSubmit, state, isAnswered }) => {
   const inputRef = useQuietFocus<HTMLInputElement>(canFocusField());
   const isJustRight = useJustRight(state === 'correct');
   return (
@@ -62,7 +61,7 @@ export const InputField: React.FC<InputFieldProps> = ({ value, onChange, onSubmi
         </button>
       )}
       <Button type="submit" takesEnter={isAnswered} onMouseDown={e => e.preventDefault()}>
-        {action}
+        {isAnswered ? 'Next' : 'Check'}
       </Button>
     </form>
   );

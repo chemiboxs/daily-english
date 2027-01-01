@@ -1,6 +1,6 @@
 import type { GapSentence, SentencePart } from './gap';
 
-export interface WordMeaning {
+interface WordMeaning {
   /** The word as it stands in the sentence, in lower case: "struck". */
   word: string;
   /** Its basic form if it is another word: "strike". */
@@ -14,7 +14,7 @@ export interface PhraseMeaning {
   phrases?: string[];
 }
 
-export interface Glossary {
+interface Glossary {
   /** Meanings of the words in the sentences that no list teaches, or that the lists explain in one sense only. */
   words: Record<string, string>;
   /** Forms that no rule finds: "struck" -> "strike". */
@@ -23,7 +23,7 @@ export interface Glossary {
   ownSentencesOnly: string[];
 }
 
-export interface LookupSource {
+interface LookupSource {
   glossary: Glossary;
   /** Everything the lists teach. The first ones win. */
   taught: PhraseMeaning[];

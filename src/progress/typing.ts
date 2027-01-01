@@ -1,7 +1,7 @@
 import { Level, LEVELS } from '../shadowing';
 import { Misses, getTrickyKeys, sumMisses } from '../trickyKeys';
 import { NEW_RUN, Run } from '../typing';
-import { readStorage, removeStorage, writeStorage } from '../utils/storage';
+import { readJson, readStorage, removeStorage, writeStorage } from '../utils/storage';
 
 const KEY = 'typing';
 /** The texts that were left before the end. */
@@ -36,13 +36,7 @@ export const parseTyping = (value: unknown): TypingResults => {
   );
 };
 
-export const loadTyping = (): TypingResults => {
-  try {
-    return parseTyping(JSON.parse(readStorage(KEY) ?? 'null'));
-  } catch {
-    return {};
-  }
-};
+export const loadTyping = (): TypingResults => parseTyping(readJson(KEY));
 
 const isAccurate = ({ accuracy }: TypingResult): boolean => accuracy >= MIN_ACCURACY;
 
@@ -102,12 +96,8 @@ const parseMisses = (value: unknown): Misses =>
   value && typeof value === 'object' ? Object.fromEntries(Object.entries(value).filter(([letter, count]) => /^[a-z]$/.test(letter) && Number.isFinite(count))) : {};
 
 const loadMisses = (): Misses[] => {
-  try {
-    const saved = JSON.parse(readStorage(MISSES_KEY) ?? 'null');
-    return Array.isArray(saved) ? saved.map(parseMisses) : [];
-  } catch {
-    return [];
-  }
+  const saved = readJson(MISSES_KEY);
+  return Array.isArray(saved) ? saved.map(parseMisses) : [];
 };
 
 /** After a text was typed to the end. */
@@ -117,12 +107,8 @@ export const saveMisses = (misses: Misses): void => writeStorage(MISSES_KEY, JSO
 export const loadTrickyKeys = (): string[] => getTrickyKeys(sumMisses(loadMisses()));
 
 const loadRuns = (): Record<string, Partial<SavedRun> | null> => {
-  try {
-    const saved = JSON.parse(readStorage(RUNS_KEY) ?? 'null');
-    return saved && typeof saved === 'object' ? saved : {};
-  } catch {
-    return {};
-  }
+  const saved = readJson(RUNS_KEY);
+  return saved && typeof saved === 'object' ? saved : {};
 };
 
 /** Where the learner stopped. A new run if the text was not begun, or its beginning has changed since. */

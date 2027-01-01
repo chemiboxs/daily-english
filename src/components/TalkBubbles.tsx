@@ -1,5 +1,5 @@
 import React from 'react';
-import { SpeakButton } from './SpeakButton';
+import { SpeakButton, SpeakPlace } from './SpeakButton';
 
 interface TalkBubbleProps {
   /** Text for the speaker button. Missing while the text is still a secret. */
@@ -29,7 +29,7 @@ export const TalkBubble: React.FC<TalkBubbleProps> = ({ speech, sizeFor, isMine 
     {speech ? (
       <SpeakButton text={speech} label={`Listen: ${speech}`} className="-mr-1.5" />
     ) : (
-      <span className="-mr-1.5 h-11 w-[84px] flex-none" />
+      <SpeakPlace />
     )}
   </div>
 );

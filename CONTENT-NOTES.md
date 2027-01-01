@@ -31,7 +31,7 @@ How to change the lists in `src/data`. `npm run build` stops if a file is broken
   English, never wrong grammar; a false one has `right`. `short` is for the baskets, with "_" for the preposition: "_ Friday".
   Leave it out if several prepositions fit ("_ the door").
 - In the alphabet (`alphabet-1.json`), `ukrainian` is the name of the letter in Ukrainian letters and `tip` says what it is mixed
-  up with. What the voice says is `getLetterSpeech` in `src/utils/dictionarySchema.ts`.
+  up with. The voice says `english`, and its sounds are corrected in `scripts/voices/pronunciation.mjs`.
 - In Shadowing (`shadowing-1.json`, one text per file), `original` is word for word as in the book and `easy` tells the same in A2–B1
   English, each about 100 words. Each piece is one sentence, or half of a very long one. Read the pieces of `original` one after another before recording:
   a cut can match the book word for word and still not read on ("Bristol. we'll have"). Ten texts had to be completed, which cost 62 more recordings. The book must be out of
@@ -71,15 +71,16 @@ December 2026; this is not legal advice.
   copyright covers only what it already had in 1911 ([law](https://www.legislation.gov.uk/ukpga/Geo5/1-2/46/section/33/enacted)). Don't use
   E. H. Shepard's pictures: he died in 1976.
 - *The Time Machine* is free in Spain only from 1 January 2027 (80 years there for authors who died before 7 December 1987). Until
-  2 January its 10 texts are in `src/withheld`, like *Peter Pan*'s. Then move only its parts out, as described at the end of the next point.
+  2 January its 10 texts are in `src/withheld`, like *Peter Pan*'s. Then move only its parts out, as described at the end of the next point, and
+  remove "Time Traveller" from `MARKS` in `scripts/withheld.mjs`, or the build stops.
 - *Peter Pan* is out of copyright, but in the UK Great Ormond Street Hospital's charity has a right to a royalty for the play and its
   adaptations, also when a "substantial part" is put online ([law](https://www.legislation.gov.uk/ukpga/1988/48/schedule/6)). The charity
   [says](https://neverlandofficial.com/discover/peter-pan-copyright/) that this includes the novel, publications and audiobooks. Whether it
   covers 1,200 words in a free app is not clear, so get its answer (Neverland@theblairpartnership.com) before publishing the book.
   Outside the UK this right does not exist. Until then its texts are only in
   `src/withheld` on one computer: Git ignores the folder and its recordings, builds leave them out, and `npm run deploy` stops if any are in
-  `dist` (`scripts/withheld.mjs`). A build deletes them from its output folder, so never make `dist/voices` a link to
-  `public/voices`: the originals would be deleted. To publish it: move the files to `src/data`, their contents to the files with the same names, and the
+  `dist` (`scripts/withheld.mjs`). A build deletes them from its output folder, and stops if `dist/voices` is a link
+  to other recordings, because the originals would be deleted. To publish it: move the files to `src/data`, their contents to the files with the same names, and the
   `/public/voices/` lines out of `.git/info/exclude`.
 
 ### Free books to add next

@@ -6,3 +6,6 @@ export type LevelChoice = StudyLevel | 'All';
 
 /** Negative if the first level is easier. */
 export const compareLevels = (a: StudyLevel, b: StudyLevel): number => STUDY_LEVELS.indexOf(a) - STUDY_LEVELS.indexOf(b);
+
+/** The order in which other levels are offered: the same one, the harder ones, the easier ones. */
+export const rankFrom = (own: StudyLevel, other: StudyLevel): number => (compareLevels(other, own) + STUDY_LEVELS.length) % STUDY_LEVELS.length;

@@ -47,6 +47,9 @@ export const explainTyped = (value: string, word: Pick<Word, 'english' | 'ukrain
   const typed = normalize(value);
   const answers = acceptedAnswers({ id: '', ...word }).map(normalize);
   if (answers.some(answer => isWordMissing(typed, answer))) return 'One word is missing.';
+  // "dogs" for "dog"
+  const { base } = findWord(value.trim());
+  if (base && answers.includes(normalize(base))) return 'The word is right, but its form is not.';
   const meaning = findMeaning(value.trim());
   const translations = (text: string) => text.toLowerCase().split(/[;,/]/).map(part => part.trim());
   if (meaning) {

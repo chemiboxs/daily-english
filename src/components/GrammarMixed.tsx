@@ -1,13 +1,12 @@
 import React from 'react';
-import { GRAMMAR, getShortTitle } from '../grammar';
+import { GRAMMAR, findTopic, getShortTitle } from '../grammar';
 import { MIXED_KEY, createMixedTasks, getMixedTask, markMissedRule } from '../progress/mixedGrammar';
 import { useSavedRound } from '../progress/savedRound';
 import { Button } from './Button';
+import { MissedRules, RoundProgress } from './GrammarRoundParts';
 import { ChooseQuestion, FixQuestion } from './GrammarTasks';
 import { Icon } from './Icon';
-import { LookupWords } from './LookupWords';
 import { PracticeFrame } from './PracticeFrame';
-import { ProgressLine } from './ProgressLine';
 
 interface GrammarMixedProps {
   /** Opens the explanation of a topic. */
@@ -17,7 +16,6 @@ interface GrammarMixedProps {
 
 /** If a sentence changes, a round with the old one is not shown. */
 const SOURCE = GRAMMAR.map(({ id, choose, fix }) => [id, choose, fix]);
-const MAX_RULES = 3;
 
 /** Questions from several topics. The topic is named only after the answer: choosing the rule is the exercise. */
 export const GrammarMixed: React.FC<GrammarMixedProps> = ({ onOpenTopic, onClose }) => {
@@ -31,17 +29,13 @@ export const GrammarMixed: React.FC<GrammarMixedProps> = ({ onOpenTopic, onClose
   if (isFinished) {
     const results = [...new Set(tasks.map(({ topicId }) => topicId))].map(id => {
       const own = tasks.flatMap((task, i) => (task.topicId === id ? [i] : []));
-      return { topic: GRAMMAR.find(topic => topic.id === id)!, total: own.length, right: own.filter(i => !missed.includes(i)).length };
+      return { topic: findTopic(id)!, total: own.length, right: own.filter(i => !missed.includes(i)).length };
     });
     const [weakest] = [...results].sort((a, b) => b.total - b.right - (a.total - a.right));
-    const learned = [
-      ...new Set(
-        missed.map(i => {
-          const { topic, task } = getMixedTask(tasks[i]);
-          return topic.rules[task.rule];
-        })
-      ),
-    ].slice(0, MAX_RULES);
+    const missedRules = missed.map(i => {
+      const { topic, task } = getMixedTask(tasks[i]);
+      return topic.rules[task.rule];
+    });
     return (
       <PracticeFrame>
         <h2 className="text-[34px] font-bold leading-[1.15] md:text-[44px]">Mixed practice done</h2>
@@ -59,18 +53,7 @@ export const GrammarMixed: React.FC<GrammarMixedProps> = ({ onOpenTopic, onClose
             </li>
           ))}
         </ul>
-        {learned.length > 0 && (
-          <div className="read-card mb-6 px-4 py-3">
-            <h3 className="font-bold">Look at this again</h3>
-            <ul className="mt-1 flex flex-col gap-1">
-              {learned.map(rule => (
-                <li key={rule}>
-                  <LookupWords text={rule} />
-                </li>
-              ))}
-            </ul>
-          </div>
-        )}
+        <MissedRules rules={missedRules} />
         <div className="flex flex-wrap gap-2.5">
           <Button takesEnter onClick={() => setRound(create(tasks))}>
             Again
@@ -112,12 +95,7 @@ export const GrammarMixed: React.FC<GrammarMixedProps> = ({ onOpenTopic, onClose
 
   return (
     <PracticeFrame>
-      <div className="mb-5">
-        <p className="mb-1.5 text-[15px] font-semibold text-muted">
-          {done} of {tasks.length} done
-        </p>
-        <ProgressLine done={done} total={tasks.length} />
-      </div>
+      <RoundProgress done={done} total={tasks.length} />
       {question.exercise === 'choose' ? <ChooseQuestion key={key} {...props} task={question.task} /> : <FixQuestion key={key} {...props} task={question.task} />}
     </PracticeFrame>
   );

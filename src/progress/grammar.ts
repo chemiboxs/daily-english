@@ -1,6 +1,6 @@
 import { GRAMMAR, GRAMMAR_EXERCISES, GRAMMAR_LEVELS, GrammarExercise, getExercises, getLevelCount } from '../grammar';
 import { Topic } from '../types/grammar';
-import { readStorage, removeStorage, writeStorage } from '../utils/storage';
+import { readJson, removeStorage, writeStorage } from '../utils/storage';
 
 /** Its name from the time when tenses were the only topics. */
 const KEY = 'tenses';
@@ -25,15 +25,7 @@ export const parseGrammar = (value: unknown): GrammarProgress => {
   );
 };
 
-const read = (key: string): unknown => {
-  try {
-    return JSON.parse(readStorage(key) ?? 'null');
-  } catch {
-    return null;
-  }
-};
-
-export const loadGrammar = (): GrammarProgress => parseGrammar(read(KEY));
+export const loadGrammar = (): GrammarProgress => parseGrammar(readJson(KEY));
 
 /** Adds levels to the finished ones. Nothing is lost. */
 export const mergeGrammar = (added: GrammarProgress): void => {
@@ -63,10 +55,10 @@ export const getNextLevel = (topic: Topic, exercise: GrammarExercise, level: num
 
 /** The tab used last in this topic. A new topic begins with the explanation. */
 export const loadGrammarTab = (topic: Topic): GrammarTab => {
-  const tab = (read(TABS_KEY) as Record<string, unknown> | null)?.[topic.id];
+  const tab = (readJson(TABS_KEY) as Record<string, unknown> | null)?.[topic.id];
   return getExercises(topic).find(({ value }) => value === tab)?.value ?? 'explanation';
 };
-export const saveGrammarTab = (id: string, tab: GrammarTab): void => writeStorage(TABS_KEY, JSON.stringify({ ...(read(TABS_KEY) as object | null), [id]: tab }));
+export const saveGrammarTab = (id: string, tab: GrammarTab): void => writeStorage(TABS_KEY, JSON.stringify({ ...(readJson(TABS_KEY) as object | null), [id]: tab }));
 
 export const grammarRoundKey = (id: string, exercise: GrammarExercise, level: number): string => `round:topic:${id}:${toKey(exercise, level)}`;
 

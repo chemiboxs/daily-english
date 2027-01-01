@@ -35,7 +35,7 @@ const OTHER_SIGNS = { Y: 'ɔɪ', ᵊ: 'ə', o: 'ɔː', ɜ: 'ɜː', ɑ: 'ɑː', r
 const EXTRA = 's z ʃ f v θ ð t d k ɡ p b tʃ dʒ m n ŋ l ɹ w j h ə ɪ iː ɛ æ ɑː ʌ uː eɪ aɪ oʊ ɚ'.split(' ');
 
 /** "ˈaɪ lˈaɪk" -> its sounds, the word each one belongs to, and its place in the text. */
-export const splitSounds = text => {
+const splitSounds = text => {
   const found = [];
   let word = 0;
   for (let at = 0; at < text.length; ) {
@@ -69,7 +69,7 @@ const getFit = (silence, rows, names) => {
   return states > 1 ? add(now[states - 1], now[states - 2]) : now[0];
 };
 
-/** The steps of the first, the second and the last sound on the best path. */
+/** The steps of the second and the last sound on the best path. */
 const findEdges = (silence, rows, names) => {
   const states = rows.length * 2 + 1;
   let now = new Float64Array(states).fill(-Infinity);
@@ -90,14 +90,13 @@ const findEdges = (silence, rows, names) => {
     now = next;
   }
   let state = now[states - 1] > now[states - 2] ? states - 1 : states - 2;
-  let [first, second, last] = [0, 0, 0];
+  let [second, last] = [0, 0];
   for (let t = silence.length - 1; t >= 0; t--) {
     if (state === states - 2) last = Math.max(last, t);
-    if (state === 1) first = t;
     if (state === 3) second = t;
     if (t) state -= from[t - 1][state];
   }
-  return { first, second, last };
+  return { second, last };
 };
 
 const readSound = file => {
@@ -181,15 +180,9 @@ export const loadSoundCheck = async () => {
     const words = [...new Set(parts.map(({ word }) => word))];
 
     const steps = measure(audio);
-    const { first, second, last } = findEdges(silence, rows, names);
+    const { second, last } = findEdges(silence, rows, names);
     const toStep = frame => Math.round((frame * FRAME - PAD) / STEP);
     const lastValue = audio.findLastIndex(value => Math.abs(value) > 10 ** (-75 / 20));
-    let [pause, quiet] = [0, 0];
-    for (let i = Math.max(0, toStep(first)); i < Math.min(steps.length, toStep(last)); i++) {
-      quiet = steps[i] < -32 ? quiet + 1 : 0;
-      pause = Math.max(pause, quiet);
-    }
-    const heard = value => value > -40;
     return {
       parts,
       scores: parts.map((_, i) => without(other => other !== i)),
@@ -198,8 +191,6 @@ export const loadSoundCheck = async () => {
       after: findExtra('after'),
       deadEnd: ((audio.length - 1 - lastValue) / RATE) * 1000,
       startLoudness: 10 * Math.log10(audio.subarray(0, RATE * 0.01).reduce((sum, value) => sum + value ** 2, 0) / (RATE * 0.01) + 1e-10),
-      pause: pause * MS,
-      length: (steps.findLastIndex(heard) - steps.findIndex(heard)) * MS,
       // From the first moment that is heard until the second sound
       firstLength: second ? (toStep(second) - steps.findIndex(value => value > -30)) * MS : undefined,
       airAfter: steps.slice(Math.max(0, toStep(last + 1) + 12)).filter(value => value > -30).length * MS,

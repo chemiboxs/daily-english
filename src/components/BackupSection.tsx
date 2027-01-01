@@ -2,14 +2,14 @@ import React, { useRef, useState } from 'react';
 import { Backup, getLastSaved, readBackup, saveBackup } from '../progress/backup';
 import { countTyped } from '../progress/typing';
 import { countOf } from '../sections';
-import { TYPING_TEXTS } from '../typing';
+import { TYPING_IDS } from '../typing';
 import { Button } from './Button';
 
 const formatDate = (date: Date): string =>
   date.toLocaleDateString('en-US', { day: 'numeric', month: 'long', year: 'numeric' });
 
 export const describeBackup = ({ savedAt, learned, known, exercises, typing, grammar }: Backup): string => {
-  const typed = countTyped(TYPING_TEXTS.map(({ text }) => text.id), typing);
+  const typed = countTyped(TYPING_IDS, typing);
   const levels = Object.values(grammar).reduce((sum, done) => sum + done.length, 0);
   return `${savedAt ? `Saved on ${formatDate(savedAt)}: ` : ''}${learned} learned, ${known} known${exercises.size > 0 ? `, exercises of ${countOf(exercises.size, 'list')}` : ''}${typed > 0 ? `, ${countOf(typed, 'text')} typed` : ''}${levels > 0 ? `, ${countOf(levels, 'step')} of Grammar` : ''}.`;
 };

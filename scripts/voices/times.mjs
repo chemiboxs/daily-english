@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { withLock } from './lock.mjs';
 
 // When each word of a text begins. The app highlights the words of "Shadowing" with it.
 const FILE = path.resolve(import.meta.dirname, '../../src/wordTimes.json');
@@ -65,27 +66,12 @@ const save = (target, times) => {
   fs.renameSync(`${target}.tmp`, target);
 };
 
-/** Two terminals can record at once, so one waits while the other changes the file. */
-const change = (target, apply) => {
-  const lock = `${target}.lock`;
-  for (let tries = 0; ; tries++) {
-    try {
-      fs.mkdirSync(lock);
-      break;
-    } catch {
-      // Left behind by a run that was stopped
-      if (tries > 100) fs.rmSync(lock, { recursive: true, force: true });
-      Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 20);
-    }
-  }
-  try {
+const change = (target, apply) =>
+  withLock(target, () => {
     const times = load(target);
     apply(times);
     save(target, times);
-  } finally {
-    fs.rmSync(lock, { recursive: true, force: true });
-  }
-};
+  });
 
 export const saveTimes = (voice, name, numbers, isWithheld = fs.existsSync(WITHHELD) && Boolean(load(WITHHELD)[voice]?.[name])) =>
   change(isWithheld ? WITHHELD : FILE, times => {

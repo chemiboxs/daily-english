@@ -5,8 +5,8 @@ interface ModalProps {
   /** Id of the element that names the window for screen readers. */
   labelledBy: string;
   onClose: () => void;
-  /** A small window in the center, or a panel of full height at a side of the screen. */
-  placement?: 'center' | 'left' | 'right';
+  /** A small window in the center, or a panel of full height at the right side of the screen. */
+  placement?: 'center' | 'right';
   children: React.ReactNode;
 }
 
@@ -16,7 +16,6 @@ const FOCUSABLE =
 
 const PLACEMENTS = {
   center: { overlay: 'items-center justify-center p-4', panel: 'dialog-panel max-w-md rounded-[20px]' },
-  left: { overlay: 'justify-start', panel: 'side-panel md:max-w-[480px]' },
   right: { overlay: 'justify-end', panel: 'side-panel md:max-w-[480px]' },
 };
 

@@ -9,9 +9,12 @@ export const useToday = (): void => {
     const timer = window.setInterval(check, 60_000);
     // After sleep the timer may be late
     window.addEventListener('focus', check);
+    // The page may be shown again without getting the focus
+    document.addEventListener('visibilitychange', check);
     return () => {
       window.clearInterval(timer);
       window.removeEventListener('focus', check);
+      document.removeEventListener('visibilitychange', check);
     };
   }, []);
 };

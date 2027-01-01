@@ -300,7 +300,9 @@
         try {
           await queue;
           const [list, saved] = await Promise.all([fetch('preview/review.json', { cache: 'no-store' }), fetch('/voice-answers', { cache: 'no-store' })]);
-          const [text, savedText] = [await list.text(), await saved.text()];
+          // Without a list the server sends the page of the app
+          const isList = list.ok && list.headers.get('content-type')?.includes('json');
+          const [text, savedText] = [isList ? await list.text() : '{"order":[],"items":{}}', await saved.text()];
           if (problem.startsWith('The page')) problem = '';
           if (text + savedText === shown) return drawBar();
           const isFirst = !shown;

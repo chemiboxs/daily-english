@@ -37,7 +37,8 @@ export const findOwn = async () => {
  * a published text uses too is taken off the list, or its recording would be missing on the site.
  */
 export const hideFromGit = names => {
-  if (names.size === 0) return;
+  // Without the folder nobody knows what is withheld: the list stays
+  if (!fs.existsSync(folder)) return;
   const file = path.resolve(root, execFileSync('git', ['rev-parse', '--git-path', 'info/exclude'], { cwd: root, encoding: 'utf8' }).trim());
   const old = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';
   const others = old.split('\n').filter(line => line && !line.startsWith('/public/voices/*/'));
@@ -58,6 +59,14 @@ export const checkRelease = (built, { names, isShared }) => {
     return wanted.filter(([, text]) => content.includes(text)).map(([text]) => `${path.relative(built, file)}: "${text}"`);
   });
   if (found.length > 0) throw new Error(`Not published yet, but in the built app (${found.length}):\n${found.slice(0, 10).join('\n')}`);
+};
+
+/** Stops if the recordings in the built app are only a link: deleting the withheld ones would delete the originals. */
+const checkCopied = voices => {
+  const folders = [voices, ...fs.readdirSync(voices).map(name => path.join(voices, name))];
+  const link = folders.find(folder => fs.lstatSync(folder).isSymbolicLink());
+  const isOriginal = fs.realpathSync(voices) === fs.realpathSync(path.join(root, 'public/voices'));
+  if (link || isOriginal) throw new Error(`${link ?? voices} leads to other recordings. Delete this link and build again. Nothing was deleted.`);
 };
 
 /** Leaves the withheld lists out of every build. */
@@ -84,7 +93,9 @@ export const withhold = () => {
       sequential: true,
       handler(error) {
         if (error || !own) return;
-        for (const file of listFiles(path.join(output, 'voices'))) if (own.names.has(path.parse(file).name)) fs.rmSync(file);
+        const voices = path.join(output, 'voices');
+        checkCopied(voices);
+        for (const file of listFiles(voices)) if (own.names.has(path.parse(file).name)) fs.rmSync(file);
         checkRelease(output, own);
       },
     },

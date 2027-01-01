@@ -1,5 +1,5 @@
 import { Dictionary, getGroups } from './dictionaries';
-import { LevelChoice, STUDY_LEVELS, compareLevels } from './levels';
+import { LevelChoice, rankFrom } from './levels';
 import { loadProgress } from './progress/progress';
 import { Mode } from './types/vocabulary';
 import { hasFromWordStart, hasWholeWords, normalize } from './utils/search';
@@ -40,7 +40,7 @@ export const getSectionGroups = (id: SectionId) => {
 export const getSectionLists = (id: SectionId): Dictionary[] => getSectionGroups(id).flatMap(group => group.dictionaries);
 
 /** The texts of Shadowing have an easier and an original version, so they are offered at B1 and B2 too. They count only at A2. */
-export const isForLevel = (list: Dictionary, level: LevelChoice): boolean =>
+const isForLevel = (list: Dictionary, level: LevelChoice): boolean =>
   level === 'All' || list.level === level || (list.mode === 'shadowing' && (level === 'B1' || level === 'B2'));
 
 export const getLevelLists = (id: SectionId, level: LevelChoice): Dictionary[] => getSectionLists(id).filter(list => isForLevel(list, level));
@@ -65,7 +65,7 @@ export const getNextList = (list: Dictionary): Dictionary | undefined => {
   const lists = getSectionLists(getSection(list).id);
   const index = lists.findIndex(({ name }) => name === list.name);
   const open = [...lists.slice(index + 1), ...lists.slice(0, index)].filter(other => !isFinished(other));
-  const rank = ({ level }: Dictionary) => (compareLevels(level, list.level) + STUDY_LEVELS.length) % STUDY_LEVELS.length;
+  const rank = ({ level }: Dictionary) => rankFrom(list.level, level);
   // Lists with the same rank keep their order: first the ones below it
   return open.sort((a, b) => rank(a) - rank(b))[0];
 };

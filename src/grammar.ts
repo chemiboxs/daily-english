@@ -1,4 +1,4 @@
-import { LevelChoice, STUDY_LEVELS, StudyLevel, compareLevels } from './levels';
+import { LevelChoice, STUDY_LEVELS, StudyLevel, rankFrom } from './levels';
 import { FindTask, FixTask, Story, Topic, Forms } from './types/grammar';
 import { matchesAnswer } from './utils/answer';
 import type { SentencePart } from './utils/gap';
@@ -28,12 +28,13 @@ for (const topic of GRAMMAR) {
   if (problems.length > 0) console.error(`Problems in ${topic.id}:`, problems);
 }
 
+export const findTopic = (id: string | null | undefined): Topic | undefined => GRAMMAR.find(topic => topic.id === id);
 export const getTopicLevel = ({ id }: Topic): StudyLevel => STUDY_LEVELS.find(level => TOPIC_LEVELS[level]?.includes(id)) ?? 'A2';
 export const getTopics = (level: LevelChoice): Topic[] => GRAMMAR.filter(topic => level === 'All' || getTopicLevel(topic) === level);
 /** The other topics in the order in which they are offered: those of the same level, the harder ones, the easier ones. */
 export const getTopicsAfter = (topic: Topic): Topic[] => {
   const level = getTopicLevel(topic);
-  const rank = (other: Topic) => (compareLevels(getTopicLevel(other), level) + STUDY_LEVELS.length) % STUDY_LEVELS.length;
+  const rank = (other: Topic) => rankFrom(level, getTopicLevel(other));
   return GRAMMAR.filter(({ id }) => id !== topic.id).sort((a, b) => rank(a) - rank(b));
 };
 

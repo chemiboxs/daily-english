@@ -5,9 +5,11 @@ import { GRAMMAR_LEVELS, GrammarExercise } from '../grammar';
 import { Topic } from '../types/grammar';
 import { shuffle } from '../utils/shuffle';
 import { Button } from './Button';
-import { LookupHint, LookupWords } from './LookupWords';
-import { ProgressLine } from './ProgressLine';
-import { ChangeQuestion, ChooseQuestion, FindQuestion, FixQuestion, SortGame, StoryQuestion } from './GrammarTasks';
+import { MissedRules, RoundProgress } from './GrammarRoundParts';
+import { SortGame } from './GrammarSort';
+import { StoryQuestion } from './GrammarStory';
+import { ChangeQuestion, ChooseQuestion, FindQuestion, FixQuestion } from './GrammarTasks';
+import { LookupHint } from './LookupWords';
 
 interface GrammarRoundProps {
   topic: Topic;
@@ -25,8 +27,6 @@ const getRules = (topic: Topic, exercise: GrammarExercise, level: number): strin
   if (exercise === 'story') return topic.story[level].map(({ lines }) => lines.flatMap(({ gaps }) => gaps.map(({ rule }) => topic.rules[rule])));
   return (topic[exercise]?.[level] ?? []).map(({ rule }) => [topic.rules[rule]]);
 };
-
-const MAX_RULES = 3;
 
 /** One level of an exercise. A task that was missed comes up again at the end. */
 export const GrammarRound: React.FC<GrammarRoundProps> = ({ topic, exercise, level, nextStep, onDone }) => {
@@ -46,25 +46,14 @@ export const GrammarRound: React.FC<GrammarRoundProps> = ({ topic, exercise, lev
   const total = rules.flat().length;
 
   if (isFinished) {
-    const learned = [...new Set(missed.map(key => key.split(' ').map(Number)).map(([task, part]) => rules[task][part]))].slice(0, MAX_RULES);
+    const missedRules = missed.map(key => key.split(' ').map(Number)).map(([task, part]) => rules[task][part]);
     return (
       <>
         <h2 className="text-[34px] font-bold leading-[1.15] md:text-[44px]">{GRAMMAR_LEVELS[level]} step done</h2>
         <p className="mb-6 mt-3 text-[19px] text-muted">
           {total - missed.length} of {total} right at once.
         </p>
-        {learned.length > 0 && (
-          <div className="read-card mb-6 px-4 py-3">
-            <h3 className="font-bold">Look at this again</h3>
-            <ul className="mt-1 flex flex-col gap-1">
-              {learned.map(rule => (
-                <li key={rule}>
-                  <LookupWords text={rule} />
-                </li>
-              ))}
-            </ul>
-          </div>
-        )}
+        <MissedRules rules={missedRules} />
         <div className="flex flex-wrap gap-2.5">
           {nextStep}
           <Button variant="outline" onClick={() => setRound(create())}>
@@ -102,12 +91,7 @@ export const GrammarRound: React.FC<GrammarRoundProps> = ({ topic, exercise, lev
 
   return (
     <>
-      <div className="mb-5">
-        <p className="mb-1.5 text-[15px] font-semibold text-muted">
-          {done.length} of {rules.length} done
-        </p>
-        <ProgressLine done={done.length} total={rules.length} />
-      </div>
+      <RoundProgress done={done.length} total={rules.length} />
       {exercise === 'sort' && <SortGame level={topic.sort[level]} queue={queue} done={done} onMiss={miss} onRight={() => next(false)} onFinish={finish} />}
       {exercise === 'choose' && <ChooseQuestion key={key} {...props} task={topic.choose[level][current]} onMiss={miss} />}
       {exercise === 'change' && topic.change && <ChangeQuestion key={key} {...props} task={topic.change[level][current]} onMiss={miss} />}

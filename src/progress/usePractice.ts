@@ -4,10 +4,11 @@ import { getDictionaryMode } from '../utils/dictionarySchema';
 import { playSound } from '../utils/sounds';
 import { onStorageChange, readStorage, writeStorage } from '../utils/storage';
 import { markHelped, markKnown, removeDifficult } from './difficult';
-import { clearExercises } from './exercises';
-import { recordAnswered, recordLearned } from './history';
+import { clearExercises, currentKey } from './exercises';
+import { recordAnswered, recordLearned, setInTask } from './history';
 import { setKnown } from './known';
 import { EMPTY, Progress, getPool, loadProgress, markLearned, pickInTurn, progressKey, saveProgress } from './progress';
+import { forgetMissed } from './review';
 import { clearRounds } from './savedRound';
 
 interface PracticeState {
@@ -20,9 +21,6 @@ interface PracticeState {
   met: number;
 }
 
-/** The word on the screen, so that a list goes on where it was left. */
-const currentKey = (dictionary: string) => `current:${dictionary}`;
-
 const pick = (dictionary: string, metIds: string[], pool: string[], currentId: string | null, later: string[]) =>
   pickInTurn(pool, currentId, later, [getNewest(getDictionaryMode(dictionary), metIds)]);
 
@@ -33,7 +31,7 @@ const start = (dictionary: string, ids: string[]): PracticeState => {
   return { dictionary, progress, met: ids.length, ...(last !== null && pool.includes(last) ? { currentId: last, later: [] } : pick(dictionary, ids, pool, null, [])) };
 };
 
-/** Practice flow shared by words, phrases and irregular verbs. Only the entries in `metIds` are asked. */
+/** Practice flow of all lists. Only the entries in `metIds` are asked. */
 export const usePractice = (dictionary: string, ids: string[], metIds: string[]) => {
   const [stored, setState] = useState(() => start(dictionary, metIds));
 
@@ -118,6 +116,7 @@ export const usePractice = (dictionary: string, ids: string[], metIds: string[])
     /** "Later": it comes after all the others. */
     putOffCurrent: () => {
       if (!currentId) return;
+      if (mode) setInTask(`${mode}:${currentId}`, false);
       playSound('skipped');
       show(true, [...later.filter(id => id !== currentId), currentId]);
     },
@@ -141,7 +140,10 @@ export const usePractice = (dictionary: string, ids: string[], metIds: string[])
         clearExercises(name);
         saveProgress(name, EMPTY);
         const kind = getDictionaryMode(name);
-        if (kind) removeDifficult(own.map(id => `${kind}:${id}` as const));
+        if (!kind) continue;
+        const keys = own.map(id => `${kind}:${id}` as const);
+        removeDifficult(keys);
+        forgetMissed(keys);
       }
       if (dictionaries.some(({ name }) => name === dictionary)) show(true, []);
     },

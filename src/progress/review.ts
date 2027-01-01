@@ -1,7 +1,7 @@
 import { Dictionary, dictionaries } from '../dictionaries';
 import { Mode } from '../types/vocabulary';
 import { shuffle } from '../utils/shuffle';
-import { readStorage, removeStorage, writeStorage } from '../utils/storage';
+import { readJson, removeStorage, writeStorage } from '../utils/storage';
 import { collectTricky, loadDifficult, markHelped, markKnown } from './difficult';
 import { EntryKey, recordAnswered, recordReviewed } from './history';
 import { getToday, isDue, loadProgress, markReviewed, saveProgress } from './progress';
@@ -39,12 +39,8 @@ export interface ReviewItem {
 const keyOf = ({ dictionary, id }: ReviewItem): EntryKey => `${dictionary.mode}:${id}`;
 
 const loadMissed = (): string[] => {
-  try {
-    const saved = JSON.parse(readStorage(MISSED_KEY) ?? 'null');
-    return saved?.day === getToday() && Array.isArray(saved.keys) ? saved.keys : [];
-  } catch {
-    return [];
-  }
+  const saved = readJson(MISSED_KEY);
+  return saved?.day === getToday() && Array.isArray(saved.keys) ? saved.keys : [];
 };
 
 /** Words of today's review that were not right yet. They wait there even if the learner leaves. */
@@ -53,15 +49,18 @@ export const keepMissed = (item: ReviewItem, isWaiting: boolean): void => {
   writeStorage(MISSED_KEY, JSON.stringify({ day: getToday(), keys: isWaiting ? [...others, keyOf(item)] : others }));
 };
 
+/** They are not learned any more, so they don't wait either. */
+export const forgetMissed = (keys: EntryKey[]): void => {
+  const missed = loadMissed();
+  const left = missed.filter(key => !keys.includes(key as EntryKey));
+  if (left.length < missed.length) writeStorage(MISSED_KEY, JSON.stringify({ day: getToday(), keys: left }));
+};
+
 /** How many were reviewed today, and how many may be. */
 const loadDay = (): { count: number; limit: number } => {
-  try {
-    const saved = JSON.parse(readStorage(COUNT_KEY) ?? 'null');
-    if (saved?.day === getToday() && Number.isInteger(saved.count)) {
-      return { count: saved.count, limit: Number.isInteger(saved.limit) ? saved.limit : DAILY_LIMIT };
-    }
-  } catch {
-    // Not readable: a new day
+  const saved = readJson(COUNT_KEY);
+  if (saved?.day === getToday() && Number.isInteger(saved.count)) {
+    return { count: saved.count, limit: Number.isInteger(saved.limit) ? saved.limit : DAILY_LIMIT };
   }
   return { count: 0, limit: DAILY_LIMIT };
 };

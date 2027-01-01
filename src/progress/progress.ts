@@ -1,4 +1,4 @@
-import { readStorage, writeStorage } from '../utils/storage';
+import { readJson, writeStorage } from '../utils/storage';
 
 /**
  * Progress in one dictionary. Only ids are stored: the words still to learn, the current word and
@@ -57,13 +57,7 @@ export const parseProgress = (value: unknown): Progress => {
   };
 };
 
-export const loadProgress = (dictionary: string): Progress => {
-  try {
-    return parseProgress(JSON.parse(readStorage(progressKey(dictionary)) ?? 'null'));
-  } catch {
-    return EMPTY;
-  }
-};
+export const loadProgress = (dictionary: string): Progress => parseProgress(readJson(progressKey(dictionary)));
 
 export const saveProgress = (dictionary: string, progress: Progress): void =>
   writeStorage(progressKey(dictionary), JSON.stringify(progress));
@@ -123,20 +117,15 @@ export const getPool = (ids: string[], progress: Progress): string[] => {
   return ids.filter(id => !closed.has(id));
 };
 
+const pickRandom = (pool: string[]): string => pool[Math.floor(Math.random() * pool.length)];
+
 /** The next id. Those put off with "Later" wait until all the others were asked, and come back in the same order. */
 export const pickInTurn = (pool: string[], currentId: string | null, later: string[], first: string[][] = []): { currentId: string | null; later: string[] } => {
   const waiting = later.filter(id => pool.includes(id));
   const others = pool.filter(id => id !== currentId && !waiting.includes(id));
   // The first of these groups that has something to ask
   const group = first.map(ids => others.filter(id => ids.includes(id))).find(ids => ids.length > 0) ?? others;
-  if (others.length > 0) return { currentId: pickNext(group, null), later: waiting };
+  if (others.length > 0) return { currentId: pickRandom(group), later: waiting };
   const next = waiting.find(id => id !== currentId) ?? pool[0] ?? null;
   return { currentId: next, later: waiting.filter(id => id !== next) };
-};
-
-/** Picks a random id, never the current one again unless it is the only one left. */
-export const pickNext = (pool: string[], currentId: string | null): string | null => {
-  const others = pool.filter(id => id !== currentId);
-  const candidates = others.length > 0 ? others : pool;
-  return candidates[Math.floor(Math.random() * candidates.length)] ?? null;
 };

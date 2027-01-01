@@ -115,7 +115,6 @@ body,
 
 #root {
   overflow-y: auto;
-  -webkit-overflow-scrolling: touch;
   overflow-anchor: none;
 }
 
@@ -124,12 +123,6 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   scrollbar-color: rgb(var(--edge) / 0.6) transparent;
-}
-
-button,
-input,
-select {
-  font-family: inherit;
 }
 
 @layer base {

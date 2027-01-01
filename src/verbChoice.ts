@@ -3,7 +3,7 @@ import { VERB_FORMS, VerbSentence, pickVerbSentence, splitVariants } from './sen
 import { IrregularVerb, VerbForm } from './types/vocabulary';
 import { shuffle } from './utils/shuffle';
 
-export interface FormQuestion {
+interface FormQuestion {
   /** "Past" */
   label: string;
   sentence: VerbSentence;

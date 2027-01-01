@@ -1,115 +1,15 @@
 import React, { useState } from 'react';
-import { useSound } from '../hooks/useSound';
-import { usePending } from '../progress/pending';
-import { NOTHING, fillGaps, getCompleted, getCorrected, getStoryLines, matchesSentence, toParts, toSpeech } from '../grammar';
-import { ChangeTask, ChooseTask, FindTask, FixTask, SortLevel, Story } from '../types/grammar';
+import { NOTHING, fillGaps, getCompleted, getCorrected, matchesSentence, toParts } from '../grammar';
+import { ChangeTask, ChooseTask, FindTask, FixTask } from '../types/grammar';
 import { describeWrong } from '../utils/answer';
-import { shuffle } from '../utils/shuffle';
 import { findWords } from '../utils/grammarSchema';
+import { shuffle } from '../utils/shuffle';
 import { AnswerOptions } from './AnswerOptions';
 import { Button } from './Button';
-import { InputField } from './InputField';
+import { Actions, Feedback, SENTENCE, Spoken, TITLE, TaskProps, TypedAnswer, useTask } from './GrammarTaskParts';
 import { LookupWords } from './LookupWords';
 import { SentenceBuilder, describeWrongOrder } from './SentenceBuilder';
 import { SentenceText } from './SentenceText';
-import { SpeakButton } from './SpeakButton';
-
-export interface TaskProps<T> {
-  task: T;
-  rules: Record<string, string>;
-  /** In mixed practice: the topic, which is named after the answer. */
-  source?: { title: string; onOpen: () => void };
-  /** Something was not right at once. A story has several parts. */
-  onMiss: (part?: number) => void;
-  onNext: (isAgain: boolean) => void;
-}
-
-type Result = 'correct' | 'wrong' | 'shown' | null;
-
-const TITLE = 'mb-2 text-[19px] font-bold';
-const SENTENCE = 'min-w-0 text-[22px] leading-normal [text-wrap:pretty] md:text-[25px]';
-
-/** What was wrong or right, and the rule behind it. */
-const Feedback: React.FC<{ result?: Result; message?: string; rule?: string; source?: TaskProps<unknown>['source'] }> = ({ result, message, rule, source }) => (
-  <div role="status" className={`px-0.5 pt-2.5 font-semibold leading-snug ${source ? 'min-h-[128px]' : 'min-h-[84px]'}`}>
-    {source && result && (
-      <span className="mb-1 flex flex-wrap items-center gap-x-3">
-        <span className="rounded-md bg-finger-left px-2 text-[15px] font-bold">{source.title}</span>
-        <button type="button" onClick={source.onOpen} className="text-button">
-          Explanation
-        </button>
-      </span>
-    )}
-    {result === 'correct' && <span className="text-ok-ink">Correct. </span>}
-    {result === 'wrong' && <span className="text-warn-ink">Not quite. It will come up again. </span>}
-    {result === 'shown' && <span className="text-warn-ink">It will come up again. </span>}
-    {message && <span className="text-warn-ink">{message} </span>}
-    {rule && (
-      <span className="font-medium">
-        <LookupWords text={rule} />
-      </span>
-    )}
-  </div>
-);
-
-/** Answers, sounds and "Next", the same for every kind of task. */
-const useTask = ({ onMiss, onNext }: Pick<TaskProps<unknown>, 'onMiss' | 'onNext'>) => {
-  const [result, setResult] = useState<Result>(null);
-  const [hint, setHint] = useState({ message: '', rule: '' });
-  const play = useSound();
-  const save = usePending(result === 'correct' ? () => onNext(false) : undefined);
-  return {
-    result,
-    hint,
-    clearHint: () => setHint({ message: '', rule: '' }),
-    settle: (value: Exclude<Result, null>) => {
-      play(value === 'correct' ? 'right' : value);
-      if (value !== 'correct') onMiss();
-      setHint({ message: '', rule: '' });
-      setResult(value);
-    },
-    /** The learner tries again. */
-    reject: (message: string, rule = '') => {
-      play('wrong');
-      onMiss();
-      setHint({ message, rule });
-    },
-    /** Nothing was answered yet, so it is no mistake. */
-    remind: (message: string) => setHint({ message, rule: '' }),
-    next: () => {
-      play('next');
-      if (result === 'correct') save();
-      else onNext(true);
-    },
-  };
-};
-
-const Actions: React.FC<{ isAnswered: boolean; onNext: () => void; onShow?: () => void; children?: React.ReactNode }> = ({ isAnswered, onNext, onShow, children }) => (
-  <div className="flex min-h-12 flex-wrap items-center gap-2">
-    {isAnswered ? (
-      <Button autoFocus onClick={onNext}>
-        Next
-      </Button>
-    ) : (
-      <>
-        {children}
-        {onShow && (
-          <button type="button" onMouseDown={e => e.preventDefault()} onClick={onShow} className={`text-button ${children ? '' : '-ml-3'}`}>
-            Show answer
-          </button>
-        )}
-      </>
-    )}
-  </div>
-);
-
-/** The sentence with the flags on the right. Their place is kept, so that the text does not move. */
-const Spoken: React.FC<{ text: string; isShown: boolean; children: React.ReactNode }> = ({ text, isShown, children }) => (
-  <div className="mb-4 flex min-h-[72px] items-start justify-between gap-2">
-    {children}
-    {isShown ? <SpeakButton text={text} label={`Listen: ${text}`} className="-mr-1.5" /> : <span className="-mr-1.5 h-11 w-[84px] flex-none" />}
-  </div>
-);
 
 /** Articles always stand in this order, so that they are found quickly. */
 const ARTICLES = ['a', 'an', 'the', NOTHING];
@@ -204,16 +104,15 @@ export const ChangeQuestion: React.FC<TaskProps<ChangeTask>> = ({ task, rules, .
           {!isAnswered && <p className="mt-2 text-[15px] text-muted">Some words are not needed.</p>}
         </>
       ) : (
-        <InputField
-          value={isAnswered && result === 'shown' ? answer : value}
-          onChange={typed => {
-            if (isAnswered) return;
+        <TypedAnswer
+          value={result === 'shown' ? answer : value}
+          onType={typed => {
             setValue(typed);
             clearHint();
           }}
           onSubmit={check}
-          state={result === 'correct' ? 'correct' : hint.message ? 'wrong' : 'neutral'}
-          action={isAnswered ? 'Next' : 'Check'}
+          result={result}
+          isWrong={hint.message !== ''}
         />
       )}
       <Feedback result={result} message={hint.message} rule={isAnswered ? rules[task.rule] : hint.rule} />
@@ -266,16 +165,15 @@ export const FixQuestion: React.FC<TaskProps<FixTask>> = ({ task, rules, source,
         </p>
       </Spoken>
       {isFound && (
-        <InputField
+        <TypedAnswer
           value={result === 'shown' ? (task.right?.[0] ?? '') : value}
-          onChange={typed => {
-            if (isAnswered) return;
+          onType={typed => {
             setValue(typed);
             clearHint();
           }}
           onSubmit={check}
-          state={result === 'correct' ? 'correct' : hint.message ? 'wrong' : 'neutral'}
-          action={isAnswered ? 'Next' : 'Check'}
+          result={result}
+          isWrong={hint.message !== ''}
         />
       )}
       <Feedback result={result} message={hint.message} rule={isAnswered ? rules[task.rule] : hint.rule} source={source} />
@@ -342,182 +240,6 @@ export const FindQuestion: React.FC<TaskProps<FindTask>> = ({ task, rules, ...pr
           Nothing is missing
         </Button>
       </Actions>
-    </>
-  );
-};
-
-/** At the beginning of a sentence the menu has capital letters too. */
-const toMenu = (options: string[], [answer]: string[]): string[] =>
-  /^[A-Z]/.test(answer) ? options.map(option => (option === NOTHING ? option : option[0].toUpperCase() + option.slice(1))) : options;
-
-export const StoryQuestion: React.FC<TaskProps<Story>> = ({ task, rules, ...props }) => {
-  const { result, hint, clearHint, settle, next } = useTask(props);
-  const play = useSound();
-  const gaps = task.lines.flatMap(line => line.gaps);
-  const [values, setValues] = useState<string[]>(() => gaps.map(() => ''));
-  /** Which gaps are right, since the last check. */
-  const [checked, setChecked] = useState<(boolean | undefined)[]>(() => gaps.map(() => undefined));
-  const [message, setMessage] = useState({ text: '', rule: '' });
-  const isAnswered = result !== null;
-  const check = () => {
-    if (values.some(value => value.trim() === '')) return setMessage({ text: 'Fill in every gap first.', rule: '' });
-    const right = gaps.map(({ answers }, i) => matchesSentence(values[i], answers));
-    setChecked(right);
-    if (right.every(Boolean)) {
-      setMessage({ text: '', rule: '' });
-      return settle('correct');
-    }
-    play('wrong');
-    right.forEach((isRight, i) => !isRight && props.onMiss(i));
-    const first = right.indexOf(false);
-    setMessage({ text: describeWrong(values[first], `Gap ${first + 1} is not right yet.`), rule: rules[gaps[first].rule] });
-  };
-  const show = () => {
-    checked.forEach((isRight, i) => !isRight && props.onMiss(i));
-    setMessage({ text: '', rule: '' });
-    settle('shown');
-  };
-  const change = (index: number, value: string) => {
-    setValues(all => all.map((own, other) => (other === index ? value : own)));
-    setChecked(all => all.map((own, other) => (other === index ? undefined : own)));
-    setMessage({ text: '', rule: '' });
-    clearHint();
-  };
-  const getGapColors = (index: number) =>
-    checked[index] === true ? 'border-ok-ink bg-ok text-ok-ink' : checked[index] === false ? 'border-warn-ink bg-warn' : 'border-edge bg-field';
-  let number = 0;
-  return (
-    <form
-      onSubmit={e => {
-        e.preventDefault();
-        if (!isAnswered) check();
-      }}
-    >
-      <h2 className={TITLE}>{task.title}</h2>
-      {isAnswered ? (
-        <div className="flex flex-col gap-1">
-          {getStoryLines(task).map(line => (
-            <div key={line} className="flex items-center justify-between gap-2 text-[19px] leading-snug md:text-[21px]">
-              <p className="min-w-0">
-                <LookupWords text={line} />
-              </p>
-              <SpeakButton text={toSpeech(line)} label={`Listen: ${toSpeech(line)}`} className="-mr-1.5" />
-            </div>
-          ))}
-        </div>
-      ) : (
-        <div className="text-[19px] leading-[2.7] md:text-[21px]">
-          {task.lines.map(({ text }) => (
-            <p key={text}>
-              {text.split('_').map((part, i, { length }) => {
-                const index = i < length - 1 ? number++ : -1;
-                return (
-                  <React.Fragment key={i}>
-                    <LookupWords text={part} sentence={text} offset={text.split('_').slice(0, i).join('_').length + (i > 0 ? 1 : 0)} />
-                    {index >= 0 && (
-                      <span className="whitespace-nowrap">
-                        {task.options ? (
-                          <select
-                            value={values[index]}
-                            disabled={checked[index] === true}
-                            onChange={e => change(index, e.target.value)}
-                            aria-label={`Gap ${index + 1}`}
-                            aria-invalid={checked[index] === false}
-                            className={`h-11 rounded-xl border-2 px-2 text-[18px] font-semibold leading-none outline-none focus:border-accent disabled:opacity-100 ${getGapColors(index)}`}
-                          >
-                            <option value="">…</option>
-                            {toMenu(task.options, gaps[index].answers).map(option => (
-                              <option key={option}>{option}</option>
-                            ))}
-                          </select>
-                        ) : (
-                          <>
-                            <input
-                              type="text"
-                              value={values[index]}
-                              readOnly={checked[index] === true}
-                              onChange={e => change(index, e.target.value)}
-                              aria-label={`Gap ${index + 1}: ${gaps[index].verb}`}
-                              aria-invalid={checked[index] === false}
-                              autoComplete="off"
-                              autoCorrect="off"
-                              autoCapitalize="none"
-                              spellCheck={false}
-                              className={`h-11 w-[136px] md:w-[168px] rounded-xl border-2 px-3 text-[18px] font-semibold leading-none outline-none focus:border-accent ${getGapColors(index)}`}
-                            />{' '}
-                            <span className="text-[16px] text-muted">({gaps[index].verb})</span>
-                          </>
-                        )}
-                      </span>
-                    )}
-                  </React.Fragment>
-                );
-              })}
-            </p>
-          ))}
-        </div>
-      )}
-      <Feedback result={result} message={message.text || hint.message} rule={message.rule} />
-      <Actions isAnswered={isAnswered} onNext={next} onShow={show}>
-        <Button type="submit">Check</Button>
-      </Actions>
-    </form>
-  );
-};
-
-/** Two baskets. A wrong one explains why, and the item stays until it is in the right one. */
-export const SortGame: React.FC<{ level: SortLevel; queue: number[]; done: number[]; onMiss: () => void; onRight: () => void; onFinish: () => void }> = ({
-  level: { title, baskets, hints, items },
-  queue,
-  done,
-  onMiss,
-  onRight,
-  onFinish,
-}) => {
-  const [wrong, setWrong] = useState(-1);
-  const play = useSound();
-  const item = queue.length > 0 ? items[queue[0]] : undefined;
-  const drop = (basket: number) => {
-    if (!item) return;
-    const isRight = item.basket === basket;
-    play(isRight ? 'right' : 'wrong');
-    setWrong(isRight ? -1 : basket);
-    if (isRight) onRight();
-    else onMiss();
-  };
-  return (
-    <>
-      <h2 className={TITLE}>{title}</h2>
-      <p aria-live="polite" className="flex min-h-[80px] items-center text-[24px] font-bold leading-tight md:text-[28px]">
-        {item ? item.text.replace('_', '…') : <span className="text-ok-ink">All sorted.</span>}
-      </p>
-      <div className="grid grid-cols-2 grid-rows-[auto_1fr] gap-2.5">
-        {baskets.map((name, basket) => (
-          <button
-            key={name}
-            type="button"
-            disabled={!item}
-            aria-label={name}
-            onClick={() => drop(basket)}
-            className={`row-span-2 grid min-w-0 gap-y-0 rounded-2xl border-2 p-1.5 [grid-template-rows:subgrid] ${
-              wrong === basket ? 'border-warn-ink bg-warn text-warn-ink' : 'border-edge bg-field text-ink enabled:hover:border-accent'
-            }`}
-          >
-            <span className="grid min-h-12 w-full place-items-center px-1 text-[17px] font-bold leading-tight md:text-[19px]">{name}</span>
-            <span className="flex min-h-[132px] w-full flex-col gap-1.5 rounded-xl bg-accent/10 px-2 py-2 text-left text-[16px] leading-snug text-ink">
-              {done.map(i => items[i].basket === basket && <span key={i}>{fillGaps(items[i].text, [name])}</span>)}
-            </span>
-          </button>
-        ))}
-      </div>
-      <Feedback message={wrong >= 0 ? 'Not this one.' : ''} rule={wrong >= 0 ? hints[1 - wrong] : ''} />
-      <div className="h-12">
-        {!item && (
-          <Button autoFocus onClick={onFinish}>
-            Next
-          </Button>
-        )}
-      </div>
     </>
   );
 };

@@ -35,7 +35,7 @@ Every rule here was once a mistake that cost hours. The rest of this file says h
 
 1. **Everything needed is in Git:** the commands, the settings, the corrected pronunciations and the list of approved recordings. Don't write other scripts.
 2. **What a person has chosen stays.** `scripts/voices/approved.json` lists it for both voices. The commands keep it up to date: commit it with the
-   recordings. `--fix` leaves these alone, and `--again` does not, so don't use it for an approved text without a reason.
+   recordings. `--fix` leaves these alone, and `--again` leaves only approved sets alone, so don't use it for an approved text without a reason.
 3. **The computer decides about facts, a person about taste.** [The automatic check](#the-automatic-check) may replace a recording with a lost sound or
    word, a cut end or a sound too much. A voice, a speed or a sharp "s" is for a person. Never record a whole voice again.
 4. **Use `--repair` and `--answers`** (or `--use`), never copy files into `public/voices` yourself: `--use` keeps the earlier recording, approves the new
@@ -241,7 +241,6 @@ Kokoro speaks single words and short phrases badly, because it learned from long
 | You hear | Example | Printed as | Cause, and what helps |
 | --- | --- | --- | --- |
 | "a" before the word | speak → "a speak" | `voice before`, `extra syllable` | Voice in the silence before the word. Cut out since December 2026 |
-| a scratch before n, m, l, r, w | noun, know | `noise before` | Slow speech. Often a false alarm: listen first |
 | a weak or creaky start | I, or, apple | `uneven start` | Choose another version with `--repair` |
 | the first sound is missing | cook → "ook", repeat → "peat" | `start missing`, or heard as another word | A quiet first sound was taken for silence. Cut in the middle of the pause, never at a loudness limit |
 | a part is missing | button → "ba", cookie → "key" | `syllable missing` | The cut was in a small pause inside the word. The model's times are used now |
@@ -374,8 +373,8 @@ npm run voices -- --voice heart --use "keep, kept, kept=1"
 For 7 of the 8 sets repaired first, the user chose the words said after "Please listen carefully and then say this word:",
 even with a "?" from the computer.
 
-A set repaired like this is replaced by a joined one again when one of its words is changed with `--use` or `--again`. So
-repair the set after its words, or put both in with one `--use` command. Repaired so far, for Heart: keep, have, give, leave;
+A set repaired like this is approved, so it stays when one of its words is changed with `--use` or `--again`. To join it again, name
+the set itself: `--again "keep, kept, kept"`. Repaired so far, for Heart: keep, have, give, leave;
 for Emma: wear, win, fall, draw. Add new ones here. The voice cannot say a whole set at once: it leaves no pauses between the words.
 
 ### Some recordings are louder than others
@@ -398,8 +397,8 @@ These mistakes have cost hours. Check them before recording a whole voice or rep
    and end in t, k, s, l and v. If less than 70% are good, change the method. More attempts with the same one don't help.
 2. **Let a person listen to these before the rest is made.** Differences that only the computer finds are often not heard:
    80 of Emma's words were repaired, and the user hardly heard a difference. Repair what a person hears.
-3. **Use several terminals** with different words: `THREADS=2 npm run voices -- --repair …`, at most three. Then look if every word is on the
-   review page: all write the same `review.json`, and one result was lost, probably because of that. Repeat what is missing.
+3. **Use several terminals** with different words: `THREADS=2 npm run voices -- --repair …`, at most three. They wait for each other
+   when they write the same list (`lock.mjs`), so no result is lost.
 4. **Compare the length with the usual one,** 0.8 to 1.25 of it is good. One other recording is not enough: it can be wrong too.
 5. **A recording without a fault is never replaced,** and the earlier one is kept until a person has chosen.
 6. **Publish a voice only when a person has listened to it.** A complete voice is not yet a good one.
@@ -525,6 +524,7 @@ What to try for a comment, from the review in December 2026:
 | too fast, no expression | `speed=0.88`, commas between the parts, "!" at the end | yes: "Not a tree nor a house …", "What do you want to eat for lunch?" (only slower) |
 | too short | `speed=0.75` to `0.8` | yes: cents, end up, if. For "text" it was too slow, `0.93` was right |
 | "I'd think" is heard as "I think" | a doubled d: `ˈaɪd` → `ˈaɪdd` | yes: "I'd think twice about buying a used phone." |
+| a last "cts" is heard as "x": acts → "axe" | a space before "ts": `ˈækts` → `ˈæk ts`. `ˈækt ts` was good too, but second best | yes: acts (Heart) |
 | words run together: "I shall" → "I swallowed" | a stress on the swallowed word: `ɪf aɪʃˌal` → `ˌɪf ˌaɪ ʃˌal`, `speed=0.9` | yes: "I wonder if I shall fall …" |
 | a weak word is heard as another one: "had he" → "did he" | a stress on it, a lighter last word: `hˈæd hiː bˌɔːt` | chosen by the checks only |
 | the r is missing (Emma: nor) | British English has no r there. If the person wants one: `nˈɔːɹ.` | not yet |

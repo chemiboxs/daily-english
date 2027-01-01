@@ -1,5 +1,6 @@
-import React, { useContext, useEffect } from 'react';
+import React, { useContext } from 'react';
 import { EntryContext } from '../context/EntryContext';
+import { useReportRight } from '../hooks/useReportRight';
 import { useSound } from '../hooks/useSound';
 import { recordWrong } from '../progress/history';
 import { usePending } from '../progress/pending';
@@ -12,7 +13,7 @@ import { Button } from './Button';
 import { LookupHint } from './LookupWords';
 import { PracticeControls } from './PracticeControls';
 import { SentenceText } from './SentenceText';
-import { SpeakButton } from './SpeakButton';
+import { SpeakButton, SpeakPlace } from './SpeakButton';
 
 interface VerbChoiceAppProps {
   verb: IrregularVerb;
@@ -24,7 +25,7 @@ interface VerbChoiceAppProps {
 
 /** The easy step before all three forms are typed: the form that fits is tapped. It marks nothing as learned. */
 export const VerbChoiceApp: React.FC<VerbChoiceAppProps> = ({ verb, practice, taskKey, onRight }) => {
-  const { task, change, restart } = useSavedTask(taskKey, verb, () => ({ questions: createFormQuestions(verb), position: 0, picked: '', isMissed: false }));
+  const { task, change, restart, leave } = useSavedTask(taskKey, verb, () => ({ questions: createFormQuestions(verb), position: 0, picked: '', isMissed: false }));
   const { questions, position, picked, isMissed } = task;
   const { label, sentence, options, answer, reason } = questions[position];
   const isRight = picked === answer;
@@ -33,20 +34,8 @@ export const VerbChoiceApp: React.FC<VerbChoiceAppProps> = ({ verb, practice, ta
 
   const entry = useContext(EntryContext);
   const play = useSound();
-  const save = usePending(
-    isDone
-      ? () => {
-          restart();
-          practice.copyCurrent?.();
-        }
-      : undefined
-  );
-  useEffect(() => {
-    onRight?.(isDone);
-    return () => onRight?.(false);
-    // The function is only a setter
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [isDone, verb.id]);
+  const save = usePending(isDone ? leave(practice.copyCurrent) : undefined);
+  useReportRight(isDone, verb.id, onRight);
 
   const next = () => {
     play('next');
@@ -55,12 +44,6 @@ export const VerbChoiceApp: React.FC<VerbChoiceAppProps> = ({ verb, practice, ta
     restart();
     practice.missCurrent?.();
   };
-  const leave = (action: (() => void) | undefined) =>
-    action &&
-    (() => {
-      restart();
-      action();
-    });
 
   return (
     <>
@@ -75,7 +58,7 @@ export const VerbChoiceApp: React.FC<VerbChoiceAppProps> = ({ verb, practice, ta
           <SentenceText parts={sentence.parts} mode="gap" answer={!picked ? 'hidden' : isRight ? 'correct' : 'shown'} />
         </p>
         {/* Before the answer the voice would give it away. Its place is kept, so that the text does not move */}
-        {picked ? <SpeakButton text={sentence.speech} label="Listen to the sentence" className="-mr-1.5" /> : <span className="-mr-1.5 h-11 w-[84px] flex-none" />}
+        {picked ? <SpeakButton text={sentence.speech} label="Listen to the sentence" className="-mr-1.5" /> : <SpeakPlace />}
       </div>
       <AnswerOptions
         layout="row"

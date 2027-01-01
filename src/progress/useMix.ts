@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { playSound } from '../utils/sounds';
 import { onStorageChange } from '../utils/storage';
 import { markKnown } from './difficult';
-import { recordAnswered, recordMix, recordRight } from './history';
+import { recordAnswered, recordMix, recordRight, setInTask } from './history';
 import { MIX_KEY, Mix, MixQuestion, createChoice, createMix, dropFromMix, isKnownNow, loadMix, markMixed, saveMix } from './mix';
 import { getToday, isDue, loadProgress } from './progress';
 import { recordAgain, recordReview } from './review';
@@ -44,6 +44,7 @@ export const useMix = (isOnScreen: boolean) => {
       const counts = current.isDue && isDue(loadProgress(dictionary.name), id, getToday());
       (counts ? recordReview : recordAgain)(current, isRight, isShown);
     } else if (isRight) markKnown(dictionary.mode, id);
+    else setInTask(`${dictionary.mode}:${id}`, false);
 
     // The same entry again, if possible with another sentence
     const again = current.kind === 'choose' ? (createChoice(dictionary, id) ?? current) : { ...current, asksMeaning: false };
@@ -87,7 +88,11 @@ export const useMix = (isOnScreen: boolean) => {
     },
     /** The words of these lists were reset. */
     discard: (lists: { name: string }[]) => {
-      if (mix) setMix(dropFromMix(mix, ({ dictionary }) => lists.some(({ name }) => name === dictionary.name)));
+      const drop = (latest: Mix) => dropFromMix(latest, ({ dictionary }) => lists.some(({ name }) => name === dictionary.name));
+      // An answer may have been saved a moment before, so the mix of this render can be old
+      const saved = loadMix();
+      if (saved) saveMix(drop(saved));
+      setState(latest => latest && drop(latest));
     },
   };
 };

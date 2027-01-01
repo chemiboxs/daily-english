@@ -1,11 +1,9 @@
 import React, { createContext, useContext, useEffect, useRef, useState } from 'react';
-import { Accent, DEFAULT_VOICE, RecordedVoice, getRecordedVoice, loadRecording } from '../utils/recordings';
+import { Accent, DEFAULT_VOICE, RecordedVoice, SLOW, getRecordedVoice, loadRecording } from '../utils/recordings';
 import { stopSound } from '../utils/sounds';
 import { readStorage, removeStorage, writeStorage } from '../utils/storage';
 
 type SpeakOptions = {
-  lang?: string;
-  rate?: number;
   /** Reads this text instead of the voice chosen in Settings. */
   voice?: RecordedVoice;
   /** For "Play slowly": three quarters of the usual speed. */
@@ -14,7 +12,8 @@ type SpeakOptions = {
   onHeard?: () => void;
 };
 const STORAGE_KEY = 'speech.selectedVoiceURI';
-const SLOW = 0.75;
+/** A voice of the device is a little slower than usual. */
+const DEVICE_RATE = 0.9;
 
 /** Chrome on Android writes "en_US" instead of "en-US". */
 const getLang = (v: SpeechSynthesisVoice): string => (v.lang || '').toLowerCase().replace('_', '-');
@@ -38,7 +37,7 @@ const WHITELIST_TOKENS = [
 const NATURAL_APPLE_VOICE = /^(ava|evan|jamie|serena)\b/i;
 
 // Android lists accents instead of voices; the phone decides which voice reads them
-const isAndroid = typeof navigator !== 'undefined' && /android/i.test(navigator.userAgent);
+const isAndroid = /android/i.test(navigator.userAgent);
 const ANDROID_ACCENTS: Record<string, string> = { 'en-us': 'American', 'en-gb': 'British' };
 
 /** Name of a voice in Settings. */
@@ -59,18 +58,16 @@ function isSeriousEnglishVoice(v: SpeechSynthesisVoice) {
   return isEnglishVoiceCandidate(v) && isWhitelistedVoice(v);
 }
 
-function scoreVoice(v: SpeechSynthesisVoice, preferredLang?: string) {
+function scoreVoice(v: SpeechSynthesisVoice, preferredLang: string) {
   let score = 0;
   const name = (v.name || '').toLowerCase();
   const uri = (v.voiceURI || '').toLowerCase();
   const lang = getLang(v);
-  if (preferredLang && lang.startsWith(preferredLang.toLowerCase())) score += 120;
-  if (!preferredLang && lang.startsWith('en')) score += 60;
+  if (lang.startsWith(preferredLang.toLowerCase())) score += 120;
   if (uri.includes('com.apple') || name.includes('apple')) score += 50;
   if (name.includes('neural') || name.includes('enhanced') || name.includes('premium')) score += 80;
   if (['alex','samantha','siri'].some(n => name.includes(n))) score += 70;
-  // @ts-ignore
-  if ((v as any).default) score += 10;
+  if (v.default) score += 10;
   return score;
 }
 
@@ -93,6 +90,8 @@ const SpeechContext = createContext<SpeechState | undefined>(undefined);
 export const SpeechProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const utterRef = useRef<SpeechSynthesisUtterance | null>(null);
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  /** The address of the recording in the memory, until it was played or stopped. */
+  const urlRef = useRef('');
   /** Changes with every sound, so that a recording that loads too late is not played. */
   const turnRef = useRef(0);
   const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
@@ -103,7 +102,7 @@ export const SpeechProvider: React.FC<{ children: React.ReactNode }> = ({ childr
 
   // load voices
   useEffect(() => {
-    if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
+    if (!('speechSynthesis' in window)) return;
     const synth = window.speechSynthesis;
     const update = () => {
       const v = synth.getVoices() || [];
@@ -121,8 +120,8 @@ export const SpeechProvider: React.FC<{ children: React.ReactNode }> = ({ childr
   };
 
   // Pure function: pick best voice from current voices (no state updates)
-  const pickBestVoice = (preferredLang?: string) => {
-    const all = voices.length ? voices : (typeof window !== 'undefined' ? window.speechSynthesis.getVoices() : []);
+  const pickBestVoice = (preferredLang: string) => {
+    const all = voices.length ? voices : window.speechSynthesis.getVoices();
     if (!all || all.length === 0) return undefined;
 
     // Build english-like list
@@ -133,13 +132,8 @@ export const SpeechProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     // Whitelisted voices first; without them any English voice
     const candidates = whitelisted.length > 0 ? whitelisted : (englishAll.length > 0 ? englishAll : all);
 
-    // optional additional filtering by preferredLang
-    let shortlist = candidates;
-    if (preferredLang) {
-      const pref = preferredLang.toLowerCase();
-      const matched = candidates.filter(v => getLang(v).startsWith(pref));
-      if (matched.length > 0) shortlist = matched;
-    }
+    const matched = candidates.filter(v => getLang(v).startsWith(preferredLang.toLowerCase()));
+    const shortlist = matched.length > 0 ? matched : candidates;
 
     const scored = shortlist.map(v => ({ v, score: scoreVoice(v, preferredLang) }));
     scored.sort((a, b) => b.score - a.score);
@@ -162,13 +156,14 @@ export const SpeechProvider: React.FC<{ children: React.ReactNode }> = ({ childr
   const cancel = () => {
     turnRef.current++;
     audioRef.current?.pause();
+    URL.revokeObjectURL(urlRef.current);
     try {
       if (utterRef.current) {
         utterRef.current.onend = null;
         utterRef.current.onerror = null;
       }
     } catch {}
-    if (typeof window !== 'undefined' && 'speechSynthesis' in window) window.speechSynthesis.cancel();
+    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
     utterRef.current = null;
     setSpeakingText(null);
   };
@@ -190,22 +185,21 @@ export const SpeechProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     const isCurrent = () => turn === turnRef.current;
     setSpeakingText(text);
     setSpeakingAccent(voice.accent);
-    let url = '';
     const finish = () => {
-      URL.revokeObjectURL(url);
       if (!isCurrent()) return;
+      URL.revokeObjectURL(urlRef.current);
       setSpeakingText(null);
     };
     try {
       const recording = await loadRecording(text, voice);
       if (!isCurrent()) return;
-      url = URL.createObjectURL(recording);
+      urlRef.current = URL.createObjectURL(recording);
       const audio = (audioRef.current ??= new Audio());
       audio.onended = () => {
         if (isCurrent()) opts.onHeard?.();
         finish();
       };
-      audio.src = url;
+      audio.src = urlRef.current;
       // A new address sets the speed back to the default
       audio.playbackRate = opts.isSlow ? SLOW : 1;
       await audio.play();
@@ -225,13 +219,13 @@ export const SpeechProvider: React.FC<{ children: React.ReactNode }> = ({ childr
   };
 
   const speakWithDevice = (text: string, opts: SpeakOptions) => {
-    if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
+    if (!('speechSynthesis' in window)) return;
     cancel();
     const u = new SpeechSynthesisUtterance(text);
     utterRef.current = u;
-    u.rate = (opts.rate ?? 1) * (opts.isSlow ? SLOW : 1);
-    const lang = opts.voice ? (opts.voice.accent === 'uk' ? 'en-GB' : 'en-US') : opts.lang;
-    if (lang) u.lang = lang;
+    u.rate = DEVICE_RATE * (opts.isSlow ? SLOW : 1);
+    const lang = opts.voice?.accent === 'uk' ? 'en-GB' : 'en-US';
+    u.lang = lang;
 
     const userVoice = selectedVoiceURI && !opts.voice ? getVoiceByURI(selectedVoiceURI) : undefined;
     const best = pickBestVoice(lang);
@@ -267,7 +261,7 @@ export const SpeechProvider: React.FC<{ children: React.ReactNode }> = ({ childr
   }, [voices]);
 
   const englishVoices = voices.filter(isEnglishVoiceCandidate);
-  const seriousVoices = englishVoices.filter(isSeriousEnglishVoice);
+  const seriousVoices = voices.filter(isSeriousEnglishVoice);
 
   const value: SpeechState = {
     seriousVoices,

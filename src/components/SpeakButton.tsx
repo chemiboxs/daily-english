@@ -30,7 +30,7 @@ const useReading = (text: string) => {
     isPlaying,
     cancel,
     play: (voice?: RecordedVoice) =>
-      speak(text, { lang: 'en-US', rate: 0.9, voice, onHeard: () => entry && recordHeard(entry) }),
+      speak(text, { voice, onHeard: () => entry && recordHeard(entry) }),
   };
 };
 
@@ -93,3 +93,6 @@ export const TryVoiceButton: React.FC<SpeakButtonProps> = ({ text, label, classN
     </button>
   );
 };
+
+/** Keeps the place of the flags until they may be shown, so that the text does not move. */
+export const SpeakPlace: React.FC = () => <span className="-mr-1.5 h-11 w-[84px] flex-none" />;

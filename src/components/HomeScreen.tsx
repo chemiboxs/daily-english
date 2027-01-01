@@ -12,7 +12,7 @@ import { countTyped } from '../progress/typing';
 import { DAILY_LIMIT, collectDue, countDue } from '../progress/review';
 import { SECTIONS, SectionId, countLearned, countOf, getLevelLists, getPlace, isFinished } from '../sections';
 import { getTopics } from '../grammar';
-import { TYPING_TEXTS, hasKeyboard } from '../typing';
+import { TYPING_IDS, TYPING_TEXTS, hasKeyboard } from '../typing';
 import { pickVisibleTile } from '../utils/visibleTile';
 import { BackupReminder } from './BackupReminder';
 import { Icon } from './Icon';
@@ -218,7 +218,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
             icon="typing"
             title="Typing"
             noun="text"
-            done={countTyped(TYPING_TEXTS.map(({ text }) => text.id))}
+            done={countTyped(TYPING_IDS)}
             total={TYPING_TEXTS.length}
             onClick={onOpenTyping}
           />

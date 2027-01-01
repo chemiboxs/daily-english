@@ -1,12 +1,12 @@
-import { GRAMMAR } from '../grammar';
+import { GRAMMAR, GRAMMAR_LEVELS, findTopic } from '../grammar';
 import { Topic } from '../types/grammar';
 import { shuffle } from '../utils/shuffle';
-import { readStorage, removeStorage, writeStorage } from '../utils/storage';
+import { readJson, readStorage, removeStorage, writeStorage } from '../utils/storage';
 import { GrammarProgress, isLevelDone, loadGrammar } from './grammar';
 
 /** Mixed practice asks from these exercises: one sentence, and the learner chooses the rule. */
 const EXERCISES = ['choose', 'fix'] as const;
-const LEVELS = [0, 1, 2];
+const LEVELS = GRAMMAR_LEVELS.map((_, level) => level);
 const SIZE = 10;
 /** With one topic there is nothing to mix. */
 const MIN_TOPICS = 2;
@@ -14,7 +14,7 @@ const MIN_TOPICS = 2;
 export const MIXED_KEY = 'round:grammar-mixed';
 const MISSED_KEY = 'grammarMissed';
 
-export interface MixedTask {
+interface MixedTask {
   topicId: string;
   exercise: (typeof EXERCISES)[number];
   level: number;
@@ -30,13 +30,9 @@ export const countMissingTopics = (topics = getMixedTopics()): number => Math.ma
 
 /** Rules missed in mixed practice and not answered since: { "future": ["sign"] }. */
 const loadMissed = (): Record<string, string[]> => {
-  try {
-    const value: unknown = JSON.parse(readStorage(MISSED_KEY) ?? 'null');
-    if (!value || typeof value !== 'object') return {};
-    return Object.fromEntries(Object.entries(value).filter(([, rules]) => Array.isArray(rules)));
-  } catch {
-    return {};
-  }
+  const value: unknown = readJson(MISSED_KEY);
+  if (!value || typeof value !== 'object') return {};
+  return Object.fromEntries(Object.entries(value).filter(([, rules]) => Array.isArray(rules)));
 };
 
 export const markMissedRule = (id: string, rule: string, isMissed: boolean): void => {
@@ -46,7 +42,7 @@ export const markMissedRule = (id: string, rule: string, isMissed: boolean): voi
 };
 
 export const getMixedTask = ({ topicId, exercise, level, index }: MixedTask) => {
-  const topic = GRAMMAR.find(({ id }) => id === topicId)!;
+  const topic = findTopic(topicId)!;
   return exercise === 'choose'
     ? { topic, exercise, task: topic.choose[level][index] }
     : { topic, exercise, task: topic.fix![level][index] };

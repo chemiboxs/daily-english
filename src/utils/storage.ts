@@ -32,6 +32,15 @@ export const readStorage = (key: string): string | null => {
   }
 };
 
+/** The saved value, or null if there is none or it cannot be read. */
+export const readJson = (key: string): any => {
+  try {
+    return JSON.parse(readStorage(key) ?? 'null');
+  } catch {
+    return null;
+  }
+};
+
 export const writeStorage = (key: string, value: string): void => {
   try {
     localStorage.setItem(PREFIX + key, value);

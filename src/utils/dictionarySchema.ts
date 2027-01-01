@@ -29,9 +29,6 @@ export const getDictionaryMode = (name: string): Mode | null => {
   return null;
 };
 
-/** What the voice says for a letter. A change needs new recordings. */
-const getLetterSpeech = (letter: string): string => letter;
-
 type Fields = Record<string, unknown>;
 
 const isFields = (value: unknown): value is Fields =>
@@ -203,7 +200,7 @@ export const parseDictionary = (name: string, data: unknown): ParsedDictionary |
   const problems: string[] = [];
   if (mode === 'letters') {
     const letters = keepValid(data, isLetter, problems);
-    return { mode, items: letters.map(item => ({ ...item, speech: getLetterSpeech(item.english) })), problems };
+    return { mode, items: letters.map(item => ({ ...item, speech: item.english })), problems };
   }
   if (mode === 'shadowing') return { mode, items: keepValid(data, isShadowText, problems), problems };
   if (mode === 'irregular') return { mode, items: keepValid(data, isVerb, problems), problems };

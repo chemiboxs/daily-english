@@ -44,7 +44,7 @@ const parseSense = (item: Element) => {
 };
 
 /** Takes only plain text out of the page: nothing of its HTML gets into the app. */
-export const parseExplanations = (html: string): Explanation[] => {
+const parseExplanations = (html: string): Explanation[] => {
   const page = new DOMParser().parseFromString(html, 'text/html');
   const explanations: Explanation[] = [];
   let kind = '';
@@ -119,7 +119,7 @@ const loadPage = async (word: string): Promise<Found> => {
 };
 
 /** The names a phrase can have in the dictionary: "make up your mind" is "make up one's mind" there. */
-export const getPhraseNames = (phrase: string): string[] => {
+const getPhraseNames = (phrase: string): string[] => {
   const general = phrase.replace(/\b(?:yourself|myself)\b/g, 'oneself').replace(/\b(?:your|my)\b/g, "one's");
   const shorter = [phrase, general].map(name => name.replace(/^(?:be|have|get|not|an?|the|do) /, ''));
   const names = [

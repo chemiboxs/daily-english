@@ -1,12 +1,12 @@
 import { Dictionary, dictionaries } from '../dictionaries';
 import { Mode } from '../types/vocabulary';
 import { shuffle } from '../utils/shuffle';
-import { readStorage, writeStorage } from '../utils/storage';
+import { readJson, writeStorage } from '../utils/storage';
 import { EntryKey, recordAnswered, recordMissed, recordRight, setInTask } from './history';
 import { getToday, loadProgress } from './progress';
 
 /**
- * Words of all lists whose answer had to be shown. "Tricky words" asks only them. One leaves when it was answered
+ * Words of all lists whose answer had to be shown, or that were wrong in a review. "Tricky words" asks only them. One leaves when it was answered
  * without help on two days; the day of the help does not count, because the answer has just been seen.
  */
 const KEY = 'difficult';
@@ -38,13 +38,7 @@ export const parseDifficult = (value: unknown): DifficultWords => {
   );
 };
 
-export const loadDifficult = (): DifficultWords => {
-  try {
-    return parseDifficult(JSON.parse(readStorage(KEY) ?? 'null'));
-  } catch {
-    return {};
-  }
-};
+export const loadDifficult = (): DifficultWords => parseDifficult(readJson(KEY));
 
 const save = (words: DifficultWords): void => writeStorage(KEY, JSON.stringify(words));
 

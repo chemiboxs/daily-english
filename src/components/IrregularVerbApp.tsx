@@ -1,6 +1,7 @@
 import React, { useContext, useEffect, useMemo, useRef } from 'react';
 import { EntryContext } from '../context/EntryContext';
 import { useFitText } from '../hooks/useFitText';
+import { useReportRight } from '../hooks/useReportRight';
 import { useSound } from '../hooks/useSound';
 import { explainForm } from '../mistakes';
 import { recordWrong } from '../progress/history';
@@ -78,12 +79,7 @@ export const IrregularVerbApp: React.FC<IrregularVerbAppProps> = ({ verb, practi
   const copy = sentenceMode === 'full' ? practice.copyCurrent : undefined;
 
   const counts = isCorrect && !copy;
-  useEffect(() => {
-    onRight?.(counts);
-    return () => onRight?.(false);
-    // The function is only a setter
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [counts, verb.id]);
+  useReportRight(counts, verb.id, onRight);
 
   const entry = useContext(EntryContext);
   const save = usePending(

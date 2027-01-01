@@ -4,11 +4,12 @@ import { getBasketItems, getTargets } from '../games';
 import { EXERCISES, Exercise, ExerciseOption, MIN_PAIRS, asksOnlyMet, clearListExercise, getNewest } from '../settings';
 import { getDictionaryMode } from '../utils/dictionarySchema';
 import { playSound } from '../utils/sounds';
-import { readStorage, removeStorage, writeStorage } from '../utils/storage';
+import { readJson, readStorage, removeStorage, writeStorage } from '../utils/storage';
 import { markHelped } from './difficult';
-import { forgetExercise, forgetLearned, recordExercise } from './history';
+import { forgetExercise, forgetLearned, recordExercise, setInTask } from './history';
 import { setKnown } from './known';
 import { loadProgress, pickInTurn, saveProgress, unmarkLearned } from './progress';
+import { forgetMissed } from './review';
 import { clearRound, clearSteps, hasSteps } from './savedRound';
 import { Practice } from './usePractice';
 
@@ -21,26 +22,24 @@ export type Done = Partial<Record<Exercise, string[]>>;
 const NO_IDS: string[] = [];
 
 const doneKey = (dictionary: string) => `exercises:${dictionary}`;
-const currentKey = (dictionary: string, exercise: Exercise) => `current:${exercise}:${dictionary}`;
+/** The word on the screen, so that an exercise goes on where it was left. "Write" has no name in its key. */
+export const currentKey = (dictionary: string, exercise?: Exercise) => (exercise ? `current:${exercise}:${dictionary}` : `current:${dictionary}`);
+const clearCurrent = (dictionary: string): void => [undefined, ...ONE_BY_ONE].forEach(exercise => removeStorage(currentKey(dictionary, exercise)));
 
 /** These ask one word after another, like "Write". The games choose their words themselves. */
 const ONE_BY_ONE = ['build', 'choose'] as const satisfies readonly Exercise[];
 const isOneByOne = (exercise: Exercise) => (ONE_BY_ONE as readonly Exercise[]).includes(exercise);
 
 export const loadDone = (dictionary: string): Done => {
-  try {
-    const saved: unknown = JSON.parse(readStorage(doneKey(dictionary)) ?? 'null');
-    if (!saved || typeof saved !== 'object') return {};
-    return Object.fromEntries(Object.entries(saved).filter(([, ids]) => Array.isArray(ids)));
-  } catch {
-    return {};
-  }
+  const saved: unknown = readJson(doneKey(dictionary));
+  if (!saved || typeof saved !== 'object') return {};
+  return Object.fromEntries(Object.entries(saved).filter(([, ids]) => Array.isArray(ids)));
 };
 
 export const clearExercises = (dictionary: string): void => {
   removeStorage(doneKey(dictionary));
   clearListExercise(dictionary);
-  ONE_BY_ONE.forEach(exercise => removeStorage(currentKey(dictionary, exercise)));
+  clearCurrent(dictionary);
 };
 
 /** Adds what was done on another device or in an older version. */
@@ -63,7 +62,7 @@ export const getStartedIds = ({ mode, name, ids }: Dictionary): string[] => {
 };
 
 /** What may be asked, the newest last. Without "New" it is the whole list. Known entries are never asked. */
-export const getMetIds = (dictionary: Dictionary): string[] => {
+const getMetIds = (dictionary: Dictionary): string[] => {
   if (asksOnlyMet(dictionary.mode)) return getStartedIds(dictionary);
   const { known } = loadProgress(dictionary.name);
   return dictionary.ids.filter(id => !known.includes(id));
@@ -84,7 +83,7 @@ export const countStates = (dictionary: Dictionary) => {
   return { learned, known, learning, fresh: dictionary.ids.length - learned - known - learning };
 };
 
-export type EntryState = 'new' | 'learning' | 'learned' | 'known';
+type EntryState = 'new' | 'learning' | 'learned' | 'known';
 
 /** The state of one entry, see countStates. */
 export const getEntryState = (dictionary: Dictionary, id: string): EntryState => {
@@ -183,6 +182,7 @@ export const learnAfterAll = (dictionary: Dictionary, id: string): void => {
 export const learnAgain = (dictionary: Dictionary, id: string): void => {
   saveProgress(dictionary.name, unmarkLearned(loadProgress(dictionary.name), id));
   forgetLearned(`${dictionary.mode}:${id}`);
+  forgetMissed([`${dictionary.mode}:${id}`]);
   clearSteps(dictionary.mode, id);
   if (!asksOnlyMet(dictionary.mode)) return;
   mergeExercises(dictionary.name, { meet: [id] });
@@ -205,7 +205,7 @@ const choose = (dictionary: string, metIds: string[], pool: string[], currentId:
 /** After new words were chosen, no exercise goes on with the old ones. */
 const startAfresh = (dictionary: string): void => {
   (['pairs', 'listen'] as const).forEach(game => clearRound(game, dictionary));
-  ONE_BY_ONE.forEach(exercise => removeStorage(currentKey(dictionary, exercise)));
+  clearCurrent(dictionary);
 };
 
 const start = (name: string, ids: string[], exercise: Exercise, resets: number) => {
@@ -313,7 +313,8 @@ export const useExerciseProgress = (
           },
           /** "Later": it comes after all the others. */
           putOffCurrent: () => {
-            if (currentId === null) return;
+            if (!dictionary || currentId === null) return;
+            setInTask(`${dictionary.mode}:${currentId}`, false);
             playSound('skipped');
             moveOn({ done, again }, [...later.filter(id => id !== currentId), currentId]);
           },
@@ -328,4 +329,5 @@ export const useExerciseProgress = (
   };
 };
 
-export type ExerciseWords = NonNullable<ReturnType<typeof useExerciseProgress>['words']>;
+export type ExerciseProgress = ReturnType<typeof useExerciseProgress>;
+export type ExerciseWords = NonNullable<ExerciseProgress['words']>;

@@ -1,4 +1,4 @@
-import { Dictionary, dictionaries } from '../dictionaries';
+import { Dictionary, dictionaries, findList } from '../dictionaries';
 import { GRAMMAR_LEVELS, getExercises, getTopics } from '../grammar';
 import { LevelChoice, STUDY_LEVELS, StudyLevel } from '../levels';
 import { SECTIONS, getSectionLists } from '../sections';
@@ -28,14 +28,14 @@ export const loadLevel = (): LevelChoice | undefined => {
   if (chosen) return chosen;
   const last = loadLastList();
   const begun =
-    dictionaries.find(({ name }) => name === last)?.level ??
+    findList(last)?.level ??
     [...STUDY_LEVELS].reverse().find(level => dictionaries.some(list => list.level === level && isBegun(list))) ??
     (Object.keys(loadGrammar()).length > 0 ? 'A1' : undefined);
   if (begun) saveLevel(begun);
   return begun;
 };
 
-export interface Part {
+interface Part {
   title: string;
   finished: number;
   /** The finished exercises, and in part those that were begun. Only for the percentage. */

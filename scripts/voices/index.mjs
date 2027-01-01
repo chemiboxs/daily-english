@@ -10,12 +10,10 @@ import { hasWord } from './pronunciation.mjs';
 import { getTexts } from './texts.mjs';
 import { findOwn, hideFromGit } from '../withheld.mjs';
 import { removeOldTimes, saveTimes } from './times.mjs';
-
-/** Folder in public/voices -> Kokoro voice. The first letter of the voice is the accent: a American, b British. */
-const VOICES = { heart: 'af_heart', emma: 'bf_emma' };
+import { VOICES } from './voices.mjs';
 
 const root = path.resolve(import.meta.dirname, '../..');
-const folder = path.resolve(root, process.env.VOICES_FOLDER ?? 'public/voices');
+const folder = path.join(root, 'public/voices');
 const preview = path.join(import.meta.dirname, 'preview');
 
 const { values: options } = parseArgs({
@@ -31,7 +29,6 @@ const { values: options } = parseArgs({
     'remove-old': { type: 'boolean' },
     voice: { type: 'string' },
     repair: { type: 'string', multiple: true },
-    sentence: { type: 'string', multiple: true },
     try: { type: 'string', multiple: true },
     use: { type: 'string', multiple: true },
     review: { type: 'string', multiple: true },
@@ -42,8 +39,28 @@ const { values: options } = parseArgs({
     audit: { type: 'boolean' },
   },
 });
-if (options.show && !options.check) {
-  console.error('--show belongs to --check');
+/** What each command does is different work, so only one is given. Without one, everything that is missing is recorded. */
+const COMMANDS = ['check', 'remove-old', 'again', 'listen', 'say', 'repair', 'use', 'review', 'answers', 'even', 'audit', 'fix'];
+/** These change a command and do nothing alone. "record" is the run without a command. */
+const BELONGS = {
+  show: ['check'],
+  only: ['listen'],
+  try: ['repair'],
+  note: ['review'],
+  list: ['record', 'check', 'again', 'listen', 'audit', 'fix'],
+  part: ['record', 'again', 'listen', 'audit', 'fix'],
+};
+const findMistake = () => {
+  const given = COMMANDS.filter(name => options[name] !== undefined);
+  // "--check --again" shows what would be recorded again, and "--audit --fix" is the same as "--fix"
+  const isPair = ['check again', 'audit fix'].includes(given.join(' '));
+  if (given.length > 1 && !isPair) return `Use these one after another: ${given.map(name => `--${name}`).join(', ')}`;
+  const wrong = Object.keys(BELONGS).find(name => options[name] !== undefined && !BELONGS[name].includes(given[0] ?? 'record'));
+  return wrong && `--${wrong} belongs to ${BELONGS[wrong].map(name => (name === 'record' ? 'a run without a command' : `--${name}`)).join(', ')}`;
+};
+const mistake = findMistake();
+if (mistake) {
+  console.error(mistake);
   process.exit(1);
 }
 if (options.voice && !VOICES[options.voice]) {
@@ -234,7 +251,7 @@ const repairTexts = async () => {
   );
   const { repair } = await import('./repair.mjs');
   const onProgress = (done, text) => showProgress('repair', done, jobs.length, 0, text);
-  await repair({ jobs, texts, sentences: options.sentence ?? [], tries: options.try ?? [], ...(await loadTools()), preview, onProgress });
+  await repair({ jobs, texts, tries: options.try ?? [], ...(await loadTools()), preview, onProgress });
   console.log(REVIEW_PAGE);
 };
 
@@ -321,27 +338,32 @@ const update = async () => {
   if (names.size !== texts.length) throw new Error('Two texts have the same file name');
 
   const again = options.again ?? [];
-  const isAgain = ({ text }) => again.some(word => hasWord(text, word));
-  for (const word of again) {
-    if (!texts.some(({ text }) => hasWord(text, word))) throw new Error(`No text of the app contains "${word}"`);
-  }
-
   /** With --list only the texts of one file are recorded. */
   const wanted = options.list && new Set((await getTexts(options.list)).map(({ name }) => name));
+  const isWanted = ({ name }) => !wanted || wanted.has(name);
+  const isAgain = text => isWanted(text) && again.some(word => hasWord(text.text, word));
+  for (const word of again) {
+    if (!texts.some(text => isWanted(text) && hasWord(text.text, word))) throw new Error(`No text of ${options.list ?? 'the app'} contains "${word}"`);
+  }
+  const isApproved = readApproved();
+  /** A set that a person has approved is joined again only if it is named itself. */
+  const isKept = (voice, { text, parts }) => parts && !again.includes(text) && isApproved(voice, text);
   const jobs = [];
   /** Text -> the voices without it. */
   const without = new Map();
   let old = 0;
   for (const [name, voice] of voices) {
     const files = new Set(listFiles(name));
-    const missing = texts.filter(text => !files.has(`${text.name}.m4a`) && (!wanted || wanted.has(text.name)));
+    const missing = texts.filter(text => !files.has(`${text.name}.m4a`) && isWanted(text));
     missing.forEach(text => without.set(text, [...(without.get(text) ?? []), name]));
-    const repeated = texts.filter(text => files.has(`${text.name}.m4a`) && isAgain(text));
+    const named = texts.filter(text => files.has(`${text.name}.m4a`) && isAgain(text));
+    const repeated = named.filter(text => !isKept(name, text));
     const unused = [...files].filter(file => !names.has(file));
     const counts = `${texts.length} texts, ${missing.length} not recorded, ${repeated.length} to record again`;
     console.log(`${name}: ${counts}, ${unused.length} old recordings`);
     if (missing.length <= 20) missing.forEach(({ text }) => console.log(`  not recorded: ${text}`));
     repeated.forEach(({ text }) => console.log(`  again: ${text}`));
+    named.filter(text => isKept(name, text)).forEach(({ text }) => console.log(`  not joined again, a person has approved it: ${text}`));
     jobs.push(...[...missing, ...repeated].map(text => ({ ...text, folderName: name, voice })));
     if (options['remove-old']) {
       unused.forEach(file => fs.rmSync(path.join(folder, name, file)));
@@ -354,14 +376,16 @@ const update = async () => {
     showMissing([...without].map(([text, names]) => ({ ...text, voices: names.length < voices.length ? ` (only ${names.join(', ')})` : '' })));
   }
   if (options.check) process.exitCode = jobs.length > 0 ? 1 : 0;
-  if (options.check || options['remove-old'] || jobs.length === 0) return;
+  if (options.check) return;
+  // Also when nothing is missing: a text may have been moved out of src/withheld
+  const { names: withheld } = await findOwn();
+  hideFromGit(withheld);
+  if (options['remove-old'] || jobs.length === 0) return;
 
   // The parts of a joined recording come first
   jobs.sort((a, b) => Boolean(a.parts) - Boolean(b.parts));
   jobs.splice(0, jobs.length, ...getPart(jobs));
   const tools = jobs.some(job => !job.parts) ? await loadTools() : {};
-  const { names: withheld } = await findOwn();
-  hideFromGit(withheld);
   const failures = [];
   const doubtful = [];
   let shownAt = 0;
@@ -459,12 +483,13 @@ const audit = async () => {
     if (lost.length > 0) wrong.push({ job, lost });
   }
   console.log(`${jobs.filter(isKnown).length} of ${jobs.length} recordings checked, ${wrong.length} with a fault`);
+  const open = wrong.filter(({ job }) => !checked.get(job.key).isTried);
+  if (open.length < wrong.length) console.log(`${wrong.length - open.length} of them were tried before, and no attempt was better: --fix leaves them as they are`);
   if (!options.fix) {
     wrong.forEach(({ job, lost }) => console.log(`  ${job.folderName}: ${job.text} | ${describe({ lost })}`));
     return;
   }
   const [fixed, left] = [new Map(), []];
-  const open = wrong.filter(({ job }) => !checked.get(job.key).isTried);
   for (const [i, { job, lost }] of open.entries()) {
     show('fix', i, open.length, job.text);
     const file = path.join(preview, 'trials', `new ${job.folderName} ${job.name}.m4a`);
@@ -504,10 +529,12 @@ const audit = async () => {
 
 const even = async () => {
   const { evenOut } = await import('./loudness.mjs');
+  const trials = path.join(preview, 'trials');
+  fs.mkdirSync(trials, { recursive: true });
   for (const [name] of voices) {
     const files = listFiles(name).map(file => path.join(folder, name, file));
     let shownAt = 0;
-    const changed = await evenOut(files, done => {
+    const changed = await evenOut(files, trials, done => {
       if (Date.now() - shownAt < 10_000) return;
       showProgress(name, done, files.length, 0, 'loudness');
       shownAt = Date.now();

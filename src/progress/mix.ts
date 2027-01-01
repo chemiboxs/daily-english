@@ -1,4 +1,4 @@
-import { Dictionary, dictionaries } from '../dictionaries';
+import { Dictionary, dictionaries, findList } from '../dictionaries';
 import { SECTIONS, getSectionLists } from '../sections';
 import { createForLearning } from '../talks';
 import { findGap, pickVerbSentence } from '../sentences';
@@ -179,9 +179,9 @@ export const saveMix = (mix: Mix | null): void => {
 export const loadMix = (): Mix | null => {
   try {
     const saved = JSON.parse(readStorage(MIX_KEY) ?? 'null');
-    if (saved?.day !== getToday()) return null;
+    if (saved?.day !== getToday() || !Array.isArray(saved.missed) || ![saved.total, saved.step].every(Number.isInteger)) return null;
     const queue = saved.queue.map((question: { dictionary: string; id: string }) => {
-      const dictionary = dictionaries.find(({ name }) => name === question.dictionary);
+      const dictionary = findList(question.dictionary);
       // A list may have changed with an update of the app
       if (!dictionary?.ids.includes(question.id)) throw new Error('Unknown question');
       return { ...question, dictionary };

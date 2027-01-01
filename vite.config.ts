@@ -29,7 +29,7 @@ const validateDictionaries = (): Plugin => ({
           const data: unknown = JSON.parse(readFileSync(new URL(encodeURIComponent(file), folder), 'utf8'))
           const parsed = parseDictionary(getDictionaryName(file), data)
           if (parsed) lists.push({ file, parsed })
-          const found = parsed ? parsed.problems : ['the file name must contain "vocabulary", ".phrases", ".irreg" or "mix-ups"']
+          const found = parsed ? parsed.problems : ['the file name must contain "vocabulary", ".phrases", ".irreg" or "mix-ups", or begin with "talk", "prepositions", "alphabet" or "shadowing"']
           return found.map(problem => `${file}: ${problem}`)
         } catch (error) {
           return [`${file}: ${String(error)}`]
@@ -101,7 +101,7 @@ export default defineConfig(({ command }) => ({
         display: 'standalone',
         orientation: 'portrait',
         start_url: '/',
-        // Relative to the manifest: the site is not at the root of its domain
+        // Relative to the manifest
         icons: [
           {
             src: 'icon-192x192.png',

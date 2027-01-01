@@ -9,7 +9,7 @@ export const THEMES = [
   { value: 'lavender', label: 'Lavender', page: '#e6e4ed' },
   { value: 'dark', label: 'Dark', page: '#1b2120' },
 ] as const;
-export type Theme = (typeof THEMES)[number]['value'];
+type Theme = (typeof THEMES)[number]['value'];
 
 export const SENTENCE_MODES = [
   { value: 'gap', label: 'With a gap', help: 'The answer is left out until you type it.' },

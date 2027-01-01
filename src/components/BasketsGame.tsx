@@ -52,7 +52,7 @@ export const BasketsGame: React.FC<{ name: string; groups: PrepositionGroup[]; k
     const isRight = english === item.english;
     play(isRight ? 'right' : 'wrong');
     setWrong(isRight ? '' : english);
-    if (!isRight) return recordWrong(`prepositions:${groupId}`);
+    if (!isRight) return recordWrong(`prepositions:${groupId}`, true);
     markDone(item.id);
     setRound({ ...round, position: position + 1 });
   };

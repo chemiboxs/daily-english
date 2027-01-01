@@ -75,7 +75,7 @@ export interface FixTask {
   rule: string;
 }
 
-export interface StoryGap {
+interface StoryGap {
   /** Shown after the gap: "not / work". */
   verb?: string;
   answers: string[];

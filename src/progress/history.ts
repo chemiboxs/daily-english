@@ -2,7 +2,7 @@ import { Dictionary, dictionaries } from '../dictionaries';
 import { getBasketItems } from '../games';
 import { Mode } from '../types/vocabulary';
 import { getDictionaryMode } from '../utils/dictionarySchema';
-import { protectStorage, readStorage, removeStorage, writeStorage } from '../utils/storage';
+import { protectStorage, readJson, removeStorage, writeStorage } from '../utils/storage';
 import { getToday } from './progress';
 import { markPracticed } from './lastList';
 
@@ -78,13 +78,9 @@ const parseDay = (value: unknown): Day => {
 };
 
 const load = (): History => {
-  try {
-    const saved = JSON.parse(readStorage(KEY) ?? 'null');
-    if (Number.isInteger(saved?.since) && isRecord(saved.days)) {
-      return { since: saved.since, days: Object.fromEntries(Object.entries(saved.days).map(([day, data]) => [day, parseDay(data)])) };
-    }
-  } catch {
-    // Not readable: start again
+  const saved = readJson(KEY);
+  if (Number.isInteger(saved?.since) && isRecord(saved.days)) {
+    return { since: saved.since, days: Object.fromEntries(Object.entries(saved.days).map(([day, data]) => [day, parseDay(data)])) };
   }
   return { since: getToday(), days: {} };
 };

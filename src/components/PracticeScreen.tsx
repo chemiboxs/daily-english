@@ -47,7 +47,7 @@ interface PracticeScreenProps {
   isRepeating: boolean;
   /** 1 while a right answer waits for "Next": it counts already. */
   answered: number;
-  /** Pairs or baskets. They need no word that is still to learn, so they are there for a finished list too. */
+  /** Everything that chooses its entries itself: "New", "Listen", pairs, baskets and the texts. They need no word that is still to learn, so they are there for a finished list too. */
   game?: React.ReactNode;
   /** Shown when only new entries are left: they are met first. */
   meetFirst?: React.ReactNode;

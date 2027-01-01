@@ -10,7 +10,7 @@ const own = fs.existsSync(ownRules) ? await import(ownRules.href) : { SOUNDS: []
  * The easy way: write the text for the voice as it sounds. The learner never sees this spelling.
  * Example: { find: /\bSpongeBob\b/g, say: 'Sponge Bob' }
  */
-export const RESPELL = [
+const RESPELL = [
   // Was read as "tee-tick-S"
   { find: /\bTs\b/g, say: 'tees' },
   // Without spaces around the dash the "I" is lost: "No—I can't" → "No, can't"
@@ -94,7 +94,7 @@ export const SOUNDS = [
   // Sounds like "thanks"
   { when: /^banks$/i, voice: 'a', from: /bˈæ/g, to: 'bbˈæ' },
   // Was read as "akets", and with the right sounds as "axe"
-  { when: /^acts$/i, voice: 'a', from: /ˈækˈts/g, to: 'ˈækt ts' },
+  { when: /^acts$/i, voice: 'a', from: /ˈækˈ?ts/g, to: 'ˈæk ts' },
   // Also in SLOWER: no usual version was good
   { when: /^Fish swim over the water\.$/, voice: 'a', from: /ˌoʊvɚ ðə wˈɔːɾɚ\.?/g, to: 'ˈoʊvɚ ðə wˈɔːɾɚ,' },
   { when: /^Good friends share with each other\.$/, voice: 'a', from: /ˈiːtʃ ˈʌðɚ\.?/g, to: 'ˌiːtʃ ˈʌðɚ,' },
@@ -152,7 +152,7 @@ export const SOUNDS = [
 ];
 
 /** Texts that are too short or unclear. The voice itself speaks slower: a stretched recording sounds hoarse. */
-export const SLOWER = [
+const SLOWER = [
   { when: /^M$/, voice: 'a', speed: 0.55 },
   { when: /^M$/, voice: 'b', speed: 0.7 },
   { when: /^N$/, voice: 'b', speed: 0.75 },

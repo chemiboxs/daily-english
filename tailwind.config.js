@@ -26,7 +26,7 @@ export default {
         muted: color('muted'),
         accent: color('accent'),
         'on-accent': color('on-accent'),
-        // The top bar of a review
+        // The top bar of a review, and a warning above the page
         bar: color('bar'),
         'on-bar': color('on-bar'),
         line: color('line'),

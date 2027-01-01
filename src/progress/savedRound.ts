@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { dictionaries } from '../dictionaries';
 import { MEET_SIZE } from '../settings';
 import { shuffle } from '../utils/shuffle';
-import { readStorage, removeStorage, writeStorage } from '../utils/storage';
+import { readJson, readStorage, removeStorage, writeStorage } from '../utils/storage';
 
 /**
  * A round that is not finished: a game, or the steps of a group. It stays when the learner opens another exercise,
@@ -39,12 +39,8 @@ const getVersion = (source: unknown): number => {
 };
 
 const load = <T>(key: string, version: number): T | undefined => {
-  try {
-    const saved = JSON.parse(readStorage(key) ?? 'null');
-    return saved?.version === version ? saved.state : undefined;
-  } catch {
-    return undefined;
-  }
+  const saved = readJson(key);
+  return saved?.version === version ? saved.state : undefined;
 };
 
 /**
@@ -85,19 +81,27 @@ export const useSavedTask = <T extends object>(key: string | undefined, item: un
   useEffect(() => {
     if (key) writeStorage(key, JSON.stringify(current));
   }, [key, current]);
+  const restart = () => {
+    // The learner may be leaving, and then the new task is not saved any more
+    if (key) removeStorage(key);
+    setStored({ version, state: create() });
+  };
   return {
     task: current.state,
     change: (change: Partial<T>) => setStored(latest => ({ ...latest, state: { ...latest.state, ...change } })),
-    restart: () => {
-      // The learner may be leaving, and then the new task is not saved any more
-      if (key) removeStorage(key);
-      setStored({ version, state: create() });
-    },
+    restart,
+    /** An action that leaves this word. Undefined if there is none. */
+    leave: (action: (() => void) | undefined) =>
+      action &&
+      (() => {
+        restart();
+        action();
+      }),
   };
 };
 
 const UNANSWERED = { value: '', picked: '', placed: [] as number[], result: null as null | 'correct' | 'wrong' | 'shown', hint: '' };
-type Answer = typeof UNANSWERED;
+export type Answer = typeof UNANSWERED;
 
 /** The questions of a group with steps. Reviews are short and are not saved: a group stays due until it is answered. */
 export const useSteps = <Question>(key: string | undefined, group: unknown, create: () => Question[]) => {

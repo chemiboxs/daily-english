@@ -26,12 +26,19 @@ const readTry = line => {
   const values = Object.fromEntries(changes.map(change => [change.slice(0, change.indexOf('=')), change.slice(change.indexOf('=') + 1)]));
   const unknown = Object.keys(values).find(key => !['speed', 'after', 'quiet', 'keep', 'sounds', 'only'].includes(key));
   if (unknown !== undefined) throw new Error(`"${unknown}" in --try is not known`);
-  const { sounds, only, ...numbers } = values;
-  return { label, sounds, only, ...Object.fromEntries(Object.entries(numbers).map(([key, value]) => [key, Number(value)])) };
+  if (!label || /^(speed|after|quiet|keep|sounds|only)=/.test(label)) throw new Error(`--try begins with a label: "slower | ${line}"`);
+  const { sounds, only, ...rest } = values;
+  const numbers = Object.fromEntries(Object.entries(rest).map(([key, value]) => [key, value === '' ? NaN : Number(value)]));
+  const wrong = Object.keys(numbers).find(key => !Number.isFinite(numbers[key]));
+  if (wrong) throw new Error(`"${wrong}=${rest[wrong]}" in --try is not a number`);
+  if (numbers.speed <= 0) throw new Error('"speed" in --try must be more than 0');
+  if (numbers.after !== undefined && !LEADS[numbers.after - 1]) throw new Error(`"after" in --try is a number from 1 to ${LEADS.length}`);
+  return { label, sounds, only, ...numbers };
 };
 
 /** `jobs` are texts of the app with `voice` (Kokoro's name), `folderName` and `file`, the recording in use. */
-export const repair = async ({ jobs, texts, sentences, tries, record, listen, preview, onProgress }) => {
+export const repair = async ({ jobs, texts, tries: lines, record, listen, preview, onProgress }) => {
+  const tries = lines.map(line => ({ line, ...readTry(line) }));
   const files = path.join(preview, 'repair');
   const places = await loadPlaces();
   fs.mkdirSync(files, { recursive: true });
@@ -49,8 +56,7 @@ export const repair = async ({ jobs, texts, sentences, tries, record, listen, pr
     const isSingle = isWord && /^[a-z']+$/i.test(text);
     const audio = readRecording(file);
     const length = getLength(audio);
-    const { 'noise before': _, ...found } = findFaults(audio, sounds, length, 0.35);
-    const faults = Object.keys(found);
+    const faults = Object.keys(findFaults(audio, sounds, length, 0.35));
     const heard = await listen(file, text, voice);
     const judged = isSingle ? await judges.get(voice)(audio, text) : {};
     // The finished recording is slower than the voice
@@ -97,7 +103,6 @@ export const repair = async ({ jobs, texts, sentences, tries, record, listen, pr
       await saveRecording(audio, file);
       versions.push({ from, file, times, ...(await rate({ file, text, isWord, voice, sounds, usual })) });
     };
-    for (const own of sentences) await add(own, await record.speakEnd(own, text, voice));
     for (const [j, from] of LEADS.entries()) {
       if (versions.filter(({ isGood }) => isGood).length > SHOWN) break;
       await add(from, await record.speakAfter({ text, isWord, words }, voice, j));
@@ -109,8 +114,7 @@ export const repair = async ({ jobs, texts, sentences, tries, record, listen, pr
   /** One version for each --try, in this order. */
   const makeTries = async ({ text, isWord, words, parts, voice, key }) => {
     const versions = [];
-    for (const [j, line] of tries.entries()) {
-      const { label, after, only, sounds: own, speed, quiet, keep } = readTry(line);
+    for (const [j, { line, label, after, only, sounds: own, speed, quiet, keep }] of tries.entries()) {
       const make = async (job, file) => {
         const isChanged = !only || only === job.text;
         const made = await record.speakAfter(job, voice, after && after - 1, isChanged ? { sounds: own, speed } : {});
@@ -173,7 +177,8 @@ export const repair = async ({ jobs, texts, sentences, tries, record, listen, pr
 /** Puts chosen versions into the voice: "hop=2". The earlier recording is kept in preview/replaced. */
 export const useVersions = ({ choices, voice, folder, preview }) => {
   const { items } = readReview();
-  return choices.map(choice => {
+  // All of them are looked up first: a mistake in the last one must not leave half of them in the app
+  const found = choices.map(choice => {
     const at = choice.lastIndexOf('=');
     const key = getKey(voice, choice.slice(0, at));
     const number = choice.slice(at + 1);
@@ -181,6 +186,10 @@ export const useVersions = ({ choices, voice, folder, preview }) => {
     const round = rounds?.at(-1);
     const version = round?.kind === 'versions' ? round.sounds[Number(number) - 1] : undefined;
     if (at < 0 || !version) throw new Error(`No version "${choice}" for ${voice}. Example: --use "hop=2"`);
+    if (!fs.existsSync(path.join(preview, version.file))) throw new Error(`The file of "${choice}" is gone: preview/${version.file}`);
+    return { key, number, name, text, version };
+  });
+  return found.map(({ key, number, name, text, version }) => {
     const file = path.join(folder, voice, `${name}.m4a`);
     const kept = path.join(preview, 'replaced', voice);
     fs.mkdirSync(kept, { recursive: true });

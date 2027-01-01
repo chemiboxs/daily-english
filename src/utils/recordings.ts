@@ -1,5 +1,8 @@
 import { getRecordingName } from './recordingName';
 
+/** "Play slowly": three quarters of the usual speed. */
+export const SLOW = 0.75;
+
 export type Accent = 'us' | 'uk';
 
 export interface RecordedVoice {

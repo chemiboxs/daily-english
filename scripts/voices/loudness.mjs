@@ -1,5 +1,6 @@
 import { execFile } from 'node:child_process';
 import fs from 'node:fs';
+import path from 'node:path';
 import { promisify } from 'node:util';
 
 // Makes all recordings equally loud. The loudest moment says little: one sharp "b" can be loud in a quiet sentence.
@@ -31,8 +32,8 @@ const RATE = 24000;
 const TOLERANCE = 1.5; // dB
 const AT_ONCE = 6;
 
-/** Makes finished recordings that are too loud or too quiet as loud as the others. Nothing is spoken again. */
-export const evenOut = async (files, onProgress) => {
+/** Makes finished recordings that are too loud or too quiet as loud as the others. Nothing is spoken again. `trials` is a folder outside public/voices. */
+export const evenOut = async (files, trials, onProgress) => {
   const waiting = [...files];
   const changed = [];
   const work = async () => {
@@ -47,8 +48,9 @@ export const evenOut = async (files, onProgress) => {
       const filter = `volume=${getGain(audio).toFixed(4)},${LIMITER}`;
       // A higher quality than for a new recording, because this one is compressed for the second time
       const output = ['-ar', String(RATE), '-ac', '1', '-c:a', 'aac', '-b:a', '48k', '-movflags', '+faststart', '-f', 'ipod'];
-      await run('ffmpeg', ['-y', ...input, '-af', filter, ...output, `${file}.tmp`]);
-      fs.renameSync(`${file}.tmp`, file);
+      const trial = path.join(trials, `even ${path.basename(path.dirname(file))} ${path.basename(file)}`);
+      await run('ffmpeg', ['-y', ...input, '-af', filter, ...output, trial]);
+      fs.renameSync(trial, file);
       changed.push(file);
     }
   };

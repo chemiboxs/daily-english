@@ -5,7 +5,7 @@ import { countStates } from '../progress/exercises';
 import { countLevels } from '../progress/grammar';
 import { countTyped } from '../progress/typing';
 import { GRAMMAR } from '../grammar';
-import { TYPING_TEXTS, hasKeyboard } from '../typing';
+import { TYPING_IDS, hasKeyboard } from '../typing';
 import { ConfirmDialog } from './ConfirmDialog';
 
 /** They have results instead of lists. */
@@ -32,7 +32,6 @@ interface ResetDialogProps {
   onCancel: () => void;
 }
 
-
 const EXTRAS: Record<Extra, ResetOption> = {
   grammar: { label: 'Grammar', name: 'Grammar', lists: [], extras: ['grammar'] },
   typing: { label: 'Typing', name: 'Typing', lists: [], extras: ['typing'] },
@@ -48,7 +47,7 @@ const describeCleared = ({ name, extras, isAll }: ResetOption): string => {
 };
 
 const countExtra = (extra: Extra): number =>
-  extra === 'typing' ? countTyped(TYPING_TEXTS.map(({ text }) => text.id)) : GRAMMAR.reduce((sum, { id }) => sum + countLevels(id), 0);
+  extra === 'typing' ? countTyped(TYPING_IDS) : GRAMMAR.reduce((sum, { id }) => sum + countLevels(id), 0);
 const describeExtra = (extra: Extra): string => `${countOf(countExtra(extra), extra === 'typing' ? 'text' : 'step')} done`;
 
 /** "12 learned, 3 learning, 4 known" */

@@ -178,7 +178,7 @@ const findLastAir = ({ high, lastVoice }) => {
 /** In "fixed" and "thoughts" the last sounds are one long hiss, which must stay. */
 const endsWithSingleStop = sounds => /[^ptkbdɡfθsʃʧʔ][ˈˌː]*[ptk][^\p{L}]*$/u.test(sounds);
 
-export const getAirAfter = audio => {
+const getAirAfter = audio => {
   const [first, last] = findLastAir(listen(audio)) ?? [0, 0];
   return (last - first) * MS;
 };
@@ -328,8 +328,6 @@ export const findFaults = (audio, sounds, usualLength, tolerance) => {
     const jump = max(low.slice(start + 11, start + 32)) - beginning.reduce((sum, value) => sum + value, 0) / beginning.length;
     faults['uneven start'] = jump / 4;
   }
-  // "noun" with a scratch before it
-  if (/[mnlɹrwjv]/.test(first)) faults['noise before'] = (max(high.slice(start, start + 14)) + 48) / 20;
 
   const after = high.slice(lastVoice + 3, lastVoice + 50);
   // "oned"

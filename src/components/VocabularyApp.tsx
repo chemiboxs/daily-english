@@ -1,5 +1,6 @@
 import React, { useContext, useEffect, useMemo } from 'react';
 import { EntryContext } from '../context/EntryContext';
+import { useReportRight } from '../hooks/useReportRight';
 import { useSound } from '../hooks/useSound';
 import { explainTyped } from '../mistakes';
 import { recordWrong } from '../progress/history';
@@ -40,7 +41,7 @@ const createTask = (word: Word) => ({ ...NEW, sentences: pickSentences(word) });
 export const VocabularyApp: React.FC<VocabularyAppProps> = ({ word, practice, sentenceMode, itemName, taskKey, onRight }) => {
   // An answer that was copied must not count after a change to the gap
   const item = useMemo(() => [word, sentenceMode === 'full'], [word, sentenceMode]);
-  const { task, change: setState, restart } = useSavedTask(taskKey, item, () => createTask(word));
+  const { task, change: setState, leave } = useSavedTask(taskKey, item, () => createTask(word));
   const { value, checked, isShown, sentences } = task;
   const isKnownAnswer = matchesAnswer(value, acceptedAnswers(word));
   // The gaps can need another form: "makes a plan" for "make a plan", "give chance" for "give someone a chance"
@@ -60,23 +61,10 @@ export const VocabularyApp: React.FC<VocabularyAppProps> = ({ word, practice, se
   const copy = sentenceMode === 'full' && sentences.length > 0 ? practice.copyCurrent : undefined;
 
   const counts = isCorrect && !copy;
-  useEffect(() => {
-    onRight?.(counts);
-    return () => onRight?.(false);
-    // The function is only a setter
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [counts, word.id]);
+  useReportRight(counts, word.id, onRight);
 
   const entry = useContext(EntryContext);
-  const save = usePending(
-    isAnswered
-      ? () => {
-          restart();
-          if (isShown) practice.postponeCurrent();
-          else (copy ?? practice.learnCurrent)();
-        }
-      : undefined
-  );
+  const save = usePending(isAnswered ? leave(isShown ? practice.postponeCurrent : (copy ?? practice.learnCurrent)) : undefined);
   const submit = () => {
     if (isAnswered) {
       play('next');
@@ -88,14 +76,6 @@ export const VocabularyApp: React.FC<VocabularyAppProps> = ({ word, practice, se
       setState({ checked: isEmpty ? 'empty' : 'wrong' });
     }
   };
-
-  const { putOffCurrent, knowCurrent } = practice;
-  const leave = (action: (() => void) | undefined) =>
-    action &&
-    (() => {
-      restart();
-      action();
-    });
 
   return (
     <>
@@ -111,7 +91,7 @@ export const VocabularyApp: React.FC<VocabularyAppProps> = ({ word, practice, se
           onChange={newValue => !isShown && setState({ value: newValue, checked: 'no' })}
           onSubmit={submit}
           state={isCorrect ? 'correct' : checked === 'wrong' ? 'wrong' : 'neutral'}
-          action={isAnswered ? 'Next' : 'Check'}
+          isAnswered={isAnswered}
         />
       </div>
       {/* The height is reserved, so that the buttons do not move when a message appears */}
@@ -140,8 +120,8 @@ export const VocabularyApp: React.FC<VocabularyAppProps> = ({ word, practice, se
           <PracticeControls
             canPutOff={practice.canPutOff}
             onShowAnswer={() => setState({ isShown: true, value: '', checked: 'no' })}
-            onPutOff={leave(putOffCurrent)}
-            onKnow={leave(knowCurrent)}
+            onPutOff={leave(practice.putOffCurrent)}
+            onKnow={leave(practice.knowCurrent)}
           />
         )}
       </div>

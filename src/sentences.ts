@@ -1,7 +1,7 @@
 import { dictionaries } from './dictionaries';
 import { IrregularVerb, VerbForm, Word } from './types/vocabulary';
 import { GapSentence, createGapFinder } from './utils/gap';
-import { selectRandomPhrases } from './utils/phraseSelector';
+import { shuffle } from './utils/shuffle';
 
 export const splitVariants = (form: string): string[] => form.split('/').map(variant => variant.trim().toLowerCase());
 
@@ -13,11 +13,13 @@ export const findGap = createGapFinder(
   )
 );
 
+const pickRandom = <T>(items: T[], count: number): T[] => (items.length <= count ? items : shuffle(items).slice(0, count));
+
 /** Random example sentences. Those with the answer itself come first, other forms of it only fill up the rest. */
 export const pickSentences = (word: Word, count = 2): GapSentence[] => {
   const found = (word.phrases ?? []).flatMap(phrase => findGap(phrase, word.english) ?? []);
-  const exact = selectRandomPhrases(found.filter(sentence => sentence.isExact), count);
-  const others = selectRandomPhrases(found.filter(sentence => !sentence.isExact), count - exact.length);
+  const exact = pickRandom(found.filter(sentence => sentence.isExact), count);
+  const others = pickRandom(found.filter(sentence => !sentence.isExact), count - exact.length);
   return [...exact, ...others];
 };
 
@@ -48,7 +50,7 @@ const findVerbSentences = (verb: IrregularVerb, form: VerbForm): VerbSentence[] 
 
 /** Any of its sentences, for a question. */
 export const pickVerbSentence = (verb: IrregularVerb, form: VerbForm): VerbSentence | undefined =>
-  selectRandomPhrases(findVerbSentences(verb, form), 1)[0];
+  pickRandom(findVerbSentences(verb, form), 1)[0];
 
 /** Always the same one, for the card in "New". */
 export const getVerbExample = (verb: IrregularVerb, form: VerbForm): VerbSentence | undefined => findVerbSentences(verb, form)[0];

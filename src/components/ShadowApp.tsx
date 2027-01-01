@@ -86,7 +86,11 @@ const ShadowRound: React.FC<ShadowRoundProps> = ({ text, level, voice, isSlow, r
 
   const start = async () => {
     const isNew = !isStarted || isEnded;
-    if (!isNew || !canRecordRound || !wantsRecord) return player.play();
+    if (!isNew) return player.play();
+    if (!canRecordRound || !wantsRecord) {
+      recorder.reset();
+      return player.play();
+    }
     // The browser may ask for the microphone first
     setIsStarting(true);
     const isReady = await recorder.start();

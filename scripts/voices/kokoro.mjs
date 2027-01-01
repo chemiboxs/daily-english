@@ -192,8 +192,7 @@ export const loadModel = async () => {
       const short = shortenAir(audio, sounds);
       for (const version of keepEnd ? [audio] : [audio, short, softenEnd(short, sounds)]) {
         if (!version) continue;
-        // A scratch before n, m, l, r and w is nearly always a false alarm
-        const { 'noise before': _, ...faults } = findFaults(version, sounds, length, 0.35);
+        const faults = findFaults(version, sounds, length, 0.35);
         if (isPaused) faults['long pause'] = 3;
         const size = Object.values(faults).reduce((sum, value) => sum + value, 0);
         if (!best || size < best.size) best = { audio: version, faults, size, times };
@@ -210,14 +209,7 @@ export const loadModel = async () => {
     const before = lead === undefined ? '' : (await getLeads(voice))[lead];
     return { sounds, ...(await speak(sounds, voice, before, change.speed ?? getSpeed(job.text, voice), await getSizes(job.words, voice))) };
   };
-
-  /** The end of `sentence`, which must be `text`. */
-  const speakEnd = async (sentence, text, voice) => {
-    const all = (await getSounds(sentence, voice, text)).split(' ');
-    const count = (await getSounds(text, voice)).split(' ').length;
-    return speak(all.slice(-count).join(' '), voice, all.slice(0, -count).join(' '), getSpeed(text, voice));
-  };
-  return Object.assign(record, { getSoundsOf, speakAfter, speakEnd });
+  return Object.assign(record, { getSoundsOf, speakAfter });
 };
 
 /** Silence around every recording. */

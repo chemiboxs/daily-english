@@ -7,7 +7,7 @@ import { ChooseQuestion } from '../progress/mix';
 import { AnswerOptions } from './AnswerOptions';
 import { Button } from './Button';
 import { SentenceText } from './SentenceText';
-import { SpeakButton } from './SpeakButton';
+import { SpeakButton, SpeakPlace } from './SpeakButton';
 
 /** Longer answers stand below each other. */
 const ROW_LENGTH = 9;
@@ -46,7 +46,7 @@ export const ChoiceQuestion: React.FC<{ question: ChooseQuestion; onNext: (isRig
           )}
         </div>
         {/* Before the answer the voice would give it away. Its place is kept, so that the text does not move */}
-        {picked ? <SpeakButton text={speech} label={`Listen: ${speech}`} className="-mr-1.5" /> : <span className="-mr-1.5 h-11 w-[84px] flex-none" />}
+        {picked ? <SpeakButton text={speech} label={`Listen: ${speech}`} className="-mr-1.5" /> : <SpeakPlace />}
       </div>
       <AnswerOptions
         layout={!isShort ? 'column' : options.length > 3 ? 'grid' : 'row'}

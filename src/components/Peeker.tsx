@@ -64,7 +64,7 @@ export const Peeker: React.FC<{ pageRef: React.RefObject<HTMLElement> }> = ({ pa
 
   if (!place) return null;
   return (
-    <div aria-hidden="true" data-peeker className="pointer-events-none absolute z-10" style={{ ...place, width: WIDTH, height: HEIGHT }}>
+    <div aria-hidden="true" className="pointer-events-none absolute z-10" style={{ ...place, width: WIDTH, height: HEIGHT }}>
       {/* Its lower edge is the upper edge of the tile, so the creature seems to stand behind it */}
       <div className="h-full overflow-hidden">
         <svg

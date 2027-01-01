@@ -1,6 +1,6 @@
 import React from 'react';
 import { Dictionary, dictionaries } from '../dictionaries';
-import { getShortTitle, GRAMMAR } from '../grammar';
+import { getShortTitle, findTopic } from '../grammar';
 import { getPath, joinPath } from '../sections';
 
 const Path: React.FC<{ before: string; path: string[]; onOpen: () => void }> = ({ before, path, onOpen }) => (
@@ -14,7 +14,7 @@ const Path: React.FC<{ before: string; path: string[]; onOpen: () => void }> = (
 
 /** The way to a topic of Grammar, which opens it. */
 export const TopicPath: React.FC<{ id: string; onOpen: (id: string) => void }> = ({ id, onOpen }) => {
-  const topic = GRAMMAR.find(other => other.id === id);
+  const topic = findTopic(id);
   return topic ? <Path before="From:" path={['Grammar', getShortTitle(topic.title)]} onOpen={() => onOpen(id)} /> : null;
 };
 

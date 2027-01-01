@@ -1,6 +1,7 @@
-import React, { useEffect } from 'react';
+import React from 'react';
 import { EntryContext } from '../context/EntryContext';
 import { Dictionary } from '../dictionaries';
+import { useReportRight } from '../hooks/useReportRight';
 import { useSound } from '../hooks/useSound';
 import useSpeech from '../hooks/useSpeech';
 import { useListenHint } from '../hooks/useShakeHint';
@@ -18,7 +19,7 @@ interface ListenGameProps extends GameProgress {
   dictionary: Dictionary;
   words: Word[];
   /** "words", "idioms" */
-  nouns: string;
+  noun: string;
   /** The button of the next exercise or list, at the end. */
   nextStep?: React.ReactNode;
   /** One more round. What was done stays done. */
@@ -29,7 +30,7 @@ interface ListenGameProps extends GameProgress {
 }
 
 /** A word to hear and to pick from similar ones; for a phrase, its meaning. Only letters are learned here. */
-export const ListenGame: React.FC<ListenGameProps> = ({ dictionary, words, nouns, nextStep, doneIds, metIds, markDone, onRepeat, isRepeating, onRight }) => {
+export const ListenGame: React.FC<ListenGameProps> = ({ dictionary, words, noun, nextStep, doneIds, metIds, markDone, onRepeat, isRepeating, onRight }) => {
   const isPhrase = dictionary.mode === 'phrases';
   const isLetter = dictionary.mode === 'letters';
   const ask = (done: string[], last: string[] = []) => {
@@ -53,12 +54,7 @@ export const ListenGame: React.FC<ListenGameProps> = ({ dictionary, words, nouns
   }
   const isRight = round.picked === round.id && !doneIds.includes(round.id);
   const save = usePending(isRight ? () => markDone(round.id) : undefined);
-  useEffect(() => {
-    onRight(isRight);
-    return () => onRight(false);
-    // The function is only a setter
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [isRight, round.id]);
+  useReportRight(isRight, round.id, onRight);
 
   const flagsRef = useListenHint(done < total && !round.picked, [round.options.find(option => option.id === round.id)?.speech], `${round.id} ${doneIds.length}`);
 
@@ -66,7 +62,7 @@ export const ListenGame: React.FC<ListenGameProps> = ({ dictionary, words, nouns
     return (
       <>
         <h2 className="mt-2 text-[28px] font-bold leading-tight">
-          {total === 1 ? '1' : `All ${total}`} {total === 1 ? nouns.slice(0, -1) : nouns} done
+          {total === 1 ? `1 ${noun}` : `All ${total} ${noun}s`} done
         </h2>
         <div className="mt-6 flex flex-wrap gap-2.5">
           {nextStep}
@@ -110,7 +106,7 @@ export const ListenGame: React.FC<ListenGameProps> = ({ dictionary, words, nouns
           <button
             type="button"
             onMouseDown={e => e.preventDefault()}
-            onClick={() => speak(word.speech, { lang: 'en-US', rate: 0.9, isSlow: true, onHeard: () => recordHeard(`${mode}:${id}`) })}
+            onClick={() => speak(word.speech, { isSlow: true, onHeard: () => recordHeard(`${mode}:${id}`) })}
             className="text-button"
           >
             Play slowly

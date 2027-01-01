@@ -99,6 +99,8 @@ export const getGroups = (mode: Mode): { name: string; dictionaries: Dictionary[
   );
 };
 
+export const findList = (name: string | null | undefined): Dictionary | undefined => dictionaries.find(list => list.name === name);
+
 /** The entry of a list with this word, or the group with it. */
 export const findEntryId = (dictionary: Dictionary, word: string): string | undefined => {
   const entries = getListEntries(dictionary);

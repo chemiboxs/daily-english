@@ -1,13 +1,12 @@
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import { playSound } from '../utils/sounds';
 import { markKnown } from './difficult';
-import { getToday } from './progress';
+import { setInTask } from './history';
 import { ReviewItem, allowMore, collectAgain, collectDue, keepMissed, recordAgain, recordReview } from './review';
 
 interface ReviewState {
   /** The daily review of learned words, "Tricky words", or items chosen from a list or the summary. */
   kind: 'review' | 'difficult' | 'chosen';
-  day: number;
   /** Items still to answer; the first one is on the screen. */
   queue: ReviewItem[];
   total: number;
@@ -16,26 +15,19 @@ interface ReviewState {
   isOpen: boolean;
 }
 
-const start = (kind: ReviewState['kind'] = 'review', opens = false, items?: ReviewItem[]): ReviewState => {
+const CLOSED: ReviewState = { kind: 'review', queue: [], total: 0, missed: [], isOpen: false };
+
+const start = (kind: ReviewState['kind'], items?: ReviewItem[]): ReviewState => {
   const queue = kind === 'review' ? collectDue() : collectAgain(items);
-  return { kind, day: getToday(), queue, total: queue.length, missed: queue.filter(({ isMissed }) => isMissed), isOpen: opens && queue.length > 0 };
+  return { kind, queue, total: queue.length, missed: queue.filter(({ isMissed }) => isMissed), isOpen: queue.length > 0 };
 };
 
 /** Learned words that are due, and extra practice, which changes no review dates. */
 export const useReview = () => {
-  const [state, setState] = useState(() => start());
-  const { kind, day, queue, total, missed, isOpen } = state;
+  const [state, setState] = useState(CLOSED);
+  const { kind, queue, total, missed, isOpen } = state;
   const record = kind === 'review' ? recordReview : recordAgain;
   const current: ReviewItem | undefined = queue[0];
-
-  // An installed app can stay open for days: look for due words again when it is used on another day
-  useEffect(() => {
-    const handle = () => {
-      if (document.visibilityState === 'visible' && getToday() !== day && !isOpen) setState(start());
-    };
-    document.addEventListener('visibilitychange', handle);
-    return () => document.removeEventListener('visibilitychange', handle);
-  }, [day, isOpen]);
 
   return {
     kind,
@@ -61,6 +53,7 @@ export const useReview = () => {
       if (!current) return;
       const isFirstMiss = !missed.includes(current);
       if (isFirstMiss) record(current, false, isShown);
+      else setInTask(`${current.dictionary.mode}:${current.id}`, false);
       if (kind === 'review') keepMissed(current, true);
       // Verbs come last, so a missed word goes to the end of its own kind
       const rest = queue.slice(1);
@@ -72,15 +65,13 @@ export const useReview = () => {
         missed: isFirstMiss ? [...missed, current] : missed,
       }));
     },
-    /** Looks for due words again. */
-    refresh: () => setState(start()),
     /** Today's review, or more words after it. */
     openReview: () => {
       allowMore();
-      setState(start('review', true));
+      setState(start('review'));
     },
-    openDifficult: () => setState(start('difficult', true)),
-    openChosen: (items: ReviewItem[]) => setState(start('chosen', true, items)),
+    openDifficult: () => setState(start('difficult')),
+    openChosen: (items: ReviewItem[]) => setState(start('chosen', items)),
     close: () => setState(latest => ({ ...latest, isOpen: false })),
   };
 };

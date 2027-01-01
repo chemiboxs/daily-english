@@ -46,12 +46,18 @@ export const useVoiceRecorder = () => {
     current.current = null;
   };
 
-  /** Asks for the microphone if it has to. False if there is none to use. */
-  const start = async (): Promise<boolean> => {
+  /** Forgets the last recording and its error. */
+  const reset = () => {
     stopPlaying();
     setRecording(null);
     setError('');
+    setIsOn(false);
     release();
+  };
+
+  /** Asks for the microphone if it has to. False if there is none to use. */
+  const start = async (): Promise<boolean> => {
+    reset();
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
       if (isGone.current) {
@@ -144,13 +150,13 @@ export const useVoiceRecorder = () => {
       isGone.current = true;
       source.current?.stop();
       if (recorder.current && recorder.current.state !== 'inactive') recorder.current.stop();
-      recorder.current?.stream.getTracks().forEach(track => track.stop());
+      release();
       void context.current?.close();
       context.current = null;
     };
   }, []);
 
-  return { isOn, error, playing, hasRecording: recording !== null, hasSentence: (i: number) => recording?.segments[i] !== undefined, start, pause, resume, mark, finish, play, stopPlaying };
+  return { isOn, error, playing, hasRecording: recording !== null, hasSentence: (i: number) => recording?.segments[i] !== undefined, reset, start, pause, resume, mark, finish, play, stopPlaying };
 };
 
 /** False in old browsers and on pages without https. */

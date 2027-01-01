@@ -1,6 +1,7 @@
-import React, { useContext, useEffect, useRef } from 'react';
+import React, { useContext, useRef } from 'react';
 import { EntryContext } from '../context/EntryContext';
 import { findBuildSentences } from '../games';
+import { useReportRight } from '../hooks/useReportRight';
 import { useSound } from '../hooks/useSound';
 import { recordWrong } from '../progress/history';
 import { usePending } from '../progress/pending';
@@ -31,7 +32,7 @@ const createTask = (word: Word) => {
 
 /** "Make a sentence": its words are put in order. Nothing is typed, so it marks nothing as learned. */
 export const BuildApp: React.FC<BuildAppProps> = ({ word, practice, taskKey, onRight }) => {
-  const { task, change, restart } = useSavedTask(taskKey, word, () => createTask(word));
+  const { task, change, leave } = useSavedTask(taskKey, word, () => createTask(word));
   const { sentence, words, placed, result, rightWords } = task;
   const isCorrect = result === 'correct';
   const isAnswered = isCorrect || result === 'shown';
@@ -39,19 +40,8 @@ export const BuildApp: React.FC<BuildAppProps> = ({ word, practice, taskKey, onR
   const entry = useContext(EntryContext);
   const play = useSound();
   const flagsRef = useRef<HTMLSpanElement>(null);
-  const leave = (action: (() => void) | undefined) =>
-    action &&
-    (() => {
-      restart();
-      action();
-    });
   const save = usePending(isAnswered ? leave(isCorrect ? practice.copyCurrent : practice.postponeCurrent) : undefined);
-  useEffect(() => {
-    onRight?.(isCorrect);
-    return () => onRight?.(false);
-    // The function is only a setter
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [isCorrect, word.id]);
+  useReportRight(isCorrect, word.id, onRight);
 
   return (
     <>

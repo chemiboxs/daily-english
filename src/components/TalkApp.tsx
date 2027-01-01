@@ -1,23 +1,16 @@
-import React, { useContext } from 'react';
-import { EntryContext } from '../context/EntryContext';
-import { useSound } from '../hooks/useSound';
+import React from 'react';
 import { explainTyped } from '../mistakes';
-import { markHelped } from '../progress/difficult';
-import { recordAnswered, recordWrong } from '../progress/history';
-import { usePending } from '../progress/pending';
-import { stepsKey, useSteps } from '../progress/savedRound';
+import { useGroupSteps } from '../progress/useGroupSteps';
 import { PracticeActions } from '../progress/usePractice';
 import { TalkQuestion, createAgain, createForLearning, createForReview, getReplyParts, getTalkAnswers } from '../talks';
 import { TalkSet } from '../types/vocabulary';
 import { matchesAnswer } from '../utils/answer';
-import { RESULT_SOUNDS } from '../utils/sounds';
 import { AnswerOptions } from './AnswerOptions';
-import { Button } from './Button';
+import { GroupActions, MeetActions } from './GroupActions';
 import { GroupLearned, useGroupRounds } from './GroupLearned';
 import { InputField } from './InputField';
 import { LookupHint, LookupWords } from './LookupWords';
 import { SentenceBuilder } from './SentenceBuilder';
-import { PracticeControls } from './PracticeControls';
 import { SentenceText } from './SentenceText';
 import { SpeakButton } from './SpeakButton';
 import { StepList } from './StepList';
@@ -38,77 +31,30 @@ interface TalkAppProps {
 }
 
 const TalkRound: React.FC<TalkAppProps> = ({ set, practice, isReview }) => {
-  // Empty until the learner has met the expressions. A review starts with the questions
-  const { queue, setQueue, answer, setAnswer, isMissed, isShown, setMissed } = useSteps<TalkQuestion>(
-    isReview ? undefined : stepsKey('talk', set.id),
-    set,
-    () => (isReview ? createForReview(set) : [])
-  );
-  const entry = useContext(EntryContext);
-  const play = useSound();
-
-  const question = queue[0] as TalkQuestion | undefined;
+  const { question, queue, setQueue, answer, isAnswered, change, settle, reject, remind, next } = useGroupSteps<TalkQuestion>({
+    mode: 'talk',
+    group: set,
+    practice,
+    isReview,
+    createForReview: () => createForReview(set),
+    createAgain,
+  });
   const { value, picked, result, hint } = answer;
-  const isAnswered = result !== null;
-
-  const settle = (change: Partial<typeof answer>) => {
-    setAnswer({ ...answer, hint: '', ...change });
-    if (change.result) play(RESULT_SOUNDS[change.result]);
-    if (change.result === 'wrong' && entry) recordWrong(entry);
-    // It is practiced even if the last step is never reached
-    if (change.result === 'correct') recordAnswered('talk', set.id);
-    if (change.result !== 'correct') setMissed(change.result === 'shown');
-  };
-
-  const reject = (message: string) => {
-    play('wrong');
-    if (entry) recordWrong(entry);
-    setAnswer({ ...answer, hint: message });
-  };
-
-  const finish = () => {
-    if (isReview && isMissed) return practice.postponeCurrent(isShown);
-    // A new set is learned even with mistakes, because missed expressions come up again until they are right
-    if (!isReview && isShown) markHelped('talk', set.id, true, true);
-    practice.learnCurrent();
-  };
-  // The last answer counts even without "Next"
-  const save = usePending(result === 'correct' && queue.length === 1 ? finish : undefined);
-
-  const next = () => {
-    if (!question) return;
-    play('next');
-    const rest = queue.slice(1);
-    // A missed expression comes up again at the end of the same step
-    if (result !== 'correct') {
-      const later = rest.findIndex(({ step }) => step !== question.step);
-      rest.splice(later === -1 ? rest.length : later, 0, createAgain(question));
-    }
-    if (rest.length > 0) setQueue(rest);
-    else save();
-  };
 
   const check = () => {
     if (!question || isAnswered) return next();
     if (matchesAnswer(value.replace(/[.!?]+\s*$/, ''), getTalkAnswers(question.talk.english)))
-      return settle({ result: 'correct' });
-    if (value.trim() === '') return setAnswer({ ...answer, hint: 'Type the expression in English first.' });
+      return settle('correct');
+    if (value.trim() === '') return remind('Type the expression in English first.');
     reject(explainTyped(value.replace(/[.!?]+\s*$/, ''), question.talk, 'Not quite. Check the spelling and try again.'));
   };
-
-  const listButtons = (
-    <PracticeControls canPutOff={practice.canPutOff} onPutOff={practice.putOffCurrent} onKnow={practice.knowCurrent} />
-  );
 
   if (!question) {
     return (
       <>
         <StepList steps={STEPS} current="meet" />
         <TalkMeet set={set} />
-        <div className="mt-5 flex flex-wrap items-center gap-2">
-          <Button takesEnter onClick={() => setQueue(createForLearning(set))}>Next: Choose</Button>
-          {listButtons}
-        </div>
+        <MeetActions practice={practice} onNext={() => setQueue(createForLearning(set))} />
         <LookupHint />
       </>
     );
@@ -177,12 +123,7 @@ const TalkRound: React.FC<TalkAppProps> = ({ set, practice, isReview }) => {
           options={options}
           answer={kind === 'meaning' ? talk.meaning : reply}
           picked={picked}
-          onPick={option =>
-            settle({
-              picked: option,
-              result: option === (kind === 'meaning' ? talk.meaning : reply) ? 'correct' : 'wrong',
-            })
-          }
+          onPick={option => settle(option === (kind === 'meaning' ? talk.meaning : reply) ? 'correct' : 'wrong', { picked: option })}
         />
       )}
       {step === 'build' && (
@@ -192,18 +133,18 @@ const TalkRound: React.FC<TalkAppProps> = ({ set, practice, isReview }) => {
           sentence={reply}
           placed={answer.placed}
           isAnswered={isAnswered}
-          onRight={() => settle({ result: 'correct' })}
+          onRight={() => settle('correct')}
           onWrong={() => reject('Not quite. Tap a word to take it back.')}
-          onChange={placed => setAnswer(current => ({ ...current, placed, hint: '' }))}
+          onChange={placed => change({ placed })}
         />
       )}
       {step === 'write' && (
         <InputField
           value={value}
-          onChange={newValue => !isAnswered && setAnswer({ ...answer, value: newValue, hint: '' })}
+          onChange={newValue => change({ value: newValue })}
           onSubmit={check}
           state={result === 'correct' ? 'correct' : hint ? 'wrong' : 'neutral'}
-          action={isAnswered ? 'Next' : 'Check'}
+          isAnswered={isAnswered}
         />
       )}
 
@@ -227,29 +168,13 @@ const TalkRound: React.FC<TalkAppProps> = ({ set, practice, isReview }) => {
         )}
       </div>
 
-      <div className="flex h-12 items-center gap-2">
-        {isAnswered ? (
-          step !== 'write' && (
-            <Button autoFocus onClick={next}>
-              Next
-            </Button>
-          )
-        ) : (
-          <div className="-ml-3 flex flex-wrap">
-            {step !== 'choose' && (
-              <button
-                type="button"
-                onMouseDown={e => e.preventDefault()}
-                onClick={() => settle({ value: '', result: 'shown' })}
-                className="text-button"
-              >
-                Show answer
-              </button>
-            )}
-            {listButtons}
-          </div>
-        )}
-      </div>
+      <GroupActions
+        practice={practice}
+        isAnswered={isAnswered}
+        hasInput={step === 'write'}
+        onNext={next}
+        onShowAnswer={step !== 'choose' ? () => settle('shown', { value: '' }) : undefined}
+      />
       <LookupHint />
     </>
   );

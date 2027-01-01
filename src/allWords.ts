@@ -7,7 +7,7 @@ import { acceptedAnswers } from './utils/answer';
 import { splitWords } from './utils/lookup';
 import { getDistance, hasFromWordStart, hasWholeWords, normalize, switchKeyboard } from './utils/search';
 
-export interface AnyEntry {
+interface AnyEntry {
   /** Missing for a word that only stands in the sentences: it is not practiced. */
   key?: EntryKey;
   entry: ListEntry;
@@ -24,7 +24,7 @@ const isSentenceStart = (sentence: string, start: number): boolean => /(?:^|[.!?
 const NOT_NAMES = new Set(['captain']);
 
 /** Where a sentence stands: in a list or in a topic of Grammar. */
-export interface SentenceOrigin {
+interface SentenceOrigin {
   list?: string;
   /** The entry it is an example of. */
   english?: string;
@@ -33,7 +33,7 @@ export interface SentenceOrigin {
   isFalse?: boolean;
 }
 
-export interface AnySentence extends SentenceOrigin {
+interface AnySentence extends SentenceOrigin {
   phrase: string;
 }
 

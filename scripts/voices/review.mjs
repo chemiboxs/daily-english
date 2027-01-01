@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { createServer } from 'vite';
+import { withLock } from './lock.mjs';
 
 const root = path.resolve(import.meta.dirname, '../..');
 const preview = path.join(import.meta.dirname, 'preview');
@@ -13,14 +14,14 @@ export const getKey = (voice, text) => `${voice}: ${text}`;
 export const readReview = () => (fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : { order: [], items: {} });
 
 /** Read again each time: another terminal may be repairing other words. The page never sees half a file. */
-export const changeReview = change => {
-  const review = readReview();
-  change(review);
-  fs.mkdirSync(preview, { recursive: true });
-  const temporary = `${file}.${process.pid}`;
-  fs.writeFileSync(temporary, JSON.stringify(review, null, 1));
-  fs.renameSync(temporary, file);
-};
+const changeReview = change =>
+  withLock(file, () => {
+    const review = readReview();
+    change(review);
+    const temporary = `${file}.${process.pid}`;
+    fs.writeFileSync(temporary, JSON.stringify(review, null, 1));
+    fs.renameSync(temporary, file);
+  });
 
 /** A copy, so that a rejected recording can still be heard after it was replaced. */
 export const keepSound = (from, name) => {

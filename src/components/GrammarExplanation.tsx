@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { countLevels, saveGrammarTab } from '../progress/grammar';
-import { getShortTitle, GRAMMAR, getFormLines, getLevelCount } from '../grammar';
+import { getShortTitle, findTopic, getFormLines, getLevelCount } from '../grammar';
 import { SECTIONS, SectionId, countLearned, countOf, getSectionLists } from '../sections';
 import { Topic } from '../types/grammar';
 import { Icon } from './Icon';
@@ -47,14 +47,14 @@ export const GrammarExplanation: React.FC<GrammarExplanationProps> = ({ topic, o
   const subjects = ['I', 'You', 'He', 'She', 'It', 'We', 'They'].filter(subject => forms.some(form => form.subjects.includes(subject)));
   const [subject, setSubject] = useState(subjects.includes('She') ? 'She' : subjects[0]);
   const lines = getFormLines(topic, subject);
-  const names = compare?.names ?? [topic.title, GRAMMAR.find(({ id }) => id === compare?.with)?.title ?? ''].map(getShortTitle);
+  const names = compare?.names ?? [topic.title, findTopic(compare?.with)?.title ?? ''].map(getShortTitle);
 
   const openExplanation = (id: string) => {
     saveGrammarTab(id, 'explanation');
     onOpenTopic(id);
   };
   const getLink = ({ topic: id, section: sectionId }: (typeof links)[number]) => {
-    const linked = GRAMMAR.find(item => item.id === id);
+    const linked = findTopic(id);
     if (linked) return { title: linked.title, state: `${countLevels(linked.id)} of ${getLevelCount(linked)} steps`, open: () => openExplanation(linked.id) };
     const section = SECTIONS.find(item => item.id === sectionId);
     if (!section) return undefined;
@@ -105,21 +105,23 @@ export const GrammarExplanation: React.FC<GrammarExplanationProps> = ({ topic, o
       </div>
 
       {lines && <Title>How to make it</Title>}
-      <div role="group" aria-label="Person" className="flex flex-wrap gap-2">
-        {subjects.map(name => (
-          <button
-            key={name}
-            type="button"
-            aria-pressed={name === subject}
-            onClick={() => setSubject(name)}
-            className={`min-h-11 min-w-11 rounded-xl border-2 px-3 text-[17px] font-bold ${
-              name === subject ? 'border-accent bg-accent text-on-accent' : 'border-edge bg-field hover:border-accent'
-            }`}
-          >
-            {name}
-          </button>
-        ))}
-      </div>
+      {subjects.length > 0 && (
+        <div role="group" aria-label="Person" className="flex flex-wrap gap-2">
+          {subjects.map(name => (
+            <button
+              key={name}
+              type="button"
+              aria-pressed={name === subject}
+              onClick={() => setSubject(name)}
+              className={`min-h-11 min-w-11 rounded-xl border-2 px-3 text-[17px] font-bold ${
+                name === subject ? 'border-accent bg-accent text-on-accent' : 'border-edge bg-field hover:border-accent'
+              }`}
+            >
+              {name}
+            </button>
+          ))}
+        </div>
+      )}
       {lines && (
         <dl aria-live="polite" className="mt-4 grid grid-cols-[76px_1fr] items-baseline gap-x-3 gap-y-2 text-[18px] md:text-[20px]">
           {([['Positive', lines.positive], ['Negative', lines.negative], ['Question', lines.question], ['Answer', lines.answer]] as const).map(([name, text]) => (
@@ -141,14 +143,18 @@ export const GrammarExplanation: React.FC<GrammarExplanationProps> = ({ topic, o
         ))}
       </div>
 
-      {signals.length > 0 && <Title>Signal words</Title>}
-      <p className="flex flex-wrap gap-1.5">
-        {signals.map(signal => (
-          <span key={signal} className="rounded-lg bg-accent/10 px-2.5 py-1 font-semibold">
-            <LookupWords text={signal} />
-          </span>
-        ))}
-      </p>
+      {signals.length > 0 && (
+        <>
+          <Title>Signal words</Title>
+          <p className="flex flex-wrap gap-1.5">
+            {signals.map(signal => (
+              <span key={signal} className="rounded-lg bg-accent/10 px-2.5 py-1 font-semibold">
+                <LookupWords text={signal} />
+              </span>
+            ))}
+          </p>
+        </>
+      )}
 
       <Title>Common mistakes</Title>
       <ul>

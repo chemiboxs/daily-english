@@ -7,12 +7,12 @@ import { LookupWords } from './LookupWords';
 import { SpeakButton } from './SpeakButton';
 
 /** The whole sentence, with the new phrase in bold. */
-const Example: React.FC<{ sentence: GapSentence }> = ({ sentence: { phrase, parts } }) => (
+export const Example: React.FC<{ sentence: GapSentence; boldClass?: string }> = ({ sentence: { phrase, parts }, boldClass }) => (
   <>
     {parts.map(({ text, isGap }, index) => {
       const offset = parts.slice(0, index).reduce((length, part) => length + part.text.length, 0);
       const words = <LookupWords key={index} text={text} sentence={phrase} offset={offset} />;
-      return isGap ? <strong key={index}>{words}</strong> : words;
+      return isGap ? <strong key={index} className={boldClass}>{words}</strong> : words;
     })}
   </>
 );

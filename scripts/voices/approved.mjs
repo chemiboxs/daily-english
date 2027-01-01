@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { findOwn } from '../withheld.mjs';
+import { withLock } from './lock.mjs';
 import { getTexts } from './texts.mjs';
 
 const TRACKED = path.join(import.meta.dirname, 'approved.json');
@@ -25,12 +26,13 @@ export const changeApproved = async (voice, changes) => {
   for (const [file, isLocal] of [[TRACKED, false], [LOCAL, true]]) {
     const own = changes.filter(({ text }) => withheld.has(text) === isLocal);
     if (own.length === 0) continue;
-    const list = read(file);
-    const texts = new Set(list[voice]);
-    own.forEach(({ text, isApproved }) => (isApproved ? texts.add(text) : texts.delete(text)));
-    list[voice] = [...texts].sort();
-    fs.mkdirSync(path.dirname(file), { recursive: true });
-    fs.writeFileSync(`${file}.tmp`, `${JSON.stringify(list, null, 1)}\n`);
-    fs.renameSync(`${file}.tmp`, file);
+    withLock(file, () => {
+      const list = read(file);
+      const texts = new Set(list[voice]);
+      own.forEach(({ text, isApproved }) => (isApproved ? texts.add(text) : texts.delete(text)));
+      list[voice] = [...texts].sort();
+      fs.writeFileSync(`${file}.tmp`, `${JSON.stringify(list, null, 1)}\n`);
+      fs.renameSync(`${file}.tmp`, file);
+    });
   }
 };

@@ -1,10 +1,9 @@
 import { useEffect, useRef, useState } from 'react';
 import { handleAction } from '../progress/activity';
 import { WordTimes, loadWordTimes, stretch } from '../shadowing';
-import { RecordedVoice, loadRecording } from '../utils/recordings';
+import { RecordedVoice, SLOW, loadRecording } from '../utils/recordings';
 import useSpeech from './useSpeech';
 
-const SLOW = 0.75;
 /** Between two pieces, so that the learner can finish the last one. */
 const PAUSE = 450;
 /** The saved times are this much late, measured at the pauses in the recordings. */

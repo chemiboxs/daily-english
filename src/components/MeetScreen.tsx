@@ -1,4 +1,4 @@
-import React, { useRef } from 'react';
+import React, { useRef, useState } from 'react';
 import { EntryContext } from '../context/EntryContext';
 import { Dictionary } from '../dictionaries';
 import { useHeard, useShakeHint } from '../hooks/useShakeHint';
@@ -43,7 +43,9 @@ export const MeetScreen: React.FC<MeetScreenProps> = ({ dictionary, noun, firstI
   const [round, setRound] = useSavedRound<MeetRound>(gameKey('meet', dictionary.name), ['choices', dictionary.ids], () => START);
   const play = useSound();
   const seen = new Set([...metIds, ...knownIds]);
-  const fresh = dictionary.ids.filter(id => !seen.has(id)).sort((a, b) => Number(b === firstId) - Number(a === firstId));
+  // It stays the first one when the search result is forgotten
+  const [first] = useState(firstId);
+  const fresh = dictionary.ids.filter(id => !seen.has(id)).sort((a, b) => Number(b === first) - Number(a === first));
   const { again } = round;
   // An entry can be marked in the word list too, so a choice counts only while it is true
   const choices = round.choices.filter(({ id, isKnown }) => (isKnown ? knownIds : metIds).includes(id));
