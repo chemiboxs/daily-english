@@ -183,8 +183,6 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
         </div>
       )}
 
-      <BackupReminder />
-
       <h2 className="mb-2 mt-7 text-[17px] font-bold">What to practice</h2>
       <div className="mb-3">
         <LevelSwitch
@@ -238,6 +236,8 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
           <Icon name="next" />
         </span>
       </button>
+
+      <BackupReminder />
       {/* Its tile may be gone at another level */}
       <Peeker key={level} pageRef={pageRef} />
     </main>
