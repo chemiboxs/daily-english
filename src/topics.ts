@@ -87,6 +87,8 @@ export const STAGES: Stage[] = [
       29: 'Health and medicine',
       30: 'Character and opinions',
       31: 'News and society',
+      35: 'Around the house',
+      36: 'Body, nature, movement',
     },
   },
   {
@@ -98,6 +100,9 @@ export const STAGES: Stage[] = [
       32: 'Character and feelings',
       33: 'Career and money',
       34: 'Society and media',
+      37: 'People and getting along',
+      38: 'Work, study, public life',
+      39: 'Linking words, time, amount',
     },
   },
   {
@@ -115,7 +120,7 @@ export const STAGES: Stage[] = [
     name: 'Words that go together (collocations)',
     mode: 'phrases',
     label: 'collocations',
-    level: { 1: 'A1', 2: 'A2', 3: 'A2', 4: 'A2', 5: 'A2', 6: 'B1', 7: 'B1' },
+    level: { 1: 'A1', 2: 'A2', 3: 'A2', 4: 'A2', 5: 'A2', 6: 'B1', 7: 'B1', 8: 'B2', 9: 'B2' },
     topics: {
       1: 'Every day',
       2: 'School and learning',
@@ -124,6 +129,8 @@ export const STAGES: Stage[] = [
       5: 'Health and feelings',
       6: 'Money, phone, trouble',
       7: 'Plans and choices',
+      8: 'Work, money, shopping',
+      9: 'People and conversations',
     },
   },
   {
@@ -152,13 +159,15 @@ export const STAGES: Stage[] = [
     name: 'Phrasal Verbs',
     mode: 'phrases',
     label: 'phrasal verbs',
-    level: { 1: 'A2', 2: 'A2', 3: 'B1', 4: 'B1', 5: 'B2' },
+    level: { 1: 'A2', 2: 'A2', 3: 'B1', 4: 'B1', 5: 'B2', 6: 'B1', 7: 'B2' },
     topics: {
       1: 'At home',
       2: 'People and places',
       3: 'Plans and problems',
       4: 'Work, friends, trouble',
       5: 'Promises, limits, decisions',
+      6: 'Moving, friends, helping',
+      7: 'Trouble, feelings, work',
     },
   },
   {
@@ -177,13 +186,16 @@ export const STAGES: Stage[] = [
     name: 'Idioms',
     mode: 'phrases',
     label: 'idioms',
-    level: { 3: 'B1', 4: 'B1', 5: 'B1', 6: 'B1', 9: 'B2' },
+    level: { 3: 'B1', 4: 'B1', 5: 'B1', 6: 'B1', 9: 'B2', 10: 'B1', 11: 'B2', 12: 'B2' },
     topics: {
       3: 'Funny pictures',
       4: 'People and problems',
       5: 'Advice and opinions',
       6: 'In conversation',
       9: 'Decisions and warnings',
+      10: 'Sayings',
+      11: 'Feelings and people',
+      12: 'Work and trouble',
     },
   },
   {

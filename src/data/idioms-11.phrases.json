@@ -1,0 +1,434 @@
+[
+  {
+    "id": "7246",
+    "ukrainian": "наслідувач (хто все за всіма повторює)",
+    "english": "copycat",
+    "phrases": [
+      "Stop being a copycat!",
+      "My little sister is such a copycat.",
+      "He bought the same shoes. What a copycat!",
+      "Don't be a copycat, draw your own picture.",
+      "Copycat! I said it first.",
+      "They sell copycat versions of famous bags."
+    ],
+    "meaning": "A person who copies what others do.",
+    "wrongMeanings": [
+      "A cat that looks like another cat.",
+      "A machine that makes copies."
+    ]
+  },
+  {
+    "id": "7247",
+    "ukrainian": "біла ворона, паршива вівця (у родині)",
+    "english": "black sheep",
+    "phrases": [
+      "I'm the black sheep of the family.",
+      "He was always the black sheep.",
+      "Every family has a black sheep.",
+      "She felt like the black sheep at home.",
+      "My uncle is the black sheep of our family.",
+      "They treat him like the black sheep."
+    ],
+    "meaning": "A family member who is different and often not approved of.",
+    "wrongMeanings": [
+      "A person who loves animals.",
+      "Someone who always wears black."
+    ]
+  },
+  {
+    "id": "7248",
+    "ukrainian": "внутрішнє чуття, передчуття",
+    "english": "gut feeling",
+    "phrases": [
+      "I have a gut feeling about this.",
+      "Trust your gut feeling.",
+      "My gut feeling was right.",
+      "It's just a gut feeling.",
+      "I had a bad gut feeling about him.",
+      "What's your gut feeling?"
+    ],
+    "meaning": "Something you feel is true, but you can't explain why.",
+    "wrongMeanings": [
+      "A pain in your stomach.",
+      "The feeling when you are hungry."
+    ]
+  },
+  {
+    "id": "7249",
+    "ukrainian": "виговоритися, зняти камінь з душі",
+    "english": "get it off your chest",
+    "phrases": [
+      "Tell me what's wrong. Get it off your chest.",
+      "I feel better now that I got it off my chest.",
+      "You need to get it off your chest.",
+      "She finally got it off her chest.",
+      "Talk to him and get it off your chest.",
+      "I just had to get it off my chest."
+    ],
+    "meaning": "Tell someone about a thing that worries you.",
+    "wrongMeanings": [
+      "Take off a heavy jacket.",
+      "Do exercises to become strong."
+    ]
+  },
+  {
+    "id": "7250",
+    "ukrainian": "прикусити язика, промовчати",
+    "english": "bite your tongue",
+    "phrases": [
+      "I wanted to say something, but I bit my tongue.",
+      "Sometimes it's better to bite your tongue.",
+      "Bite your tongue, he's the boss!",
+      "She bit her tongue and smiled.",
+      "I had to bite my tongue during dinner.",
+      "He bites his tongue when she's angry."
+    ],
+    "meaning": "Stop yourself from saying something.",
+    "wrongMeanings": [
+      "Eat too fast.",
+      "Speak a foreign language badly."
+    ]
+  },
+  {
+    "id": "7251",
+    "ukrainian": "витати в хмарах",
+    "english": "have your head in the clouds",
+    "phrases": [
+      "He always has his head in the clouds.",
+      "You have your head in the clouds today!",
+      "She had her head in the clouds during the lesson.",
+      "I had my head in the clouds and missed my stop.",
+      "Artists often have their heads in the clouds.",
+      "Stop dreaming, you have your head in the clouds."
+    ],
+    "meaning": "Dream and not think about real life.",
+    "wrongMeanings": [
+      "Be very tall.",
+      "Travel by plane a lot."
+    ]
+  },
+  {
+    "id": "7252",
+    "ukrainian": "те, що особливо дратує",
+    "english": "pet peeve",
+    "phrases": [
+      "My pet peeve is people who are late.",
+      "What's your biggest pet peeve?",
+      "Loud chewing is my pet peeve.",
+      "That's one of my pet peeves.",
+      "Her pet peeve is dirty dishes.",
+      "Everyone has a pet peeve."
+    ],
+    "meaning": "A small thing that annoys you a lot.",
+    "wrongMeanings": [
+      "An animal that behaves badly.",
+      "A favorite toy."
+    ]
+  },
+  {
+    "id": "7253",
+    "ukrainian": "вкритися сиротами, мурашки по шкірі",
+    "english": "get goosebumps",
+    "phrases": [
+      "I get goosebumps when I hear this song.",
+      "I got goosebumps during the movie.",
+      "She gets goosebumps when it's cold.",
+      "Look, I'm getting goosebumps!",
+      "We all got goosebumps when she sang.",
+      "Do you get goosebumps from scary stories?"
+    ],
+    "meaning": "Have small bumps on your skin from cold, fear or strong feelings.",
+    "wrongMeanings": [
+      "Be bitten by a bird.",
+      "Fall and hurt yourself."
+    ]
+  },
+  {
+    "id": "7254",
+    "ukrainian": "мати слабкість до",
+    "english": "have a soft spot for",
+    "phrases": [
+      "I have a soft spot for old dogs.",
+      "She has a soft spot for chocolate.",
+      "He has a soft spot for his little sister.",
+      "My teacher has a soft spot for me.",
+      "I've always had a soft spot for this café.",
+      "Grandpa has a soft spot for old songs."
+    ],
+    "meaning": "Like someone or something very much.",
+    "wrongMeanings": [
+      "Have a comfortable place to sit.",
+      "Have a pain somewhere in your body."
+    ]
+  },
+  {
+    "id": "7255",
+    "ukrainian": "піти чиїмись стопами",
+    "english": "follow in someone's footsteps",
+    "phrases": [
+      "She followed in her mother's footsteps.",
+      "He wants to follow in his father's footsteps.",
+      "I didn't follow in my parents' footsteps.",
+      "Will you follow in his footsteps?",
+      "Tom followed in his uncle's footsteps and became a pilot.",
+      "Many children follow in their parents' footsteps."
+    ],
+    "meaning": "Do the same job or things as someone before you.",
+    "wrongMeanings": [
+      "Walk quietly behind someone.",
+      "Wear someone's old shoes."
+    ]
+  },
+  {
+    "id": "7256",
+    "ukrainian": "викапаний, точна копія (когось)",
+    "english": "the spitting image of",
+    "phrases": [
+      "You're the spitting image of your father.",
+      "She's the spitting image of her grandmother.",
+      "The baby is the spitting image of his dad.",
+      "Anna is the spitting image of her aunt.",
+      "He's the spitting image of that actor.",
+      "My son is the spitting image of me."
+    ],
+    "meaning": "Someone who looks exactly like another person.",
+    "wrongMeanings": [
+      "A very bad photo.",
+      "A rude person."
+    ]
+  },
+  {
+    "id": "7257",
+    "ukrainian": "повірити на слово, не думати про когось погано",
+    "english": "give someone the benefit of the doubt",
+    "phrases": [
+      "Let's give him the benefit of the doubt.",
+      "I gave her the benefit of the doubt.",
+      "She gave me the benefit of the doubt this time.",
+      "Maybe he forgot. Give him the benefit of the doubt.",
+      "I always give people the benefit of the doubt.",
+      "The teacher gave us the benefit of the doubt."
+    ],
+    "meaning": "Believe someone even though you aren't sure.",
+    "wrongMeanings": [
+      "Give someone money or a present.",
+      "Tell someone that they are wrong."
+    ]
+  },
+  {
+    "id": "7258",
+    "ukrainian": "зняти з язика",
+    "english": "take the words out of someone's mouth",
+    "phrases": [
+      "You took the words right out of my mouth!",
+      "That's true, you took the words out of my mouth.",
+      "Tom took the words out of my mouth.",
+      "I agree, you've taken the words out of my mouth.",
+      "She took the words right out of his mouth.",
+      "Pizza? You took the words out of my mouth!"
+    ],
+    "meaning": "Say exactly what someone else was going to say.",
+    "wrongMeanings": [
+      "Tell someone to be quiet.",
+      "Correct someone's mistakes."
+    ]
+  },
+  {
+    "id": "7259",
+    "ukrainian": "вкласти в голові (зрозуміти складне)",
+    "english": "wrap your head around",
+    "phrases": [
+      "I can't wrap my head around it.",
+      "It's hard to wrap your head around these numbers.",
+      "She couldn't wrap her head around the news.",
+      "Give me a minute to wrap my head around this.",
+      "I'm still trying to wrap my head around the rules.",
+      "He finally wrapped his head around the problem."
+    ],
+    "meaning": "Understand something difficult or strange.",
+    "wrongMeanings": [
+      "Put on a warm scarf.",
+      "Look behind you."
+    ]
+  },
+  {
+    "id": "7260",
+    "ukrainian": "музика для моїх вух (приємна новина)",
+    "english": "music to my ears",
+    "phrases": [
+      "\"School is closed.\" \"That's music to my ears!\"",
+      "Those words are music to my ears.",
+      "The sound of rain is music to my ears.",
+      "No homework? Music to my ears!",
+      "Your laugh is music to my ears.",
+      "Her answer was music to my ears."
+    ],
+    "meaning": "Something I'm very happy to hear.",
+    "wrongMeanings": [
+      "A song that is too loud.",
+      "Headphones of good quality."
+    ]
+  },
+  {
+    "id": "7261",
+    "ukrainian": "затьмарити всіх, привернути всю увагу",
+    "english": "steal the show",
+    "phrases": [
+      "The little dog stole the show.",
+      "Your dress will steal the show.",
+      "The kids stole the show at the wedding.",
+      "She always steals the show.",
+      "A new singer stole the show last night.",
+      "His dancing stole the show."
+    ],
+    "meaning": "Get more attention than anyone else.",
+    "wrongMeanings": [
+      "Watch a film without paying.",
+      "Take something from a theater."
+    ]
+  },
+  {
+    "id": "7262",
+    "ukrainian": "миттєво заснути, вимкнутися",
+    "english": "go out like a light",
+    "phrases": [
+      "I went out like a light last night.",
+      "The baby went out like a light.",
+      "He was so tired that he went out like a light.",
+      "After the hike, we all went out like a light.",
+      "She goes out like a light in the car.",
+      "I'll go out like a light tonight."
+    ],
+    "meaning": "Fall asleep very quickly.",
+    "wrongMeanings": [
+      "Leave a room quietly.",
+      "Turn off the lamp."
+    ]
+  },
+  {
+    "id": "7263",
+    "ukrainian": "танцювати як ведмідь, бути незграбним",
+    "english": "have two left feet",
+    "phrases": [
+      "I can't dance, I have two left feet.",
+      "He has two left feet, but he loves dancing.",
+      "My dad has two left feet.",
+      "Don't laugh, I have two left feet!",
+      "She says she has two left feet.",
+      "We both have two left feet."
+    ],
+    "meaning": "Dance very badly.",
+    "wrongMeanings": [
+      "Buy the wrong pair of shoes.",
+      "Walk very fast."
+    ]
+  },
+  {
+    "id": "7264",
+    "ukrainian": "справа минула, було та загуло",
+    "english": "water under the bridge",
+    "phrases": [
+      "Don't worry, it's all water under the bridge.",
+      "We had a fight, but that's water under the bridge.",
+      "It's water under the bridge now.",
+      "That was years ago. It's water under the bridge.",
+      "For me, it's water under the bridge.",
+      "Let's be friends again. It's all water under the bridge."
+    ],
+    "meaning": "A past problem that isn't important any more.",
+    "wrongMeanings": [
+      "A danger that is coming soon.",
+      "A nice place for a walk."
+    ]
+  },
+  {
+    "id": "7265",
+    "ukrainian": "заскочити зненацька",
+    "english": "catch someone off guard",
+    "phrases": [
+      "His question caught me off guard.",
+      "The rain caught us off guard.",
+      "You caught me off guard.",
+      "The news caught everyone off guard.",
+      "Her answer caught him off guard.",
+      "The test caught the class off guard."
+    ],
+    "meaning": "Surprise someone who isn't ready.",
+    "wrongMeanings": [
+      "Arrest a police officer.",
+      "Help someone who is falling."
+    ]
+  },
+  {
+    "id": "7266",
+    "ukrainian": "тримати в невіданні",
+    "english": "keep someone in the dark",
+    "phrases": [
+      "Why did you keep me in the dark?",
+      "They kept us in the dark about the changes.",
+      "Don't keep your parents in the dark.",
+      "My boss keeps everyone in the dark.",
+      "She kept him in the dark for weeks.",
+      "I don't want to keep you in the dark."
+    ],
+    "meaning": "Not tell someone about something important.",
+    "wrongMeanings": [
+      "Turn off all the lights.",
+      "Put a child to bed."
+    ]
+  },
+  {
+    "id": "7267",
+    "ukrainian": "затамувавши подих",
+    "english": "on the edge of your seat",
+    "phrases": [
+      "I was on the edge of my seat during the movie.",
+      "The game kept us on the edge of our seats.",
+      "The book will keep you on the edge of your seat.",
+      "We were all on the edge of our seats.",
+      "The last scene had her on the edge of her seat.",
+      "This show keeps me on the edge of my seat."
+    ],
+    "meaning": "Very excited and wanting to know what happens next.",
+    "wrongMeanings": [
+      "Sitting on an uncomfortable chair.",
+      "Ready to go home."
+    ]
+  },
+  {
+    "id": "7268",
+    "ukrainian": "є над чим подумати, пожива для роздумів",
+    "english": "food for thought",
+    "phrases": [
+      "Your question is food for thought.",
+      "Thanks, that's food for thought.",
+      "The book gave me food for thought.",
+      "Her speech gave us plenty of food for thought.",
+      "That's some food for thought.",
+      "It's an interesting idea and good food for thought."
+    ],
+    "meaning": "Something that you should think about carefully.",
+    "wrongMeanings": [
+      "Healthy food for your brain.",
+      "A snack for students."
+    ]
+  },
+  {
+    "id": "7269",
+    "ukrainian": "спонтанно, під впливом моменту",
+    "english": "on the spur of the moment",
+    "phrases": [
+      "We went to Paris on the spur of the moment.",
+      "I bought it on the spur of the moment.",
+      "He said it on the spur of the moment.",
+      "They got married on the spur of the moment.",
+      "She changed her hair on the spur of the moment.",
+      "We decided on the spur of the moment."
+    ],
+    "meaning": "Suddenly, without a plan.",
+    "wrongMeanings": [
+      "At the last possible minute.",
+      "Very slowly and carefully."
+    ]
+  }
+]

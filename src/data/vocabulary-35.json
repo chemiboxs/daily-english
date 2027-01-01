@@ -1,0 +1,417 @@
+[
+  {
+    "id": "7001",
+    "ukrainian": "продукти (покупки з магазину)",
+    "english": "groceries",
+    "phrases": [
+      "I bought groceries for the week.",
+      "Can you help me carry the groceries?",
+      "Groceries are getting expensive.",
+      "We order our groceries online.",
+      "Dad put the groceries in the fridge.",
+      "We need groceries for dinner."
+    ]
+  },
+  {
+    "id": "7002",
+    "ukrainian": "буханка, хлібина",
+    "english": "loaf",
+    "phrases": [
+      "I bought a loaf of bread.",
+      "This loaf is still warm.",
+      "She baked a loaf with nuts.",
+      "Cut the loaf into thin slices.",
+      "We eat a loaf every two days.",
+      "A fresh loaf smells wonderful."
+    ]
+  },
+  {
+    "id": "7003",
+    "ukrainian": "баклажан",
+    "english": "eggplant",
+    "british": [
+      "aubergine"
+    ],
+    "phrases": [
+      "I love grilled eggplant.",
+      "Slice the eggplant and add salt.",
+      "Do you like eggplant?",
+      "This pasta has eggplant and cheese.",
+      "My brother never eats eggplant.",
+      "We grow eggplants in the garden."
+    ]
+  },
+  {
+    "id": "7004",
+    "ukrainian": "імбир",
+    "english": "ginger",
+    "phrases": [
+      "Ginger tea helps with a cold.",
+      "Add some fresh ginger.",
+      "I put ginger in my tea.",
+      "Ginger has a strong taste.",
+      "These cookies are made with ginger.",
+      "Do you like ginger in soup?"
+    ]
+  },
+  {
+    "id": "7005",
+    "ukrainian": "оцет",
+    "english": "vinegar",
+    "phrases": [
+      "I put oil and vinegar on my salad.",
+      "Vinegar cleans glass well.",
+      "This sauce has too much vinegar.",
+      "The kitchen smells of vinegar.",
+      "Add a spoon of vinegar.",
+      "We use vinegar to clean the sink."
+    ]
+  },
+  {
+    "id": "7006",
+    "ukrainian": "пліснява",
+    "english": "mold",
+    "british": [
+      "mould"
+    ],
+    "phrases": [
+      "There's mold on the bread.",
+      "We found mold in the bathroom.",
+      "Mold grows in wet places.",
+      "Throw it away, it has mold on it.",
+      "Open a window to stop mold.",
+      "The old cheese was covered in mold."
+    ]
+  },
+  {
+    "id": "7007",
+    "ukrainian": "сантехнік",
+    "english": "plumber",
+    "phrases": [
+      "The sink is broken, so call a plumber.",
+      "The plumber is coming at ten.",
+      "My uncle is a plumber.",
+      "The plumber fixed our shower.",
+      "We waited all day for the plumber.",
+      "Do you know a good plumber?"
+    ]
+  },
+  {
+    "id": "7008",
+    "ukrainian": "протікати; протікання",
+    "english": "leak",
+    "phrases": [
+      "The roof leaks when it rains.",
+      "There's a leak under the sink.",
+      "The kitchen tap is leaking.",
+      "The plumber fixed the leak.",
+      "The pipe started to leak last night.",
+      "My boots leak, so my feet are wet."
+    ]
+  },
+  {
+    "id": "7009",
+    "ukrainian": "розетка",
+    "english": "outlet",
+    "british": [
+      "socket"
+    ],
+    "phrases": [
+      "Is there an outlet near the bed?",
+      "I need an outlet for my charger.",
+      "This outlet doesn't work.",
+      "Never put your fingers in an outlet.",
+      "There are two outlets behind the couch.",
+      "All the outlets in the café were taken."
+    ]
+  },
+  {
+    "id": "7010",
+    "ukrainian": "ліхтарик",
+    "english": "flashlight",
+    "british": [
+      "torch"
+    ],
+    "phrases": [
+      "Take a flashlight, it's dark outside.",
+      "I use my phone as a flashlight.",
+      "The flashlight needs new batteries.",
+      "She turned on her flashlight.",
+      "We only had one flashlight in the tent.",
+      "Where do we keep the flashlight?"
+    ]
+  },
+  {
+    "id": "7011",
+    "ukrainian": "терти, відмивати щіткою",
+    "english": "scrub",
+    "phrases": [
+      "I scrubbed the kitchen floor.",
+      "Scrub the pan with hot water.",
+      "He scrubbed his hands with soap.",
+      "You have to scrub it really hard.",
+      "We scrubbed the walls all morning.",
+      "She is scrubbing the bathtub."
+    ]
+  },
+  {
+    "id": "7012",
+    "ukrainian": "таця, піднос",
+    "english": "tray",
+    "phrases": [
+      "He brought breakfast on a tray.",
+      "Put the cups on the tray.",
+      "The waiter dropped his tray.",
+      "Take a tray and choose your food.",
+      "Leave your tray on the table.",
+      "The cookies are on a baking tray."
+    ]
+  },
+  {
+    "id": "7013",
+    "ukrainian": "ганчірка",
+    "english": "rag",
+    "phrases": [
+      "Clean the table with a rag.",
+      "I need a dry rag.",
+      "This old T-shirt is now a rag.",
+      "He wiped his hands on a rag.",
+      "Keep some rags in the garage.",
+      "The rag was covered in paint."
+    ]
+  },
+  {
+    "id": "7014",
+    "ukrainian": "фарбувати (волосся, тканину); барвник",
+    "english": "dye",
+    "phrases": [
+      "She dyed her hair red.",
+      "I want to dye my hair.",
+      "He dyes his hair at home.",
+      "We dyed eggs for Easter.",
+      "Does this dye wash out?",
+      "I'm thinking of dyeing this shirt black."
+    ]
+  },
+  {
+    "id": "7015",
+    "ukrainian": "стискати; вичавлювати",
+    "english": "squeeze",
+    "phrases": [
+      "Squeeze some lemon on the fish.",
+      "He squeezed my hand.",
+      "I squeezed two oranges for juice.",
+      "Don't squeeze the bottle so hard!",
+      "We all squeezed into a small car.",
+      "She squeezed the last toothpaste out of the tube."
+    ]
+  },
+  {
+    "id": "7016",
+    "ukrainian": "танути; розтоплювати",
+    "english": "melt",
+    "phrases": [
+      "The snow is melting.",
+      "Your ice cream is going to melt!",
+      "Melt the butter in a pan.",
+      "The chocolate melted in my pocket.",
+      "Ice melts in warm water.",
+      "Melt some cheese on top."
+    ]
+  },
+  {
+    "id": "7017",
+    "ukrainian": "шити",
+    "english": "sew",
+    "phrases": [
+      "My grandmother taught me to sew.",
+      "Can you sew on a button?",
+      "She sews her own dresses.",
+      "I sewed a patch on my jeans.",
+      "He is learning to sew.",
+      "I can't sew, but I can knit."
+    ]
+  },
+  {
+    "id": "7018",
+    "ukrainian": "запасний (також про вільний час)",
+    "english": "spare",
+    "phrases": [
+      "We have a spare key.",
+      "Do you have a spare pen?",
+      "You can sleep in the spare room.",
+      "What do you do in your spare time?",
+      "Keep a spare tire in the car.",
+      "I always pack spare socks."
+    ]
+  },
+  {
+    "id": "7019",
+    "ukrainian": "сарай",
+    "english": "shed",
+    "phrases": [
+      "The bikes are in the shed.",
+      "Dad keeps his tools in the shed.",
+      "We built a shed in the garden.",
+      "There's a cat living in our shed.",
+      "The shed door is locked.",
+      "I painted the old shed green."
+    ]
+  },
+  {
+    "id": "7020",
+    "ukrainian": "шорсткий; приблизний",
+    "english": "rough",
+    "phrases": [
+      "The wall feels rough.",
+      "My hands are rough from work.",
+      "My chin feels rough today.",
+      "A cat's tongue is rough.",
+      "This is only a rough plan.",
+      "The wood was rough, so I sanded it."
+    ]
+  },
+  {
+    "id": "7021",
+    "ukrainian": "сталь",
+    "english": "steel",
+    "phrases": [
+      "The bridge is made of steel.",
+      "These knives are made of steel.",
+      "Steel is very strong.",
+      "He works in a steel factory.",
+      "I bought a steel water bottle.",
+      "The building has a steel door."
+    ]
+  },
+  {
+    "id": "7022",
+    "ukrainian": "бетон; бетонний",
+    "english": "concrete",
+    "phrases": [
+      "The wall is made of concrete.",
+      "The concrete is still wet.",
+      "They poured concrete for the new path.",
+      "He fell on the concrete and hurt his knee.",
+      "It's an ugly concrete building.",
+      "Flowers were growing through the concrete."
+    ]
+  },
+  {
+    "id": "7023",
+    "ukrainian": "хімічна речовина; хімічний",
+    "english": "chemical",
+    "phrases": [
+      "Keep chemicals away from children.",
+      "This cleaner has strong chemicals in it.",
+      "Wear gloves when you use chemicals.",
+      "Water is a chemical too.",
+      "The factory uses a lot of chemicals.",
+      "I can smell chemicals in this room."
+    ]
+  },
+  {
+    "id": "7024",
+    "ukrainian": "отрута",
+    "english": "poison",
+    "phrases": [
+      "Be careful, it's poison!",
+      "Some mushrooms contain poison.",
+      "Chocolate is poison for dogs.",
+      "The queen put poison in the apple.",
+      "This bottle has poison in it.",
+      "The snake's poison is very strong."
+    ]
+  },
+  {
+    "id": "7025",
+    "ukrainian": "візерунок; закономірність",
+    "english": "pattern",
+    "phrases": [
+      "I like the pattern on your dress.",
+      "The carpet has a nice pattern.",
+      "Do you see a pattern in these numbers?",
+      "She chose a shirt with a flower pattern.",
+      "There's a pattern in his mistakes.",
+      "Every snowflake has its own pattern."
+    ]
+  },
+  {
+    "id": "7026",
+    "ukrainian": "рукав",
+    "english": "sleeve",
+    "phrases": [
+      "This shirt has long sleeves.",
+      "Roll up your sleeves.",
+      "There's paint on your sleeve.",
+      "The sleeves are too short for me.",
+      "She pulled down her sleeves.",
+      "I tore my sleeve on the door."
+    ]
+  },
+  {
+    "id": "7027",
+    "ukrainian": "сірник; пасувати (одне до одного)",
+    "english": "match",
+    "phrases": [
+      "These socks don't match.",
+      "Your bag matches your shoes.",
+      "Do you have any matches for the candles?",
+      "Children shouldn't play with matches.",
+      "He lit the candle with a match.",
+      "The curtains match the couch."
+    ]
+  },
+  {
+    "id": "7028",
+    "ukrainian": "поверхня",
+    "english": "surface",
+    "phrases": [
+      "Clean all the kitchen surfaces.",
+      "The surface of the table is smooth.",
+      "Fish swam near the surface.",
+      "The surface of the lake was frozen.",
+      "Don't put hot pans on this surface.",
+      "The road has a rough surface."
+    ]
+  },
+  {
+    "id": "7029",
+    "ukrainian": "край",
+    "english": "edge",
+    "phrases": [
+      "Don't stand near the edge.",
+      "The cup is too close to the edge of the table.",
+      "He sat on the edge of the bed.",
+      "We live on the edge of the city.",
+      "She walked to the edge of the water.",
+      "The edge of this paper is sharp."
+    ]
+  },
+  {
+    "id": "7030",
+    "ukrainian": "догори ногами",
+    "english": "upside down",
+    "phrases": [
+      "You're holding the book upside down.",
+      "Bats sleep upside down.",
+      "The picture is upside down!",
+      "Turn the glass upside down.",
+      "He can hang upside down for a minute.",
+      "The turtle was upside down on its back."
+    ]
+  },
+  {
+    "id": "7031",
+    "ukrainian": "посібник, інструкція (до приладу); ручний",
+    "english": "manual",
+    "phrases": [
+      "Read the manual first.",
+      "Nobody ever reads the manual.",
+      "I lost the manual for the oven.",
+      "The manual is only in German.",
+      "I found the manual online.",
+      "He drives a manual car."
+    ]
+  }
+]

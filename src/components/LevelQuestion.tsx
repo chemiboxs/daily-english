@@ -17,13 +17,13 @@ export const LevelQuestion: React.FC<{ onChoose: (level: StudyLevel) => void }> 
     <p lang="uk" className="mb-4 mt-1 text-[15px] text-muted">
       Який у вас рівень англійської?
     </p>
-    <div className="flex flex-col gap-3">
+    <div className="grid auto-rows-fr gap-3">
       {CHOICES.map(({ level, about, ukrainian, example }) => (
         <button
           key={level}
           type="button"
           onClick={() => onChoose(level)}
-          className="rounded-2xl border-2 border-line bg-surface px-4 py-3 text-left hover:border-accent"
+          className="flex flex-col justify-center rounded-2xl border-2 border-line bg-surface px-4 py-3 text-left hover:border-accent"
         >
           <span className="block text-[18px] font-bold leading-tight text-accent">{level}</span>
           <span className="mt-1 block text-[17px] leading-snug">{about}</span>

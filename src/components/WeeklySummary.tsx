@@ -147,7 +147,7 @@ export const WeeklySummary: React.FC<WeeklySummaryProps> = ({ level, onOpenList,
                     return (
                       <li
                         key={name}
-                        className={`flex-1 rounded-lg py-2 text-center text-sm font-bold ${
+                        className={`min-w-0 flex-1 rounded-lg py-2 text-center text-sm font-bold ${
                           day ? 'bg-accent text-on-accent' : 'bg-line/60 text-muted'
                         }`}
                       >

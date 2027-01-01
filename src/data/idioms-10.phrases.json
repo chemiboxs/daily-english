@@ -1,0 +1,440 @@
+[
+  {
+    "id": "7222",
+    "ukrainian": "сорока на хвості принесла",
+    "english": "a little bird told me",
+    "phrases": [
+      "A little bird told me it's your birthday.",
+      "A little bird told me you got the job.",
+      "How do I know? A little bird told me.",
+      "A little bird told me you like chocolate.",
+      "A little bird told me that you're moving.",
+      "Let's just say a little bird told me."
+    ],
+    "meaning": "I know it, but I won't say who told me.",
+    "wrongMeanings": [
+      "I can understand birds.",
+      "I got a message on my phone."
+    ]
+  },
+  {
+    "id": "7223",
+    "ukrainian": "хто перший, того й місце; у порядку черги",
+    "english": "first come, first served",
+    "phrases": [
+      "Tickets are first come, first served.",
+      "Seats are first come, first served.",
+      "It's first come, first served, so be early.",
+      "We don't take reservations. It's first come, first served.",
+      "The free books are first come, first served.",
+      "Parking here is first come, first served."
+    ],
+    "meaning": "The people who arrive first get it first.",
+    "wrongMeanings": [
+      "The first dish is the best one.",
+      "You have to serve yourself."
+    ]
+  },
+  {
+    "id": "7224",
+    "ukrainian": "у глушині, хтозна-де",
+    "english": "in the middle of nowhere",
+    "phrases": [
+      "Our car broke down in the middle of nowhere.",
+      "They live in the middle of nowhere.",
+      "The hotel is in the middle of nowhere.",
+      "We got lost in the middle of nowhere.",
+      "Why did you stop in the middle of nowhere?",
+      "He bought a house in the middle of nowhere."
+    ],
+    "meaning": "Far away from towns and people.",
+    "wrongMeanings": [
+      "In the center of a big city.",
+      "In a place that doesn't exist."
+    ]
+  },
+  {
+    "id": "7225",
+    "ukrainian": "винні обоє, для цього потрібні двоє",
+    "english": "it takes two to tango",
+    "phrases": [
+      "Don't blame only him. It takes two to tango.",
+      "They both started the fight. It takes two to tango.",
+      "It takes two to tango, so say sorry too.",
+      "You argued with her as well. It takes two to tango.",
+      "I can't fix this alone. It takes two to tango.",
+      "It takes two to tango, as my grandma says."
+    ],
+    "meaning": "Both people are responsible, not only one.",
+    "wrongMeanings": [
+      "You need a partner for dance lessons.",
+      "Two people work faster than one."
+    ]
+  },
+  {
+    "id": "7226",
+    "ukrainian": "це не так уже й складно",
+    "english": "it's not rocket science",
+    "phrases": [
+      "Just press the button. It's not rocket science.",
+      "Cooking rice? It's not rocket science.",
+      "It's not rocket science, you can do it.",
+      "Read the instructions. It's not rocket science.",
+      "Relax, it's not rocket science.",
+      "Changing a tire is easy. It's not rocket science."
+    ],
+    "meaning": "It isn't difficult to do or understand.",
+    "wrongMeanings": [
+      "It has nothing to do with space.",
+      "It's too hard for most people."
+    ]
+  },
+  {
+    "id": "7227",
+    "ukrainian": "постукати по дереву, щоб не зурочити",
+    "english": "knock on wood",
+    "british": [
+      "touch wood"
+    ],
+    "phrases": [
+      "I've never broken a bone, knock on wood.",
+      "The car still works, knock on wood.",
+      "Knock on wood, we'll have good weather.",
+      "Nobody got sick this winter, knock on wood.",
+      "Everything is going well, knock on wood.",
+      "I haven't missed a flight yet, knock on wood."
+    ],
+    "meaning": "I hope our good luck will continue.",
+    "wrongMeanings": [
+      "Please knock before you come in.",
+      "Check that the table is strong."
+    ]
+  },
+  {
+    "id": "7228",
+    "ukrainian": "я знаю не більше за тебе",
+    "english": "your guess is as good as mine",
+    "phrases": [
+      "When will he be back? Your guess is as good as mine.",
+      "Your guess is as good as mine.",
+      "Why did she leave? Your guess is as good as mine.",
+      "Who will win? Your guess is as good as mine.",
+      "I have no idea. Your guess is as good as mine.",
+      "What does this sign mean? Your guess is as good as mine."
+    ],
+    "meaning": "I don't know the answer either.",
+    "wrongMeanings": [
+      "You are very good at guessing.",
+      "We both gave the right answer."
+    ]
+  },
+  {
+    "id": "7229",
+    "ukrainian": "як прийшло, так і пішло",
+    "english": "easy come, easy go",
+    "phrases": [
+      "He won the money and spent it. Easy come, easy go.",
+      "I lost the ten dollars I found. Easy come, easy go.",
+      "Oh well, easy come, easy go.",
+      "Easy come, easy go. I'll find another job.",
+      "She isn't upset. Easy come, easy go.",
+      "With him, money is easy come, easy go."
+    ],
+    "meaning": "Something you got easily can be lost easily too.",
+    "wrongMeanings": [
+      "It's easy to get here by car.",
+      "You may come and leave when you like."
+    ]
+  },
+  {
+    "id": "7230",
+    "ukrainian": "працює — не чіпай",
+    "english": "if it ain't broke, don't fix it",
+    "phrases": [
+      "Leave the settings alone. If it ain't broke, don't fix it.",
+      "Why change the recipe? If it ain't broke, don't fix it.",
+      "My phone is old, but if it ain't broke, don't fix it.",
+      "If it ain't broke, don't fix it, right?",
+      "Our plan works, and if it ain't broke, don't fix it.",
+      "Dad always says, \"If it ain't broke, don't fix it.\""
+    ],
+    "meaning": "Don't change something that works well.",
+    "wrongMeanings": [
+      "Never repair things by yourself.",
+      "Broken things must be thrown away."
+    ]
+  },
+  {
+    "id": "7231",
+    "ukrainian": "немає нічого неможливого, меж немає",
+    "english": "the sky's the limit",
+    "phrases": [
+      "Work hard and the sky's the limit.",
+      "With your talent, the sky's the limit.",
+      "The sky's the limit for this team.",
+      "You can be anything. The sky's the limit!",
+      "For our new business, the sky's the limit.",
+      "She's so smart that the sky's the limit."
+    ],
+    "meaning": "You can achieve anything.",
+    "wrongMeanings": [
+      "You can't fly higher than the sky.",
+      "There are strict rules for everything."
+    ]
+  },
+  {
+    "id": "7232",
+    "ukrainian": "усе повертається бумерангом",
+    "english": "what goes around comes around",
+    "phrases": [
+      "Be kind to people. What goes around comes around.",
+      "He was mean, and now he's alone. What goes around comes around.",
+      "What goes around comes around, you know.",
+      "She helped everyone, and now they help her. What goes around comes around.",
+      "Don't lie to her. What goes around comes around.",
+      "I believe that what goes around comes around."
+    ],
+    "meaning": "The way you treat others will come back to you.",
+    "wrongMeanings": [
+      "The bus will be here again soon.",
+      "If you walk around, you'll get lost."
+    ]
+  },
+  {
+    "id": "7233",
+    "ukrainian": "не все одразу; Рим не за день збудували",
+    "english": "Rome wasn't built in a day",
+    "phrases": [
+      "Be patient. Rome wasn't built in a day.",
+      "You've only studied for a month. Rome wasn't built in a day.",
+      "Rome wasn't built in a day, so keep going.",
+      "Learning English takes time. Rome wasn't built in a day.",
+      "Rome wasn't built in a day, my teacher says.",
+      "The garden isn't ready yet, but Rome wasn't built in a day."
+    ],
+    "meaning": "Big things take a lot of time.",
+    "wrongMeanings": [
+      "You can't see all of Rome in one day.",
+      "Old buildings are better than new ones."
+    ]
+  },
+  {
+    "id": "7234",
+    "ukrainian": "відсутність новин — уже добра новина",
+    "english": "no news is good news",
+    "phrases": [
+      "She hasn't called, but no news is good news.",
+      "No news is good news, right?",
+      "The doctor didn't call. No news is good news.",
+      "Don't worry, no news is good news.",
+      "I haven't heard from the school. No news is good news.",
+      "Mom always says no news is good news."
+    ],
+    "meaning": "If you hear nothing, everything is probably fine.",
+    "wrongMeanings": [
+      "The news on TV is always bad.",
+      "Nobody wants to tell you the truth."
+    ]
+  },
+  {
+    "id": "7235",
+    "ukrainian": "добре там, де нас нема",
+    "english": "the grass is always greener",
+    "phrases": [
+      "You want his job? The grass is always greener.",
+      "She misses her old school. The grass is always greener.",
+      "The grass is always greener on the other side.",
+      "I know the grass is always greener somewhere else.",
+      "He keeps changing jobs because the grass is always greener.",
+      "City people want a farm. The grass is always greener!"
+    ],
+    "meaning": "Other people's lives always seem better than your own.",
+    "wrongMeanings": [
+      "You should water your garden more.",
+      "Summer is the best time of the year."
+    ]
+  },
+  {
+    "id": "7236",
+    "ukrainian": "цікавій Варварі носа відірвали",
+    "english": "curiosity killed the cat",
+    "phrases": [
+      "Don't open that box. Curiosity killed the cat!",
+      "Stop asking questions. Curiosity killed the cat.",
+      "Curiosity killed the cat, you know.",
+      "\"Where are you going?\" \"Curiosity killed the cat!\"",
+      "I wanted to look, but curiosity killed the cat.",
+      "Remember, curiosity killed the cat."
+    ],
+    "meaning": "Asking too many questions can get you into trouble.",
+    "wrongMeanings": [
+      "Something bad happened to a pet.",
+      "Cats are smarter than people."
+    ]
+  },
+  {
+    "id": "7237",
+    "ukrainian": "не кажи «гоп», поки не перескочиш; курчат восени рахують",
+    "english": "don't count your chickens before they hatch",
+    "phrases": [
+      "Don't count your chickens before they hatch!",
+      "You haven't won yet. Don't count your chickens before they hatch.",
+      "Don't count your chickens before they hatch. Wait for the results.",
+      "It's only an interview, so don't count your chickens before they hatch.",
+      "Don't spend the money yet. Don't count your chickens before they hatch.",
+      "I hope we'll win, but don't count your chickens before they hatch."
+    ],
+    "meaning": "Don't be sure of something before it happens.",
+    "wrongMeanings": [
+      "Don't buy too many eggs.",
+      "Farmers must check their animals every day."
+    ]
+  },
+  {
+    "id": "7238",
+    "ukrainian": "світ клином не зійшовся (втішаємо після розриву)",
+    "english": "there are plenty of fish in the sea",
+    "phrases": [
+      "Forget him. There are plenty of fish in the sea.",
+      "There are plenty of fish in the sea, Emma.",
+      "Don't cry over her. There are plenty of fish in the sea.",
+      "She said no, but there are plenty of fish in the sea.",
+      "My friends say there are plenty of fish in the sea.",
+      "You'll meet someone. There are plenty of fish in the sea."
+    ],
+    "meaning": "There are many other people you can meet and love.",
+    "wrongMeanings": [
+      "It's a good place to go fishing.",
+      "You should eat more fish."
+    ]
+  },
+  {
+    "id": "7239",
+    "ukrainian": "як дві краплі води; нерозлучні",
+    "english": "like two peas in a pod",
+    "phrases": [
+      "The twins are like two peas in a pod.",
+      "You and your sister are like two peas in a pod.",
+      "They're like two peas in a pod, always together.",
+      "Tom and his dad are like two peas in a pod.",
+      "We were like two peas in a pod at school.",
+      "Those two are like two peas in a pod."
+    ],
+    "meaning": "Very similar, or always together.",
+    "wrongMeanings": [
+      "Small and green.",
+      "Always angry with each other."
+    ]
+  },
+  {
+    "id": "7240",
+    "ukrainian": "плакати за тим, чого вже не повернеш",
+    "english": "cry over spilled milk",
+    "british": [
+      "cry over spilt milk"
+    ],
+    "phrases": [
+      "Don't cry over spilled milk.",
+      "There's no point crying over spilled milk.",
+      "It's too late now, so don't cry over spilled milk.",
+      "Let's not cry over spilled milk.",
+      "The phone is gone. Why cry over spilled milk?",
+      "She never cries over spilled milk."
+    ],
+    "meaning": "Be sad about something you can't change any more.",
+    "wrongMeanings": [
+      "Be sad because there is nothing to drink.",
+      "Make a mess in the kitchen."
+    ]
+  },
+  {
+    "id": "7241",
+    "ukrainian": "з очей геть — із серця геть",
+    "english": "out of sight, out of mind",
+    "phrases": [
+      "I put the cookies away. Out of sight, out of mind.",
+      "He moved, and we forgot him. Out of sight, out of mind.",
+      "Turn your phone off. Out of sight, out of mind.",
+      "Out of sight, out of mind, as they say.",
+      "I never call old friends. Out of sight, out of mind.",
+      "For my dog, toys are out of sight, out of mind."
+    ],
+    "meaning": "You stop thinking about things you don't see.",
+    "wrongMeanings": [
+      "You can't see well without glasses.",
+      "Someone is acting crazy."
+    ]
+  },
+  {
+    "id": "7242",
+    "ukrainian": "розв'язувати проблеми, коли вони з'являться",
+    "english": "cross that bridge when we come to it",
+    "phrases": [
+      "We'll cross that bridge when we come to it.",
+      "What if it rains? We'll cross that bridge when we come to it.",
+      "Let's cross that bridge when we come to it.",
+      "Don't worry now. We'll cross that bridge when we come to it.",
+      "We can cross that bridge when we come to it.",
+      "If he says no, we'll cross that bridge when we come to it."
+    ],
+    "meaning": "Think about a problem only when it really happens.",
+    "wrongMeanings": [
+      "Take the shortest way to the other side.",
+      "Stop before every bridge."
+    ]
+  },
+  {
+    "id": "7243",
+    "ukrainian": "хто проспав, той програв",
+    "english": "you snooze, you lose",
+    "phrases": [
+      "I ate the last cookie. You snooze, you lose!",
+      "The tickets are gone. You snooze, you lose.",
+      "You snooze, you lose, my friend.",
+      "Buy it now, because you snooze, you lose.",
+      "Someone took your seat. You snooze, you lose!",
+      "In this game, you snooze, you lose."
+    ],
+    "meaning": "If you are slow, someone else gets it.",
+    "wrongMeanings": [
+      "You need eight hours of sleep.",
+      "Don't forget to set your alarm."
+    ]
+  },
+  {
+    "id": "7244",
+    "ukrainian": "час покаже",
+    "english": "time will tell",
+    "phrases": [
+      "Was it a good idea? Time will tell.",
+      "Only time will tell.",
+      "Time will tell if he was right.",
+      "I don't know if it will work. Time will tell.",
+      "Will they stay together? Time will tell.",
+      "Time will tell who the real winner is."
+    ],
+    "meaning": "We will know the answer later.",
+    "wrongMeanings": [
+      "Someone will tell you what time it is.",
+      "You need a better watch."
+    ]
+  },
+  {
+    "id": "7245",
+    "ukrainian": "який батько, такий син; яблуко від яблуні",
+    "english": "like father, like son",
+    "phrases": [
+      "They both love football. Like father, like son.",
+      "Like father, like son!",
+      "He's a doctor too. Like father, like son.",
+      "Look, they walk the same way. Like father, like son.",
+      "Both of them are always late. Like father, like son.",
+      "Like father, like son, people say."
+    ],
+    "meaning": "A son is similar to his father.",
+    "wrongMeanings": [
+      "Every father likes his son.",
+      "Sons should listen to their fathers."
+    ]
+  }
+]

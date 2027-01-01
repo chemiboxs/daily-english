@@ -165,7 +165,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
       {!canMix && mix}
 
       {(allDue > 0 || difficult > 0) && (
-        <div className="mt-3 grid grid-cols-[repeat(auto-fit,minmax(150px,1fr))] gap-3">
+        <div className="mt-3 grid auto-rows-fr grid-cols-[repeat(auto-fit,minmax(150px,1fr))] gap-3">
           {allDue > 0 && (
             <button type="button" onClick={onReview} className={CARD}>
               <span className="text-[17px] font-bold text-accent">Today’s review</span>
@@ -193,7 +193,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
           }}
         />
       </div>
-      <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
+      <div className="grid auto-rows-fr grid-cols-2 gap-3 md:grid-cols-4">
         {getTiles(level).flatMap(({ id, title, noun, modes }) => {
           const lists = getLevelLists(id, level);
           const { learned, known, total } = countLearned(lists);

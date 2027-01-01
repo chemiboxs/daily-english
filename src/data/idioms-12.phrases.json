@@ -1,0 +1,452 @@
+[
+  {
+    "id": "7270",
+    "ukrainian": "узяти на себе забагато",
+    "english": "bite off more than you can chew",
+    "phrases": [
+      "Don't bite off more than you can chew.",
+      "Three jobs? You've bitten off more than you can chew.",
+      "It's easy to bite off more than you can chew.",
+      "I think you bit off more than you can chew.",
+      "Start small and don't bite off more than you can chew.",
+      "If you say yes to everything, you'll bite off more than you can chew."
+    ],
+    "meaning": "Try to do something that is too much for you.",
+    "wrongMeanings": [
+      "Eat too fast.",
+      "Order too much food."
+    ]
+  },
+  {
+    "id": "7271",
+    "ukrainian": "мати багато справ, бути завантаженим",
+    "english": "have a lot on your plate",
+    "phrases": [
+      "I have a lot on my plate right now.",
+      "She has a lot on her plate this week.",
+      "You have a lot on your plate already.",
+      "He had a lot on his plate last month.",
+      "Sorry, I have a lot on my plate today.",
+      "Working parents have a lot on their plates."
+    ],
+    "meaning": "Have too much work or too many problems.",
+    "wrongMeanings": [
+      "Be very hungry.",
+      "Eat more than others."
+    ]
+  },
+  {
+    "id": "7272",
+    "ukrainian": "поставити все на одну карту",
+    "english": "put all your eggs in one basket",
+    "phrases": [
+      "Don't put all your eggs in one basket.",
+      "Apply to several schools. Don't put all your eggs in one basket.",
+      "He put all his eggs in one basket and lost everything.",
+      "It's risky to put all your eggs in one basket.",
+      "I never put all my eggs in one basket.",
+      "She put all her eggs in one basket and it worked."
+    ],
+    "meaning": "Risk everything on one plan.",
+    "wrongMeanings": [
+      "Carry your shopping badly.",
+      "Cook a very big breakfast."
+    ]
+  },
+  {
+    "id": "7273",
+    "ukrainian": "вишенька на торті",
+    "english": "the icing on the cake",
+    "phrases": [
+      "The sunny weather was the icing on the cake.",
+      "I love my job, and the pay is the icing on the cake.",
+      "Meeting the singer was the icing on the cake.",
+      "The free dessert was the icing on the cake.",
+      "We won, and his goal was the icing on the cake.",
+      "Your visit is the icing on the cake."
+    ],
+    "meaning": "An extra thing that makes something good even better.",
+    "wrongMeanings": [
+      "The worst part of a bad day.",
+      "A sweet present for a birthday."
+    ]
+  },
+  {
+    "id": "7274",
+    "ukrainian": "коротко зв'язатися, звірити годинники (по роботі)",
+    "english": "touch base",
+    "phrases": [
+      "Let's touch base next week.",
+      "I just wanted to touch base with you.",
+      "We touch base every Monday.",
+      "Can we touch base after lunch?",
+      "She touched base with her team.",
+      "I'll touch base with the client tomorrow."
+    ],
+    "meaning": "Talk to someone for a short time to share news.",
+    "wrongMeanings": [
+      "Win a game of baseball.",
+      "Put something on the ground."
+    ]
+  },
+  {
+    "id": "7275",
+    "ukrainian": "бюрократія, паперова тяганина",
+    "english": "red tape",
+    "phrases": [
+      "There's too much red tape.",
+      "Red tape slowed down our project.",
+      "We need to cut the red tape.",
+      "Getting a visa means a lot of red tape.",
+      "I hate all this red tape.",
+      "Because of red tape, we waited for months."
+    ],
+    "meaning": "Too many official rules and papers.",
+    "wrongMeanings": [
+      "Something to close a box with.",
+      "A sign that a road is closed."
+    ]
+  },
+  {
+    "id": "7276",
+    "ukrainian": "не спати всю ніч (через навчання чи роботу)",
+    "english": "pull an all-nighter",
+    "phrases": [
+      "I pulled an all-nighter before the exam.",
+      "We pulled an all-nighter to finish the project.",
+      "Don't pull an all-nighter, get some sleep.",
+      "He's too old to pull an all-nighter.",
+      "She pulls an all-nighter before every deadline.",
+      "I had to pull an all-nighter for work."
+    ],
+    "meaning": "Work or study all night without sleep.",
+    "wrongMeanings": [
+      "Go to bed very early.",
+      "Drive a car at night."
+    ]
+  },
+  {
+    "id": "7277",
+    "ukrainian": "освоїтися, увійти в курс справи",
+    "english": "learn the ropes",
+    "phrases": [
+      "It takes a month to learn the ropes.",
+      "I'm still learning the ropes.",
+      "She learned the ropes quickly.",
+      "New workers need time to learn the ropes.",
+      "Anna will help you learn the ropes.",
+      "He's new here and is learning the ropes."
+    ],
+    "meaning": "Learn how to do a new job.",
+    "wrongMeanings": [
+      "Practice climbing in a gym.",
+      "Study how to sail a boat."
+    ]
+  },
+  {
+    "id": "7278",
+    "ukrainian": "винаходити велосипед",
+    "english": "reinvent the wheel",
+    "phrases": [
+      "Don't reinvent the wheel.",
+      "There's no need to reinvent the wheel.",
+      "Use the old plan, why reinvent the wheel?",
+      "We're not trying to reinvent the wheel.",
+      "He always wants to reinvent the wheel.",
+      "They wasted a year reinventing the wheel."
+    ],
+    "meaning": "Waste time creating something that already exists.",
+    "wrongMeanings": [
+      "Repair a car or a bicycle.",
+      "Make a great discovery."
+    ]
+  },
+  {
+    "id": "7279",
+    "ukrainian": "доступний для всіх охочих, ще вільний",
+    "english": "up for grabs",
+    "phrases": [
+      "The last piece of cake is up for grabs.",
+      "Two tickets are still up for grabs.",
+      "His old job is up for grabs.",
+      "First prize is up for grabs.",
+      "Is this chair up for grabs?",
+      "There's a free trip up for grabs."
+    ],
+    "meaning": "Free for anyone who wants it.",
+    "wrongMeanings": [
+      "Too high to reach.",
+      "Already sold."
+    ]
+  },
+  {
+    "id": "7280",
+    "ukrainian": "слизька доріжка",
+    "english": "slippery slope",
+    "phrases": [
+      "One lie is a slippery slope.",
+      "That's a slippery slope.",
+      "Missing one class is a slippery slope.",
+      "Be careful, it's a slippery slope.",
+      "Buying things you can't afford is a slippery slope.",
+      "He warned us about the slippery slope."
+    ],
+    "meaning": "A small bad step that leads to worse ones.",
+    "wrongMeanings": [
+      "A good place for skiing.",
+      "An easy way to win."
+    ]
+  },
+  {
+    "id": "7281",
+    "ukrainian": "поїзд пішов, уже запізно",
+    "english": "that ship has sailed",
+    "phrases": [
+      "You can't apply now. That ship has sailed.",
+      "Sorry, that ship has sailed.",
+      "I wanted to be a dancer, but that ship has sailed.",
+      "Ask her out before that ship has sailed.",
+      "We could have bought it cheaply, but that ship has sailed.",
+      "I think that ship has sailed, my friend."
+    ],
+    "meaning": "It's too late for that now.",
+    "wrongMeanings": [
+      "The holiday has started well.",
+      "Someone went on a long trip."
+    ]
+  },
+  {
+    "id": "7282",
+    "ukrainian": "підставити когось, щоб урятувати себе",
+    "english": "throw someone under the bus",
+    "phrases": [
+      "He threw me under the bus to save his job.",
+      "Don't throw your friends under the bus.",
+      "She threw her whole team under the bus.",
+      "I can't believe you threw me under the bus!",
+      "They'll throw him under the bus if things go wrong.",
+      "My brother threw me under the bus when Mom got angry."
+    ],
+    "meaning": "Hurt or blame someone to help yourself.",
+    "wrongMeanings": [
+      "Pay for someone's ticket.",
+      "Push someone to work faster."
+    ]
+  },
+  {
+    "id": "7283",
+    "ukrainian": "розхитувати човен, створювати проблеми",
+    "english": "rock the boat",
+    "phrases": [
+      "Don't rock the boat.",
+      "I don't want to rock the boat.",
+      "Everything is fine, so don't rock the boat.",
+      "He's quiet and never rocks the boat.",
+      "She rocked the boat with her questions.",
+      "Nobody wanted to rock the boat before the vote."
+    ],
+    "meaning": "Do something that upsets a calm situation.",
+    "wrongMeanings": [
+      "Have a party on the water.",
+      "Help a child fall asleep."
+    ]
+  },
+  {
+    "id": "7284",
+    "ukrainian": "важка боротьба, тяжка справа",
+    "english": "an uphill battle",
+    "phrases": [
+      "Losing weight is an uphill battle.",
+      "It's going to be an uphill battle.",
+      "Finding a cheap apartment is an uphill battle.",
+      "We're fighting an uphill battle.",
+      "Getting him to eat vegetables is an uphill battle.",
+      "For small shops, it's an uphill battle."
+    ],
+    "meaning": "Something very difficult that takes a lot of effort.",
+    "wrongMeanings": [
+      "A long walk in the mountains.",
+      "An old war story."
+    ]
+  },
+  {
+    "id": "7285",
+    "ukrainian": "підливати олії у вогонь",
+    "english": "add fuel to the fire",
+    "phrases": [
+      "Don't add fuel to the fire.",
+      "His joke added fuel to the fire.",
+      "Shouting only adds fuel to the fire.",
+      "I kept quiet so as not to add fuel to the fire.",
+      "Her comment just added fuel to the fire.",
+      "You're adding fuel to the fire!"
+    ],
+    "meaning": "Make a bad situation worse.",
+    "wrongMeanings": [
+      "Keep a house warm.",
+      "Help people who are cold."
+    ]
+  },
+  {
+    "id": "7286",
+    "ukrainian": "звернутися не за адресою, шукати не там",
+    "english": "bark up the wrong tree",
+    "phrases": [
+      "You're barking up the wrong tree.",
+      "If you think I did it, you're barking up the wrong tree.",
+      "The police were barking up the wrong tree.",
+      "I think we're barking up the wrong tree here.",
+      "He barked up the wrong tree for weeks.",
+      "Ask someone else, you're barking up the wrong tree."
+    ],
+    "meaning": "Look for an answer or help in the wrong place.",
+    "wrongMeanings": [
+      "Make too much noise.",
+      "Be afraid of dogs."
+    ]
+  },
+  {
+    "id": "7287",
+    "ukrainian": "погіршити ситуацію; на довершення лиха",
+    "english": "make matters worse",
+    "phrases": [
+      "To make matters worse, it started to rain.",
+      "Don't make matters worse.",
+      "Crying will only make matters worse.",
+      "He tried to help, but he made matters worse.",
+      "To make matters worse, I lost my phone.",
+      "Your lies are making matters worse."
+    ],
+    "meaning": "Make a bad situation even harder.",
+    "wrongMeanings": [
+      "Feel sick after eating.",
+      "Ask a difficult question."
+    ]
+  },
+  {
+    "id": "7288",
+    "ukrainian": "не висовуватися, триматися в тіні",
+    "english": "keep a low profile",
+    "phrases": [
+      "He's keeping a low profile these days.",
+      "Try to keep a low profile at work.",
+      "The singer keeps a low profile.",
+      "We should keep a low profile for a while.",
+      "She kept a low profile after the scandal.",
+      "I prefer to keep a low profile."
+    ],
+    "meaning": "Try not to be noticed.",
+    "wrongMeanings": [
+      "Take a photo from below.",
+      "Sit on a low chair."
+    ]
+  },
+  {
+    "id": "7289",
+    "ukrainian": "піти назустріч, зійтися на середині",
+    "english": "meet someone halfway",
+    "phrases": [
+      "Can you meet me halfway?",
+      "I'll meet you halfway on the price.",
+      "They met us halfway.",
+      "She's ready to meet him halfway.",
+      "If you meet me halfway, we can agree.",
+      "My boss met me halfway and gave me Friday off."
+    ],
+    "meaning": "Give up a part of what you want so that both agree.",
+    "wrongMeanings": [
+      "Be late for a meeting.",
+      "Leave before the end."
+    ]
+  },
+  {
+    "id": "7290",
+    "ukrainian": "немає лиха без добра, прихована удача",
+    "english": "a blessing in disguise",
+    "phrases": [
+      "Losing that job was a blessing in disguise.",
+      "The rain was a blessing in disguise.",
+      "It turned out to be a blessing in disguise.",
+      "Missing the train was a blessing in disguise.",
+      "Maybe this is a blessing in disguise.",
+      "The delay was a blessing in disguise for us."
+    ],
+    "meaning": "Something that seems bad but turns out well.",
+    "wrongMeanings": [
+      "A person in a costume.",
+      "A secret present."
+    ]
+  },
+  {
+    "id": "7291",
+    "ukrainian": "зціпити зуби й зробити (неприємне)",
+    "english": "bite the bullet",
+    "phrases": [
+      "I'll have to bite the bullet and tell her.",
+      "Just bite the bullet and call the dentist.",
+      "He bit the bullet and sold his car.",
+      "We bit the bullet and paid the bill.",
+      "Sometimes you have to bite the bullet.",
+      "She finally bit the bullet and apologized."
+    ],
+    "meaning": "Do something unpleasant that you can't avoid.",
+    "wrongMeanings": [
+      "Eat something very hard.",
+      "Start a fight."
+    ]
+  },
+  {
+    "id": "7292",
+    "ukrainian": "спіймати на гарячому",
+    "english": "catch someone red-handed",
+    "phrases": [
+      "I caught him red-handed eating my cake.",
+      "The police caught the thief red-handed.",
+      "Mom caught us red-handed.",
+      "She was caught red-handed.",
+      "They caught him red-handed with the money.",
+      "You can't say no, I caught you red-handed!"
+    ],
+    "meaning": "Find someone while they are doing something wrong.",
+    "wrongMeanings": [
+      "Shake someone's hand.",
+      "See someone painting a wall."
+    ]
+  },
+  {
+    "id": "7293",
+    "ukrainian": "без жодних умов, без зобов'язань",
+    "english": "no strings attached",
+    "phrases": [
+      "It's free, no strings attached.",
+      "He offered to help, no strings attached.",
+      "You can cancel any time, no strings attached.",
+      "Is it really a gift with no strings attached?",
+      "They gave us the money with no strings attached.",
+      "I want an honest offer, no strings attached."
+    ],
+    "meaning": "Without special conditions or limits.",
+    "wrongMeanings": [
+      "Without cables, like a phone.",
+      "A guitar that is broken."
+    ]
+  },
+  {
+    "id": "7294",
+    "ukrainian": "в останню мить, саме вчасно",
+    "english": "in the nick of time",
+    "phrases": [
+      "We got there in the nick of time.",
+      "You arrived in the nick of time!",
+      "The doctor came in the nick of time.",
+      "I caught the glass in the nick of time.",
+      "She finished the test in the nick of time.",
+      "He found his ticket in the nick of time."
+    ],
+    "meaning": "Just before it was too late.",
+    "wrongMeanings": [
+      "Much too early.",
+      "After a long wait."
+    ]
+  }
+]

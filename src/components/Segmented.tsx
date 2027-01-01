@@ -12,7 +12,7 @@ export const Segmented = <T extends string>({ label, value, onChange, options, i
   <div
     role="group"
     aria-label={label}
-    className={`gap-1 rounded-[14px] p-1 ${options.length > 4 && options.some(({ label }) => label.length > 5) ? 'grid grid-cols-3 md:flex' : 'flex'} ${isRaised ? 'bg-line/60' : 'bg-page'}`}
+    className={`gap-1 rounded-[14px] p-1 ${options.length > 4 && options.some(({ label }) => label.length > 5) ? 'grid auto-rows-fr grid-cols-3 md:flex' : 'flex'} ${isRaised ? 'bg-line/60' : 'bg-page'}`}
   >
     {options.map(option => (
       <button
@@ -21,14 +21,15 @@ export const Segmented = <T extends string>({ label, value, onChange, options, i
         aria-pressed={option.value === value}
         data-chosen={option.value === value || undefined}
         onClick={() => onChange(option.value)}
-        className={`min-h-11 min-w-0 flex-1 rounded-[10px] px-1 text-[15px] font-bold leading-tight ${
+        className={`flex min-h-11 min-w-0 flex-1 flex-col items-center rounded-[10px] px-1 py-1 text-[15px] font-bold leading-tight ${
           option.value === value ? 'bg-surface text-ink' : 'text-muted hover:text-ink'
         }`}
       >
-        {option.label}
+        {/* The bars stand on one line, also if one name takes two */}
+        <span className="my-auto max-w-full">{option.label}</span>
         {option.count !== undefined && <span className="block text-sm font-medium">{option.count}</span>}
         {option.progress && (
-          <span className="mx-auto mt-1 block h-1 w-4/5 max-w-[88px] overflow-hidden rounded-full bg-ink/20">
+          <span className="mb-0.5 mt-1 block h-1 w-4/5 max-w-[88px] shrink-0 overflow-hidden rounded-full bg-ink/20">
             <span className="sr-only">
               , {option.progress.done} of {option.progress.total} done
             </span>

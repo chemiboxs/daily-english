@@ -1,0 +1,301 @@
+[
+  {
+    "id": "7174",
+    "ukrainian": "в'їхати, заселитися (у житло)",
+    "english": "move in",
+    "phrases": [
+      "We're moving in next week.",
+      "When did you move in?",
+      "They moved in together last year.",
+      "New neighbors have moved in.",
+      "You can move in on Friday.",
+      "I moved in with my sister."
+    ]
+  },
+  {
+    "id": "7175",
+    "ukrainian": "виїхати, з'їхати (з житла)",
+    "english": "move out",
+    "phrases": [
+      "He moved out last month.",
+      "I want to move out of my parents' house.",
+      "When are you moving out?",
+      "She moved out at eighteen.",
+      "Our neighbors are moving out.",
+      "We have to move out by June."
+    ]
+  },
+  {
+    "id": "7176",
+    "ukrainian": "оглядатися, роздивлятися",
+    "english": "look around",
+    "phrases": [
+      "Can I look around?",
+      "We looked around the old town.",
+      "I looked around, but nobody was there.",
+      "Come in and look around.",
+      "She looked around the room.",
+      "We have an hour to look around the museum."
+    ]
+  },
+  {
+    "id": "7177",
+    "ukrainian": "осісти, влаштувати життя",
+    "english": "settle down",
+    "phrases": [
+      "He wants to settle down and have kids.",
+      "They settled down in a small town.",
+      "I'm not ready to settle down.",
+      "She settled down in Rome.",
+      "One day I'll settle down.",
+      "Most of my friends have settled down."
+    ]
+  },
+  {
+    "id": "7178",
+    "ukrainian": "випробувати",
+    "english": "try out",
+    "phrases": [
+      "I want to try out this recipe.",
+      "Try it out and tell me what you think.",
+      "We tried out the new game.",
+      "You can try out the app for free.",
+      "She's trying out a new hairstyle.",
+      "Let's try out that new café."
+    ]
+  },
+  {
+    "id": "7179",
+    "ukrainian": "розігріти(ся), розім'ятися",
+    "english": "warm up",
+    "phrases": [
+      "Warm up before you run.",
+      "I'll warm up the soup.",
+      "We always warm up for ten minutes.",
+      "Come inside and warm up.",
+      "It's finally warming up outside.",
+      "The players are warming up."
+    ]
+  },
+  {
+    "id": "7180",
+    "ukrainian": "зачинити на замок, усе замкнути",
+    "english": "lock up",
+    "phrases": [
+      "Don't forget to lock up when you leave.",
+      "I locked up the house.",
+      "Who's locking up tonight?",
+      "She locks up the store at nine.",
+      "Lock up your bike here.",
+      "Dad locked up and went to bed."
+    ]
+  },
+  {
+    "id": "7181",
+    "ukrainian": "наблизити, збільшити (зображення)",
+    "english": "zoom in",
+    "phrases": [
+      "Can you zoom in on her face?",
+      "Zoom in so we can read it.",
+      "I zoomed in on the map.",
+      "She zoomed in to see the details.",
+      "This camera zooms in really well.",
+      "Zoom in a little more."
+    ]
+  },
+  {
+    "id": "7182",
+    "ukrainian": "використати до кінця",
+    "english": "use up",
+    "phrases": [
+      "Who used up all the milk?",
+      "I've used up my data.",
+      "Use up the old eggs first.",
+      "We used up all the paper.",
+      "She used up her vacation days.",
+      "Don't use up all the hot water!"
+    ]
+  },
+  {
+    "id": "7183",
+    "ukrainian": "загасити",
+    "english": "put out",
+    "phrases": [
+      "They put out the fire quickly.",
+      "Put out the candles before you go to bed.",
+      "Firefighters put out the fire.",
+      "He put the fire out with water.",
+      "It took hours to put out the fire.",
+      "Please put out that candle."
+    ]
+  },
+  {
+    "id": "7184",
+    "ukrainian": "задзвонити, спрацювати (про будильник, сигнал)",
+    "english": "go off",
+    "phrases": [
+      "My alarm goes off at seven.",
+      "The alarm didn't go off.",
+      "The fire alarm went off at night.",
+      "His phone went off during the test.",
+      "Car alarms go off for no reason.",
+      "What time does your alarm go off?"
+    ]
+  },
+  {
+    "id": "7185",
+    "ukrainian": "отримати звістку від",
+    "english": "hear from",
+    "phrases": [
+      "I haven't heard from her for weeks.",
+      "Have you heard from Tom?",
+      "It was nice to hear from you!",
+      "I hope to hear from you soon.",
+      "We never heard from him again.",
+      "She heard from the school yesterday."
+    ]
+  },
+  {
+    "id": "7186",
+    "ukrainian": "зібратися, зустрітися",
+    "english": "get together",
+    "phrases": [
+      "Let's get together on Friday.",
+      "We get together every Christmas.",
+      "The whole family got together.",
+      "When can we get together?",
+      "They got together to watch the game.",
+      "My friends and I get together once a month."
+    ]
+  },
+  {
+    "id": "7187",
+    "ukrainian": "лишитися, побути ще (тут)",
+    "english": "stick around",
+    "phrases": [
+      "Stick around, the best part is coming.",
+      "Can you stick around for a while?",
+      "He didn't stick around after the party.",
+      "I'll stick around and help you clean.",
+      "She stuck around until the end.",
+      "Are you sticking around for dinner?"
+    ]
+  },
+  {
+    "id": "7188",
+    "ukrainian": "зайти в гості",
+    "english": "come over",
+    "phrases": [
+      "Do you want to come over?",
+      "Come over to my place tonight.",
+      "My cousins are coming over.",
+      "She came over after school.",
+      "Can I come over tomorrow?",
+      "He comes over every Sunday."
+    ]
+  },
+  {
+    "id": "7189",
+    "ukrainian": "лишитися на ніч",
+    "english": "stay over",
+    "phrases": [
+      "Can I stay over at Emma's?",
+      "It's late, you should stay over.",
+      "My friend stayed over last night.",
+      "The kids love staying over at Grandma's.",
+      "Do you want to stay over?",
+      "He stays over on weekends."
+    ]
+  },
+  {
+    "id": "7190",
+    "ukrainian": "розрізняти",
+    "english": "tell apart",
+    "phrases": [
+      "I can't tell the twins apart.",
+      "How do you tell them apart?",
+      "It's hard to tell them apart.",
+      "Even their mom can't tell them apart.",
+      "Can you tell the two keys apart?",
+      "I tell them apart by their voices."
+    ]
+  },
+  {
+    "id": "7191",
+    "ukrainian": "бути схожим на (когось із рідних)",
+    "english": "take after",
+    "phrases": [
+      "She takes after her mother.",
+      "Who do you take after?",
+      "I take after my dad.",
+      "He takes after his grandfather.",
+      "The baby takes after you.",
+      "My son doesn't take after me at all."
+    ]
+  },
+  {
+    "id": "7192",
+    "ukrainian": "не включити (забути або навмисно)",
+    "english": "leave out",
+    "phrases": [
+      "You left out a letter.",
+      "Don't leave out any details.",
+      "I feel left out.",
+      "Leave out the salt this time.",
+      "They left him out of the game.",
+      "She left out the most important part."
+    ]
+  },
+  {
+    "id": "7193",
+    "ukrainian": "викреслити, закреслити",
+    "english": "cross out",
+    "phrases": [
+      "Cross out the wrong word.",
+      "I crossed out my mistake.",
+      "He crossed out her name.",
+      "Cross it out and write it again.",
+      "She crossed out the last line.",
+      "Cross out the things you've done."
+    ]
+  },
+  {
+    "id": "7194",
+    "ukrainian": "роздавати (людям)",
+    "english": "hand out",
+    "phrases": [
+      "The teacher handed out the books.",
+      "Can you hand out the cups?",
+      "They're handing out free ice cream!",
+      "She handed out invitations.",
+      "He hands out candy on Halloween.",
+      "We handed out food to people."
+    ]
+  },
+  {
+    "id": "7195",
+    "ukrainian": "наповнити(ся); заправити (машину)",
+    "english": "fill up",
+    "phrases": [
+      "Fill up your water bottle.",
+      "I need to fill up the car.",
+      "The room filled up quickly.",
+      "She filled up my glass.",
+      "Don't fill up on bread before dinner.",
+      "We filled up at the gas station."
+    ]
+  },
+  {
+    "id": "7196",
+    "ukrainian": "допомогти, виручити",
+    "english": "help out",
+    "phrases": [
+      "Can you help me out?",
+      "I help out at the animal shelter.",
+      "She always helps out in the kitchen.",
+      "Thanks for helping out.",
+      "My brother helped me out with money.",
+      "We all help out at home."
+    ]
+  }
+]

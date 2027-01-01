@@ -66,7 +66,7 @@ export const BasketsGame: React.FC<{ name: string; groups: PrepositionGroup[]; k
       <p aria-live="polite" className="flex min-h-[72px] items-center text-[28px] font-bold leading-tight">
         {item ? item.text.replace('_', '…') : <span className="text-ok-ink">All sorted.</span>}
       </p>
-      <div className={`grid gap-2.5 ${words.length === 2 ? 'grid-cols-2' : 'grid-cols-3'}`}>
+      <div className={`grid grid-rows-[auto_1fr] gap-2.5 ${words.length === 2 ? 'grid-cols-2' : 'grid-cols-3'}`}>
         {words.map(({ english }) => (
           <button
             key={english}
@@ -74,14 +74,14 @@ export const BasketsGame: React.FC<{ name: string; groups: PrepositionGroup[]; k
             disabled={!item}
             aria-label={english}
             onClick={() => drop(english)}
-            className={`flex min-w-0 flex-col rounded-2xl border-2 p-1.5 ${
+            className={`row-span-2 grid min-w-0 gap-y-0 rounded-2xl border-2 p-1.5 [grid-template-rows:subgrid] ${
               wrong === english
                 ? 'border-warn-ink bg-warn text-warn-ink'
                 : 'border-edge bg-field text-ink enabled:hover:border-accent'
             }`}
           >
             <span className="grid min-h-12 w-full place-items-center text-[19px] font-bold">{english}</span>
-            <span className="flex min-h-[132px] w-full flex-1 flex-col gap-1 rounded-xl bg-accent/10 px-2 py-2 text-left leading-snug text-ink">
+            <span className="flex min-h-[132px] w-full flex-col gap-1 rounded-xl bg-accent/10 px-2 py-2 text-left leading-snug text-ink">
               {round.items.slice(0, position).map(
                 done => done.english === english && <span key={done.text}>{done.text.replace('_', english)}</span>
               )}

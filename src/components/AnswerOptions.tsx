@@ -42,7 +42,7 @@ export const AnswerOptions: React.FC<AnswerOptionsProps> = ({ options, answer, p
   });
 
   return (
-    <div ref={ref} tabIndex={-1} role="group" aria-label="Answers" lang={lang} className={`gap-2 outline-none ${layout === 'grid' ? 'grid grid-cols-2' : layout === 'letters' ? 'grid grid-cols-4' : layout === 'column' ? 'flex flex-col' : 'flex'}`}>
+    <div ref={ref} tabIndex={-1} role="group" aria-label="Answers" lang={lang} className={`gap-2 outline-none ${layout === 'grid' ? 'grid auto-rows-fr grid-cols-2' : layout === 'letters' ? 'grid grid-cols-4' : layout === 'column' ? 'grid auto-rows-fr' : 'flex'}`}>
       {options.map((option, i) => {
         const isRight = picked !== '' && option === answer;
         const isWrong = option === picked && !isRight;
@@ -57,7 +57,7 @@ export const AnswerOptions: React.FC<AnswerOptionsProps> = ({ options, answer, p
               layout === 'letters'
                 ? 'h-16 text-[28px] leading-none'
                 : layout !== 'column'
-                ? 'h-16 min-w-0 flex-1 px-1 text-[19px] leading-tight md:text-[21px]'
+                ? 'min-h-16 min-w-0 flex-1 break-words px-1 py-1 text-[19px] leading-tight md:text-[21px]'
                 : `min-h-[52px] ${hasKeys ? 'pl-9' : 'pl-4'} py-2 pr-4 text-left text-[17px] leading-snug md:text-[19px]`
             } ${
               isRight

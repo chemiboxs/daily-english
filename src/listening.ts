@@ -14,6 +14,7 @@ const SAME_SOUND = [
   ['no', 'know'], ['two', 'too'], ['four', 'for'], ['see', 'sea'], ['meet', 'meat'], ['ant', 'aunt'], ['weak', 'week'],
   ['flower', 'flour'], ['bored', 'board'], ['drawer', 'draw'], ['wood', 'would'], ['pear', 'pair'], ['write', 'right'],
   ['here', 'hear'], ['where', 'wear'], ['son', 'sun'], ['red', 'read'], ['close', 'clothes'],
+  ['pour', 'poor'], ['sew', 'so'], ['dye', 'die'], ['steel', 'steal'], ['root', 'route'],
 ];
 
 const soundsSame = (a: string, b: string): boolean => SAME_SOUND.some(words => words.includes(a) && words.includes(b));

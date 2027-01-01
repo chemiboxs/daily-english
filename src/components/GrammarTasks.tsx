@@ -491,7 +491,7 @@ export const SortGame: React.FC<{ level: SortLevel; queue: number[]; done: numbe
       <p aria-live="polite" className="flex min-h-[80px] items-center text-[24px] font-bold leading-tight md:text-[28px]">
         {item ? item.text.replace('_', '…') : <span className="text-ok-ink">All sorted.</span>}
       </p>
-      <div className="grid grid-cols-2 gap-2.5">
+      <div className="grid grid-cols-2 grid-rows-[auto_1fr] gap-2.5">
         {baskets.map((name, basket) => (
           <button
             key={name}
@@ -499,12 +499,12 @@ export const SortGame: React.FC<{ level: SortLevel; queue: number[]; done: numbe
             disabled={!item}
             aria-label={name}
             onClick={() => drop(basket)}
-            className={`flex min-w-0 flex-col rounded-2xl border-2 p-1.5 ${
+            className={`row-span-2 grid min-w-0 gap-y-0 rounded-2xl border-2 p-1.5 [grid-template-rows:subgrid] ${
               wrong === basket ? 'border-warn-ink bg-warn text-warn-ink' : 'border-edge bg-field text-ink enabled:hover:border-accent'
             }`}
           >
             <span className="grid min-h-12 w-full place-items-center px-1 text-[17px] font-bold leading-tight md:text-[19px]">{name}</span>
-            <span className="flex min-h-[132px] w-full flex-1 flex-col gap-1.5 rounded-xl bg-accent/10 px-2 py-2 text-left text-[16px] leading-snug text-ink">
+            <span className="flex min-h-[132px] w-full flex-col gap-1.5 rounded-xl bg-accent/10 px-2 py-2 text-left text-[16px] leading-snug text-ink">
               {done.map(i => items[i].basket === basket && <span key={i}>{fillGaps(items[i].text, [name])}</span>)}
             </span>
           </button>

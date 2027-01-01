@@ -110,9 +110,10 @@ export const PairsGame: React.FC<{ name: string; mode: 'words' | 'phrases'; word
   return (
     <>
       <h2 className="mb-3 mt-4 text-[19px] font-bold">Find the pairs</h2>
-      <div className="grid grid-cols-2 gap-2.5">
-        <div ref={leftRef} className="grid gap-2.5">{left.map(word => renderCard(word, 'english'))}</div>
-        <div ref={rightRef} className="grid gap-2.5">{right.map(word => renderCard(word, 'ukrainian'))}</div>
+      {/* One grid for both sides, so that all cards are as high as the longest translation */}
+      <div className="grid grid-flow-col grid-cols-2 gap-2.5" style={{ gridTemplateRows: `repeat(${left.length}, 1fr)` }}>
+        <div ref={leftRef} className="contents">{left.map(word => renderCard(word, 'english'))}</div>
+        <div ref={rightRef} className="contents">{right.map(word => renderCard(word, 'ukrainian'))}</div>
       </div>
       <p role="status" className="min-h-[52px] pt-2.5 font-semibold">
         {isFinished && <span className="text-ok-ink">All pairs found.</span>}

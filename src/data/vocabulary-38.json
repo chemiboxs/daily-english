@@ -1,0 +1,346 @@
+[
+  {
+    "id": "7091",
+    "ukrainian": "дохід",
+    "english": "income",
+    "phrases": [
+      "Her income is higher this year.",
+      "He has two sources of income.",
+      "Teachers have a steady income.",
+      "We live on one income.",
+      "My income changes every month.",
+      "A second job would give me extra income."
+    ]
+  },
+  {
+    "id": "7092",
+    "ukrainian": "оплата, платіж",
+    "english": "payment",
+    "phrases": [
+      "The payment didn't go through.",
+      "We accept card payments.",
+      "The first payment is due in May.",
+      "I got a payment from a client.",
+      "When is the next payment?",
+      "You can make the payment online."
+    ]
+  },
+  {
+    "id": "7093",
+    "ukrainian": "рекомендація (з попередньої роботи)",
+    "english": "reference",
+    "phrases": [
+      "My old boss gave me a good reference.",
+      "They asked for two references.",
+      "Can I use you as a reference?",
+      "His references were excellent.",
+      "She wrote me a reference for the job.",
+      "You need a reference from your last landlord."
+    ]
+  },
+  {
+    "id": "7094",
+    "ukrainian": "ліцензія; водійські права",
+    "english": "license",
+    "british": [
+      "licence"
+    ],
+    "phrases": [
+      "Can I see your driver's license?",
+      "She got her license last week.",
+      "You need a license to fish here.",
+      "His license runs out in June.",
+      "I left my license at home.",
+      "The café lost its license."
+    ]
+  },
+  {
+    "id": "7095",
+    "ukrainian": "дані",
+    "english": "data",
+    "phrases": [
+      "The app collects a lot of data.",
+      "I lost all my data.",
+      "We don't have enough data yet.",
+      "Is my data safe?",
+      "I've used all my mobile data.",
+      "The data shows a clear trend."
+    ]
+  },
+  {
+    "id": "7096",
+    "ukrainian": "обладнання, «залізо» (комп'ютера)",
+    "english": "hardware",
+    "phrases": [
+      "It's a hardware problem.",
+      "The new hardware is much faster.",
+      "My computer needs better hardware.",
+      "The hardware is fine, the software isn't.",
+      "They sell computer hardware.",
+      "Old hardware can't run this game."
+    ]
+  },
+  {
+    "id": "7097",
+    "ukrainian": "вміст; контент",
+    "english": "content",
+    "phrases": [
+      "She creates content for social media.",
+      "The content of the email was a surprise.",
+      "I like his content.",
+      "This video has great content.",
+      "The contents of the box were broken.",
+      "Some content isn't suitable for children."
+    ]
+  },
+  {
+    "id": "7098",
+    "ukrainian": "схвалювати, затверджувати",
+    "english": "approve",
+    "phrases": [
+      "My boss approved my vacation.",
+      "The bank approved our loan.",
+      "Her parents don't approve of him.",
+      "Who has to approve the plan?",
+      "They approved the budget yesterday.",
+      "The city approved the new park."
+    ]
+  },
+  {
+    "id": "7099",
+    "ukrainian": "давати змогу; активувати (функцію)",
+    "english": "enable",
+    "phrases": [
+      "Enable notifications in the settings.",
+      "You have to enable the camera first.",
+      "The app enables you to work from anywhere.",
+      "The new bridge enables us to get there faster.",
+      "Please enable cookies on this site.",
+      "This button enables dark mode."
+    ]
+  },
+  {
+    "id": "7100",
+    "ukrainian": "залучати; включати в себе",
+    "english": "involve",
+    "phrases": [
+      "The job involves a lot of travel.",
+      "Don't involve me in this!",
+      "What does the project involve?",
+      "She likes to involve the kids in cooking.",
+      "Learning involves making mistakes.",
+      "He was involved in an accident."
+    ]
+  },
+  {
+    "id": "7101",
+    "ukrainian": "поновити, продовжити (документ, підписку)",
+    "english": "renew",
+    "phrases": [
+      "I need to renew my passport.",
+      "Did you renew your library card?",
+      "They renewed my contract.",
+      "My subscription renews every month.",
+      "You can renew it online.",
+      "I forgot to renew our insurance."
+    ]
+  },
+  {
+    "id": "7102",
+    "ukrainian": "наглядати за",
+    "english": "supervise",
+    "phrases": [
+      "She supervises ten people.",
+      "An adult must supervise the children.",
+      "Who supervises this project?",
+      "He supervised my research.",
+      "I supervise the night shift.",
+      "The teacher was supervising the exam."
+    ]
+  },
+  {
+    "id": "7103",
+    "ukrainian": "розширювати(ся)",
+    "english": "expand",
+    "phrases": [
+      "The company wants to expand.",
+      "We're expanding our team.",
+      "I want to expand my vocabulary.",
+      "The business expanded into Europe.",
+      "Metal expands when it gets hot.",
+      "They plan to expand the airport."
+    ]
+  },
+  {
+    "id": "7104",
+    "ukrainian": "взаємодіяти, спілкуватися",
+    "english": "interact",
+    "phrases": [
+      "Kids learn when they interact.",
+      "I like to interact with customers.",
+      "The two cats never interact.",
+      "Students interact with each other online.",
+      "She interacts well with children.",
+      "Visitors can interact with the robots."
+    ]
+  },
+  {
+    "id": "7105",
+    "ukrainian": "визначати, давати визначення",
+    "english": "define",
+    "phrases": [
+      "Can you define this word?",
+      "How do you define success?",
+      "The dictionary defines it differently.",
+      "One mistake doesn't define you.",
+      "First, define the problem.",
+      "It's hard to define love."
+    ]
+  },
+  {
+    "id": "7106",
+    "ukrainian": "аналізувати",
+    "english": "analyze",
+    "british": [
+      "analyse"
+    ],
+    "phrases": [
+      "We need to analyze the results.",
+      "She analyzes data for a bank.",
+      "Let's analyze what went wrong.",
+      "The lab analyzed the water.",
+      "Stop analyzing everything I say!",
+      "The program analyzes your writing."
+    ]
+  },
+  {
+    "id": "7107",
+    "ukrainian": "відвідувати, бути присутнім",
+    "english": "attend",
+    "phrases": [
+      "I can't attend the meeting.",
+      "She attends yoga classes.",
+      "Over fifty people attended the event.",
+      "Which school do you attend?",
+      "He attended a course in Rome.",
+      "All students must attend."
+    ]
+  },
+  {
+    "id": "7108",
+    "ukrainian": "виняток",
+    "english": "exception",
+    "phrases": [
+      "There are no exceptions.",
+      "Every rule has an exception.",
+      "We can make an exception for you.",
+      "Everyone was on time, with one exception.",
+      "This verb is an exception.",
+      "Can you make an exception this time?"
+    ]
+  },
+  {
+    "id": "7109",
+    "ukrainian": "суд; корт, майданчик",
+    "english": "court",
+    "phrases": [
+      "The case went to court.",
+      "She has to appear in court.",
+      "Are the tennis courts free?",
+      "See you in court!",
+      "They took the company to court.",
+      "The court made its decision today."
+    ]
+  },
+  {
+    "id": "7110",
+    "ukrainian": "випускати; випуск, реліз",
+    "english": "release",
+    "phrases": [
+      "The band released a new album.",
+      "When will the game be released?",
+      "They released the bird into the wild.",
+      "The movie releases on Friday.",
+      "He was released from prison.",
+      "We're waiting for the next release."
+    ]
+  },
+  {
+    "id": "7111",
+    "ukrainian": "комітет",
+    "english": "committee",
+    "phrases": [
+      "She's on the school committee.",
+      "The committee meets once a month.",
+      "The committee chose the winner.",
+      "He leads the festival committee.",
+      "The committee said no to the plan.",
+      "They formed a committee to solve the problem."
+    ]
+  },
+  {
+    "id": "7112",
+    "ukrainian": "опитування",
+    "english": "poll",
+    "phrases": [
+      "We did a poll in our class.",
+      "The poll closes at midnight.",
+      "Vote in our online poll.",
+      "A new poll shows people are worried.",
+      "I made a poll to choose a date.",
+      "According to the poll, most people agree."
+    ]
+  },
+  {
+    "id": "7113",
+    "ukrainian": "повноваження; авторитет; органи влади",
+    "english": "authority",
+    "phrases": [
+      "I don't have the authority to decide.",
+      "Who's in authority here?",
+      "She's an authority on birds.",
+      "Contact the local authorities.",
+      "He doesn't respect authority.",
+      "Only the director has the authority to sign."
+    ]
+  },
+  {
+    "id": "7114",
+    "ukrainian": "статус, стан (справ)",
+    "english": "status",
+    "phrases": [
+      "What's the status of my order?",
+      "He changed his status to \"busy\".",
+      "Check your flight status online.",
+      "Expensive cars are a status symbol.",
+      "I need a status update.",
+      "Her job gives her high status."
+    ]
+  },
+  {
+    "id": "7115",
+    "ukrainian": "інцидент, випадок",
+    "english": "incident",
+    "phrases": [
+      "The incident happened at night.",
+      "Police are looking into the incident.",
+      "There was an incident at school.",
+      "Please report any incident.",
+      "Nobody was hurt in the incident.",
+      "It was just a small incident."
+    ]
+  },
+  {
+    "id": "7116",
+    "ukrainian": "рівність",
+    "english": "equality",
+    "phrases": [
+      "They fought for equality.",
+      "Equality matters at work.",
+      "We believe in equality for everyone.",
+      "The law protects equality.",
+      "She writes about equality between men and women.",
+      "True equality takes time."
+    ]
+  }
+]

@@ -421,7 +421,7 @@
       },
       {
         "text": "I _ my eyes checked next week.",
-        "answer": "'m having",
+        "answer": "am having",
         "rule": "time",
         "wrong": [
           {

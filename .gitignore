@@ -55,3 +55,13 @@ Thumbs.db
 
 # List of faulty recordings, made by .claude/voice-build/problems.mjs
 PROBLEM-WORDS.md
+
+# Words from a printed B2 set, only on this computer
+B2-WORDS.md
+
+# Idioms from a printed set, only on this computer
+IDIOMS-LIST.md
+
+# Collocations and phrasal verbs from printed sets, only on this computer
+COLLOCATIONS-LIST.md
+PHRASAL-VERBS-LIST.md
