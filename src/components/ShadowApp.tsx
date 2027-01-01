@@ -5,7 +5,7 @@ import { recordHeard } from '../progress/history';
 import { useTextPlayer } from '../hooks/useTextPlayer';
 import { canRecord, useVoiceRecorder } from '../hooks/useVoiceRecorder';
 import { Exercise } from '../settings';
-import { LEVELS, Level } from '../shadowing';
+import { LEVELS, Level, getSourceLine } from '../shadowing';
 import { ShadowText } from '../types/vocabulary';
 import { splitWords } from '../utils/lookup';
 import { DEFAULT_VOICE, RECORDED_VOICES, RecordedVoice, getRecordedVoice } from '../utils/recordings';
@@ -153,7 +153,7 @@ const ShadowRound: React.FC<ShadowRoundProps> = ({ text, level, voice, isSlow, r
       )}
       {round !== 'listen' && <LookupHint />}
       <p className="mt-3 text-[15px] text-muted">
-        {level === 'easy' ? 'Adapted from' : 'From'} {text.source}
+        {getSourceLine(text, level === 'easy')}
       </p>
 
       <div className="sticky bottom-0 -mx-5 mt-4 bg-page px-5 pb-4 pt-3 md:-mx-3 md:bg-surface md:px-3">

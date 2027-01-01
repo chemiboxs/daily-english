@@ -1,0 +1,372 @@
+[
+  {
+    "id": "7436",
+    "ukrainian": "сюжет",
+    "english": "plot",
+    "phrases": [
+      "The plot is hard to follow.",
+      "I love films with a clever plot.",
+      "Don't tell me the plot!",
+      "The plot is based on a true story.",
+      "There's a big hole in the plot.",
+      "The plot gets better in part two."
+    ]
+  },
+  {
+    "id": "7437",
+    "ukrainian": "жанр",
+    "english": "genre",
+    "phrases": [
+      "What's your favorite genre?",
+      "Comedy is my favorite genre.",
+      "The book mixes two genres.",
+      "He writes in every genre.",
+      "It's a new genre of music.",
+      "I'm not a fan of this genre."
+    ]
+  },
+  {
+    "id": "7438",
+    "ukrainian": "шедевр",
+    "english": "masterpiece",
+    "phrases": [
+      "The film is a masterpiece.",
+      "Her last novel is a masterpiece.",
+      "It's a masterpiece of modern art.",
+      "The museum has three masterpieces.",
+      "My cake isn't a masterpiece, but it's tasty.",
+      "He painted his masterpiece at thirty."
+    ]
+  },
+  {
+    "id": "7439",
+    "ukrainian": "виставка",
+    "english": "exhibition",
+    "alternatives": [
+      "exhibit"
+    ],
+    "phrases": [
+      "There's a new exhibition at the museum.",
+      "The exhibition opens on Friday.",
+      "We went to a photo exhibition.",
+      "It's the biggest exhibition of the year.",
+      "Her first exhibition was a success.",
+      "The exhibition is free for students."
+    ]
+  },
+  {
+    "id": "7440",
+    "ukrainian": "репетирувати",
+    "english": "rehearse",
+    "phrases": [
+      "The band rehearses every week.",
+      "I rehearsed my speech in front of the mirror.",
+      "They only rehearsed twice.",
+      "We need a place to rehearse.",
+      "The actors are rehearsing the last scene.",
+      "She rehearsed what she wanted to say."
+    ]
+  },
+  {
+    "id": "7441",
+    "ukrainian": "критик",
+    "english": "critic",
+    "phrases": [
+      "The critics loved the film.",
+      "She's a food critic.",
+      "He's my worst critic.",
+      "Critics say the book is too long.",
+      "The play was praised by the critics.",
+      "You are your own biggest critic."
+    ]
+  },
+  {
+    "id": "7442",
+    "ukrainian": "несподіваний поворот (сюжету); крутити",
+    "english": "twist",
+    "phrases": [
+      "The film has a great twist.",
+      "I didn't see that twist coming!",
+      "The story has a twist at the end.",
+      "Twist the lid to open it.",
+      "There's an unexpected twist.",
+      "It's an old tale with a modern twist."
+    ]
+  },
+  {
+    "id": "7443",
+    "ukrainian": "спойлер",
+    "english": "spoiler",
+    "phrases": [
+      "No spoilers, please!",
+      "This review contains spoilers.",
+      "I hate spoilers.",
+      "Is that a spoiler?",
+      "He told me a huge spoiler.",
+      "Stop reading if you don't want spoilers."
+    ]
+  },
+  {
+    "id": "7444",
+    "ukrainian": "субтитри",
+    "english": "subtitles",
+    "phrases": [
+      "I watch films with subtitles.",
+      "Can you turn on the subtitles?",
+      "The subtitles are too small.",
+      "Are there English subtitles?",
+      "I don't need subtitles anymore.",
+      "The subtitles don't match the words."
+    ]
+  },
+  {
+    "id": "7445",
+    "ukrainian": "передбачуваний",
+    "english": "predictable",
+    "phrases": [
+      "The ending was predictable.",
+      "He's so predictable.",
+      "The weather here isn't very predictable.",
+      "It was a predictable result.",
+      "Her reaction was predictable.",
+      "I like predictable stories when I'm tired."
+    ]
+  },
+  {
+    "id": "7446",
+    "ukrainian": "який тримає в напрузі",
+    "english": "gripping",
+    "phrases": [
+      "It's a gripping story.",
+      "The book is so gripping that I read all night.",
+      "The final game was gripping.",
+      "It was a gripping film from start to finish.",
+      "She wrote a gripping novel about the sea.",
+      "The first chapter isn't very gripping."
+    ]
+  },
+  {
+    "id": "7447",
+    "ukrainian": "який змушує замислитися",
+    "english": "thought-provoking",
+    "phrases": [
+      "It was a thought-provoking film.",
+      "She asked a thought-provoking question.",
+      "The article is short but thought-provoking.",
+      "His talk was thought-provoking.",
+      "I like thought-provoking books.",
+      "The exhibition is really thought-provoking."
+    ]
+  },
+  {
+    "id": "7448",
+    "ukrainian": "біографія",
+    "english": "biography",
+    "phrases": [
+      "I'm reading a biography of a scientist.",
+      "She wrote a biography of her mother.",
+      "His biography became a best seller.",
+      "The film is based on a biography.",
+      "I prefer biographies to novels.",
+      "The biography is 800 pages long."
+    ]
+  },
+  {
+    "id": "7449",
+    "ukrainian": "предок",
+    "english": "ancestor",
+    "phrases": [
+      "My ancestors were farmers.",
+      "She's looking for her ancestors.",
+      "Our ancestors lived in caves.",
+      "He has Irish ancestors.",
+      "This house belonged to my ancestors.",
+      "Wolves are the ancestors of dogs."
+    ]
+  },
+  {
+    "id": "7450",
+    "ukrainian": "спадщина (культурна)",
+    "english": "heritage",
+    "phrases": [
+      "We should protect our heritage.",
+      "The castle is part of our heritage.",
+      "She's proud of her heritage.",
+      "The town has a rich cultural heritage.",
+      "Food is an important part of our heritage.",
+      "The old songs are our heritage."
+    ]
+  },
+  {
+    "id": "7451",
+    "ukrainian": "ідентичність, хто ти є",
+    "english": "identity",
+    "phrases": [
+      "Language is part of our identity.",
+      "The police don't know his identity.",
+      "She kept her identity secret.",
+      "You need something to prove your identity.",
+      "The club has its own identity.",
+      "Work is not your whole identity."
+    ]
+  },
+  {
+    "id": "7452",
+    "ukrainian": "покоління",
+    "english": "generation",
+    "phrases": [
+      "My generation grew up without phones.",
+      "The recipe was passed down for generations.",
+      "The younger generation thinks differently.",
+      "Three generations live in this house.",
+      "It's a problem for the next generation.",
+      "Every generation has its own music."
+    ]
+  },
+  {
+    "id": "7453",
+    "ukrainian": "виховання (у дитинстві)",
+    "english": "upbringing",
+    "phrases": [
+      "She had a strict upbringing.",
+      "It depends on your upbringing.",
+      "He had a happy upbringing in a small town.",
+      "My upbringing was very different from yours.",
+      "Manners are part of a good upbringing.",
+      "They had a religious upbringing."
+    ]
+  },
+  {
+    "id": "7454",
+    "ukrainian": "двомовний",
+    "english": "bilingual",
+    "phrases": [
+      "Her children are bilingual.",
+      "It's a bilingual school.",
+      "I grew up in a bilingual family.",
+      "They're looking for a bilingual secretary.",
+      "We need a bilingual dictionary.",
+      "Being bilingual is a big advantage."
+    ]
+  },
+  {
+    "id": "7455",
+    "ukrainian": "рідна мова",
+    "english": "mother tongue",
+    "alternatives": [
+      "native language"
+    ],
+    "phrases": [
+      "What's your mother tongue?",
+      "Her mother tongue is French.",
+      "English isn't my mother tongue.",
+      "We speak our mother tongue at home.",
+      "He writes poems in his mother tongue.",
+      "It's easier to count in your mother tongue."
+    ]
+  },
+  {
+    "id": "7456",
+    "ukrainian": "ностальгія",
+    "english": "nostalgia",
+    "phrases": [
+      "This song fills me with nostalgia.",
+      "I feel nostalgia for my school days.",
+      "The film is full of nostalgia.",
+      "Old photos always bring nostalgia.",
+      "There's a lot of nostalgia for the nineties.",
+      "It's not love, it's just nostalgia."
+    ]
+  },
+  {
+    "id": "7457",
+    "ukrainian": "мотивація",
+    "english": "motivation",
+    "phrases": [
+      "I've lost my motivation.",
+      "What's your motivation for learning English?",
+      "Money isn't my main motivation.",
+      "She has a lot of motivation.",
+      "Small wins keep your motivation high.",
+      "On Mondays I have zero motivation."
+    ]
+  },
+  {
+    "id": "7458",
+    "ukrainian": "спосіб мислення",
+    "english": "mindset",
+    "phrases": [
+      "You need the right mindset.",
+      "She has a positive mindset.",
+      "It's all about your mindset.",
+      "Changing your mindset takes time.",
+      "He has the mindset of a winner.",
+      "With that mindset, you'll go far."
+    ]
+  },
+  {
+    "id": "7459",
+    "ukrainian": "інстинкт, чуття",
+    "english": "instinct",
+    "phrases": [
+      "Trust your instincts.",
+      "My first instinct was to run.",
+      "Cats hunt by instinct.",
+      "Her instinct was right.",
+      "It's a natural instinct to protect your child.",
+      "My instincts told me to wait."
+    ]
+  },
+  {
+    "id": "7460",
+    "ukrainian": "уява",
+    "english": "imagination",
+    "phrases": [
+      "Kids have a great imagination.",
+      "Use your imagination!",
+      "It's all in your imagination.",
+      "You need some imagination for this game.",
+      "The book leaves a lot to the imagination.",
+      "He has no imagination at all."
+    ]
+  },
+  {
+    "id": "7461",
+    "ukrainian": "сила волі",
+    "english": "willpower",
+    "phrases": [
+      "I have no willpower when it comes to cake.",
+      "It takes a lot of willpower.",
+      "She finished the race by pure willpower.",
+      "Willpower alone isn't enough.",
+      "He has amazing willpower.",
+      "You don't need willpower if you have a good habit."
+    ]
+  },
+  {
+    "id": "7462",
+    "ukrainian": "який швидко оговтується, витривалий",
+    "english": "resilient",
+    "phrases": [
+      "Children are very resilient.",
+      "She's stronger and more resilient now.",
+      "We need a more resilient system.",
+      "Hard times made them resilient.",
+      "These plants are surprisingly resilient.",
+      "You're more resilient than you think."
+    ]
+  },
+  {
+    "id": "7463",
+    "ukrainian": "збіг обставин",
+    "english": "coincidence",
+    "phrases": [
+      "What a coincidence!",
+      "It's no coincidence that they left together.",
+      "We met by pure coincidence.",
+      "Is that a coincidence?",
+      "By coincidence, we have the same birthday.",
+      "I don't believe in coincidences."
+    ]
+  }
+]

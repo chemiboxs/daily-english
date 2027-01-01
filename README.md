@@ -47,7 +47,7 @@ Node 22.12 or newer.
 - One look means one thing: a tile is a section, a row is a list or a word, a border can be tapped, a soft card (`read-card`) is only to
   read, and a bar is progress ("done" = learned or known). The steps of a group are text.
 - A list has one level (`src/topics.ts`), a grammar topic too (`src/grammar.ts`); single words have none. The home screen shows the sections of the chosen level.
-  A section shows only the lists of this level too, with the same switch above them. Nothing is locked, and the chosen level tapped again is unselected: then everything is shown. After a list or topic of another level, "Back" shows that level, but the chosen one stays. "Continue", Daily mix, reviews and search are the same at every level. Shadowing is shown from A2 up, but counts at A2.
+  A section shows only the lists of this level too, with the same switch above them. Nothing is locked, and the chosen level tapped again is unselected: then everything is shown. After a list or topic of another level, "Back" shows that level, but the chosen one stays. "Continue", Daily mix, reviews and search are the same at every level. The A2 texts of Shadowing are shown at B1 too, but count at A2; B2 has its own.
 - A new learner is asked for the level once, in English and Ukrainian. Who began before there were levels gets the level of the last list. "Start" is below A1: the alphabet and the first words.
 - The summary shows how much of each level is done (`src/progress/level.ts`). One exercise is, for example, "Write" in one list, "Sort" in one topic or one text of Shadowing. It counts
   the whole list. What is only begun counts in the percentage, not in the number. Known words count as done, and "New" and Typing do not count.
@@ -71,7 +71,7 @@ Node 22.12 or newer.
   missed. Topics are no lists, so they mark no words (`src/progress/grammar.ts`). What is learned word by word stays outside, like irregular verbs and prepositions: a topic links to it.
 - Mixed practice, above the topics, asks ten questions from Choose and Fix it, only from finished steps, and names the topic after the answer. It opens
   when two topics have a finished step of Choose. A rule that was missed comes first in the next round. It counts as no step (`src/progress/mixedGrammar.ts`).
-- Shadowing has parts of a book, each in two versions (easier and original), and three rounds: Listen without the text, Follow with
+- Shadowing has parts of a book and, at B2, modern texts of our own, each in two versions (easier and original), and three rounds: Listen without the text, Follow with
   every word highlighted, Read without the voice at the same speed. A text is learned after all three, in either version, and does not
   come back for review. The player is `src/hooks/useTextPlayer.ts`. In Read the learner can record themselves and compare each sentence with the voice:
   the recording stays in the memory of the page and is never saved or sent (`src/hooks/useVoiceRecorder.ts`).

@@ -1,0 +1,237 @@
+[
+  {
+    "id": "6813",
+    "items": [
+      {
+        "english": "What's the word",
+        "ukrainian": "як же це слово?",
+        "tip": "Кажіть це, а не мовчіть, коли слово вилетіло з голови.",
+        "meaning": "I know the word, but I can't remember it now.",
+        "wrongMeanings": [
+          "Is there any news?",
+          "Which word is the longest?"
+        ],
+        "choice": {
+          "situation": "You are talking about a plumber, but you can't remember the English word.",
+          "line": "Who did you call about the water?",
+          "reply": "A… what's the word? The man who repairs pipes.",
+          "wrongReplies": [
+            "Let me rephrase that: water.",
+            "It's the thing you use to call people."
+          ]
+        },
+        "talks": [
+          {
+            "line": "What did you buy for the kitchen?",
+            "reply": "A… what's the word… a thing for opening bottles."
+          },
+          {
+            "line": "How was the speech?",
+            "reply": "It was very… what's the word? Moving!",
+            "ukrainian": "Вона була дуже… як же це слово? Зворушлива!"
+          },
+          {
+            "line": "What's wrong with your knee?",
+            "reply": "It's all big and… what's the word? Swollen."
+          },
+          {
+            "line": "Describe your boss.",
+            "reply": "He's… what's the word? Strict, but fair."
+          }
+        ]
+      },
+      {
+        "english": "It's the thing you use",
+        "ukrainian": "це така річ, якою",
+        "tip": "Так описують предмет, назву якого не знають.",
+        "meaning": "I don't know its name, so I say what it is for.",
+        "wrongMeanings": [
+          "You use too many things.",
+          "This thing belongs to you."
+        ],
+        "choice": {
+          "situation": "You need a can opener, but you don't know the word.",
+          "line": "What are you looking for?",
+          "reply": "It's the thing you use to open a can.",
+          "wrongReplies": [
+            "What's the word? I've never lost anything.",
+            "Let me rephrase that. I'm looking for you."
+          ]
+        },
+        "talks": [
+          {
+            "line": "What's a whisk?",
+            "reply": "It's the thing you use to beat eggs."
+          },
+          {
+            "line": "What does this word mean, “ladle”?",
+            "reply": "It's the thing you use for serving soup.",
+            "ukrainian": "Це така річ, якою наливають суп."
+          },
+          {
+            "line": "A stapler? What's that?",
+            "reply": "It's the thing you use to keep papers together."
+          },
+          {
+            "line": "Sorry, what do you need?",
+            "reply": "It's the thing you use when it rains. An umbrella!"
+          }
+        ]
+      },
+      {
+        "english": "Let me rephrase that",
+        "ukrainian": "скажу інакше",
+        "meaning": "I'll say the same in other words.",
+        "wrongMeanings": [
+          "I'll repeat exactly the same words.",
+          "I'll write it down for you."
+        ],
+        "choice": {
+          "situation": "You asked a question, but it sounded rude. You want to say it better.",
+          "line": "Excuse me? Are you saying that I'm old?",
+          "reply": "No, sorry, let me rephrase that. How long have you worked here?",
+          "wrongReplies": [
+            "What's the word for “old”? You!",
+            "It's the thing you use to be old."
+          ]
+        },
+        "talks": [
+          {
+            "line": "I don't understand the question.",
+            "reply": "OK, let me rephrase that."
+          },
+          {
+            "line": "So you didn't like my cake?",
+            "reply": "Let me rephrase that. It was good, but very sweet.",
+            "ukrainian": "Скажу інакше. Він був смачний, але дуже солодкий."
+          },
+          {
+            "line": "“Cheap” isn't a nice word for our hotel.",
+            "reply": "You're right. Let me rephrase that: it's affordable."
+          },
+          {
+            "line": "You want to fire him?",
+            "reply": "No! Let me rephrase that. He needs help."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6814",
+    "items": [
+      {
+        "english": "If I understand you correctly",
+        "ukrainian": "якщо я вас правильно розумію",
+        "meaning": "I want to check that I know what you mean.",
+        "wrongMeanings": [
+          "You don't understand me.",
+          "You speak correctly."
+        ],
+        "choice": {
+          "situation": "A customer has explained a long problem. You want to check that you got it right.",
+          "line": "…so it worked on Monday, but not since then.",
+          "reply": "If I understand you correctly, it stopped on Tuesday.",
+          "wrongReplies": [
+            "You lost me. I know exactly what you mean.",
+            "Could you be more specific? I heard everything."
+          ]
+        },
+        "talks": [
+          {
+            "line": "The price is fine, but the date isn't.",
+            "reply": "If I understand you correctly, you want to come later."
+          },
+          {
+            "line": "We can't hire anyone until spring.",
+            "reply": "So, if I understand you correctly, the answer is no.",
+            "ukrainian": "Тож якщо я вас правильно розумію, відповідь — ні."
+          },
+          {
+            "line": "I like the old design, but with the new colors.",
+            "reply": "If I understand you correctly, only the colors change."
+          },
+          {
+            "line": "We need it smaller, lighter and cheaper.",
+            "reply": "If I understand you correctly, you need a different product."
+          }
+        ]
+      },
+      {
+        "english": "Could you be more specific",
+        "ukrainian": "чи не могли б ви уточнити?",
+        "meaning": "Please give me more details.",
+        "wrongMeanings": [
+          "Could you be more polite?",
+          "Are you a special person?"
+        ],
+        "choice": {
+          "situation": "Your boss says that your report “needs work”. You don't know what exactly is wrong.",
+          "line": "It's OK, but it needs some work.",
+          "reply": "Could you be more specific? Which part isn't clear?",
+          "wrongReplies": [
+            "You lost me at the door.",
+            "If I understand you correctly, it's perfect."
+          ]
+        },
+        "talks": [
+          {
+            "line": "There's a problem with your car.",
+            "reply": "Could you be more specific?"
+          },
+          {
+            "line": "We need this soon.",
+            "reply": "Could you be more specific? Today or this week?",
+            "ukrainian": "Чи не могли б ви уточнити? Сьогодні чи цього тижня?"
+          },
+          {
+            "line": "I want something nice for my sister.",
+            "reply": "Could you be more specific? A book? A scarf?"
+          },
+          {
+            "line": "Some people aren't happy.",
+            "reply": "Could you be more specific? Who?"
+          }
+        ]
+      },
+      {
+        "english": "You lost me",
+        "ukrainian": "я вже не розумію, я заплутався",
+        "tip": "Дружньо: я перестав стежити за думкою.",
+        "meaning": "I stopped understanding what you were saying.",
+        "wrongMeanings": [
+          "You can't find me.",
+          "You don't like me any more."
+        ],
+        "choice": {
+          "situation": "A friend explains the rules of a game. After the third rule you don't understand anything.",
+          "line": "…and then the blue card beats the red one, unless it's Tuesday.",
+          "reply": "Wait, you lost me. Can you start again?",
+          "wrongReplies": [
+            "Could you be more specific? I know all the rules.",
+            "If I understand you correctly, you don't like games."
+          ]
+        },
+        "talks": [
+          {
+            "line": "You take the root and divide it by the sum.",
+            "reply": "Sorry, you lost me."
+          },
+          {
+            "line": "So my cousin's wife's brother bought it from his aunt.",
+            "reply": "Hold on, you lost me. Who bought it?",
+            "ukrainian": "Стривай, я заплутався. Хто це купив?"
+          },
+          {
+            "line": "First you export the file, then you merge the layers.",
+            "reply": "You lost me at “export”."
+          },
+          {
+            "line": "Is everything clear so far?",
+            "reply": "To be honest, you lost me five minutes ago."
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,372 @@
+[
+  {
+    "id": "7379",
+    "ukrainian": "вид (тварин, рослин)",
+    "english": "species",
+    "phrases": [
+      "This species lives only in Africa.",
+      "There are hundreds of species of birds here.",
+      "They discovered a new species of frog.",
+      "Some species are very rare.",
+      "The species was saved just in time.",
+      "How many species of whales are there?"
+    ]
+  },
+  {
+    "id": "7380",
+    "ukrainian": "під загрозою зникнення",
+    "english": "endangered",
+    "phrases": [
+      "Tigers are endangered.",
+      "The zoo protects endangered animals.",
+      "It's an endangered species.",
+      "Many languages are endangered too.",
+      "They study endangered birds.",
+      "Polar bears may soon be endangered."
+    ]
+  },
+  {
+    "id": "7381",
+    "ukrainian": "вимерлий",
+    "english": "extinct",
+    "phrases": [
+      "Dinosaurs are extinct.",
+      "The bird became extinct in 1900.",
+      "Bees could become extinct.",
+      "It's an extinct volcano.",
+      "Scientists thought the fish was extinct.",
+      "Many animals have gone extinct."
+    ]
+  },
+  {
+    "id": "7382",
+    "ukrainian": "середовище існування",
+    "english": "habitat",
+    "phrases": [
+      "Forests are their natural habitat.",
+      "The new road destroyed their habitat.",
+      "We must protect the habitat of wild birds.",
+      "The zoo looks like a real habitat.",
+      "Many animals are losing their habitat.",
+      "A pond is a habitat for frogs."
+    ]
+  },
+  {
+    "id": "7383",
+    "ukrainian": "дика природа, дикі тварини",
+    "english": "wildlife",
+    "phrases": [
+      "The park is full of wildlife.",
+      "Plastic is bad for wildlife.",
+      "We went there to see the wildlife.",
+      "He takes photos of wildlife.",
+      "She works for a wildlife charity.",
+      "The island is famous for its wildlife."
+    ]
+  },
+  {
+    "id": "7384",
+    "ukrainian": "екосистема",
+    "english": "ecosystem",
+    "phrases": [
+      "Bees are important for the ecosystem.",
+      "The lake is a small ecosystem.",
+      "Every ecosystem needs balance.",
+      "One new fish changed the whole ecosystem.",
+      "A forest is a complex ecosystem.",
+      "Pollution damages the ecosystem."
+    ]
+  },
+  {
+    "id": "7385",
+    "ukrainian": "посуха",
+    "english": "drought",
+    "phrases": [
+      "The drought lasted for months.",
+      "Farmers are worried about the drought.",
+      "The plants died in the drought.",
+      "It was the worst drought in fifty years.",
+      "Cactuses can survive a drought.",
+      "After the drought came the floods."
+    ]
+  },
+  {
+    "id": "7386",
+    "ukrainian": "хвиля спеки",
+    "english": "heat wave",
+    "british": [
+      "heatwave"
+    ],
+    "phrases": [
+      "We're having a heat wave.",
+      "Drink a lot of water during a heat wave.",
+      "The heat wave will end on Sunday.",
+      "Nobody could sleep during the heat wave.",
+      "The heat wave broke all records.",
+      "Schools closed because of the heat wave."
+    ]
+  },
+  {
+    "id": "7387",
+    "ukrainian": "викид (газів)",
+    "english": "emission",
+    "phrases": [
+      "We must cut emissions.",
+      "Cars produce harmful emissions.",
+      "Emissions are falling slowly.",
+      "The city wants zero emissions by 2040.",
+      "The factory reduced its emissions.",
+      "Carbon emissions are a global problem."
+    ]
+  },
+  {
+    "id": "7388",
+    "ukrainian": "вуглецевий слід",
+    "english": "carbon footprint",
+    "phrases": [
+      "How can I reduce my carbon footprint?",
+      "Flying has a big carbon footprint.",
+      "Eating less meat cuts your carbon footprint.",
+      "The company measures its carbon footprint.",
+      "Trains have a smaller carbon footprint than planes.",
+      "This website calculates your carbon footprint."
+    ]
+  },
+  {
+    "id": "7389",
+    "ukrainian": "сонячна панель",
+    "english": "solar panel",
+    "phrases": [
+      "We put solar panels on the roof.",
+      "Solar panels are getting cheaper.",
+      "This lamp has a small solar panel.",
+      "The solar panel doesn't work at night.",
+      "Our neighbors have solar panels too.",
+      "How much does a solar panel cost?"
+    ]
+  },
+  {
+    "id": "7390",
+    "ukrainian": "пальне",
+    "english": "fuel",
+    "phrases": [
+      "The car needs fuel.",
+      "Fuel is getting more expensive.",
+      "We ran out of fuel on the highway.",
+      "This bus uses clean fuel.",
+      "Wood was the only fuel they had.",
+      "We stopped for fuel and coffee."
+    ]
+  },
+  {
+    "id": "7391",
+    "ukrainian": "ресурс",
+    "english": "resource",
+    "phrases": [
+      "Water is a precious resource.",
+      "The country is rich in natural resources.",
+      "We don't have the resources for this.",
+      "This website is a great resource for teachers.",
+      "Time is a limited resource.",
+      "Use your resources wisely."
+    ]
+  },
+  {
+    "id": "7392",
+    "ukrainian": "криза",
+    "english": "crisis",
+    "phrases": [
+      "The country is in crisis.",
+      "She's good in a crisis.",
+      "It was a financial crisis.",
+      "We got through the crisis together.",
+      "The housing crisis is getting worse.",
+      "Call me if there's a crisis."
+    ]
+  },
+  {
+    "id": "7393",
+    "ukrainian": "загроза",
+    "english": "threat",
+    "phrases": [
+      "Plastic is a threat to sea life.",
+      "The forest is under threat.",
+      "He didn't take the threat seriously.",
+      "Is this a real threat?",
+      "Climate change is a global threat.",
+      "The storm is no longer a threat."
+    ]
+  },
+  {
+    "id": "7394",
+    "ukrainian": "теорія",
+    "english": "theory",
+    "phrases": [
+      "It's only a theory.",
+      "In theory, it should work.",
+      "I have a theory about that.",
+      "There are many theories about the pyramids.",
+      "She studied music theory.",
+      "The theory was proved wrong."
+    ]
+  },
+  {
+    "id": "7395",
+    "ukrainian": "прорив (великий успіх)",
+    "english": "breakthrough",
+    "phrases": [
+      "It's a medical breakthrough.",
+      "Scientists made a breakthrough.",
+      "The breakthrough came after ten years.",
+      "This could be a real breakthrough.",
+      "We're close to a breakthrough.",
+      "The song was her big breakthrough."
+    ]
+  },
+  {
+    "id": "7396",
+    "ukrainian": "інновація, нововведення",
+    "english": "innovation",
+    "phrases": [
+      "The company is known for innovation.",
+      "The bike was a great innovation.",
+      "We need more innovation in schools.",
+      "It's one of the best innovations of the year.",
+      "Innovation takes time and money.",
+      "They invest a lot in innovation."
+    ]
+  },
+  {
+    "id": "7397",
+    "ukrainian": "розвиватися, еволюціонувати",
+    "english": "evolve",
+    "phrases": [
+      "Languages evolve all the time.",
+      "Birds evolved from dinosaurs.",
+      "The plan is still evolving.",
+      "Her style has evolved over the years.",
+      "Our small club evolved into a school.",
+      "How did humans evolve?"
+    ]
+  },
+  {
+    "id": "7398",
+    "ukrainian": "штучний інтелект",
+    "english": "artificial intelligence",
+    "alternatives": [
+      "AI"
+    ],
+    "phrases": [
+      "Artificial intelligence is changing our work.",
+      "The app uses artificial intelligence.",
+      "Is artificial intelligence a threat?",
+      "She studies artificial intelligence.",
+      "The film is about artificial intelligence.",
+      "Artificial intelligence can recognize faces."
+    ]
+  },
+  {
+    "id": "7399",
+    "ukrainian": "зручний для користувача",
+    "english": "user-friendly",
+    "phrases": [
+      "The website is very user-friendly.",
+      "This app isn't user-friendly at all.",
+      "We need a more user-friendly design.",
+      "It's the most user-friendly camera I've had.",
+      "The new menu is user-friendly.",
+      "Is the program user-friendly?"
+    ]
+  },
+  {
+    "id": "7400",
+    "ukrainian": "сумісний",
+    "english": "compatible",
+    "phrases": [
+      "Is this charger compatible with my phone?",
+      "The program isn't compatible with old computers.",
+      "They're friends, but they're not compatible as a couple.",
+      "These two systems are fully compatible.",
+      "Check if the parts are compatible.",
+      "My old headphones aren't compatible."
+    ]
+  },
+  {
+    "id": "7401",
+    "ukrainian": "підписка (платна)",
+    "english": "subscription",
+    "phrases": [
+      "I canceled my subscription.",
+      "The subscription costs five dollars a month.",
+      "Do you have a subscription to that magazine?",
+      "My subscription ends in May.",
+      "You need a subscription to read this.",
+      "She gave me a music subscription."
+    ]
+  },
+  {
+    "id": "7402",
+    "ukrainian": "збій, глюк",
+    "english": "glitch",
+    "phrases": [
+      "It's just a small glitch.",
+      "There's a glitch in the app.",
+      "A computer glitch delayed the flights.",
+      "They fixed the glitch overnight.",
+      "The video has a weird glitch.",
+      "The glitch deleted my photos."
+    ]
+  },
+  {
+    "id": "7403",
+    "ukrainian": "автоматизувати",
+    "english": "automate",
+    "phrases": [
+      "We automated the boring tasks.",
+      "Many jobs will be automated.",
+      "You can automate your bills.",
+      "The factory is fully automated.",
+      "It's easy to automate this.",
+      "They want to automate the whole process."
+    ]
+  },
+  {
+    "id": "7404",
+    "ukrainian": "багаторазовий",
+    "english": "reusable",
+    "phrases": [
+      "I always carry a reusable bag.",
+      "Buy a reusable bottle.",
+      "These containers are reusable.",
+      "The rocket is partly reusable.",
+      "The café gives a discount for reusable cups.",
+      "Is this box reusable?"
+    ]
+  },
+  {
+    "id": "7405",
+    "ukrainian": "доступний (легко дістатися чи зрозуміти); пристосований для людей з інвалідністю",
+    "english": "accessible",
+    "phrases": [
+      "The museum is accessible by bus.",
+      "The station isn't accessible for wheelchairs.",
+      "Her books are very accessible.",
+      "We want to make the website accessible to everyone.",
+      "The beach is easily accessible on foot.",
+      "Is the building accessible?"
+    ]
+  },
+  {
+    "id": "7406",
+    "ukrainian": "відстежувати (стан)",
+    "english": "monitor",
+    "phrases": [
+      "Doctors are monitoring her condition.",
+      "The app monitors your sleep.",
+      "We monitor the temperature all day.",
+      "Cameras monitor the entrance.",
+      "They're monitoring the situation closely.",
+      "This watch monitors your heart rate."
+    ]
+  }
+]

@@ -1,0 +1,1123 @@
+{
+  "id": "argument",
+  "title": "Build an argument – moreover, therefore, overall",
+  "group": "Writing and speaking",
+  "example": "First of all, it is cheaper. Moreover, it is healthier.",
+  "keywords": "essay opinion linking words discourse markers conclusion example result твір есе аргумент висновок сполучні слова",
+  "badge": [
+    "therefore"
+  ],
+  "explanation": {
+    "gist": "Linking words show the reader where you are going: another reason, an example, a result or the end.",
+    "same": {
+      "ukrainian": "Це дешевше. Крім того, це корисніше.",
+      "english": "It is cheaper. {Moreover}, it is healthier."
+    },
+    "path": [
+      {
+        "when": "One more reason",
+        "word": "moreover, in addition, besides",
+        "example": "Moreover, it saves time."
+      },
+      {
+        "when": "An example",
+        "word": "for instance, such as",
+        "example": "Some jobs, such as nursing, can't be done from home."
+      },
+      {
+        "when": "A result",
+        "word": "therefore, as a result",
+        "example": "The road was closed. As a result, we were late."
+      },
+      {
+        "when": "The end",
+        "word": "overall, in conclusion",
+        "example": "Overall, I believe the plan is worth trying."
+      }
+    ],
+    "uses": [
+      {
+        "title": "The plan of an opinion essay",
+        "examples": [
+          "1. Say what the question is and what you think.",
+          "2. Give two or three reasons, each with an example.",
+          "3. Say what others think, and answer them.",
+          "4. End with your opinion in other words."
+        ]
+      },
+      {
+        "title": "Give your opinion",
+        "examples": [
+          "In my opinion, homework should be shorter.",
+          "As far as I'm concerned, both answers are right."
+        ]
+      },
+      {
+        "title": "Show the other side",
+        "examples": [
+          "Some people argue that phones distract us.",
+          "It is true that they can. However, they also help us learn."
+        ]
+      },
+      {
+        "title": "In a discussion",
+        "examples": [
+          "The way I see it, we have two options.",
+          "My main point is that we need more time."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "One paragraph, one idea",
+        "text": "Begin the paragraph with the idea, then explain it, then give an example."
+      },
+      {
+        "title": "Not too many",
+        "text": "Two or three linking words in a paragraph are enough. Without a good idea they don't help."
+      },
+      {
+        "title": "Everyday or formal",
+        "text": "To a friend we say “also”, “so” and “like”. In an essay we write “in addition”, “therefore” and “such as”."
+      },
+      {
+        "title": "The comma",
+        "text": "A comma stands after “Moreover”, “Therefore”, “For instance” and “Overall” at the beginning."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "According to me, it is a bad idea.",
+        "right": "In my opinion, it is a bad idea.",
+        "why": "“According to” is for other people and sources: according to the report."
+      },
+      {
+        "wrong": "There are many sports, for example football and tennis are popular.",
+        "right": "There are many popular sports, for example, football and tennis.",
+        "why": "After “for example” stand only the examples."
+      },
+      {
+        "wrong": "In the conclusion, I agree.",
+        "right": "In conclusion, I agree.",
+        "why": "It is a fixed phrase without “the”."
+      }
+    ],
+    "links": [
+      {
+        "topic": "although-despite",
+        "text": "Although, despite, however"
+      },
+      {
+        "topic": "formal-informal",
+        "text": "Formal or friendly?"
+      },
+      {
+        "topic": "careful-claims",
+        "text": "Careful opinions"
+      }
+    ]
+  },
+  "rules": {
+    "add": "One more reason follows: “moreover”, “in addition”, “besides”.",
+    "ex": "An example follows: “for instance”, “for example”. “Such as” stands in the middle of a sentence.",
+    "res": "A result follows: “therefore”, “as a result”, “that is why”.",
+    "con": "Something different follows: “however”, “on the other hand”.",
+    "end": "It sums everything up: “overall”, “in conclusion”.",
+    "op": "It is the writer's own opinion: “in my opinion”, “I believe”.",
+    "src": "It comes from a report or another person: “according to”.",
+    "first": "It is the first of several points: “first of all”, “to begin with”.",
+    "restate": "The same is said in simpler words: “in other words”.",
+    "caus": "It explains why: “because”, “because of”, “due to”."
+  },
+  "sort": [
+    {
+      "title": "Another reason or a result?",
+      "baskets": [
+        "Another reason",
+        "A result"
+      ],
+      "hints": [
+        "“Moreover” and “in addition” add something.",
+        "“Therefore” and “as a result” show what follows from it."
+      ],
+      "items": [
+        {
+          "text": "moreover",
+          "basket": 0
+        },
+        {
+          "text": "in addition",
+          "basket": 0
+        },
+        {
+          "text": "besides",
+          "basket": 0
+        },
+        {
+          "text": "what's more",
+          "basket": 0
+        },
+        {
+          "text": "therefore",
+          "basket": 1
+        },
+        {
+          "text": "as a result",
+          "basket": 1
+        },
+        {
+          "text": "that's why",
+          "basket": 1
+        },
+        {
+          "text": "consequently",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Where does it belong in an essay?",
+      "baskets": [
+        "The beginning",
+        "The end"
+      ],
+      "hints": [
+        "Here the writer names the question.",
+        "Here the writer sums everything up."
+      ],
+      "items": [
+        {
+          "text": "More and more people work from home.",
+          "basket": 0
+        },
+        {
+          "text": "This essay looks at both sides.",
+          "basket": 0
+        },
+        {
+          "text": "Is it right to keep animals in zoos?",
+          "basket": 0
+        },
+        {
+          "text": "There is a lot of debate about this.",
+          "basket": 0
+        },
+        {
+          "text": "Overall, the advantages are greater.",
+          "basket": 1
+        },
+        {
+          "text": "To sum up, I would vote for it.",
+          "basket": 1
+        },
+        {
+          "text": "In conclusion, both sides have a point.",
+          "basket": 1
+        },
+        {
+          "text": "For these reasons, I support the plan.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "For or against school uniforms?",
+      "baskets": [
+        "For",
+        "Against"
+      ],
+      "hints": [
+        "The writer likes uniforms.",
+        "The writer doesn't like uniforms."
+      ],
+      "items": [
+        {
+          "text": "Nobody is judged by their clothes.",
+          "basket": 0
+        },
+        {
+          "text": "They save time in the morning.",
+          "basket": 0
+        },
+        {
+          "text": "Everyone feels part of one team.",
+          "basket": 0
+        },
+        {
+          "text": "Parents spend less on brands.",
+          "basket": 0
+        },
+        {
+          "text": "Children can't show who they are.",
+          "basket": 1
+        },
+        {
+          "text": "They are often uncomfortable.",
+          "basket": 1
+        },
+        {
+          "text": "Families have to buy extra clothes.",
+          "basket": 1
+        },
+        {
+          "text": "They hide problems but don't solve them.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "Cycling is cheap. _, it keeps you fit.",
+        "answer": "Moreover",
+        "rule": "add",
+        "wrong": [
+          {
+            "text": "However",
+            "rule": "con"
+          },
+          {
+            "text": "For instance",
+            "rule": "add"
+          },
+          {
+            "text": "In conclusion",
+            "rule": "end"
+          }
+        ]
+      },
+      {
+        "text": "The bus broke down. _, we missed the show.",
+        "answer": "As a result",
+        "rule": "res",
+        "wrong": [
+          {
+            "text": "In addition",
+            "rule": "res"
+          },
+          {
+            "text": "For example",
+            "rule": "res"
+          },
+          {
+            "text": "On the other hand",
+            "rule": "res"
+          }
+        ]
+      },
+      {
+        "text": "Some animals, _ owls, hunt at night.",
+        "answer": "such as",
+        "rule": "ex",
+        "wrong": [
+          {
+            "text": "for instance that",
+            "rule": "ex"
+          },
+          {
+            "text": "therefore",
+            "rule": "ex"
+          },
+          {
+            "text": "in addition",
+            "rule": "ex"
+          }
+        ]
+      },
+      {
+        "text": "_, the old design was better.",
+        "answer": "In my opinion",
+        "rule": "op",
+        "wrong": [
+          {
+            "text": "According to me",
+            "rule": "op"
+          },
+          {
+            "text": "On my opinion",
+            "rule": "op"
+          },
+          {
+            "text": "To my mind of",
+            "rule": "op"
+          }
+        ]
+      },
+      {
+        "text": "There are three reasons. _, it saves money.",
+        "answer": "First of all",
+        "rule": "first",
+        "wrong": [
+          {
+            "text": "At first",
+            "rule": "first"
+          },
+          {
+            "text": "Overall",
+            "rule": "first"
+          },
+          {
+            "text": "As a result",
+            "rule": "first"
+          }
+        ]
+      },
+      {
+        "text": "_ the report, most people sleep too little.",
+        "answer": "According to",
+        "rule": "src",
+        "wrong": [
+          {
+            "text": "In the opinion",
+            "rule": "src"
+          },
+          {
+            "text": "Due to",
+            "rule": "src"
+          },
+          {
+            "text": "Such as",
+            "rule": "src"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "He said he would “think about it”. _, the answer is no.",
+        "answer": "In other words",
+        "rule": "restate",
+        "wrong": [
+          {
+            "text": "On the other hand",
+            "rule": "restate"
+          },
+          {
+            "text": "In addition to",
+            "rule": "restate"
+          },
+          {
+            "text": "First of all",
+            "rule": "restate"
+          }
+        ]
+      },
+      {
+        "text": "The app is easy to use. _, it drains the battery fast.",
+        "answer": "On the other hand",
+        "rule": "con",
+        "wrong": [
+          {
+            "text": "Therefore",
+            "rule": "con"
+          },
+          {
+            "text": "For instance",
+            "rule": "con"
+          },
+          {
+            "text": "As a result",
+            "rule": "con"
+          }
+        ]
+      },
+      {
+        "text": "The game was canceled _ bad weather.",
+        "answer": "due to",
+        "rule": "caus",
+        "wrong": [
+          {
+            "text": "therefore",
+            "rule": "caus"
+          },
+          {
+            "text": "because",
+            "rule": "caus"
+          },
+          {
+            "text": "as a result",
+            "rule": "caus"
+          }
+        ]
+      },
+      {
+        "text": "Zoos teach children about nature. _, they protect rare animals.",
+        "answer": "In addition",
+        "rule": "add",
+        "wrong": [
+          {
+            "text": "However",
+            "rule": "con"
+          },
+          {
+            "text": "In conclusion",
+            "rule": "add"
+          },
+          {
+            "text": "For example",
+            "rule": "add"
+          }
+        ]
+      },
+      {
+        "text": "Tickets are expensive, and _ few students come.",
+        "answer": "that is why",
+        "rule": "res",
+        "wrong": [
+          {
+            "text": "moreover",
+            "rule": "res"
+          },
+          {
+            "text": "for instance",
+            "rule": "res"
+          },
+          {
+            "text": "however",
+            "rule": "res"
+          }
+        ]
+      },
+      {
+        "text": "I have looked at both sides. _, I think the benefits are greater than the costs.",
+        "answer": "Overall",
+        "rule": "end",
+        "wrong": [
+          {
+            "text": "First of all",
+            "rule": "end"
+          },
+          {
+            "text": "For instance",
+            "rule": "end"
+          },
+          {
+            "text": "Besides of",
+            "rule": "end"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "Some people _ cars should be banned from the center.",
+        "answer": "argue that",
+        "rule": "src",
+        "wrong": [
+          {
+            "text": "argue what",
+            "rule": "src"
+          },
+          {
+            "text": "are arguing what",
+            "rule": "src"
+          },
+          {
+            "text": "argument that",
+            "rule": "src"
+          }
+        ]
+      },
+      {
+        "text": "Working from home saves hours of travel. _, I used to spend ten hours a week on trains.",
+        "answer": "For instance",
+        "rule": "ex",
+        "wrong": [
+          {
+            "text": "Therefore",
+            "rule": "ex"
+          },
+          {
+            "text": "Such as",
+            "rule": "ex"
+          },
+          {
+            "text": "However",
+            "rule": "ex"
+          }
+        ]
+      },
+      {
+        "text": "He has never managed a team. _, he may need some training first.",
+        "answer": "Therefore",
+        "rule": "res",
+        "wrong": [
+          {
+            "text": "Moreover",
+            "rule": "res"
+          },
+          {
+            "text": "For instance",
+            "rule": "res"
+          },
+          {
+            "text": "On the other hand",
+            "rule": "res"
+          }
+        ]
+      },
+      {
+        "text": "_ flying is fast, it is bad for the climate.",
+        "answer": "While it is true that",
+        "rule": "con",
+        "wrong": [
+          {
+            "text": "It is true that",
+            "rule": "con"
+          },
+          {
+            "text": "Despite",
+            "rule": "con"
+          },
+          {
+            "text": "However",
+            "rule": "con"
+          }
+        ]
+      },
+      {
+        "text": "The course is long and expensive. _, it is only offered in the summer.",
+        "answer": "Besides",
+        "rule": "add",
+        "wrong": [
+          {
+            "text": "Overall",
+            "rule": "add"
+          },
+          {
+            "text": "Therefore",
+            "rule": "add"
+          },
+          {
+            "text": "Besides of",
+            "rule": "add"
+          }
+        ]
+      },
+      {
+        "text": "The real problem is not the phone _ how we use it.",
+        "answer": "but",
+        "rule": "con",
+        "wrong": [
+          {
+            "text": "and",
+            "rule": "con"
+          },
+          {
+            "text": "so",
+            "rule": "con"
+          },
+          {
+            "text": "however",
+            "rule": "con"
+          }
+        ]
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "According to me, this is the best solution.",
+        "wrong": "According to me",
+        "right": [
+          "In my opinion",
+          "In my view",
+          "I think"
+        ],
+        "rule": "op"
+      },
+      {
+        "text": "First of all, it is cheaper.",
+        "rule": "first"
+      },
+      {
+        "text": "It rained for days. As result, the river flooded.",
+        "wrong": "As result",
+        "right": [
+          "As a result"
+        ],
+        "rule": "res"
+      },
+      {
+        "text": "On my opinion, we should wait.",
+        "wrong": "On",
+        "right": [
+          "In"
+        ],
+        "rule": "op"
+      },
+      {
+        "text": "Big cities, such as London, are expensive.",
+        "rule": "ex"
+      }
+    ],
+    [
+      {
+        "text": "The event was canceled because the snow.",
+        "wrong": "because",
+        "right": [
+          "because of",
+          "due to"
+        ],
+        "rule": "caus"
+      },
+      {
+        "text": "In the conclusion, I support the idea.",
+        "wrong": "In the conclusion",
+        "right": [
+          "In conclusion"
+        ],
+        "rule": "end"
+      },
+      {
+        "text": "In addition, the new system saves energy.",
+        "rule": "add"
+      },
+      {
+        "text": "At first, it is too expensive. Moreover, nobody needs it.",
+        "wrong": "At first",
+        "right": [
+          "First of all",
+          "First",
+          "Firstly"
+        ],
+        "rule": "first"
+      },
+      {
+        "text": "I enjoy fruit, such like apples and pears.",
+        "wrong": "such like",
+        "right": [
+          "such as",
+          "like"
+        ],
+        "rule": "ex"
+      }
+    ],
+    [
+      {
+        "text": "Many experts argue what this is wrong.",
+        "wrong": "what",
+        "right": [
+          "that"
+        ],
+        "rule": "src"
+      },
+      {
+        "text": "Due to the high price, few people bought it.",
+        "rule": "caus"
+      },
+      {
+        "text": "In other hand, it is easier to use.",
+        "wrong": "In other hand",
+        "right": [
+          "On the other hand"
+        ],
+        "rule": "con"
+      },
+      {
+        "text": "Besides of being useful, it is fun.",
+        "wrong": "Besides of",
+        "right": [
+          "Besides",
+          "In addition to"
+        ],
+        "rule": "add"
+      },
+      {
+        "text": "According to a new study, walking helps us think.",
+        "rule": "src"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "Why I cycle to work",
+        "options": [
+          "first of all",
+          "moreover",
+          "as a result",
+          "however",
+          "overall"
+        ],
+        "lines": [
+          {
+            "text": "_, cycling is free, and the bus isn't.",
+            "gaps": [
+              {
+                "answers": [
+                  "First of all"
+                ],
+                "rule": "first"
+              }
+            ]
+          },
+          {
+            "text": "_, I get some exercise every day. _, I sleep better.",
+            "gaps": [
+              {
+                "answers": [
+                  "Moreover"
+                ],
+                "rule": "add"
+              },
+              {
+                "answers": [
+                  "As a result"
+                ],
+                "rule": "res"
+              }
+            ]
+          },
+          {
+            "text": "_, it's no fun in the rain. _, though, I'd never go back to the bus.",
+            "gaps": [
+              {
+                "answers": [
+                  "However"
+                ],
+                "rule": "con"
+              },
+              {
+                "answers": [
+                  "Overall"
+                ],
+                "rule": "end"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Should children have phones?",
+        "options": [
+          "in my opinion",
+          "for instance",
+          "however",
+          "therefore",
+          "according to"
+        ],
+        "lines": [
+          {
+            "text": "_, children under ten don't need a phone.",
+            "gaps": [
+              {
+                "answers": [
+                  "In my opinion"
+                ],
+                "rule": "op"
+              }
+            ]
+          },
+          {
+            "text": "_ my daughter's teacher, those who have one find it harder to listen.",
+            "gaps": [
+              {
+                "answers": [
+                  "According to"
+                ],
+                "rule": "src"
+              }
+            ]
+          },
+          {
+            "text": "A simple watch is enough. My daughter, _, can call us from hers.",
+            "gaps": [
+              {
+                "answers": [
+                  "for instance"
+                ],
+                "rule": "ex"
+              }
+            ]
+          },
+          {
+            "text": "Older children are different. They travel alone and _ need a phone.",
+            "gaps": [
+              {
+                "answers": [
+                  "therefore"
+                ],
+                "rule": "res"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Homework: help or harm?",
+        "options": [
+          "first of all",
+          "in addition",
+          "some people argue that",
+          "however",
+          "for instance",
+          "in conclusion"
+        ],
+        "lines": [
+          {
+            "text": "_ homework should be banned. I don't agree, but I think there should be less of it.",
+            "gaps": [
+              {
+                "answers": [
+                  "Some people argue that"
+                ],
+                "rule": "src"
+              }
+            ]
+          },
+          {
+            "text": "_, practice matters. Nobody learns to play the piano only in class.",
+            "gaps": [
+              {
+                "answers": [
+                  "First of all"
+                ],
+                "rule": "first"
+              }
+            ]
+          },
+          {
+            "text": "_, homework teaches children to plan their time. _, three hours a day is too much.",
+            "gaps": [
+              {
+                "answers": [
+                  "In addition"
+                ],
+                "rule": "add"
+              },
+              {
+                "answers": [
+                  "However"
+                ],
+                "rule": "con"
+              }
+            ]
+          },
+          {
+            "text": "My son, _, has no time left for sports.",
+            "gaps": [
+              {
+                "answers": [
+                  "for instance"
+                ],
+                "rule": "ex"
+              }
+            ]
+          },
+          {
+            "text": "_, homework should be short, useful and never longer than an hour.",
+            "gaps": [
+              {
+                "answers": [
+                  "In conclusion"
+                ],
+                "rule": "end"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "In a discussion",
+        "options": [
+          "in my view",
+          "for example",
+          "that's why",
+          "on the other hand",
+          "to sum up"
+        ],
+        "lines": [
+          {
+            "text": "— So, should we move the office? — _, yes. Half of us travel for an hour.",
+            "gaps": [
+              {
+                "answers": [
+                  "In my view"
+                ],
+                "rule": "op"
+              }
+            ]
+          },
+          {
+            "text": "— _, the new place costs more.",
+            "gaps": [
+              {
+                "answers": [
+                  "On the other hand"
+                ],
+                "rule": "con"
+              }
+            ]
+          },
+          {
+            "text": "— True, but we could rent out a floor, _.",
+            "gaps": [
+              {
+                "answers": [
+                  "for example"
+                ],
+                "rule": "ex"
+              }
+            ]
+          },
+          {
+            "text": "— OK. _: we like the idea, but we need the numbers.",
+            "gaps": [
+              {
+                "answers": [
+                  "To sum up"
+                ],
+                "rule": "end"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Tourism: a mixed blessing",
+        "options": [
+          "while",
+          "for instance",
+          "as a result",
+          "moreover",
+          "therefore",
+          "overall"
+        ],
+        "lines": [
+          {
+            "text": "Every summer, millions of visitors come to small historic towns. _ they bring money, they also change these places.",
+            "gaps": [
+              {
+                "answers": [
+                  "While"
+                ],
+                "rule": "con"
+              }
+            ]
+          },
+          {
+            "text": "Rents go up. _, local families have to move away.",
+            "gaps": [
+              {
+                "answers": [
+                  "As a result",
+                  "therefore"
+                ],
+                "rule": "res"
+              }
+            ]
+          },
+          {
+            "text": "_, shops for locals disappear. In one street in my town, _, you can buy ten kinds of souvenirs but no bread.",
+            "gaps": [
+              {
+                "answers": [
+                  "Moreover"
+                ],
+                "rule": "add"
+              },
+              {
+                "answers": [
+                  "for instance"
+                ],
+                "rule": "ex"
+              }
+            ]
+          },
+          {
+            "text": "Towns should _ limit the number of vacation rentals.",
+            "gaps": [
+              {
+                "answers": [
+                  "therefore"
+                ],
+                "rule": "res"
+              }
+            ]
+          },
+          {
+            "text": "_, tourism is welcome, but not at any price.",
+            "gaps": [
+              {
+                "answers": [
+                  "Overall"
+                ],
+                "rule": "end"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A letter to the editor",
+        "options": [
+          "according to",
+          "in other words",
+          "due to",
+          "however",
+          "in addition",
+          "in my opinion"
+        ],
+        "lines": [
+          {
+            "text": "_ your article, the park will become a parking lot. Forty trees will be cut down _ “a lack of space”.",
+            "gaps": [
+              {
+                "answers": [
+                  "According to"
+                ],
+                "rule": "src"
+              },
+              {
+                "answers": [
+                  "due to"
+                ],
+                "rule": "caus"
+              }
+            ]
+          },
+          {
+            "text": "_, cars are more important than people.",
+            "gaps": [
+              {
+                "answers": [
+                  "In other words"
+                ],
+                "rule": "restate"
+              }
+            ]
+          },
+          {
+            "text": "I understand that drivers need somewhere to park. _, there is an empty lot behind the station.",
+            "gaps": [
+              {
+                "answers": [
+                  "However"
+                ],
+                "rule": "con"
+              }
+            ]
+          },
+          {
+            "text": "_, a town without a park is just a place to drive through.",
+            "gaps": [
+              {
+                "answers": [
+                  "In my opinion"
+                ],
+                "rule": "op"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

@@ -1,0 +1,290 @@
+[
+  {
+    "id": "5431",
+    "tip": "Aware of, capable of, typical of. Responsible for, suitable for, grateful for. Similar to, related to, sensitive to.",
+    "words": [
+      {
+        "english": "of",
+        "ukrainian": "aware of — який знає про; capable of — здатний на",
+        "phrases": [
+          "I wasn't aware of the problem.",
+          "She's capable of anything.",
+          "It's typical of Tom to be late.",
+          "Are you aware of the risks?",
+          "He's capable of much better work.",
+          "This dish is typical of the region."
+        ],
+        "short": [
+          "aware _ the danger",
+          "capable _ more",
+          "typical _ him"
+        ]
+      },
+      {
+        "english": "for",
+        "ukrainian": "responsible for — відповідальний за; suitable for — який підходить для",
+        "phrases": [
+          "Who is responsible for this project?",
+          "The film isn't suitable for children.",
+          "I'm grateful for your help.",
+          "She's responsible for ordering the food.",
+          "These shoes aren't suitable for hiking.",
+          "We're grateful for the chance to speak."
+        ],
+        "short": [
+          "responsible _ the budget",
+          "suitable _ beginners",
+          "grateful _ the advice"
+        ]
+      },
+      {
+        "english": "to",
+        "ukrainian": "similar to — схожий на; related to — пов'язаний з; sensitive to — чутливий до",
+        "phrases": [
+          "Your idea is similar to mine.",
+          "His illness is related to stress.",
+          "My teeth are sensitive to cold.",
+          "Spanish is similar to Italian.",
+          "I'm not related to her, we're just friends.",
+          "Cats are sensitive to loud sounds."
+        ],
+        "short": [
+          "similar _ mine",
+          "related _ work",
+          "sensitive _ light"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "Spanish is similar to Italian.",
+        "isTrue": true
+      },
+      {
+        "text": "A pilot is responsible for cooking the food on a plane.",
+        "isTrue": false,
+        "right": "A pilot is responsible for flying a plane."
+      },
+      {
+        "text": "Horror films aren't suitable for small children.",
+        "isTrue": true
+      }
+    ]
+  },
+  {
+    "id": "5432",
+    "tip": "Satisfied with, familiar with, fed up with. Surrounded by, inspired by, affected by. Curious about, serious about, optimistic about.",
+    "words": [
+      {
+        "english": "with",
+        "ukrainian": "satisfied with — задоволений чимось; familiar with — знайомий з",
+        "phrases": [
+          "Are you satisfied with your new phone?",
+          "I'm not familiar with this program.",
+          "I'm fed up with this rain!",
+          "The boss is satisfied with the results.",
+          "Is anyone familiar with the area?",
+          "She's fed up with his excuses."
+        ],
+        "short": [
+          "satisfied _ the result",
+          "familiar _ the rules",
+          "fed up _ waiting"
+        ]
+      },
+      {
+        "english": "by",
+        "ukrainian": "surrounded by — оточений чимось; inspired by — натхнений чимось",
+        "phrases": [
+          "The house is surrounded by trees.",
+          "The song was inspired by a dream.",
+          "Thousands were affected by the storm.",
+          "She grew up surrounded by books.",
+          "The film was inspired by real events.",
+          "Trains are affected by the strike."
+        ],
+        "short": [
+          "surrounded _ water",
+          "inspired _ nature",
+          "affected _ the storm"
+        ]
+      },
+      {
+        "english": "about",
+        "ukrainian": "curious about — якому цікаво; serious about — налаштований серйозно",
+        "phrases": [
+          "Kids are curious about everything.",
+          "Are you serious about moving to Canada?",
+          "I'm optimistic about the future.",
+          "We're all curious about the new boss.",
+          "He's serious about his music.",
+          "Doctors are optimistic about her recovery."
+        ],
+        "short": [
+          "curious _ space",
+          "serious _ the plan",
+          "optimistic _ the future"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "An island is surrounded by water.",
+        "isTrue": true
+      },
+      {
+        "text": "People who are satisfied with a hotel write angry reviews.",
+        "isTrue": false,
+        "right": "People who aren't satisfied with a hotel write angry reviews."
+      },
+      {
+        "text": "Many songs are inspired by love.",
+        "isTrue": true
+      }
+    ]
+  },
+  {
+    "id": "5433",
+    "tip": "Reason for, demand for, respect for. Effect on, impact on, tax on. Solution to, access to, damage to, reaction to.",
+    "words": [
+      {
+        "english": "for",
+        "ukrainian": "reason for — причина чогось; demand for — попит на",
+        "phrases": [
+          "What's the reason for the delay?",
+          "There's a big demand for nurses.",
+          "I have a lot of respect for her.",
+          "Nobody knows the reason for the change.",
+          "The demand for electric cars is growing.",
+          "He has no respect for the rules."
+        ],
+        "short": [
+          "the reason _ the delay",
+          "demand _ housing",
+          "respect _ teachers"
+        ]
+      },
+      {
+        "english": "on",
+        "ukrainian": "effect on — вплив на; tax on — податок на",
+        "phrases": [
+          "Music has a good effect on me.",
+          "Tourism has a huge impact on the town.",
+          "There's a tax on sugar here.",
+          "The news had no effect on prices.",
+          "Small changes have a big impact on your health.",
+          "They want to raise the tax on fuel."
+        ],
+        "short": [
+          "an effect _ sleep",
+          "an impact _ nature",
+          "a tax _ sugar"
+        ]
+      },
+      {
+        "english": "to",
+        "ukrainian": "access to — доступ до; damage to — пошкодження чогось; reaction to — реакція на",
+        "phrases": [
+          "What was your first reaction to the film?",
+          "All guests have access to the pool.",
+          "The storm caused damage to the roof.",
+          "What was her reaction to the offer?",
+          "The accident did no damage to the car.",
+          "Everyone needs access to clean water."
+        ],
+        "short": [
+          "a reaction _ the news",
+          "access _ the internet",
+          "damage _ the car"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "Coffee has an effect on sleep.",
+        "isTrue": true
+      },
+      {
+        "text": "There is a big demand for umbrellas in dry weather.",
+        "isTrue": false,
+        "right": "There is a big demand for umbrellas in rainy weather."
+      },
+      {
+        "text": "Passengers don't have access to the pilot's seat.",
+        "isTrue": true
+      }
+    ]
+  },
+  {
+    "id": "5434",
+    "tip": "An increase in, a change in, a fall in. A lack of, knowledge of, the risk of. A difference between, a connection between.",
+    "words": [
+      {
+        "english": "in",
+        "ukrainian": "an increase in — зростання чогось; a change in — зміна чогось",
+        "phrases": [
+          "There was an increase in prices.",
+          "I noticed a change in his behavior.",
+          "We expect a fall in temperature tonight.",
+          "The report shows an increase in sales.",
+          "There's been no change in the schedule.",
+          "The town saw a fall in crime."
+        ],
+        "short": [
+          "an increase _ costs",
+          "a change _ the weather",
+          "a fall _ prices"
+        ]
+      },
+      {
+        "english": "of",
+        "ukrainian": "a lack of — брак чогось; knowledge of — знання чогось",
+        "phrases": [
+          "A lack of sleep made him slow.",
+          "Her knowledge of history is amazing.",
+          "There's a risk of flooding.",
+          "The plants died from a lack of water.",
+          "My knowledge of French is basic.",
+          "Helmets reduce the risk of injury."
+        ],
+        "short": [
+          "a lack _ time",
+          "knowledge _ languages",
+          "a risk _ fire"
+        ]
+      },
+      {
+        "english": "between",
+        "ukrainian": "a difference between — різниця між; a connection between — зв'язок між",
+        "phrases": [
+          "What's the difference between jam and jelly?",
+          "There's a connection between sleep and memory.",
+          "The relationship between the sisters is good.",
+          "Do you know the difference between a cold and the flu?",
+          "Scientists found a connection between stress and pain.",
+          "The gap between rich and poor is growing."
+        ],
+        "short": [
+          "the difference _ A and B",
+          "a connection _ two events",
+          "the gap _ rich and poor"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "There is a connection between sleep and memory.",
+        "isTrue": true
+      },
+      {
+        "text": "A lack of rain is good for farmers.",
+        "isTrue": false,
+        "right": "A lack of rain is bad for farmers."
+      },
+      {
+        "text": "In summer there is usually an increase in ice cream sales.",
+        "isTrue": true
+      }
+    ]
+  }
+]

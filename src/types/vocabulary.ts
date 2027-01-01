@@ -27,8 +27,8 @@ export interface ShadowText {
   /** The title. */
   english: string;
   ukrainian: string;
-  /** The author, the book and the year. */
-  source: string;
+  /** The author, the book and the year. Our own texts have none. */
+  source?: string;
   easy: string[];
   /** Word for word as in the book. */
   original: string[];

@@ -1,0 +1,218 @@
+[
+  {
+    "id": "5428",
+    "tip": "Apologize for, blame for, apply for. Accuse of, consist of, remind of, approve of. Insist on, concentrate on, rely on.",
+    "words": [
+      {
+        "english": "for",
+        "ukrainian": "apologize for — вибачатися за; apply for — подаватися на",
+        "phrases": [
+          "He apologized for the delay.",
+          "I applied for a job at the museum.",
+          "Don't blame me for the weather!",
+          "She never apologizes for her mistakes.",
+          "Forty people applied for one place.",
+          "They blamed the driver for the accident."
+        ],
+        "short": [
+          "apologize _ a mistake",
+          "apply _ a job",
+          "blame him _ the delay"
+        ]
+      },
+      {
+        "english": "of",
+        "ukrainian": "accuse of — звинувачувати в; remind of — нагадувати про (схожість)",
+        "phrases": [
+          "They accused him of lying.",
+          "The team consists of five people.",
+          "This song reminds me of summer.",
+          "My parents don't approve of my plan.",
+          "You remind me of my brother.",
+          "Water consists of hydrogen and oxygen."
+        ],
+        "short": [
+          "accuse him _ lying",
+          "consist _ three parts",
+          "remind me _ home"
+        ]
+      },
+      {
+        "english": "on",
+        "ukrainian": "insist on — наполягати на; rely on — покладатися на",
+        "phrases": [
+          "She insisted on paying.",
+          "I can't concentrate on my work.",
+          "You can always rely on Emma.",
+          "He insists on driving.",
+          "Concentrate on one thing at a time.",
+          "The film is based on a true story."
+        ],
+        "short": [
+          "insist _ paying",
+          "concentrate _ work",
+          "rely _ a friend"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "A soccer team consists of eleven players.",
+        "isTrue": true
+      },
+      {
+        "text": "People apply for a job after they get it.",
+        "isTrue": false,
+        "right": "People apply for a job before they get it."
+      },
+      {
+        "text": "It is hard to concentrate on a book when it is noisy.",
+        "isTrue": true
+      }
+    ]
+  },
+  {
+    "id": "5429",
+    "tip": "Succeed in, result in, invest in. Suffer from, prevent from, recover from, benefit from. Lead to, adapt to, contribute to, react to.",
+    "words": [
+      {
+        "english": "in",
+        "ukrainian": "succeed in — досягти успіху в; result in — мати наслідком",
+        "phrases": [
+          "She succeeded in changing their minds.",
+          "The storm resulted in three canceled flights.",
+          "They invested in a new kitchen.",
+          "He specializes in old cars.",
+          "We finally succeeded in opening the door.",
+          "The heavy rain resulted in floods."
+        ],
+        "short": [
+          "succeed _ finding a job",
+          "invest _ education",
+          "specialize _ family law"
+        ]
+      },
+      {
+        "english": "from",
+        "ukrainian": "suffer from — страждати від; prevent from — не дати, завадити",
+        "phrases": [
+          "He suffers from headaches.",
+          "The noise prevented me from sleeping.",
+          "She's recovering from the flu.",
+          "Everyone benefits from fresh air.",
+          "Nothing will prevent us from leaving.",
+          "It took him weeks to recover from the operation."
+        ],
+        "short": [
+          "suffer _ allergies",
+          "recover _ an illness",
+          "benefit _ a change"
+        ]
+      },
+      {
+        "english": "to",
+        "ukrainian": "lead to — призводити до; adapt to — пристосуватися до",
+        "phrases": [
+          "Stress can lead to health problems.",
+          "New students adapt to our school quickly.",
+          "How did she react to the news?",
+          "Everybody contributed to the discussion.",
+          "One question led to another.",
+          "Plants adapt to the climate."
+        ],
+        "short": [
+          "lead _ problems",
+          "adapt _ a new job",
+          "react _ the news"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "Too little sleep can lead to mistakes.",
+        "isTrue": true
+      },
+      {
+        "text": "Polar bears have adapted to hot weather.",
+        "isTrue": false,
+        "right": "Polar bears have adapted to cold weather."
+      },
+      {
+        "text": "A helmet can prevent you from hurting your head.",
+        "isTrue": true
+      }
+    ]
+  },
+  {
+    "id": "5430",
+    "tip": "Cope with, provide with, replace with. Vote against, protest against, protect against. Turn into, translate into, divide into.",
+    "words": [
+      {
+        "english": "with",
+        "ukrainian": "cope with — справлятися з; provide with — забезпечувати чимось",
+        "phrases": [
+          "How do you cope with stress?",
+          "The hotel provided us with towels.",
+          "We replaced the old lamp with a new one.",
+          "I can't cope with three jobs.",
+          "The school provides students with laptops.",
+          "Please don't interfere with my plans."
+        ],
+        "short": [
+          "cope _ stress",
+          "provide us _ food",
+          "interfere _ a plan"
+        ]
+      },
+      {
+        "english": "against",
+        "ukrainian": "vote against — голосувати проти; protect against — захищати від",
+        "phrases": [
+          "Most people voted against the plan.",
+          "They protested against the new road.",
+          "This cream protects against the sun.",
+          "My lawyer advised against signing it.",
+          "Two members voted against the idea.",
+          "Hundreds protested against higher rents."
+        ],
+        "short": [
+          "vote _ a law",
+          "protest _ a decision",
+          "advise _ it"
+        ]
+      },
+      {
+        "english": "into",
+        "ukrainian": "turn into — перетворитися на; translate into — перекладати (мовою)",
+        "phrases": [
+          "The rain turned into snow.",
+          "The book was translated into ten languages.",
+          "Divide the cake into eight pieces.",
+          "I bumped into an old friend.",
+          "Caterpillars turn into butterflies.",
+          "Can you translate this into French?"
+        ],
+        "short": [
+          "turn _ ice",
+          "translate _ English",
+          "divide _ two groups"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "Water turns into ice when it freezes.",
+        "isTrue": true
+      },
+      {
+        "text": "People vote against a plan that they like.",
+        "isTrue": false,
+        "right": "People vote against a plan that they don't like."
+      },
+      {
+        "text": "The Harry Potter books have been translated into many languages.",
+        "isTrue": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,1237 @@
+{
+  "id": "what-i-need",
+  "title": "What I need is… – making a point stronger",
+  "group": "Making a point",
+  "example": "What I need is a day off. It was Tom who called.",
+  "keywords": "cleft sentences emphasis inversion do does did subject підсилення виділення саме",
+  "badge": [
+    "What",
+    "It was"
+  ],
+  "explanation": {
+    "gist": "We change the order of the sentence, so that everybody hears what matters most.",
+    "same": {
+      "ukrainian": "Саме Том мені подзвонив.",
+      "english": "It was {Tom} [who] called me."
+    },
+    "path": [
+      {
+        "when": "We point at a thing",
+        "word": "What … is",
+        "example": "What I love is the silence."
+      },
+      {
+        "when": "We point at a person, a place or a time",
+        "word": "It was … who, that",
+        "example": "It was Emma who found it."
+      },
+      {
+        "when": "We really mean it",
+        "word": "do, does, did",
+        "example": "I do like it!"
+      },
+      {
+        "when": "“Never” or “rarely” comes first",
+        "word": "never have I",
+        "example": "Never have I seen such a mess."
+      }
+    ],
+    "uses": [
+      {
+        "title": "Say what matters",
+        "examples": [
+          "What matters is that you're safe.",
+          "What I don't understand is why he left."
+        ]
+      },
+      {
+        "title": "Correct somebody",
+        "examples": [
+          "It wasn't me who said that.",
+          "It was on Monday that he called, not on Tuesday."
+        ]
+      },
+      {
+        "title": "Answer “but you didn't!”",
+        "examples": [
+          "I did call you!",
+          "She does work hard, believe me."
+        ]
+      },
+      {
+        "title": "The thing is, the reason is",
+        "examples": [
+          "The thing is, I don't have time.",
+          "The reason I'm calling is the job ad."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "Where you hear it",
+        "text": "“What I mean is…” and “The thing is…” are very common in talk. “Never have I…” is for speeches, stories and formal writing."
+      },
+      {
+        "title": "Like a question",
+        "text": "After “never”, “rarely”, “not only” at the beginning the order is like in a question: Rarely do we see this."
+      },
+      {
+        "title": "After “do”",
+        "text": "The verb has no ending: She does know. He did come."
+      },
+      {
+        "title": "All",
+        "text": "“All” works like “the only thing”: All I want is some sleep."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "It was Emma which called.",
+        "right": "It was Emma who called.",
+        "why": "For people we say “who” or “that”."
+      },
+      {
+        "wrong": "What I need it is time.",
+        "right": "What I need is time.",
+        "why": "There is no “it”."
+      },
+      {
+        "wrong": "Never I have seen this.",
+        "right": "Never have I seen this.",
+        "why": "After “never” at the beginning the order is like in a question."
+      }
+    ],
+    "links": [
+      {
+        "topic": "which-clauses",
+        "text": "…, which was a surprise"
+      },
+      {
+        "topic": "argument",
+        "text": "Build an argument"
+      }
+    ]
+  },
+  "rules": {
+    "what": "“What I need” is one thing, so “is” follows at once, without “it”.",
+    "who": "After “it was” and a person comes “who” or “that”.",
+    "that": "After “it was” and a place, a time or a reason comes “that”.",
+    "doe": "“Do”, “does” or “did” makes the verb stronger, and the verb has no ending.",
+    "inv": "“Never”, “rarely” or “not only” stands first, so the order is like in a question.",
+    "all": "“All I want” means “the only thing that I want”.",
+    "mood": "We only add what matters. The time of the verb stays the same."
+  },
+  "sort": [
+    {
+      "title": "Strong or normal?",
+      "baskets": [
+        "Strong",
+        "Normal"
+      ],
+      "hints": [
+        "The speaker points at one part of the sentence.",
+        "It is a simple sentence. Nothing is stronger than the rest."
+      ],
+      "items": [
+        {
+          "text": "What I miss is the sea.",
+          "basket": 0
+        },
+        {
+          "text": "It was Tom who helped.",
+          "basket": 0
+        },
+        {
+          "text": "I do like your hat!",
+          "basket": 0
+        },
+        {
+          "text": "All I want is a nap.",
+          "basket": 0
+        },
+        {
+          "text": "I miss the sea.",
+          "basket": 1
+        },
+        {
+          "text": "Tom helped me.",
+          "basket": 1
+        },
+        {
+          "text": "I like your hat.",
+          "basket": 1
+        },
+        {
+          "text": "I want to take a nap.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "What is important here?",
+      "baskets": [
+        "Who",
+        "When"
+      ],
+      "hints": [
+        "The person stands after “it was”.",
+        "The time stands after “it was”."
+      ],
+      "items": [
+        {
+          "text": "It was Anna who called on Monday.",
+          "basket": 0
+        },
+        {
+          "text": "It was my brother who came late.",
+          "basket": 0
+        },
+        {
+          "text": "It was the boss who left at six.",
+          "basket": 0
+        },
+        {
+          "text": "It was Jack who phoned last night.",
+          "basket": 0
+        },
+        {
+          "text": "It was on Monday that Anna called.",
+          "basket": 1
+        },
+        {
+          "text": "It was at midnight that he came.",
+          "basket": 1
+        },
+        {
+          "text": "It was at six that the boss left.",
+          "basket": 1
+        },
+        {
+          "text": "It was last night that Jack phoned.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Talk or a speech?",
+      "baskets": [
+        "Talking to a friend",
+        "A formal speech"
+      ],
+      "hints": [
+        "These are everyday ways to be clear.",
+        "“Never” or “rarely” at the beginning sounds formal."
+      ],
+      "items": [
+        {
+          "text": "The thing is, I'm broke.",
+          "basket": 0
+        },
+        {
+          "text": "What I mean is, it's too far.",
+          "basket": 0
+        },
+        {
+          "text": "I did tell you!",
+          "basket": 0
+        },
+        {
+          "text": "All I need is coffee.",
+          "basket": 0
+        },
+        {
+          "text": "Never have we been so proud.",
+          "basket": 1
+        },
+        {
+          "text": "Rarely do we get such a chance.",
+          "basket": 1
+        },
+        {
+          "text": "Not only did they help, they stayed.",
+          "basket": 1
+        },
+        {
+          "text": "Never before has this been done.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "_ I need is a good night's sleep.",
+        "answer": "What",
+        "rule": "what",
+        "wrong": [
+          {
+            "text": "That",
+            "rule": "what"
+          },
+          {
+            "text": "Which",
+            "rule": "what"
+          },
+          {
+            "text": "It",
+            "rule": "what"
+          }
+        ]
+      },
+      {
+        "text": "It was Emma _ found the keys.",
+        "answer": "who",
+        "rule": "who",
+        "wrong": [
+          {
+            "text": "which",
+            "rule": "who"
+          },
+          {
+            "text": "what",
+            "rule": "who"
+          },
+          {
+            "text": "whose",
+            "rule": "who"
+          }
+        ]
+      },
+      {
+        "text": "I _ love this song! Turn it up!",
+        "answer": "do",
+        "rule": "doe",
+        "wrong": [
+          {
+            "text": "am",
+            "rule": "doe"
+          },
+          {
+            "text": "does",
+            "rule": "doe"
+          },
+          {
+            "text": "have",
+            "rule": "doe"
+          }
+        ]
+      },
+      {
+        "text": "What I like about him _ his honesty.",
+        "answer": "is",
+        "rule": "what",
+        "wrong": [
+          {
+            "text": "it is",
+            "rule": "what"
+          },
+          {
+            "text": "are",
+            "rule": "what"
+          },
+          {
+            "text": "he is",
+            "rule": "what"
+          }
+        ]
+      },
+      {
+        "text": "It was in Paris _ they met.",
+        "answer": "that",
+        "rule": "that",
+        "wrong": [
+          {
+            "text": "where they",
+            "rule": "that"
+          },
+          {
+            "text": "which",
+            "rule": "that"
+          },
+          {
+            "text": "what",
+            "rule": "that"
+          }
+        ]
+      },
+      {
+        "text": "All I want _ a cup of tea.",
+        "answer": "is",
+        "rule": "all",
+        "wrong": [
+          {
+            "text": "it is",
+            "rule": "all"
+          },
+          {
+            "text": "are",
+            "rule": "all"
+          },
+          {
+            "text": "was be",
+            "rule": "all"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "You're wrong, she _ me yesterday.",
+        "answer": "did call",
+        "rule": "doe",
+        "wrong": [
+          {
+            "text": "did called",
+            "rule": "doe"
+          },
+          {
+            "text": "does called",
+            "rule": "doe"
+          },
+          {
+            "text": "do call",
+            "rule": "doe"
+          }
+        ]
+      },
+      {
+        "text": "_ surprised me most was the price.",
+        "answer": "What",
+        "rule": "what",
+        "wrong": [
+          {
+            "text": "That",
+            "rule": "what"
+          },
+          {
+            "text": "It",
+            "rule": "what"
+          },
+          {
+            "text": "Which",
+            "rule": "what"
+          }
+        ]
+      },
+      {
+        "text": "It wasn't the cost _ worried us, it was the time.",
+        "answer": "that",
+        "rule": "that",
+        "wrong": [
+          {
+            "text": "what",
+            "rule": "that"
+          },
+          {
+            "text": "who",
+            "rule": "that"
+          },
+          {
+            "text": "where",
+            "rule": "that"
+          }
+        ]
+      },
+      {
+        "text": "Never _ tasted anything so good.",
+        "answer": "have I",
+        "rule": "inv",
+        "wrong": [
+          {
+            "text": "I have",
+            "rule": "inv"
+          },
+          {
+            "text": "I had",
+            "rule": "inv"
+          },
+          {
+            "text": "had I ever",
+            "rule": "inv"
+          }
+        ]
+      },
+      {
+        "text": "What matters _ nobody was hurt.",
+        "answer": "is that",
+        "rule": "what",
+        "wrong": [
+          {
+            "text": "that",
+            "rule": "what"
+          },
+          {
+            "text": "it is that",
+            "rule": "what"
+          },
+          {
+            "text": "is what",
+            "rule": "what"
+          }
+        ]
+      },
+      {
+        "text": "The reason I'm late _ the snow.",
+        "answer": "is",
+        "rule": "what",
+        "wrong": [
+          {
+            "text": "it's",
+            "rule": "what"
+          },
+          {
+            "text": "because",
+            "rule": "what"
+          },
+          {
+            "text": "that",
+            "rule": "what"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "Rarely _ so many people at a lecture.",
+        "answer": "do we see",
+        "rule": "inv",
+        "wrong": [
+          {
+            "text": "we see",
+            "rule": "inv"
+          },
+          {
+            "text": "we do see",
+            "rule": "inv"
+          },
+          {
+            "text": "see we",
+            "rule": "inv"
+          }
+        ]
+      },
+      {
+        "text": "Not only _ my birthday, he also forgot his own.",
+        "answer": "did he forget",
+        "rule": "inv",
+        "wrong": [
+          {
+            "text": "he forgot",
+            "rule": "inv"
+          },
+          {
+            "text": "he did forget",
+            "rule": "inv"
+          },
+          {
+            "text": "forgot he",
+            "rule": "inv"
+          }
+        ]
+      },
+      {
+        "text": "It was not until Friday _ we heard the news.",
+        "answer": "that",
+        "rule": "that",
+        "wrong": [
+          {
+            "text": "when did",
+            "rule": "that"
+          },
+          {
+            "text": "what",
+            "rule": "that"
+          },
+          {
+            "text": "which",
+            "rule": "that"
+          }
+        ]
+      },
+      {
+        "text": "He _ a bit tired these days.",
+        "answer": "does seem",
+        "rule": "doe",
+        "wrong": [
+          {
+            "text": "does seems",
+            "rule": "doe"
+          },
+          {
+            "text": "do seem",
+            "rule": "doe"
+          },
+          {
+            "text": "is seem",
+            "rule": "doe"
+          }
+        ]
+      },
+      {
+        "text": "What I'm trying to say _ that we need more time.",
+        "answer": "is",
+        "rule": "what",
+        "wrong": [
+          {
+            "text": "it's",
+            "rule": "what"
+          },
+          {
+            "text": "are",
+            "rule": "what"
+          },
+          {
+            "text": "this",
+            "rule": "what"
+          }
+        ]
+      },
+      {
+        "text": "It was my grandmother _ taught me to cook, not my mother.",
+        "answer": "who",
+        "rule": "who",
+        "wrong": [
+          {
+            "text": "which",
+            "rule": "who"
+          },
+          {
+            "text": "what",
+            "rule": "who"
+          },
+          {
+            "text": "whom",
+            "rule": "who"
+          }
+        ]
+      }
+    ]
+  ],
+  "change": [
+    [
+      {
+        "task": "join",
+        "from": "I miss one thing. It is the sea.",
+        "to": [
+          "What I miss is the sea."
+        ],
+        "extra": [
+          "it",
+          "one"
+        ],
+        "rule": "what"
+      },
+      {
+        "task": "join",
+        "from": "Somebody helped me. It was Jack.",
+        "to": [
+          "It was Jack who helped me."
+        ],
+        "extra": [
+          "which",
+          "somebody"
+        ],
+        "rule": "who"
+      },
+      {
+        "task": "join",
+        "from": "I want only one thing. It is silence.",
+        "to": [
+          "All I want is silence."
+        ],
+        "extra": [
+          "only",
+          "it"
+        ],
+        "rule": "all"
+      },
+      {
+        "task": "join",
+        "from": "He said something strange. I liked that.",
+        "to": [
+          "What he said was strange, but I liked it."
+        ],
+        "extra": [
+          "that",
+          "something"
+        ],
+        "rule": "what"
+      }
+    ],
+    [
+      {
+        "task": "join",
+        "from": "They met somewhere. It was in Rome.",
+        "to": [
+          "It was in Rome that they met."
+        ],
+        "extra": [
+          "what",
+          "somewhere"
+        ],
+        "rule": "that"
+      },
+      {
+        "task": "join",
+        "from": "I don't understand one thing. Why did he leave?",
+        "to": [
+          "What I don't understand is why he left."
+        ],
+        "extra": [
+          "did",
+          "leave"
+        ],
+        "rule": "what"
+      },
+      {
+        "task": "join",
+        "from": "Something woke me up. It was the rain.",
+        "to": [
+          "It was the rain that woke me up."
+        ],
+        "extra": [
+          "what",
+          "something"
+        ],
+        "rule": "that"
+      },
+      {
+        "task": "join",
+        "from": "I have never felt so tired. (Never …)",
+        "to": [
+          "Never have I felt so tired."
+        ],
+        "extra": [
+          "did",
+          "feel"
+        ],
+        "rule": "inv"
+      }
+    ],
+    [
+      {
+        "task": "join",
+        "from": "We rarely get such a chance. (Rarely …)",
+        "to": [
+          "Rarely do we get such a chance."
+        ],
+        "extra": [
+          "are",
+          "got"
+        ],
+        "rule": "inv"
+      },
+      {
+        "task": "join",
+        "from": "One thing matters. You tried.",
+        "to": [
+          "What matters is that you tried."
+        ],
+        "extra": [
+          "it",
+          "one"
+        ],
+        "rule": "what"
+      },
+      {
+        "task": "join",
+        "from": "She didn't call on Monday. She called on Tuesday.",
+        "to": [
+          "It was on Tuesday that she called."
+        ],
+        "extra": [
+          "when",
+          "did"
+        ],
+        "rule": "that"
+      },
+      {
+        "task": "join",
+        "from": "He was late, and he was rude. (Not only …)",
+        "to": [
+          "Not only was he late, but he was rude too."
+        ],
+        "extra": [
+          "did",
+          "be"
+        ],
+        "rule": "inv"
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "What I need it is a vacation.",
+        "wrong": "it is",
+        "right": [
+          "is"
+        ],
+        "rule": "what"
+      },
+      {
+        "text": "It was my sister which told me.",
+        "wrong": "which",
+        "right": [
+          "who",
+          "that"
+        ],
+        "rule": "who"
+      },
+      {
+        "text": "I do understand you, believe me.",
+        "rule": "doe"
+      },
+      {
+        "text": "She does knows the answer.",
+        "wrong": "knows",
+        "right": [
+          "know"
+        ],
+        "rule": "doe"
+      },
+      {
+        "text": "All I want it is a quiet evening.",
+        "wrong": "want it",
+        "right": [
+          "want"
+        ],
+        "rule": "all"
+      }
+    ],
+    [
+      {
+        "text": "Never I have been so happy.",
+        "wrong": "I have",
+        "right": [
+          "have I"
+        ],
+        "rule": "inv"
+      },
+      {
+        "text": "It was in this house what he was born.",
+        "wrong": "what",
+        "right": [
+          "that"
+        ],
+        "rule": "that"
+      },
+      {
+        "text": "What I love about London is the parks.",
+        "rule": "what"
+      },
+      {
+        "text": "That I mean is that we should wait.",
+        "wrong": "That",
+        "right": [
+          "What"
+        ],
+        "rule": "what"
+      },
+      {
+        "text": "He did came to the party, I saw him.",
+        "wrong": "came",
+        "right": [
+          "come"
+        ],
+        "rule": "doe"
+      }
+    ],
+    [
+      {
+        "text": "Not only she sings, she also writes the songs.",
+        "wrong": "she sings",
+        "right": [
+          "does she sing"
+        ],
+        "rule": "inv"
+      },
+      {
+        "text": "It was because of the rain that we stayed.",
+        "rule": "that"
+      },
+      {
+        "text": "Rarely you find such good service.",
+        "wrong": "you find",
+        "right": [
+          "do you find"
+        ],
+        "rule": "inv"
+      },
+      {
+        "text": "The thing is, nobody told us.",
+        "rule": "what"
+      },
+      {
+        "text": "What we need are more time.",
+        "wrong": "are",
+        "right": [
+          "is"
+        ],
+        "rule": "what"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "The wrong person",
+        "options": [
+          "who",
+          "what",
+          "that",
+          "do",
+          "did",
+          "is"
+        ],
+        "lines": [
+          {
+            "text": "— You ate my yogurt! — It wasn't me _ ate it!",
+            "gaps": [
+              {
+                "answers": [
+                  "who",
+                  "that"
+                ],
+                "rule": "who"
+              }
+            ]
+          },
+          {
+            "text": "— Then who did? — _ I saw was Tom with a spoon.",
+            "gaps": [
+              {
+                "answers": [
+                  "What"
+                ],
+                "rule": "what"
+              }
+            ]
+          },
+          {
+            "text": "— Well, I _ write my name on it. — The thing _, Tom never reads.",
+            "gaps": [
+              {
+                "answers": [
+                  "did"
+                ],
+                "rule": "doe"
+              },
+              {
+                "answers": [
+                  "is"
+                ],
+                "rule": "what"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A weekend in the mountains",
+        "options": [
+          "who",
+          "what",
+          "that",
+          "do",
+          "all",
+          "is"
+        ],
+        "lines": [
+          {
+            "text": "_ I love about the mountains _ the silence.",
+            "gaps": [
+              {
+                "answers": [
+                  "What"
+                ],
+                "rule": "what"
+              },
+              {
+                "answers": [
+                  "is"
+                ],
+                "rule": "what"
+              }
+            ]
+          },
+          {
+            "text": "It was here _ I learned to ski. And it was my grandfather _ taught me.",
+            "gaps": [
+              {
+                "answers": [
+                  "that"
+                ],
+                "rule": "that"
+              },
+              {
+                "answers": [
+                  "who",
+                  "that"
+                ],
+                "rule": "who"
+              }
+            ]
+          },
+          {
+            "text": "I _ miss him. _ I have is an old photo of us in the snow.",
+            "gaps": [
+              {
+                "answers": [
+                  "do"
+                ],
+                "rule": "doe"
+              },
+              {
+                "answers": [
+                  "All",
+                  "What"
+                ],
+                "rule": "all"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A complaint",
+        "options": [
+          "who",
+          "what",
+          "that",
+          "do",
+          "did",
+          "is",
+          "have"
+        ],
+        "lines": [
+          {
+            "text": "— I'm sorry, but we never received your form. — I _ send it! It was on Monday _ I sent it.",
+            "gaps": [
+              {
+                "answers": [
+                  "did"
+                ],
+                "rule": "doe"
+              },
+              {
+                "answers": [
+                  "that"
+                ],
+                "rule": "that"
+              }
+            ]
+          },
+          {
+            "text": "— Maybe it got lost. — _ I don't understand is why nobody called me.",
+            "gaps": [
+              {
+                "answers": [
+                  "What"
+                ],
+                "rule": "what"
+              }
+            ]
+          },
+          {
+            "text": "— You're right. What I can do _ check it with my colleague now.",
+            "gaps": [
+              {
+                "answers": [
+                  "is"
+                ],
+                "rule": "what"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Thank you speech",
+        "options": [
+          "who",
+          "what",
+          "that",
+          "do",
+          "have",
+          "all"
+        ],
+        "lines": [
+          {
+            "text": "Never _ I seen so many friends in one room.",
+            "gaps": [
+              {
+                "answers": [
+                  "have"
+                ],
+                "rule": "inv"
+              }
+            ]
+          },
+          {
+            "text": "It was Anna _ had the idea for this evening, and it was Jack _ did the cooking.",
+            "gaps": [
+              {
+                "answers": [
+                  "who",
+                  "that"
+                ],
+                "rule": "who"
+              },
+              {
+                "answers": [
+                  "who",
+                  "that"
+                ],
+                "rule": "who"
+              }
+            ]
+          },
+          {
+            "text": "_ I want to say is very simple. Thank you. _ I can promise is that I won't sing.",
+            "gaps": [
+              {
+                "answers": [
+                  "What",
+                  "All"
+                ],
+                "rule": "what"
+              },
+              {
+                "answers": [
+                  "All",
+                  "What"
+                ],
+                "rule": "all"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "What makes a good teacher?",
+        "options": [
+          "who",
+          "what",
+          "that",
+          "do",
+          "does",
+          "is",
+          "it"
+        ],
+        "lines": [
+          {
+            "text": "People often say that a good teacher knows everything. I _ think that knowledge matters. But _ students remember is something else.",
+            "gaps": [
+              {
+                "answers": [
+                  "do"
+                ],
+                "rule": "doe"
+              },
+              {
+                "answers": [
+                  "what"
+                ],
+                "rule": "what"
+              }
+            ]
+          },
+          {
+            "text": "It is the teachers _ listened that we never forget.",
+            "gaps": [
+              {
+                "answers": [
+                  "who",
+                  "that"
+                ],
+                "rule": "who"
+              }
+            ]
+          },
+          {
+            "text": "Rarely _ we remember a single lesson. What stays with us _ the feeling that someone believed in us.",
+            "gaps": [
+              {
+                "answers": [
+                  "do"
+                ],
+                "rule": "inv"
+              },
+              {
+                "answers": [
+                  "is"
+                ],
+                "rule": "what"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The storm",
+        "options": [
+          "who",
+          "what",
+          "that",
+          "did",
+          "had",
+          "was",
+          "is"
+        ],
+        "lines": [
+          {
+            "text": "It was at three in the morning _ the lights went out.",
+            "gaps": [
+              {
+                "answers": [
+                  "that"
+                ],
+                "rule": "that"
+              }
+            ]
+          },
+          {
+            "text": "Never _ we heard such wind. Not only _ it break two trees, it also took the roof off the garage.",
+            "gaps": [
+              {
+                "answers": [
+                  "had"
+                ],
+                "rule": "inv"
+              },
+              {
+                "answers": [
+                  "did"
+                ],
+                "rule": "inv"
+              }
+            ]
+          },
+          {
+            "text": "_ saved us was the old cellar. It _ cold and dark, but we were safe.",
+            "gaps": [
+              {
+                "answers": [
+                  "What"
+                ],
+                "rule": "what"
+              },
+              {
+                "answers": [
+                  "was"
+                ],
+                "rule": "mood"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

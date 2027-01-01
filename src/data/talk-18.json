@@ -1,0 +1,238 @@
+[
+  {
+    "id": "6815",
+    "items": [
+      {
+        "english": "I'm calling about",
+        "ukrainian": "телефоную щодо",
+        "tip": "Після about — тема: my order, the ad.",
+        "meaning": "This is the reason for my call.",
+        "wrongMeanings": [
+          "I call you many times.",
+          "I'm shouting about something."
+        ],
+        "choice": {
+          "situation": "You ordered a table online, but it hasn't arrived. You phone the store.",
+          "line": "Good morning, how can I help you?",
+          "reply": "Hi, I'm calling about my order. It hasn't arrived.",
+          "wrongReplies": [
+            "I'd appreciate it if you were a table.",
+            "Could you look into my eyes?"
+          ]
+        },
+        "talks": [
+          {
+            "line": "City Dental, good morning.",
+            "reply": "Hello, I'm calling about my appointment on Friday."
+          },
+          {
+            "line": "Customer service, Anna speaking.",
+            "reply": "Hi, I'm calling about a bill I got today.",
+            "ukrainian": "Добрий день, телефоную щодо рахунку, який сьогодні отримав."
+          },
+          {
+            "line": "Hello? Who's this?",
+            "reply": "Hi, my name is Jack. I'm calling about the room for rent."
+          },
+          {
+            "line": "How can I help?",
+            "reply": "I'm calling about the job ad on your website."
+          }
+        ]
+      },
+      {
+        "english": "Could you look into",
+        "ukrainian": "чи не могли б ви з'ясувати",
+        "meaning": "Please find out what happened.",
+        "wrongMeanings": [
+          "Please look through the window.",
+          "Please look after it."
+        ],
+        "choice": {
+          "situation": "You paid twice for the same ticket. The clerk doesn't know why.",
+          "line": "That's strange. I can't see the reason here.",
+          "reply": "Could you look into it and call me back?",
+          "wrongReplies": [
+            "I'm calling about the weather.",
+            "I'd appreciate it if you paid three times."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Your package seems to be lost.",
+            "reply": "Could you look into it, please?"
+          },
+          {
+            "line": "The system shows no payment from you.",
+            "reply": "That can't be right. Could you look into this today?",
+            "ukrainian": "Цього не може бути. Чи не могли б ви з'ясувати це сьогодні?"
+          },
+          {
+            "line": "The heating should be working.",
+            "reply": "It isn't. Could you look into the problem?"
+          },
+          {
+            "line": "We don't know why your flight was changed.",
+            "reply": "Could you look into that for me?"
+          }
+        ]
+      },
+      {
+        "english": "I'd appreciate it if",
+        "ukrainian": "я був би вдячний, якби",
+        "tip": "Після if — дієслово в минулому: if you called.",
+        "meaning": "It's a polite way to ask somebody to do something.",
+        "wrongMeanings": [
+          "I like it when I'm alone.",
+          "I'll say thank you only if I win."
+        ],
+        "choice": {
+          "situation": "Your neighbor plays loud music at night. You want to ask politely.",
+          "line": "Oh, hi! Is something wrong?",
+          "reply": "Well, I'd appreciate it if you turned the music down after ten.",
+          "wrongReplies": [
+            "I'm calling about you. Hello!",
+            "Could you look into my apartment at night?"
+          ]
+        },
+        "talks": [
+          {
+            "line": "I'll send you the documents next week.",
+            "reply": "I'd appreciate it if you sent them today."
+          },
+          {
+            "line": "Do you need anything else from us?",
+            "reply": "Yes, I'd appreciate it if you could confirm by email.",
+            "ukrainian": "Так, я був би вдячний, якби ви підтвердили листом."
+          },
+          {
+            "line": "Sorry, I'm a bit late again.",
+            "reply": "I'd appreciate it if you called next time."
+          },
+          {
+            "line": "Can I tell the others?",
+            "reply": "I'd appreciate it if you didn't."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6816",
+    "items": [
+      {
+        "english": "Is there any way",
+        "ukrainian": "чи є якась можливість",
+        "meaning": "Is it possible? I know that it may be difficult.",
+        "wrongMeanings": [
+          "Is there a road here?",
+          "Which way is shorter?"
+        ],
+        "choice": {
+          "situation": "Your appointment is in three weeks, but you need help sooner.",
+          "line": "The next free time is on the 28th.",
+          "reply": "Is there any way I could come earlier?",
+          "wrongReplies": [
+            "I was told that today is Monday.",
+            "Can I speak to my dog about it?"
+          ]
+        },
+        "talks": [
+          {
+            "line": "The train is fully booked.",
+            "reply": "Is there any way to get a seat?"
+          },
+          {
+            "line": "We close in five minutes.",
+            "reply": "Is there any way you could help me quickly?",
+            "ukrainian": "Чи є якась можливість швидко мені допомогти?"
+          },
+          {
+            "line": "Refunds take fourteen days.",
+            "reply": "Is there any way to speed it up?"
+          },
+          {
+            "line": "The kitchen is already closed.",
+            "reply": "Is there any way we could get a sandwich?"
+          }
+        ]
+      },
+      {
+        "english": "I was told that",
+        "ukrainian": "мені сказали (що…)",
+        "tip": "Не звинувачує співрозмовника: хтось інший це сказав.",
+        "meaning": "Someone said this to me before.",
+        "wrongMeanings": [
+          "I told everybody about it.",
+          "It is an old story."
+        ],
+        "choice": {
+          "situation": "On the phone they promised that the repair was free. Now the man at the counter wants money.",
+          "line": "That'll be fifty dollars, please.",
+          "reply": "But I was told that the repair was free.",
+          "wrongReplies": [
+            "Is there any way I could pay more?",
+            "Can I speak to my sister? She loves repairs."
+          ]
+        },
+        "talks": [
+          {
+            "line": "The office is closed on Fridays.",
+            "reply": "Really? I was told that it was open until five."
+          },
+          {
+            "line": "You need an appointment for this.",
+            "reply": "I was told that I could just come in.",
+            "ukrainian": "Мені сказали, що можна просто прийти."
+          },
+          {
+            "line": "This ticket isn't valid on buses.",
+            "reply": "But I was told that it was!"
+          },
+          {
+            "line": "Breakfast isn't included.",
+            "reply": "That's odd. I was told that it was part of the price."
+          }
+        ]
+      },
+      {
+        "english": "Can I speak to",
+        "ukrainian": "можна поговорити з",
+        "tip": "Could I speak to — ще ввічливіше.",
+        "meaning": "I want to talk with this person.",
+        "wrongMeanings": [
+          "Do I speak well?",
+          "Am I allowed to speak here?"
+        ],
+        "choice": {
+          "situation": "The clerk can't solve your problem. You want to talk to someone who can.",
+          "line": "I'm sorry, I can't change that.",
+          "reply": "I understand. Can I speak to the manager, please?",
+          "wrongReplies": [
+            "I was told that I'm the manager. Goodbye.",
+            "Is there any way you can't change it again?"
+          ]
+        },
+        "talks": [
+          {
+            "line": "Green Travel, good afternoon.",
+            "reply": "Hello. Can I speak to Ms. Brown, please?"
+          },
+          {
+            "line": "There's nothing I can do.",
+            "reply": "Then can I speak to someone who can help?",
+            "ukrainian": "Тоді можна поговорити з кимось, хто може допомогти?"
+          },
+          {
+            "line": "Dr. Lee is with a patient now.",
+            "reply": "OK. Can I speak to a nurse instead?"
+          },
+          {
+            "line": "Hello, Anna's phone.",
+            "reply": "Hi, it's Tom. Can I speak to Anna?"
+          }
+        ]
+      }
+    ]
+  }
+]

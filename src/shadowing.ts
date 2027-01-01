@@ -48,3 +48,7 @@ export const stretch = ({ starts, length }: WordTimes, newLength: number): WordT
   starts: starts.map(start => (start * newLength) / length),
   length: newLength,
 });
+
+/** Where the text is from. Our own texts have no source, so that nobody takes the people and numbers in them for real. */
+export const getSourceLine = ({ source }: { source?: string }, isEasy: boolean): string =>
+  source ? `${isEasy ? 'Adapted from' : 'From'} ${source}` : 'Written for Daily Lingo';

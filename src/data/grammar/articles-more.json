@@ -1,0 +1,978 @@
+{
+  "id": "articles-more",
+  "title": "Harder articles – the rich, go to school, the Alps",
+  "group": "Precise words",
+  "example": "She goes to school. The school is new.",
+  "keywords": "a an the zero article geography names institutions uncountable артикль назви без артикля",
+  "badge": [
+    "the",
+    "–"
+  ],
+  "explanation": {
+    "gist": "You know the basics. Here are the places where Ukrainian speakers still lose points: names, institutions, ideas and groups.",
+    "same": {
+      "ukrainian": "Життя там важке. Життя художника цікаве.",
+      "english": "Life is hard there. {The} life of an artist is interesting."
+    },
+    "path": [
+      {
+        "when": "An idea in general",
+        "word": "nothing",
+        "example": "Freedom is important."
+      },
+      {
+        "when": "The same idea, but we say whose or which",
+        "word": "the",
+        "example": "The freedom of the press is important."
+      },
+      {
+        "when": "A group of people",
+        "word": "the",
+        "example": "The rich should pay more."
+      },
+      {
+        "when": "What the place is for",
+        "word": "nothing",
+        "example": "He is in prison. She goes to church."
+      }
+    ],
+    "uses": [
+      {
+        "title": "Names with “the”",
+        "examples": [
+          "Rivers, seas and groups of mountains: the Thames, the Black Sea, the Alps.",
+          "Countries that are plural or have “kingdom” or “states”: the Netherlands, the United Kingdom."
+        ]
+      },
+      {
+        "title": "Names without it",
+        "examples": [
+          "One mountain or lake: Mount Everest, Lake Como.",
+          "Streets and most countries: Oxford Street, France."
+        ]
+      },
+      {
+        "title": "School, college, prison, church, bed",
+        "examples": [
+          "He's in college. (He studies there.)",
+          "I'll meet you at the college. (the building)"
+        ]
+      },
+      {
+        "title": "You cannot count them",
+        "examples": [
+          "advice, information, news, research, progress, furniture",
+          "Give me some advice. That's great news."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "A piece of",
+        "text": "If you need one: a piece of advice, a piece of news, a piece of furniture."
+      },
+      {
+        "title": "What kind of",
+        "text": "With a description an idea can take “a”: a good knowledge of French, a great help."
+      },
+      {
+        "title": "So many per one",
+        "text": "“A” also means “each”: twice a week, two dollars a kilo."
+      },
+      {
+        "title": "The same",
+        "text": "“Same” always takes “the”: We have the same problem."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "He gave me a good advice.",
+        "right": "He gave me good advice.",
+        "why": "You can't count “advice”."
+      },
+      {
+        "wrong": "The life is short.",
+        "right": "Life is short.",
+        "why": "It is about life in general."
+      },
+      {
+        "wrong": "We swam in Black Sea.",
+        "right": "We swam in the Black Sea.",
+        "why": "Seas take “the”."
+      }
+    ],
+    "links": [
+      {
+        "topic": "articles",
+        "text": "a, an, the"
+      },
+      {
+        "topic": "quantity",
+        "text": "how much, how many"
+      }
+    ]
+  },
+  "rules": {
+    "general": "It is about the idea in general, so no article.",
+    "of": "We say which one or whose it is, so “the”.",
+    "group": "“The” and an adjective mean all such people: the rich, the young.",
+    "uncount": "You cannot count it, so no “a”: advice, information, news, research.",
+    "sea": "Seas, rivers, oceans and groups of mountains take “the”.",
+    "single": "One mountain, one lake, a street and a city take no article.",
+    "country": "Most countries take no article.",
+    "plural": "Countries that are plural or have “kingdom” or “states” take “the”.",
+    "use": "Somebody is there for the reason the place exists, so no article: in school, in prison, to church.",
+    "building": "It is only the building, so “the”.",
+    "per": "“A” means “each” here: twice a week.",
+    "same": "“Same” always takes “the”.",
+    "kind": "We describe what kind it is, so “a” is right."
+  },
+  "sort": [
+    {
+      "title": "Names: “the” or nothing?",
+      "baskets": [
+        "the",
+        "nothing"
+      ],
+      "hints": [
+        "Seas, rivers, groups of mountains, and countries like “the Netherlands”.",
+        "One mountain or lake, streets, cities and most countries."
+      ],
+      "items": [
+        {
+          "text": "_ Alps",
+          "basket": 0
+        },
+        {
+          "text": "_ Thames",
+          "basket": 0
+        },
+        {
+          "text": "_ Netherlands",
+          "basket": 0
+        },
+        {
+          "text": "_ Pacific Ocean",
+          "basket": 0
+        },
+        {
+          "text": "_ Lake Como",
+          "basket": 1
+        },
+        {
+          "text": "_ Mount Everest",
+          "basket": 1
+        },
+        {
+          "text": "_ Fifth Avenue",
+          "basket": 1
+        },
+        {
+          "text": "_ Italy",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Can you say “a” or “an”?",
+      "baskets": [
+        "Yes",
+        "No"
+      ],
+      "hints": [
+        "You can count it: one idea, two ideas.",
+        "You can't count it. Say “some” or “a piece of”."
+      ],
+      "items": [
+        {
+          "text": "suggestion",
+          "basket": 0
+        },
+        {
+          "text": "fact",
+          "basket": 0
+        },
+        {
+          "text": "job",
+          "basket": 0
+        },
+        {
+          "text": "journey",
+          "basket": 0
+        },
+        {
+          "text": "advice",
+          "basket": 1
+        },
+        {
+          "text": "information",
+          "basket": 1
+        },
+        {
+          "text": "work",
+          "basket": 1
+        },
+        {
+          "text": "research",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "In general or this one?",
+      "baskets": [
+        "In general",
+        "This one"
+      ],
+      "hints": [
+        "No article: it is about all of it.",
+        "“The”: we say which one."
+      ],
+      "items": [
+        {
+          "text": "Music helps me relax.",
+          "basket": 0
+        },
+        {
+          "text": "Education should be free.",
+          "basket": 0
+        },
+        {
+          "text": "Life is full of surprises.",
+          "basket": 0
+        },
+        {
+          "text": "Nature needs our help.",
+          "basket": 0
+        },
+        {
+          "text": "The music in that film was great.",
+          "basket": 1
+        },
+        {
+          "text": "The education I got was free.",
+          "basket": 1
+        },
+        {
+          "text": "The life of a nurse isn't easy.",
+          "basket": 1
+        },
+        {
+          "text": "The nature of the problem is clear.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "I think that _ love is more important than money.",
+        "answer": "nothing",
+        "rule": "general",
+        "wrong": [
+          {
+            "text": "the",
+            "rule": "general"
+          },
+          {
+            "text": "a",
+            "rule": "general"
+          }
+        ]
+      },
+      {
+        "text": "Can I give you _ advice?",
+        "answer": "some",
+        "rule": "uncount",
+        "wrong": [
+          {
+            "text": "an",
+            "rule": "uncount"
+          },
+          {
+            "text": "many",
+            "rule": "uncount"
+          },
+          {
+            "text": "few",
+            "rule": "uncount"
+          }
+        ]
+      },
+      {
+        "text": "They went skiing in _ Alps.",
+        "answer": "the",
+        "rule": "sea",
+        "wrong": [
+          {
+            "text": "nothing",
+            "rule": "sea"
+          },
+          {
+            "text": "a",
+            "rule": "sea"
+          }
+        ]
+      },
+      {
+        "text": "Our kids go to _ school by bus.",
+        "answer": "nothing",
+        "rule": "use",
+        "wrong": [
+          {
+            "text": "the",
+            "rule": "use"
+          },
+          {
+            "text": "a",
+            "rule": "use"
+          }
+        ]
+      },
+      {
+        "text": "I go to the gym three times _ week.",
+        "answer": "a",
+        "rule": "per",
+        "wrong": [
+          {
+            "text": "the",
+            "rule": "per"
+          },
+          {
+            "text": "nothing",
+            "rule": "per"
+          },
+          {
+            "text": "in",
+            "rule": "per"
+          }
+        ]
+      },
+      {
+        "text": "We were born on _ same day.",
+        "answer": "the",
+        "rule": "same",
+        "wrong": [
+          {
+            "text": "nothing",
+            "rule": "same"
+          },
+          {
+            "text": "a",
+            "rule": "same"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "_ unemployed need better support.",
+        "answer": "The",
+        "rule": "group",
+        "wrong": [
+          {
+            "text": "nothing",
+            "rule": "group"
+          },
+          {
+            "text": "An",
+            "rule": "group"
+          }
+        ]
+      },
+      {
+        "text": "Amsterdam is the capital of _ Netherlands.",
+        "answer": "the",
+        "rule": "plural",
+        "wrong": [
+          {
+            "text": "nothing",
+            "rule": "plural"
+          },
+          {
+            "text": "a",
+            "rule": "plural"
+          }
+        ]
+      },
+      {
+        "text": "He spent two years in _ prison for stealing cars.",
+        "answer": "nothing",
+        "rule": "use",
+        "wrong": [
+          {
+            "text": "the",
+            "rule": "use"
+          },
+          {
+            "text": "a",
+            "rule": "use"
+          }
+        ]
+      },
+      {
+        "text": "That is _ great news!",
+        "answer": "nothing",
+        "rule": "uncount",
+        "wrong": [
+          {
+            "text": "a",
+            "rule": "uncount"
+          },
+          {
+            "text": "the",
+            "rule": "uncount"
+          }
+        ]
+      },
+      {
+        "text": "_ history of this town goes back to Roman times.",
+        "answer": "The",
+        "rule": "of",
+        "wrong": [
+          {
+            "text": "nothing",
+            "rule": "of"
+          },
+          {
+            "text": "A",
+            "rule": "of"
+          }
+        ]
+      },
+      {
+        "text": "The hotel is right on _ Lake Como.",
+        "answer": "nothing",
+        "rule": "single",
+        "wrong": [
+          {
+            "text": "the",
+            "rule": "single"
+          },
+          {
+            "text": "a",
+            "rule": "single"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "Thank you! You've been _ great help.",
+        "answer": "a",
+        "rule": "kind",
+        "wrong": [
+          {
+            "text": "nothing",
+            "rule": "kind"
+          },
+          {
+            "text": "the",
+            "rule": "kind"
+          }
+        ]
+      },
+      {
+        "text": "Our kids' classes are online this week because workers are repairing _ school.",
+        "answer": "the",
+        "rule": "building",
+        "wrong": [
+          {
+            "text": "nothing",
+            "rule": "building"
+          },
+          {
+            "text": "a",
+            "rule": "building"
+          }
+        ]
+      },
+      {
+        "text": "We did _ research before we bought the car.",
+        "answer": "nothing",
+        "rule": "uncount",
+        "wrong": [
+          {
+            "text": "a",
+            "rule": "uncount"
+          },
+          {
+            "text": "many",
+            "rule": "uncount"
+          }
+        ]
+      },
+      {
+        "text": "These days _ technology changes faster than we do.",
+        "answer": "nothing",
+        "rule": "general",
+        "wrong": [
+          {
+            "text": "The",
+            "rule": "general"
+          },
+          {
+            "text": "A",
+            "rule": "general"
+          }
+        ]
+      },
+      {
+        "text": "The ship crossed _ Atlantic in six days.",
+        "answer": "the",
+        "rule": "sea",
+        "wrong": [
+          {
+            "text": "nothing",
+            "rule": "sea"
+          },
+          {
+            "text": "an",
+            "rule": "sea"
+          }
+        ]
+      },
+      {
+        "text": "_ music they played at the wedding was awful.",
+        "answer": "The",
+        "rule": "of",
+        "wrong": [
+          {
+            "text": "nothing",
+            "rule": "of"
+          },
+          {
+            "text": "A",
+            "rule": "of"
+          }
+        ]
+      }
+    ]
+  ],
+  "find": [
+    [
+      {
+        "text": "We sailed down Thames on Sunday.",
+        "word": "the",
+        "before": "Thames",
+        "rule": "sea"
+      },
+      {
+        "text": "They gave us useful information.",
+        "rule": "uncount"
+      },
+      {
+        "text": "We have same car as you.",
+        "word": "the",
+        "before": "same",
+        "rule": "same"
+      },
+      {
+        "text": "My son is in college now.",
+        "rule": "use"
+      },
+      {
+        "text": "He calls his mother once week.",
+        "word": "a",
+        "before": "week",
+        "rule": "per"
+      }
+    ],
+    [
+      {
+        "text": "Life in the country is quiet.",
+        "rule": "general"
+      },
+      {
+        "text": "The government wants to help poor.",
+        "word": "the",
+        "before": "poor",
+        "rule": "group"
+      },
+      {
+        "text": "She was born in United States.",
+        "word": "the",
+        "before": "United",
+        "rule": "plural"
+      },
+      {
+        "text": "We climbed Mount Everest on a computer.",
+        "rule": "single"
+      },
+      {
+        "text": "I loved food at that little hotel.",
+        "word": "the",
+        "before": "food",
+        "rule": "of"
+      }
+    ],
+    [
+      {
+        "text": "Young often see the world differently.",
+        "word": "The",
+        "before": "Young",
+        "rule": "group"
+      },
+      {
+        "text": "Progress takes time.",
+        "rule": "general"
+      },
+      {
+        "text": "We had great time at the beach.",
+        "word": "a",
+        "before": "great",
+        "rule": "kind"
+      },
+      {
+        "text": "Anna is from Italy, and her husband is from France.",
+        "rule": "country"
+      },
+      {
+        "text": "The taxi stopped in front of church on the corner.",
+        "word": "the",
+        "before": "church",
+        "rule": "building"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "A postcard",
+        "options": [
+          "a",
+          "the",
+          "nothing"
+        ],
+        "lines": [
+          {
+            "text": "Dear Tom, greetings from Rome, where _ life is good!",
+            "gaps": [
+              {
+                "answers": [
+                  "nothing"
+                ],
+                "rule": "general"
+              }
+            ]
+          },
+          {
+            "text": "Tomorrow we're going to _ Mediterranean Sea, and on Friday to _ Lake Como.",
+            "gaps": [
+              {
+                "answers": [
+                  "the"
+                ],
+                "rule": "sea"
+              },
+              {
+                "answers": [
+                  "nothing"
+                ],
+                "rule": "single"
+              }
+            ]
+          },
+          {
+            "text": "We eat ice cream twice _ day. Emma",
+            "gaps": [
+              {
+                "answers": [
+                  "a"
+                ],
+                "rule": "per"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "New job",
+        "options": [
+          "a",
+          "the",
+          "nothing"
+        ],
+        "lines": [
+          {
+            "text": "My sister works with _ homeless in London.",
+            "gaps": [
+              {
+                "answers": [
+                  "the"
+                ],
+                "rule": "group"
+              }
+            ]
+          },
+          {
+            "text": "She says that _ patience is the most important thing in her job.",
+            "gaps": [
+              {
+                "answers": [
+                  "nothing"
+                ],
+                "rule": "general"
+              }
+            ]
+          },
+          {
+            "text": "She finished _ college last year and found this job in _ same month.",
+            "gaps": [
+              {
+                "answers": [
+                  "nothing"
+                ],
+                "rule": "use"
+              },
+              {
+                "answers": [
+                  "the"
+                ],
+                "rule": "same"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Moving to another country",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "nothing"
+        ],
+        "lines": [
+          {
+            "text": "When we moved to _ United Kingdom, everyone gave us _ advice.",
+            "gaps": [
+              {
+                "answers": [
+                  "the"
+                ],
+                "rule": "plural"
+              },
+              {
+                "answers": [
+                  "nothing"
+                ],
+                "rule": "uncount"
+              }
+            ]
+          },
+          {
+            "text": "“You need _ patience,” said one friend. She was right.",
+            "gaps": [
+              {
+                "answers": [
+                  "nothing"
+                ],
+                "rule": "general"
+              }
+            ]
+          },
+          {
+            "text": "We called our parents twice _ week, and they always asked about the weather.",
+            "gaps": [
+              {
+                "answers": [
+                  "a"
+                ],
+                "rule": "per"
+              }
+            ]
+          },
+          {
+            "text": "We still miss _ food that my grandmother makes.",
+            "gaps": [
+              {
+                "answers": [
+                  "the"
+                ],
+                "rule": "of"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A river trip",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "nothing"
+        ],
+        "lines": [
+          {
+            "text": "_ Danube flows through ten countries, more than any other river.",
+            "gaps": [
+              {
+                "answers": [
+                  "The"
+                ],
+                "rule": "sea"
+              }
+            ]
+          },
+          {
+            "text": "We began in _ Germany and ended at _ Black Sea.",
+            "gaps": [
+              {
+                "answers": [
+                  "nothing"
+                ],
+                "rule": "country"
+              },
+              {
+                "answers": [
+                  "the"
+                ],
+                "rule": "sea"
+              }
+            ]
+          },
+          {
+            "text": "The guide had _ wonderful sense of humor and loved _ history, and the evenings on the boat were never boring.",
+            "gaps": [
+              {
+                "answers": [
+                  "a"
+                ],
+                "rule": "kind"
+              },
+              {
+                "answers": [
+                  "nothing"
+                ],
+                "rule": "general"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "An opinion",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "nothing"
+        ],
+        "lines": [
+          {
+            "text": "Some people say that _ education should prepare us for work. I only partly agree.",
+            "gaps": [
+              {
+                "answers": [
+                  "nothing"
+                ],
+                "rule": "general"
+              }
+            ]
+          },
+          {
+            "text": "_ education I received taught me to ask questions, and that has helped me in every job.",
+            "gaps": [
+              {
+                "answers": [
+                  "The"
+                ],
+                "rule": "of"
+              }
+            ]
+          },
+          {
+            "text": "Of course _ young need practical skills. But _ curiosity is what keeps us learning.",
+            "gaps": [
+              {
+                "answers": [
+                  "the"
+                ],
+                "rule": "group"
+              },
+              {
+                "answers": [
+                  "nothing"
+                ],
+                "rule": "general"
+              }
+            ]
+          },
+          {
+            "text": "A school that forgets this does only half of its job.",
+            "gaps": []
+          }
+        ]
+      },
+      {
+        "title": "News from the lab",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "nothing"
+        ],
+        "lines": [
+          {
+            "text": "Scientists in _ Netherlands have made _ real progress in the fight against plastic.",
+            "gaps": [
+              {
+                "answers": [
+                  "the"
+                ],
+                "rule": "plural"
+              },
+              {
+                "answers": [
+                  "nothing"
+                ],
+                "rule": "uncount"
+              }
+            ]
+          },
+          {
+            "text": "Their new material looks like _ plastic but disappears in the sea after _ short time.",
+            "gaps": [
+              {
+                "answers": [
+                  "nothing"
+                ],
+                "rule": "general"
+              },
+              {
+                "answers": [
+                  "a"
+                ],
+                "rule": "kind"
+              }
+            ]
+          },
+          {
+            "text": "_ future of this idea depends on its price: today it costs forty dollars _ kilo.",
+            "gaps": [
+              {
+                "answers": [
+                  "The"
+                ],
+                "rule": "of"
+              },
+              {
+                "answers": [
+                  "a"
+                ],
+                "rule": "per"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

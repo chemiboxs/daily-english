@@ -1,0 +1,1214 @@
+{
+  "id": "reporting-verbs",
+  "title": "Reporting verbs – offered, admitted, warned",
+  "group": "Passive and reporting",
+  "example": "She offered to help. He admitted lying.",
+  "keywords": "suggest recommend apologize accuse deny promise refuse reported speech непряма мова дієслова",
+  "badge": [
+    "offered",
+    "denied"
+  ],
+  "explanation": {
+    "gist": "Instead of “said” and “told” we use a verb that already shows what the person wanted.",
+    "same": {
+      "ukrainian": "Він порадив мені відпочити.",
+      "english": "He [advised] me {to rest}."
+    },
+    "path": [
+      {
+        "when": "“I'll help you.”",
+        "word": "offer to do",
+        "example": "She offered to help."
+      },
+      {
+        "when": "“You should rest.”",
+        "word": "advise somebody to do",
+        "example": "He advised me to rest."
+      },
+      {
+        "when": "“Let's eat out.”",
+        "word": "suggest doing",
+        "example": "Anna suggested eating out."
+      },
+      {
+        "when": "“I'm sorry I'm late.”",
+        "word": "apologize for doing",
+        "example": "Tom apologized for being late."
+      }
+    ],
+    "uses": [
+      {
+        "title": "Verb and “to”",
+        "examples": [
+          "They agreed to wait.",
+          "He refused to answer."
+        ]
+      },
+      {
+        "title": "Verb, a person and “to”",
+        "examples": [
+          "She reminded me to lock the door.",
+          "They warned us not to swim there."
+        ]
+      },
+      {
+        "title": "Verb and -ing",
+        "examples": [
+          "He admitted breaking the window.",
+          "She denied taking the money."
+        ]
+      },
+      {
+        "title": "Verb, a preposition and -ing",
+        "examples": [
+          "They blamed me for losing the key.",
+          "He insisted on paying."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "Suggest",
+        "text": "Never “suggested me to go”. Say “suggested going” or “suggested that we go”."
+      },
+      {
+        "title": "That",
+        "text": "Many of them can also take “that”: She admitted that she was wrong. He promised that he would come."
+      },
+      {
+        "title": "Not",
+        "text": "It stands before “to” or -ing: He promised not to tell anyone. She apologized for not calling."
+      },
+      {
+        "title": "Explain",
+        "text": "Explain something TO somebody: She explained the rules to us."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "She suggested me to see a doctor.",
+        "right": "She suggested seeing a doctor.",
+        "why": "After “suggest” stands -ing or “that”, never a person and “to”."
+      },
+      {
+        "wrong": "He apologized for be late.",
+        "right": "He apologized for being late.",
+        "why": "After “for” comes -ing."
+      },
+      {
+        "wrong": "They accused him to lie.",
+        "right": "They accused him of lying.",
+        "why": "It is “accuse somebody of”."
+      }
+    ],
+    "links": [
+      {
+        "topic": "reported-speech",
+        "text": "She said she was tired"
+      },
+      {
+        "topic": "ing-or-to",
+        "text": "Stop doing or stop to do?"
+      },
+      {
+        "section": "prepositions",
+        "text": "Words that need a preposition"
+      }
+    ]
+  },
+  "rules": {
+    "to": "After “offer”, “agree”, “refuse”, “promise” and “threaten” comes “to”.",
+    "person": "After “advise”, “warn”, “remind”, “encourage”, “persuade” and “invite” stand a person and “to”.",
+    "ing": "After “admit”, “deny”, “suggest” and “recommend” comes -ing.",
+    "prep": "These verbs have their own preposition, and then -ing: apologize for, insist on, accuse somebody of, blame somebody for.",
+    "not": "“Not” stands before “to” or -ing.",
+    "suggest": "“Suggest” never takes a person and “to”. Say “suggested going” or “suggested that we go”.",
+    "mean": "The verb must fit what the person said."
+  },
+  "sort": [
+    {
+      "title": "To or -ing?",
+      "baskets": [
+        "to do",
+        "doing"
+      ],
+      "hints": [
+        "Offer, agree, refuse and promise look to the future.",
+        "Admit, deny, suggest and recommend take -ing."
+      ],
+      "items": [
+        {
+          "text": "offer",
+          "basket": 0
+        },
+        {
+          "text": "refuse",
+          "basket": 0
+        },
+        {
+          "text": "promise",
+          "basket": 0
+        },
+        {
+          "text": "agree",
+          "basket": 0
+        },
+        {
+          "text": "admit",
+          "basket": 1
+        },
+        {
+          "text": "deny",
+          "basket": 1
+        },
+        {
+          "text": "suggest",
+          "basket": 1
+        },
+        {
+          "text": "recommend",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "With a person or without?",
+      "baskets": [
+        "me to do it",
+        "to do it"
+      ],
+      "hints": [
+        "We advise, remind, warn or encourage somebody.",
+        "No person stands between the verb and “to”."
+      ],
+      "items": [
+        {
+          "text": "She advised _.",
+          "basket": 0
+        },
+        {
+          "text": "They reminded _.",
+          "basket": 0
+        },
+        {
+          "text": "He persuaded _.",
+          "basket": 0
+        },
+        {
+          "text": "Mom encouraged _.",
+          "basket": 0
+        },
+        {
+          "text": "She refused _.",
+          "basket": 1
+        },
+        {
+          "text": "They agreed _.",
+          "basket": 1
+        },
+        {
+          "text": "He threatened _.",
+          "basket": 1
+        },
+        {
+          "text": "Mom promised _.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Friendly or not?",
+      "baskets": [
+        "Friendly",
+        "Not friendly"
+      ],
+      "hints": [
+        "The person wants to help or to be nice.",
+        "The person is against something or somebody."
+      ],
+      "items": [
+        {
+          "text": "He offered to drive us.",
+          "basket": 0
+        },
+        {
+          "text": "She invited us to stay.",
+          "basket": 0
+        },
+        {
+          "text": "They encouraged me to try.",
+          "basket": 0
+        },
+        {
+          "text": "He congratulated her on winning.",
+          "basket": 0
+        },
+        {
+          "text": "He refused to drive us.",
+          "basket": 1
+        },
+        {
+          "text": "She accused us of cheating.",
+          "basket": 1
+        },
+        {
+          "text": "They threatened to leave.",
+          "basket": 1
+        },
+        {
+          "text": "He blamed her for losing.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "She offered _ my bags.",
+        "answer": "to carry",
+        "rule": "to",
+        "wrong": [
+          {
+            "text": "carrying",
+            "rule": "to"
+          },
+          {
+            "text": "carry",
+            "rule": "to"
+          },
+          {
+            "text": "me to carry",
+            "rule": "to"
+          }
+        ]
+      },
+      {
+        "text": "He denied _ the lamp.",
+        "answer": "breaking",
+        "rule": "ing",
+        "wrong": [
+          {
+            "text": "to break",
+            "rule": "ing"
+          },
+          {
+            "text": "break",
+            "rule": "ing"
+          },
+          {
+            "text": "me to break",
+            "rule": "ing"
+          }
+        ]
+      },
+      {
+        "text": "The doctor advised _ more water.",
+        "answer": "me to drink",
+        "rule": "person",
+        "wrong": [
+          {
+            "text": "to drink",
+            "rule": "person"
+          },
+          {
+            "text": "me drinking",
+            "rule": "person"
+          },
+          {
+            "text": "me drink",
+            "rule": "person"
+          }
+        ]
+      },
+      {
+        "text": "Jack suggested _ by train.",
+        "answer": "going",
+        "rule": "suggest",
+        "wrong": [
+          {
+            "text": "to go",
+            "rule": "suggest"
+          },
+          {
+            "text": "us to go",
+            "rule": "suggest"
+          },
+          {
+            "text": "go",
+            "rule": "suggest"
+          }
+        ]
+      },
+      {
+        "text": "They refused _ us our money back.",
+        "answer": "to give",
+        "rule": "to",
+        "wrong": [
+          {
+            "text": "giving",
+            "rule": "to"
+          },
+          {
+            "text": "give",
+            "rule": "to"
+          },
+          {
+            "text": "from giving",
+            "rule": "to"
+          }
+        ]
+      },
+      {
+        "text": "I apologized for _ her name.",
+        "answer": "forgetting",
+        "rule": "prep",
+        "wrong": [
+          {
+            "text": "forget",
+            "rule": "prep"
+          },
+          {
+            "text": "to forget",
+            "rule": "prep"
+          },
+          {
+            "text": "forgot",
+            "rule": "prep"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "“Don't touch it, it's hot!” She _ me not to touch it.",
+        "answer": "warned",
+        "rule": "mean",
+        "wrong": [
+          {
+            "text": "offered",
+            "rule": "mean"
+          },
+          {
+            "text": "admitted",
+            "rule": "mean"
+          },
+          {
+            "text": "suggested",
+            "rule": "mean"
+          }
+        ]
+      },
+      {
+        "text": "He insisted _ for dinner.",
+        "answer": "on paying",
+        "rule": "prep",
+        "wrong": [
+          {
+            "text": "to pay",
+            "rule": "prep"
+          },
+          {
+            "text": "paying",
+            "rule": "prep"
+          },
+          {
+            "text": "for paying",
+            "rule": "prep"
+          }
+        ]
+      },
+      {
+        "text": "“You took my pen!” She accused me _ her pen.",
+        "answer": "of taking",
+        "rule": "prep",
+        "wrong": [
+          {
+            "text": "to take",
+            "rule": "prep"
+          },
+          {
+            "text": "for taking",
+            "rule": "prep"
+          },
+          {
+            "text": "on taking",
+            "rule": "prep"
+          }
+        ]
+      },
+      {
+        "text": "Please remind me _ the bank.",
+        "answer": "to call",
+        "rule": "person",
+        "wrong": [
+          {
+            "text": "calling",
+            "rule": "person"
+          },
+          {
+            "text": "call",
+            "rule": "person"
+          },
+          {
+            "text": "that call",
+            "rule": "person"
+          }
+        ]
+      },
+      {
+        "text": "He promised _ late again.",
+        "answer": "not to be",
+        "rule": "not",
+        "wrong": [
+          {
+            "text": "to not being",
+            "rule": "not"
+          },
+          {
+            "text": "not being",
+            "rule": "not"
+          },
+          {
+            "text": "don't be",
+            "rule": "not"
+          }
+        ]
+      },
+      {
+        "text": "My teacher encouraged _ for the course.",
+        "answer": "me to apply",
+        "rule": "person",
+        "wrong": [
+          {
+            "text": "to apply",
+            "rule": "person"
+          },
+          {
+            "text": "me applying",
+            "rule": "person"
+          },
+          {
+            "text": "applying",
+            "rule": "person"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "“It was me. I ate the last slice.” Tom _ eating the last slice.",
+        "answer": "admitted",
+        "rule": "mean",
+        "wrong": [
+          {
+            "text": "denied",
+            "rule": "mean"
+          },
+          {
+            "text": "promised",
+            "rule": "mean"
+          },
+          {
+            "text": "refused",
+            "rule": "mean"
+          }
+        ]
+      },
+      {
+        "text": "They blamed the driver _ the delay.",
+        "answer": "for causing",
+        "rule": "prep",
+        "wrong": [
+          {
+            "text": "of causing",
+            "rule": "prep"
+          },
+          {
+            "text": "to cause",
+            "rule": "prep"
+          },
+          {
+            "text": "on causing",
+            "rule": "prep"
+          }
+        ]
+      },
+      {
+        "text": "She recommended _ a table in advance.",
+        "answer": "booking",
+        "rule": "ing",
+        "wrong": [
+          {
+            "text": "us to booking",
+            "rule": "ing"
+          },
+          {
+            "text": "to booking",
+            "rule": "ing"
+          },
+          {
+            "text": "book us",
+            "rule": "ing"
+          }
+        ]
+      },
+      {
+        "text": "He apologized for _ my messages.",
+        "answer": "not answering",
+        "rule": "not",
+        "wrong": [
+          {
+            "text": "not answer",
+            "rule": "not"
+          },
+          {
+            "text": "to not answer",
+            "rule": "not"
+          },
+          {
+            "text": "don't answering",
+            "rule": "not"
+          }
+        ]
+      },
+      {
+        "text": "“I'll call the manager if you don't stop!” The guest _ to call the manager.",
+        "answer": "threatened",
+        "rule": "mean",
+        "wrong": [
+          {
+            "text": "agreed",
+            "rule": "mean"
+          },
+          {
+            "text": "apologized",
+            "rule": "mean"
+          },
+          {
+            "text": "denied",
+            "rule": "mean"
+          }
+        ]
+      },
+      {
+        "text": "We finally persuaded Grandpa _ a new phone.",
+        "answer": "to buy",
+        "rule": "person",
+        "wrong": [
+          {
+            "text": "buying",
+            "rule": "person"
+          },
+          {
+            "text": "buy",
+            "rule": "person"
+          },
+          {
+            "text": "that he buys",
+            "rule": "person"
+          }
+        ]
+      }
+    ]
+  ],
+  "change": [
+    [
+      {
+        "task": "report",
+        "from": "“I'll help you.” Anna offered …",
+        "to": [
+          "Anna offered to help me."
+        ],
+        "extra": [
+          "helping",
+          "help."
+        ],
+        "rule": "to"
+      },
+      {
+        "task": "report",
+        "from": "“Let's take a taxi.” Tom suggested …",
+        "to": [
+          "Tom suggested taking a taxi."
+        ],
+        "extra": [
+          "to",
+          "take",
+          "us"
+        ],
+        "rule": "suggest"
+      },
+      {
+        "task": "report",
+        "from": "“You should rest.” The doctor advised …",
+        "to": [
+          "The doctor advised me to rest."
+        ],
+        "extra": [
+          "resting",
+          "rest"
+        ],
+        "rule": "person"
+      },
+      {
+        "task": "report",
+        "from": "“I won't pay!” The man refused …",
+        "to": [
+          "The man refused to pay."
+        ],
+        "extra": [
+          "paying.",
+          "not"
+        ],
+        "rule": "to"
+      }
+    ],
+    [
+      {
+        "task": "report",
+        "from": "“I didn't take it.” Jack denied …",
+        "to": [
+          "Jack denied taking it."
+        ],
+        "extra": [
+          "to",
+          "take",
+          "not"
+        ],
+        "rule": "ing"
+      },
+      {
+        "task": "report",
+        "from": "“I'm sorry I was rude.” He apologized …",
+        "to": [
+          "He apologized for being rude."
+        ],
+        "extra": [
+          "to",
+          "be",
+          "was"
+        ],
+        "rule": "prep"
+      },
+      {
+        "task": "report",
+        "from": "“Don't be late.” She reminded us …",
+        "to": [
+          "She reminded us not to be late."
+        ],
+        "extra": [
+          "don't",
+          "being"
+        ],
+        "rule": "not"
+      },
+      {
+        "task": "report",
+        "from": "“Please stay for dinner.” They invited …",
+        "to": [
+          "They invited us to stay for dinner."
+        ],
+        "extra": [
+          "staying",
+          "that"
+        ],
+        "rule": "person"
+      }
+    ],
+    [
+      {
+        "task": "report",
+        "from": "“You lied to me!” She accused him …",
+        "to": [
+          "She accused him of lying to her."
+        ],
+        "extra": [
+          "for",
+          "lie",
+          "me."
+        ],
+        "rule": "prep"
+      },
+      {
+        "task": "report",
+        "from": "“No, no, let me pay!” Tom insisted …",
+        "to": [
+          "Tom insisted on paying."
+        ],
+        "extra": [
+          "to",
+          "pay",
+          "must"
+        ],
+        "rule": "prep"
+      },
+      {
+        "task": "report",
+        "from": "“I'm sorry I didn't call.” He apologized …",
+        "to": [
+          "He apologized for not calling."
+        ],
+        "extra": [
+          "didn't",
+          "call",
+          "to"
+        ],
+        "rule": "not"
+      },
+      {
+        "task": "report",
+        "from": "“Well done, you passed!” We congratulated …",
+        "to": [
+          "We congratulated her on passing."
+        ],
+        "extra": [
+          "for",
+          "to",
+          "pass"
+        ],
+        "rule": "prep"
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "She offered helping me with my bags.",
+        "wrong": "helping",
+        "right": [
+          "to help"
+        ],
+        "rule": "to"
+      },
+      {
+        "text": "He suggested to go to the lake.",
+        "wrong": "to go",
+        "right": [
+          "going"
+        ],
+        "rule": "suggest"
+      },
+      {
+        "text": "They invited us to stay for dinner.",
+        "rule": "person"
+      },
+      {
+        "text": "I apologized for be so loud.",
+        "wrong": "be",
+        "right": [
+          "being"
+        ],
+        "rule": "prep"
+      },
+      {
+        "text": "He admitted to break the cup.",
+        "wrong": "to break",
+        "right": [
+          "breaking",
+          "to breaking"
+        ],
+        "rule": "ing"
+      }
+    ],
+    [
+      {
+        "text": "My friend suggested me to try yoga.",
+        "wrong": "me to try",
+        "right": [
+          "trying",
+          "that I try",
+          "I try"
+        ],
+        "rule": "suggest"
+      },
+      {
+        "text": "The teacher warned us don't run on the ice.",
+        "wrong": "don't",
+        "right": [
+          "not to"
+        ],
+        "rule": "not"
+      },
+      {
+        "text": "She accused her brother of reading her messages.",
+        "rule": "prep"
+      },
+      {
+        "text": "He insisted to drive us home.",
+        "wrong": "to drive",
+        "right": [
+          "on driving"
+        ],
+        "rule": "prep"
+      },
+      {
+        "text": "They refused answering our questions.",
+        "wrong": "answering",
+        "right": [
+          "to answer"
+        ],
+        "rule": "to"
+      }
+    ],
+    [
+      {
+        "text": "Nobody blamed you of making a mistake.",
+        "wrong": "of",
+        "right": [
+          "for"
+        ],
+        "rule": "prep"
+      },
+      {
+        "text": "Emma recommended to visit the old town early in the morning.",
+        "wrong": "to visit",
+        "right": [
+          "visiting",
+          "that we visit",
+          "we visit"
+        ],
+        "rule": "ing"
+      },
+      {
+        "text": "She denied ever having met him.",
+        "rule": "ing"
+      },
+      {
+        "text": "He apologized for don't telling us sooner.",
+        "wrong": "don't",
+        "right": [
+          "not"
+        ],
+        "rule": "not"
+      },
+      {
+        "text": "“No way!” he said, and he agreed to help.",
+        "wrong": "agreed",
+        "right": [
+          "refused"
+        ],
+        "rule": "mean"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "Who pays?",
+        "lines": [
+          {
+            "text": "We had lunch with Uncle Jack. He offered _, but Mom refused _ him.",
+            "gaps": [
+              {
+                "verb": "pay",
+                "answers": [
+                  "to pay"
+                ],
+                "rule": "to"
+              },
+              {
+                "verb": "let",
+                "answers": [
+                  "to let"
+                ],
+                "rule": "to"
+              }
+            ]
+          },
+          {
+            "text": "He insisted on _ us, so she suggested _ the bill.",
+            "gaps": [
+              {
+                "verb": "treat",
+                "answers": [
+                  "treating"
+                ],
+                "rule": "prep"
+              },
+              {
+                "verb": "split",
+                "answers": [
+                  "splitting",
+                  "that they split"
+                ],
+                "rule": "suggest"
+              }
+            ]
+          },
+          {
+            "text": "In the end Grandma paid while they were still talking.",
+            "gaps": []
+          }
+        ]
+      },
+      {
+        "title": "The broken vase",
+        "lines": [
+          {
+            "text": "Somebody broke the vase. Tom denied _ it.",
+            "gaps": [
+              {
+                "verb": "touch",
+                "answers": [
+                  "touching",
+                  "having touched"
+                ],
+                "rule": "ing"
+              }
+            ]
+          },
+          {
+            "text": "Emma accused the cat of _ on the table.",
+            "gaps": [
+              {
+                "verb": "jump",
+                "answers": [
+                  "jumping"
+                ],
+                "rule": "prep"
+              }
+            ]
+          },
+          {
+            "text": "After dinner Dad admitted _ it himself. He promised _ a new one.",
+            "gaps": [
+              {
+                "verb": "do",
+                "answers": [
+                  "doing",
+                  "having done",
+                  "to doing"
+                ],
+                "rule": "ing"
+              },
+              {
+                "verb": "buy",
+                "answers": [
+                  "to buy"
+                ],
+                "rule": "to"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Advice for a job interview",
+        "lines": [
+          {
+            "text": "Before my interview everyone had advice. My sister advised me _ something simple.",
+            "gaps": [
+              {
+                "verb": "wear",
+                "answers": [
+                  "to wear"
+                ],
+                "rule": "person"
+              }
+            ]
+          },
+          {
+            "text": "Dad warned me _ too much.",
+            "gaps": [
+              {
+                "verb": "not/talk",
+                "answers": [
+                  "not to talk"
+                ],
+                "rule": "not"
+              }
+            ]
+          },
+          {
+            "text": "A friend recommended _ about the company first.",
+            "gaps": [
+              {
+                "verb": "read",
+                "answers": [
+                  "reading"
+                ],
+                "rule": "ing"
+              }
+            ]
+          },
+          {
+            "text": "I forgot most of it, but I remembered to thank them for _ me. I got the job!",
+            "gaps": [
+              {
+                "verb": "invite",
+                "answers": [
+                  "inviting"
+                ],
+                "rule": "prep"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A noisy neighbor",
+        "lines": [
+          {
+            "text": "Our neighbor apologized for _ music so late.",
+            "gaps": [
+              {
+                "verb": "play",
+                "answers": [
+                  "playing"
+                ],
+                "rule": "prep"
+              }
+            ]
+          },
+          {
+            "text": "He promised _ it down after ten and even offered _ us a cake.",
+            "gaps": [
+              {
+                "verb": "turn",
+                "answers": [
+                  "to turn"
+                ],
+                "rule": "to"
+              },
+              {
+                "verb": "bring",
+                "answers": [
+                  "to bring"
+                ],
+                "rule": "to"
+              }
+            ]
+          },
+          {
+            "text": "We agreed _ the whole thing. The cake was excellent.",
+            "gaps": [
+              {
+                "verb": "forget",
+                "answers": [
+                  "to forget"
+                ],
+                "rule": "to"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A meeting that went wrong",
+        "lines": [
+          {
+            "text": "The meeting began badly. Our client accused us of _ the deadline.",
+            "gaps": [
+              {
+                "verb": "miss",
+                "answers": [
+                  "missing",
+                  "having missed"
+                ],
+                "rule": "prep"
+              }
+            ]
+          },
+          {
+            "text": "My boss denied _ any deadline at all.",
+            "gaps": [
+              {
+                "verb": "receive",
+                "answers": [
+                  "receiving",
+                  "having received"
+                ],
+                "rule": "ing"
+              }
+            ]
+          },
+          {
+            "text": "Then the client threatened _ the contract.",
+            "gaps": [
+              {
+                "verb": "cancel",
+                "answers": [
+                  "to cancel"
+                ],
+                "rule": "to"
+              }
+            ]
+          },
+          {
+            "text": "I suggested _ a short break and looked through my emails. There it was: the deadline, sent to the wrong address.",
+            "gaps": [
+              {
+                "verb": "take",
+                "answers": [
+                  "taking",
+                  "that we take"
+                ],
+                "rule": "suggest"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A letter of complaint",
+        "lines": [
+          {
+            "text": "I called your office on Monday, and your colleague assured me that someone would call back. She also promised _ me a new ticket.",
+            "gaps": [
+              {
+                "verb": "send",
+                "answers": [
+                  "to send"
+                ],
+                "rule": "to"
+              }
+            ]
+          },
+          {
+            "text": "Nobody called. When I phoned again, a second person refused _ it and advised me _ to you.",
+            "gaps": [
+              {
+                "verb": "discuss",
+                "answers": [
+                  "to discuss"
+                ],
+                "rule": "to"
+              },
+              {
+                "verb": "write",
+                "answers": [
+                  "to write"
+                ],
+                "rule": "person"
+              }
+            ]
+          },
+          {
+            "text": "I do not blame your staff for _ busy, but I must insist on _ an answer this week.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "being"
+                ],
+                "rule": "prep"
+              },
+              {
+                "verb": "get",
+                "answers": [
+                  "getting"
+                ],
+                "rule": "prep"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

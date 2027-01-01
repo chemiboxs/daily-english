@@ -1,0 +1,379 @@
+[
+  {
+    "id": "7407",
+    "ukrainian": "дуже холодний, крижаний",
+    "english": "freezing",
+    "phrases": [
+      "It's freezing in here!",
+      "My hands are freezing.",
+      "The water was freezing.",
+      "Put on a hat, it's freezing outside.",
+      "We waited in the freezing rain.",
+      "Close the window, I'm freezing!"
+    ]
+  },
+  {
+    "id": "7408",
+    "ukrainian": "голодний як вовк",
+    "english": "starving",
+    "phrases": [
+      "What's for dinner? I'm starving!",
+      "The kids are starving after the game.",
+      "We were starving by the time we got there.",
+      "I'm absolutely starving.",
+      "The dog acts like it's always starving.",
+      "You must be starving after that hike."
+    ]
+  },
+  {
+    "id": "7409",
+    "ukrainian": "дуже брудний",
+    "english": "filthy",
+    "phrases": [
+      "Your shoes are filthy!",
+      "The kitchen was filthy.",
+      "Take off that filthy shirt.",
+      "His car is always filthy.",
+      "My hands got filthy in the garden.",
+      "The windows are absolutely filthy."
+    ]
+  },
+  {
+    "id": "7410",
+    "ukrainian": "бездоганно чистий",
+    "english": "spotless",
+    "phrases": [
+      "Her kitchen is always spotless.",
+      "The room was spotless.",
+      "He left the bathroom spotless.",
+      "The hotel was old but spotless.",
+      "I want this floor spotless!",
+      "She wore a spotless white shirt."
+    ]
+  },
+  {
+    "id": "7411",
+    "ukrainian": "розлючений, у люті",
+    "english": "furious",
+    "phrases": [
+      "My dad was furious.",
+      "She's furious with me.",
+      "He was furious about the delay.",
+      "The boss will be furious!",
+      "I've never seen her so furious.",
+      "They had a furious argument."
+    ]
+  },
+  {
+    "id": "7412",
+    "ukrainian": "страшенно смішний",
+    "english": "hilarious",
+    "phrases": [
+      "That joke is hilarious.",
+      "The film was hilarious.",
+      "My uncle is hilarious.",
+      "It's hilarious when the cat does that.",
+      "She told us a hilarious story.",
+      "I don't see why that's so hilarious."
+    ]
+  },
+  {
+    "id": "7413",
+    "ukrainian": "жахливий, моторошний",
+    "english": "terrifying",
+    "phrases": [
+      "The storm was terrifying.",
+      "It was a terrifying experience.",
+      "Flying is terrifying for some people.",
+      "I had a terrifying dream.",
+      "The idea of speaking in public is terrifying.",
+      "We heard a terrifying noise."
+    ]
+  },
+  {
+    "id": "7414",
+    "ukrainian": "розкішний, прекрасний",
+    "english": "gorgeous",
+    "phrases": [
+      "What a gorgeous day!",
+      "You look gorgeous tonight.",
+      "The view is absolutely gorgeous.",
+      "She wore a gorgeous dress.",
+      "The garden is gorgeous in spring.",
+      "They have a gorgeous little house."
+    ]
+  },
+  {
+    "id": "7415",
+    "ukrainian": "від якого перехоплює подих",
+    "english": "breathtaking",
+    "phrases": [
+      "The view was breathtaking.",
+      "It's a breathtaking place.",
+      "We drove along a breathtaking coast.",
+      "The dancers were breathtaking.",
+      "The mountains are breathtaking at sunrise.",
+      "She gave a breathtaking performance."
+    ]
+  },
+  {
+    "id": "7416",
+    "ukrainian": "просторий",
+    "english": "spacious",
+    "phrases": [
+      "The apartment is light and spacious.",
+      "We have a spacious kitchen.",
+      "The car is surprisingly spacious.",
+      "They moved to a more spacious office.",
+      "The rooms aren't very spacious.",
+      "I'd love a spacious garden."
+    ]
+  },
+  {
+    "id": "7417",
+    "ukrainian": "тісний (про місце)",
+    "english": "cramped",
+    "phrases": [
+      "The seats were cramped.",
+      "We live in a cramped little apartment.",
+      "The office is dark and cramped.",
+      "It's a bit cramped with five people.",
+      "I hate cramped buses.",
+      "Our first kitchen was very cramped."
+    ]
+  },
+  {
+    "id": "7418",
+    "ukrainian": "безлюдний, покинутий",
+    "english": "deserted",
+    "phrases": [
+      "The streets were deserted.",
+      "We found a deserted beach.",
+      "The station is deserted at night.",
+      "They got lost in a deserted village.",
+      "In winter the town looks deserted.",
+      "The mall was almost deserted."
+    ]
+  },
+  {
+    "id": "7419",
+    "ukrainian": "крихкий",
+    "english": "fragile",
+    "phrases": [
+      "Be careful, it's fragile.",
+      "The box was marked “fragile”.",
+      "These glasses are very fragile.",
+      "Her health is still fragile.",
+      "The peace between the two is fragile.",
+      "Pack the fragile things last."
+    ]
+  },
+  {
+    "id": "7420",
+    "ukrainian": "яскравий, живий (про спогад, сон, уяву)",
+    "english": "vivid",
+    "phrases": [
+      "I have vivid memories of that day.",
+      "She has a vivid imagination.",
+      "I had a very vivid dream.",
+      "The book is full of vivid descriptions.",
+      "He painted it in vivid colors.",
+      "Her story was so vivid that I could see it."
+    ]
+  },
+  {
+    "id": "7421",
+    "ukrainian": "прісний, без смаку",
+    "english": "bland",
+    "phrases": [
+      "The soup is a bit bland.",
+      "Hospital food is often bland.",
+      "Add some lemon, it's too bland.",
+      "The sauce was bland.",
+      "His speech was bland and boring.",
+      "I don't like bland food."
+    ]
+  },
+  {
+    "id": "7422",
+    "ukrainian": "метушливий (день, тиждень)",
+    "english": "hectic",
+    "phrases": [
+      "It's been a hectic week.",
+      "Mornings are always hectic in our house.",
+      "She has a hectic schedule.",
+      "Work is pretty hectic right now.",
+      "Our trip was fun but hectic.",
+      "After a hectic day, I need silence."
+    ]
+  },
+  {
+    "id": "7423",
+    "ukrainian": "ледь помітний, витончений",
+    "english": "subtle",
+    "phrases": [
+      "There's a subtle difference.",
+      "The perfume is very subtle.",
+      "He gave me a subtle hint.",
+      "The changes are subtle but important.",
+      "I like her subtle humor.",
+      "You weren't very subtle about it!"
+    ]
+  },
+  {
+    "id": "7424",
+    "ukrainian": "безглуздий, марний",
+    "english": "pointless",
+    "phrases": [
+      "It's pointless to argue with him.",
+      "That was a pointless meeting.",
+      "Waiting any longer is pointless.",
+      "The whole trip was pointless.",
+      "It seems pointless to try again.",
+      "We had a pointless fight about a cup."
+    ]
+  },
+  {
+    "id": "7425",
+    "ukrainian": "вартий подиву, визначний",
+    "english": "remarkable",
+    "phrases": [
+      "She's a remarkable woman.",
+      "It was a remarkable success.",
+      "His memory is remarkable.",
+      "What a remarkable story!",
+      "The change is remarkable.",
+      "He made a remarkable recovery."
+    ]
+  },
+  {
+    "id": "7426",
+    "ukrainian": "винятково добрий, найвищої якості",
+    "english": "outstanding",
+    "phrases": [
+      "The food was outstanding.",
+      "She's an outstanding student.",
+      "They did an outstanding job.",
+      "The service here is outstanding.",
+      "He won a prize for outstanding work.",
+      "The museum has an outstanding collection."
+    ]
+  },
+  {
+    "id": "7427",
+    "ukrainian": "нещасний; жалюгідний, кепський",
+    "english": "miserable",
+    "phrases": [
+      "You look miserable. What's wrong?",
+      "The weather is miserable.",
+      "I felt miserable all week.",
+      "He was miserable in that job.",
+      "It was a cold, miserable day.",
+      "Don't be so miserable, smile!"
+    ]
+  },
+  {
+    "id": "7428",
+    "ukrainian": "блукати, бродити",
+    "english": "wander",
+    "phrases": [
+      "We wandered around the old town.",
+      "I love to wander through markets.",
+      "My mind started to wander.",
+      "The dog wandered off.",
+      "They wandered along the beach for hours.",
+      "Don't wander too far."
+    ]
+  },
+  {
+    "id": "7429",
+    "ukrainian": "бурмотіти",
+    "english": "mumble",
+    "phrases": [
+      "Don't mumble, I can't hear you.",
+      "He mumbled something and left.",
+      "She mumbled an apology.",
+      "Teenagers often mumble.",
+      "He always mumbles on the phone.",
+      "Stop mumbling and speak up!"
+    ]
+  },
+  {
+    "id": "7430",
+    "ukrainian": "вдивлятися, дивитися не відриваючись",
+    "english": "gaze",
+    "phrases": [
+      "She gazed out of the window.",
+      "They gazed at the stars.",
+      "He gazed into her eyes.",
+      "I could gaze at the sea for hours.",
+      "The cat gazed at the fish.",
+      "We stood and gazed at the view."
+    ]
+  },
+  {
+    "id": "7431",
+    "ukrainian": "тремтіти (від страху, хвилювання)",
+    "english": "tremble",
+    "phrases": [
+      "My hands were trembling.",
+      "Her voice trembled.",
+      "The puppy was trembling with fear.",
+      "The ground began to tremble.",
+      "He trembled as he opened the letter.",
+      "I was so nervous that my knees trembled."
+    ]
+  },
+  {
+    "id": "7432",
+    "ukrainian": "тремтіти від холоду",
+    "english": "shiver",
+    "phrases": [
+      "You're shivering! Take my coat.",
+      "She shivered in the cold wind.",
+      "The dog was wet and shivering.",
+      "We stood there shivering.",
+      "The thought made me shiver.",
+      "He shivered and closed the window."
+    ]
+  },
+  {
+    "id": "7433",
+    "ukrainian": "хихотіти",
+    "english": "giggle",
+    "phrases": [
+      "The girls couldn't stop giggling.",
+      "She giggled at his hat.",
+      "The baby giggles when I make faces.",
+      "Stop giggling, this is serious!",
+      "They giggled all through the lesson.",
+      "I always giggle when I'm nervous."
+    ]
+  },
+  {
+    "id": "7434",
+    "ukrainian": "спіткнутися",
+    "english": "stumble",
+    "phrases": [
+      "I stumbled on the stairs.",
+      "He stumbled and dropped the tray.",
+      "She stumbled over a tree root.",
+      "The horse stumbled but didn't fall.",
+      "He stumbled over the long words.",
+      "Don't stumble in the dark, take a light."
+    ]
+  },
+  {
+    "id": "7435",
+    "ukrainian": "затримуватися, не зникати",
+    "english": "linger",
+    "phrases": [
+      "The smell lingered for days.",
+      "We lingered over coffee.",
+      "Don't linger, we're late.",
+      "The taste lingers in your mouth.",
+      "A few guests lingered by the door.",
+      "The memory lingered for years."
+    ]
+  }
+]

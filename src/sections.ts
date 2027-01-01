@@ -39,9 +39,9 @@ export const getSectionGroups = (id: SectionId) => {
 
 export const getSectionLists = (id: SectionId): Dictionary[] => getSectionGroups(id).flatMap(group => group.dictionaries);
 
-/** The texts of Shadowing have an easier and an original version, so they are offered at B1 and B2 too. They count only at A2. */
+/** The A2 texts of Shadowing have an easier and an original version, so they are offered at B1 too, which has no texts of its own. They count only at A2. */
 const isForLevel = (list: Dictionary, level: LevelChoice): boolean =>
-  level === 'All' || list.level === level || (list.mode === 'shadowing' && (level === 'B1' || level === 'B2'));
+  level === 'All' || list.level === level || (list.mode === 'shadowing' && list.level === 'A2' && level === 'B1');
 
 export const getLevelLists = (id: SectionId, level: LevelChoice): Dictionary[] => getSectionLists(id).filter(list => isForLevel(list, level));
 

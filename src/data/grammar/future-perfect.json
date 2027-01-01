@@ -1,0 +1,1168 @@
+{
+  "id": "future-perfect",
+  "title": "Will be doing, will have done",
+  "group": "Tenses",
+  "part": "Future",
+  "example": "By Friday I will have finished it.",
+  "keywords": "future continuous future perfect by then this time tomorrow майбутній тривалий доконаний до того часу",
+  "explanation": {
+    "gist": "We look at a moment in the future: something will be in progress, or it will already be finished.",
+    "same": {
+      "ukrainian": "До п'ятниці я вже закінчу звіт.",
+      "english": "I [will have] {finished} the report by Friday."
+    },
+    "path": [
+      {
+        "when": "In progress at a moment in the future",
+        "word": "will be doing",
+        "example": "This time tomorrow I will be flying to Rome."
+      },
+      {
+        "when": "Finished before a moment in the future",
+        "word": "will have done",
+        "example": "By six the guests will have left."
+      },
+      {
+        "when": "Just a promise or a guess",
+        "word": "will do",
+        "example": "I will call you later."
+      }
+    ],
+    "line": {
+      "dots": [
+        92
+      ],
+      "span": [
+        72,
+        90
+      ]
+    },
+    "uses": [
+      {
+        "title": "In the middle of something",
+        "examples": [
+          "Don't call at eight. We will be having dinner.",
+          "At noon she will be giving her presentation."
+        ]
+      },
+      {
+        "title": "Finished by then",
+        "examples": [
+          "By the end of the year they will have built the bridge.",
+          "Will you have read it by Monday?"
+        ]
+      },
+      {
+        "title": "It will happen anyway, so it is easy to ask",
+        "examples": [
+          "Will you be using the car tonight?",
+          "I will be seeing Tom tomorrow, so I can tell him."
+        ]
+      },
+      {
+        "title": "How long it will be",
+        "examples": [
+          "In June we will have lived here for ten years."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "By and until",
+        "text": "“By Friday” means on Friday or before it. It often stands with “will have”. “Until Friday” says how long something goes on."
+      },
+      {
+        "title": "After “when” and “by the time”",
+        "text": "The verb there is in the present: By the time you get here, I will have cooked dinner."
+      },
+      {
+        "title": "How it sounds",
+        "text": "“I will have” sounds like “I'll've”. We write “I'll have”."
+      },
+      {
+        "title": "Verbs like “know” and “want”",
+        "text": "They take no -ing here either: This time next year you will know everybody."
+      }
+    ],
+    "signals": [
+      "this time tomorrow",
+      "at eight tonight",
+      "by Friday",
+      "by the time",
+      "by then",
+      "in two years' time"
+    ],
+    "mistakes": [
+      {
+        "wrong": "By Friday I will finish already the report.",
+        "right": "By Friday I will have already finished the report.",
+        "why": "It will be finished before Friday, so “will have” and the third form."
+      },
+      {
+        "wrong": "This time tomorrow I will lie on the beach.",
+        "right": "This time tomorrow I will be lying on the beach.",
+        "why": "It will be in progress at that moment."
+      },
+      {
+        "wrong": "By the time you will arrive, we will have eaten.",
+        "right": "By the time you arrive, we will have eaten.",
+        "why": "After “by the time” there is no “will”."
+      }
+    ],
+    "links": [
+      {
+        "topic": "future",
+        "text": "will and going to"
+      },
+      {
+        "topic": "future-plans",
+        "text": "Plans and timetables"
+      },
+      {
+        "section": "verbs",
+        "text": "go, went, gone"
+      }
+    ]
+  },
+  "rules": {
+    "prog": "It will be in progress at that moment, so “will be” and a verb with -ing.",
+    "done": "It will be finished before that moment, so “will have” and the third form.",
+    "third": "After “will have” stands the third form: gone, written, finished.",
+    "ing": "After “will be” the verb takes -ing.",
+    "time": "After “when”, “before” and “by the time” there is no “will”.",
+    "by": "“By” means at that time or earlier. “Until” says how long something goes on.",
+    "ask": "We ask politely about somebody's plans with “will you be” and -ing.",
+    "state": "“Know”, “want” and “need” are not actions, so they take no -ing.",
+    "simple": "It is a decision or a promise, so a simple “will” is enough."
+  },
+  "sort": [
+    {
+      "title": "In progress or finished?",
+      "baskets": [
+        "In progress",
+        "Finished by then"
+      ],
+      "hints": [
+        "“Will be” and -ing: we will be in the middle of it.",
+        "“Will have” and the third form: it will be over."
+      ],
+      "items": [
+        {
+          "text": "I'll be working at nine.",
+          "basket": 0
+        },
+        {
+          "text": "She'll be sleeping by then.",
+          "basket": 0
+        },
+        {
+          "text": "We'll be driving home at six.",
+          "basket": 0
+        },
+        {
+          "text": "They'll be waiting for us.",
+          "basket": 0
+        },
+        {
+          "text": "I'll have finished by nine.",
+          "basket": 1
+        },
+        {
+          "text": "She'll have left by then.",
+          "basket": 1
+        },
+        {
+          "text": "We'll have gotten home by six.",
+          "basket": 1
+        },
+        {
+          "text": "They'll have eaten.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Should you call at seven?",
+      "baskets": [
+        "Yes, call",
+        "Better not"
+      ],
+      "hints": [
+        "The person will have finished, so there is time to talk.",
+        "The person will be in the middle of something."
+      ],
+      "items": [
+        {
+          "text": "I'll have finished work by seven.",
+          "basket": 0
+        },
+        {
+          "text": "We'll have had dinner by then.",
+          "basket": 0
+        },
+        {
+          "text": "The kids will have gone to bed.",
+          "basket": 0
+        },
+        {
+          "text": "My meeting will have ended.",
+          "basket": 0
+        },
+        {
+          "text": "I'll be taking an exam at seven.",
+          "basket": 1
+        },
+        {
+          "text": "We'll be having dinner.",
+          "basket": 1
+        },
+        {
+          "text": "I'll be putting the kids to bed.",
+          "basket": 1
+        },
+        {
+          "text": "I'll be talking to a client.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Which time fits?",
+      "baskets": [
+        "at eight tonight",
+        "by eight tonight"
+      ],
+      "hints": [
+        "“At”: something is in progress at that moment.",
+        "“By”: it is finished at that moment or earlier."
+      ],
+      "items": [
+        {
+          "text": "We'll be flying over Paris _.",
+          "basket": 0
+        },
+        {
+          "text": "I'll be cooking dinner _.",
+          "basket": 0
+        },
+        {
+          "text": "She'll be speaking on the radio _.",
+          "basket": 0
+        },
+        {
+          "text": "They'll be playing the final _.",
+          "basket": 0
+        },
+        {
+          "text": "I'll have cooked dinner _.",
+          "basket": 1
+        },
+        {
+          "text": "The plane will have landed _.",
+          "basket": 1
+        },
+        {
+          "text": "She'll have sent us the file _.",
+          "basket": 1
+        },
+        {
+          "text": "They'll have sold every ticket _.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "This time tomorrow we _ on the beach.",
+        "answer": "will be lying",
+        "rule": "prog",
+        "wrong": [
+          {
+            "text": "will have lain",
+            "rule": "prog"
+          },
+          {
+            "text": "are lying",
+            "rule": "prog"
+          },
+          {
+            "text": "lie",
+            "rule": "prog"
+          }
+        ]
+      },
+      {
+        "text": "I'll have _ the email by lunch.",
+        "answer": "written",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "write",
+            "rule": "third"
+          },
+          {
+            "text": "writing",
+            "rule": "third"
+          },
+          {
+            "text": "wrote",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "Don't call at ten. I'll be _.",
+        "answer": "sleeping",
+        "rule": "ing",
+        "wrong": [
+          {
+            "text": "sleep",
+            "rule": "ing"
+          },
+          {
+            "text": "slept",
+            "rule": "ing"
+          },
+          {
+            "text": "to sleep",
+            "rule": "ing"
+          }
+        ]
+      },
+      {
+        "text": "She _ by the time we get there.",
+        "answer": "will have left",
+        "rule": "done",
+        "wrong": [
+          {
+            "text": "will be leaving",
+            "rule": "done"
+          },
+          {
+            "text": "is leaving",
+            "rule": "done"
+          },
+          {
+            "text": "leaves",
+            "rule": "done"
+          }
+        ]
+      },
+      {
+        "text": "By next summer they will have _ the new school.",
+        "answer": "built",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "build",
+            "rule": "third"
+          },
+          {
+            "text": "building",
+            "rule": "third"
+          },
+          {
+            "text": "been build",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "At noon I _ my driving test. Wish me luck!",
+        "answer": "will be taking",
+        "rule": "prog",
+        "wrong": [
+          {
+            "text": "will have taken",
+            "rule": "prog"
+          },
+          {
+            "text": "have taken",
+            "rule": "prog"
+          },
+          {
+            "text": "took",
+            "rule": "prog"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "By the time you _ this letter, I will have arrived in London.",
+        "answer": "read",
+        "rule": "time",
+        "wrong": [
+          {
+            "text": "will read",
+            "rule": "time"
+          },
+          {
+            "text": "will have read",
+            "rule": "time"
+          },
+          {
+            "text": "would read",
+            "rule": "time"
+          }
+        ]
+      },
+      {
+        "text": "_ the car tonight? I need it for an hour.",
+        "answer": "Will you be using",
+        "rule": "ask",
+        "wrong": [
+          {
+            "text": "Will you have used",
+            "rule": "ask"
+          },
+          {
+            "text": "Have you used",
+            "rule": "ask"
+          },
+          {
+            "text": "Did you use",
+            "rule": "ask"
+          }
+        ]
+      },
+      {
+        "text": "We need the report _ Thursday at the latest.",
+        "answer": "by",
+        "rule": "by",
+        "wrong": [
+          {
+            "text": "until",
+            "rule": "by"
+          },
+          {
+            "text": "since",
+            "rule": "by"
+          },
+          {
+            "text": "during",
+            "rule": "by"
+          }
+        ]
+      },
+      {
+        "text": "In May I _ here for five years.",
+        "answer": "will have worked",
+        "rule": "done",
+        "wrong": [
+          {
+            "text": "will be working",
+            "rule": "done"
+          },
+          {
+            "text": "work",
+            "rule": "done"
+          },
+          {
+            "text": "am working",
+            "rule": "done"
+          }
+        ]
+      },
+      {
+        "text": "A year from now you _ everyone in this town.",
+        "answer": "will know",
+        "rule": "state",
+        "wrong": [
+          {
+            "text": "will be knowing",
+            "rule": "state"
+          },
+          {
+            "text": "are knowing",
+            "rule": "state"
+          },
+          {
+            "text": "know",
+            "rule": "state"
+          }
+        ]
+      },
+      {
+        "text": "Come at seven. We will have _ up by then.",
+        "answer": "cleaned",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "clean",
+            "rule": "third"
+          },
+          {
+            "text": "cleaning",
+            "rule": "third"
+          },
+          {
+            "text": "cleans",
+            "rule": "third"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "The phone is ringing! — OK, I _ it.",
+        "answer": "will get",
+        "rule": "simple",
+        "wrong": [
+          {
+            "text": "will be getting",
+            "rule": "simple"
+          },
+          {
+            "text": "will have gotten",
+            "rule": "simple"
+          },
+          {
+            "text": "get",
+            "rule": "simple"
+          }
+        ]
+      },
+      {
+        "text": "How many countries will she have _ by the end of the trip?",
+        "answer": "visited",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "visit",
+            "rule": "third"
+          },
+          {
+            "text": "visiting",
+            "rule": "third"
+          },
+          {
+            "text": "been visiting",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "Before you _ on stage, we will have checked the sound.",
+        "answer": "go",
+        "rule": "time",
+        "wrong": [
+          {
+            "text": "will go",
+            "rule": "time"
+          },
+          {
+            "text": "will be going",
+            "rule": "time"
+          },
+          {
+            "text": "will have gone",
+            "rule": "time"
+          }
+        ]
+      },
+      {
+        "text": "It's a long movie. At ten we _ it.",
+        "answer": "will still be watching",
+        "rule": "prog",
+        "wrong": [
+          {
+            "text": "will have still watched",
+            "rule": "prog"
+          },
+          {
+            "text": "still watched",
+            "rule": "prog"
+          },
+          {
+            "text": "have still watched",
+            "rule": "prog"
+          }
+        ]
+      },
+      {
+        "text": "If nothing changes, half of these shops _ by Christmas.",
+        "answer": "will have closed",
+        "rule": "done",
+        "wrong": [
+          {
+            "text": "will be close",
+            "rule": "done"
+          },
+          {
+            "text": "have closed",
+            "rule": "done"
+          },
+          {
+            "text": "closed",
+            "rule": "done"
+          }
+        ]
+      },
+      {
+        "text": "I _ late all week, so dinner is your job.",
+        "answer": "will be working",
+        "rule": "prog",
+        "wrong": [
+          {
+            "text": "will have worked",
+            "rule": "prog"
+          },
+          {
+            "text": "have worked",
+            "rule": "prog"
+          },
+          {
+            "text": "worked",
+            "rule": "prog"
+          }
+        ]
+      }
+    ]
+  ],
+  "change": [
+    [
+      {
+        "task": "negative",
+        "from": "I'll be working tomorrow.",
+        "to": [
+          "I won't be working tomorrow.",
+          "I will not be working tomorrow."
+        ],
+        "rule": "prog"
+      },
+      {
+        "task": "question",
+        "from": "She will have finished by six.",
+        "to": [
+          "Will she have finished by six?"
+        ],
+        "rule": "done"
+      },
+      {
+        "task": "positive",
+        "from": "They won't have left by then.",
+        "to": [
+          "They will have left by then.",
+          "They'll have left by then."
+        ],
+        "rule": "done"
+      },
+      {
+        "task": "question",
+        "from": "You will be using the kitchen.",
+        "to": [
+          "Will you be using the kitchen?"
+        ],
+        "rule": "ask"
+      }
+    ],
+    [
+      {
+        "task": "negative",
+        "from": "He'll have read it by Monday.",
+        "to": [
+          "He won't have read it by Monday.",
+          "He will not have read it by Monday."
+        ],
+        "rule": "done"
+      },
+      {
+        "task": "ask",
+        "from": "They will be staying at a hotel.",
+        "about": "at a hotel",
+        "to": [
+          "Where will they be staying?"
+        ],
+        "rule": "prog"
+      },
+      {
+        "task": "ask",
+        "from": "She will have saved two thousand dollars.",
+        "about": "two thousand dollars",
+        "to": [
+          "How much will she have saved?",
+          "How much money will she have saved?"
+        ],
+        "rule": "done"
+      },
+      {
+        "task": "question",
+        "from": "The guests will be arriving soon.",
+        "to": [
+          "Will the guests be arriving soon?"
+        ],
+        "rule": "prog"
+      }
+    ],
+    [
+      {
+        "task": "ask",
+        "from": "We will have finished by noon.",
+        "about": "by noon",
+        "to": [
+          "When will you have finished?",
+          "By when will you have finished?",
+          "When will we have finished?",
+          "What time will you have finished?"
+        ],
+        "rule": "done"
+      },
+      {
+        "task": "ask",
+        "from": "She will be wearing a green coat.",
+        "about": "a green coat",
+        "to": [
+          "What will she be wearing?"
+        ],
+        "rule": "prog"
+      },
+      {
+        "task": "negative",
+        "from": "You'll be using this desk.",
+        "to": [
+          "You won't be using this desk.",
+          "You will not be using this desk."
+        ],
+        "rule": "prog"
+      },
+      {
+        "task": "question",
+        "from": "The shop will have sold the last one.",
+        "to": [
+          "Will the shop have sold the last one?"
+        ],
+        "rule": "done"
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "This time next week I will be lie in the sun.",
+        "wrong": "lie",
+        "right": [
+          "lying"
+        ],
+        "rule": "ing"
+      },
+      {
+        "text": "She will have went home by nine.",
+        "wrong": "went",
+        "right": [
+          "gone"
+        ],
+        "rule": "third"
+      },
+      {
+        "text": "We'll be having dinner at eight.",
+        "rule": "prog"
+      },
+      {
+        "text": "By noon they will be finished the test.",
+        "wrong": "be finished",
+        "right": [
+          "have finished"
+        ],
+        "rule": "done"
+      },
+      {
+        "text": "I'll have read the book by Sunday.",
+        "rule": "done"
+      }
+    ],
+    [
+      {
+        "text": "By the time you will come back, I'll have cooked dinner.",
+        "wrong": "will come",
+        "right": [
+          "come"
+        ],
+        "rule": "time"
+      },
+      {
+        "text": "We have to pay until Friday, or we lose the room.",
+        "wrong": "until",
+        "right": [
+          "by"
+        ],
+        "rule": "by"
+      },
+      {
+        "text": "Will you be joining us for lunch?",
+        "rule": "ask"
+      },
+      {
+        "text": "At nine tonight I will have watched the game, so please don't call.",
+        "wrong": "have watched",
+        "right": [
+          "be watching",
+          "still be watching"
+        ],
+        "rule": "prog"
+      },
+      {
+        "text": "They will have moved in by March.",
+        "rule": "done"
+      }
+    ],
+    [
+      {
+        "text": "By 2040 many jobs will be disappeared.",
+        "wrong": "be disappeared",
+        "right": [
+          "have disappeared"
+        ],
+        "rule": "done"
+      },
+      {
+        "text": "This time tomorrow you will have sat on the train with a good book.",
+        "wrong": "have sat",
+        "right": [
+          "be sitting"
+        ],
+        "rule": "prog"
+      },
+      {
+        "text": "I hope it will have stopped raining by then.",
+        "rule": "done"
+      },
+      {
+        "text": "Soon you will be knowing all our customers by name.",
+        "wrong": "be knowing",
+        "right": [
+          "know"
+        ],
+        "rule": "state"
+      },
+      {
+        "text": "When I will have finished this course, I'll look for a new job.",
+        "wrong": "will have",
+        "right": [
+          "have",
+          "'ve"
+        ],
+        "rule": "time"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "A call from the office",
+        "lines": [
+          {
+            "text": "— Can we talk at three? — Sorry, I _ a presentation at three.",
+            "gaps": [
+              {
+                "verb": "give",
+                "answers": [
+                  "will be giving",
+                  "'ll be giving",
+                  "am giving",
+                  "'m giving"
+                ],
+                "rule": "prog"
+              }
+            ]
+          },
+          {
+            "text": "— And at five? — By five I _.",
+            "gaps": [
+              {
+                "verb": "finish",
+                "answers": [
+                  "will have finished",
+                  "'ll have finished"
+                ],
+                "rule": "done"
+              }
+            ]
+          },
+          {
+            "text": "— Great. I _ home then, but I can talk in the car.",
+            "gaps": [
+              {
+                "verb": "drive",
+                "answers": [
+                  "will be driving",
+                  "'ll be driving"
+                ],
+                "rule": "prog"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Ready for the party",
+        "lines": [
+          {
+            "text": "— The guests come at seven. Will we be ready? — Yes. By then I _ the cake.",
+            "gaps": [
+              {
+                "verb": "bake",
+                "answers": [
+                  "will have baked",
+                  "'ll have baked"
+                ],
+                "rule": "done"
+              }
+            ]
+          },
+          {
+            "text": "— And the living room? — Tom _ it.",
+            "gaps": [
+              {
+                "verb": "clean",
+                "answers": [
+                  "will have cleaned",
+                  "'ll have cleaned"
+                ],
+                "rule": "done"
+              }
+            ]
+          },
+          {
+            "text": "— So what will you be doing at seven? — I _ at the door with a big smile.",
+            "gaps": [
+              {
+                "verb": "stand",
+                "answers": [
+                  "will be standing",
+                  "'ll be standing"
+                ],
+                "rule": "prog"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A year abroad",
+        "lines": [
+          {
+            "text": "In September Emma starts her year in Paris. This time next month she _ with a French family.",
+            "gaps": [
+              {
+                "verb": "live",
+                "answers": [
+                  "will be living",
+                  "'ll be living"
+                ],
+                "rule": "prog"
+              }
+            ]
+          },
+          {
+            "text": "By Christmas she _ friends and _ to cook at least one French dish.",
+            "gaps": [
+              {
+                "verb": "make",
+                "answers": [
+                  "will have made",
+                  "'ll have made"
+                ],
+                "rule": "done"
+              },
+              {
+                "verb": "learn",
+                "answers": [
+                  "learned",
+                  "learnt",
+                  "will have learned",
+                  "will have learnt"
+                ],
+                "rule": "done"
+              }
+            ]
+          },
+          {
+            "text": "Her brother isn't sad. While she is away, he _ her room.",
+            "gaps": [
+              {
+                "verb": "use",
+                "answers": [
+                  "will be using",
+                  "'ll be using",
+                  "will use",
+                  "'ll use"
+                ],
+                "rule": "prog"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Moving day",
+        "lines": [
+          {
+            "text": "— What time does the truck come? — At ten, and we _ everything by then.",
+            "gaps": [
+              {
+                "verb": "not pack",
+                "answers": [
+                  "won't have packed",
+                  "will not have packed"
+                ],
+                "rule": "done"
+              }
+            ]
+          },
+          {
+            "text": "— Don't worry. Jack _ us all morning.",
+            "gaps": [
+              {
+                "verb": "help",
+                "answers": [
+                  "will be helping",
+                  "'ll be helping",
+                  "is helping",
+                  "'s helping",
+                  "will help",
+                  "'ll help"
+                ],
+                "rule": "prog"
+              }
+            ]
+          },
+          {
+            "text": "— And when we _ to the new house? — By the evening we _ all this stress.",
+            "gaps": [
+              {
+                "verb": "get",
+                "answers": [
+                  "get"
+                ],
+                "rule": "time"
+              },
+              {
+                "verb": "forget",
+                "answers": [
+                  "will have forgotten",
+                  "'ll have forgotten"
+                ],
+                "rule": "done"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "The city in twenty years",
+        "lines": [
+          {
+            "text": "The city council has big plans. By 2047, it says, most buses _ electric.",
+            "gaps": [
+              {
+                "verb": "become",
+                "answers": [
+                  "will have become"
+                ],
+                "rule": "done"
+              }
+            ]
+          },
+          {
+            "text": "More people _ from home, so the streets will be quieter in the morning.",
+            "gaps": [
+              {
+                "verb": "work",
+                "answers": [
+                  "will be working",
+                  "will work"
+                ],
+                "rule": "prog"
+              }
+            ]
+          },
+          {
+            "text": "By then the old factory _ into a park.",
+            "gaps": [
+              {
+                "verb": "turn",
+                "answers": [
+                  "will have turned"
+                ],
+                "rule": "done"
+              }
+            ]
+          },
+          {
+            "text": "Not everyone is convinced. “When they _ the park,” says one neighbor, “I _ somewhere else.”",
+            "gaps": [
+              {
+                "verb": "finish",
+                "answers": [
+                  "finish",
+                  "have finished"
+                ],
+                "rule": "time"
+              },
+              {
+                "verb": "live",
+                "answers": [
+                  "will be living",
+                  "'ll be living"
+                ],
+                "rule": "prog"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A marathon runner",
+        "lines": [
+          {
+            "text": "— The race is in June. Will you be ready? — By June I _ for eight months.",
+            "gaps": [
+              {
+                "verb": "train",
+                "answers": [
+                  "will have trained",
+                  "'ll have trained",
+                  "will have been training"
+                ],
+                "rule": "done"
+              }
+            ]
+          },
+          {
+            "text": "— How far do you run? — By the end of this week I _ sixty kilometers.",
+            "gaps": [
+              {
+                "verb": "run",
+                "answers": [
+                  "will have run",
+                  "'ll have run"
+                ],
+                "rule": "done"
+              }
+            ]
+          },
+          {
+            "text": "— We _ for you at the finish line. — Good. Bring water!",
+            "gaps": [
+              {
+                "verb": "wait",
+                "answers": [
+                  "will be waiting",
+                  "'ll be waiting"
+                ],
+                "rule": "prog"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

@@ -1,0 +1,237 @@
+[
+  {
+    "id": "6809",
+    "items": [
+      {
+        "english": "I'd like to start by",
+        "ukrainian": "я хотів би почати з",
+        "tip": "Після by — дієслово з -ing: start by thanking.",
+        "meaning": "This is the first thing I want to say or do.",
+        "wrongMeanings": [
+          "I want to be the first in line.",
+          "I need a new beginning in life."
+        ],
+        "choice": {
+          "situation": "You are in front of fifty people. Your talk begins now.",
+          "line": "Please welcome our next speaker!",
+          "reply": "Thank you. I'd like to start by asking you a question.",
+          "wrongReplies": [
+            "As you can see, I'm not here yet.",
+            "Let me give you an example. Goodbye!"
+          ]
+        },
+        "talks": [
+          {
+            "line": "The microphone is yours.",
+            "reply": "Thanks! I'd like to start by thanking the team."
+          },
+          {
+            "line": "Are we all here? Then go ahead.",
+            "reply": "Great. I'd like to start by showing you a short video.",
+            "ukrainian": "Чудово. Я хотів би почати з короткого відео."
+          },
+          {
+            "line": "We're ready when you are.",
+            "reply": "OK. I'd like to start by saying who I am."
+          },
+          {
+            "line": "So, what's the plan for today's talk?",
+            "reply": "I'd like to start by looking at last year."
+          }
+        ]
+      },
+      {
+        "english": "As you can see",
+        "ukrainian": "як бачите",
+        "tip": "Коли показуєте графік, фото, слайд.",
+        "meaning": "Look at this, and you will notice it.",
+        "wrongMeanings": [
+          "You have very good eyes.",
+          "You may look at it later."
+        ],
+        "choice": {
+          "situation": "You show a chart. The line goes up quickly.",
+          "line": "What does this chart tell us?",
+          "reply": "As you can see, sales have doubled since May.",
+          "wrongReplies": [
+            "I'd like to start by turning off the chart.",
+            "Let me give you an example of a wall."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Is the new office really that big?",
+            "reply": "As you can see, there's room for everyone."
+          },
+          {
+            "line": "How did the garden change?",
+            "reply": "As you can see, we planted ten trees.",
+            "ukrainian": "Як бачите, ми посадили десять дерев."
+          },
+          {
+            "line": "Did the repair work?",
+            "reply": "As you can see, it looks like new."
+          },
+          {
+            "line": "Is the map up to date?",
+            "reply": "Yes. As you can see, the new road is there."
+          }
+        ]
+      },
+      {
+        "english": "Let me give you an example",
+        "ukrainian": "наведу приклад",
+        "meaning": "I want to show you one case, so that you understand.",
+        "wrongMeanings": [
+          "I want you to be a good example.",
+          "I have a present for you."
+        ],
+        "choice": {
+          "situation": "You say that small changes save money. Someone looks confused.",
+          "line": "What kind of changes do you mean?",
+          "reply": "Let me give you an example. We turned off the lights at night and saved a thousand dollars.",
+          "wrongReplies": [
+            "As you can see, I have no idea.",
+            "I'd like to start by going home."
+          ]
+        },
+        "talks": [
+          {
+            "line": "I don't really get what you mean.",
+            "reply": "Let me give you an example."
+          },
+          {
+            "line": "Does this happen often?",
+            "reply": "Sure. Let me give you an example from last week.",
+            "ukrainian": "Звісно. Наведу приклад з минулого тижня."
+          },
+          {
+            "line": "Why are good instructions so important?",
+            "reply": "Let me give you an example. Look at this box."
+          },
+          {
+            "line": "What do you mean by “bad design”?",
+            "reply": "Let me give you an example: this door."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6810",
+    "items": [
+      {
+        "english": "That's a good question",
+        "ukrainian": "гарне запитання",
+        "tip": "Дає час подумати над відповіддю.",
+        "meaning": "I like what you asked, and I need a moment to think.",
+        "wrongMeanings": [
+          "You asked the right person.",
+          "Your question is too easy."
+        ],
+        "choice": {
+          "situation": "After your talk somebody asks something you didn't expect.",
+          "line": "What will you do if nobody buys it?",
+          "reply": "That's a good question. Let me think for a second.",
+          "wrongReplies": [
+            "I'll come back to that, but never again.",
+            "Any other questions? No? Good."
+          ]
+        },
+        "talks": [
+          {
+            "line": "How long will it take?",
+            "reply": "That's a good question. About a year, I'd say."
+          },
+          {
+            "line": "Why is the sky blue?",
+            "reply": "That's a good question. Ask your mom!",
+            "ukrainian": "Гарне запитання. Спитай маму!"
+          },
+          {
+            "line": "Who pays for all this?",
+            "reply": "That's a good question, and the answer is: we don't know yet."
+          },
+          {
+            "line": "What happens if it rains?",
+            "reply": "Hmm, that's a good question."
+          }
+        ]
+      },
+      {
+        "english": "I'll come back to that",
+        "ukrainian": "я до цього ще повернуся",
+        "meaning": "I'll talk about it later, not now.",
+        "wrongMeanings": [
+          "I'll visit that place again.",
+          "I don't want to hear about it."
+        ],
+        "choice": {
+          "situation": "Somebody asks about the price, but the price is on your last slide.",
+          "line": "Sorry, but how much will all this cost?",
+          "reply": "I'll come back to that in a few minutes, when we look at the numbers.",
+          "wrongReplies": [
+            "That's a good question. I don't like it.",
+            "Any other questions? I have answered everyone."
+          ]
+        },
+        "talks": [
+          {
+            "line": "What about the people who already work here?",
+            "reply": "I'll come back to that in the second part."
+          },
+          {
+            "line": "Did you test it with real customers?",
+            "reply": "We did, and I'll come back to that at the end.",
+            "ukrainian": "Так, і я до цього ще повернуся наприкінці."
+          },
+          {
+            "line": "Is it safe?",
+            "reply": "It is. I'll come back to that after this slide."
+          },
+          {
+            "line": "Why did the first plan fail?",
+            "reply": "I'll come back to that, but first, look at this picture."
+          }
+        ]
+      },
+      {
+        "english": "Any other questions",
+        "ukrainian": "є ще запитання?",
+        "meaning": "Does anybody want to ask something more?",
+        "wrongMeanings": [
+          "Do you want another answer?",
+          "Are there too many questions?"
+        ],
+        "choice": {
+          "situation": "You have answered two questions after your talk. Maybe someone has one more.",
+          "line": "Thank you, that was very clear.",
+          "reply": "You're welcome. Any other questions?",
+          "wrongReplies": [
+            "I'll come back to that. You're welcome.",
+            "That's a good question. You didn't ask one."
+          ]
+        },
+        "talks": [
+          {
+            "line": "OK, now I understand.",
+            "reply": "Great. Any other questions?"
+          },
+          {
+            "line": "Thanks, that helps.",
+            "reply": "Good. Any other questions before we finish?",
+            "ukrainian": "Добре. Є ще запитання, перш ніж закінчимо?"
+          },
+          {
+            "line": "So the room is free until six. Got it.",
+            "reply": "Right. Any other questions?"
+          },
+          {
+            "line": "That answers my question.",
+            "reply": "Perfect. Any other questions from the back?"
+          }
+        ]
+      }
+    ]
+  }
+]

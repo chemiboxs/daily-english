@@ -1,0 +1,1066 @@
+{
+  "id": "comparisons-more",
+  "title": "Far better, the sooner the better",
+  "group": "Precise words",
+  "example": "It's far cheaper, but nowhere near as good.",
+  "keywords": "modifying comparatives slightly by far twice as the more the more порівняння набагато трохи чим тим",
+  "badge": [
+    "far",
+    "slightly"
+  ],
+  "explanation": {
+    "gist": "We say how big the difference is, or that two things change together.",
+    "same": {
+      "ukrainian": "Чим раніше, тим краще.",
+      "english": "{The} sooner, {the} better."
+    },
+    "path": [
+      {
+        "when": "A big difference",
+        "word": "far, much, a lot",
+        "example": "This route is far longer."
+      },
+      {
+        "when": "A small difference",
+        "word": "slightly, a bit",
+        "example": "It's slightly more expensive."
+      },
+      {
+        "when": "No difference",
+        "word": "just as … as",
+        "example": "The old one is just as good."
+      },
+      {
+        "when": "Two things change together",
+        "word": "the …, the …",
+        "example": "The more you read, the easier it gets."
+      }
+    ],
+    "uses": [
+      {
+        "title": "Not as good",
+        "examples": [
+          "It's not nearly as hard as I thought.",
+          "The sequel is nowhere near as funny as the first film."
+        ]
+      },
+      {
+        "title": "In numbers",
+        "examples": [
+          "Their house is twice as big as ours.",
+          "It costs three times as much."
+        ]
+      },
+      {
+        "title": "The strongest",
+        "examples": [
+          "It's by far the best café in town.",
+          "She's one of the kindest people I know."
+        ]
+      },
+      {
+        "title": "Little by little",
+        "examples": [
+          "It's getting darker and darker.",
+          "Flights are becoming more and more expensive."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "Never “very”",
+        "text": "“Very bigger” is wrong. Say “much bigger” or “far bigger”. “Very” stands before the simple word: very big."
+      },
+      {
+        "title": "Fewer and less",
+        "text": "“Fewer” is for things you can count: fewer cars. “Less” is for the rest: less traffic. In everyday talk many people say “less cars”."
+      },
+      {
+        "title": "Would rather, prefer",
+        "text": "I prefer tea to coffee. I'd rather walk than wait."
+      },
+      {
+        "title": "Formal texts",
+        "text": "There “considerably” and “significantly” mean “much”: considerably higher costs."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "This phone is very better.",
+        "right": "This phone is much better.",
+        "why": "Before a comparison say “much” or “far”, never “very”."
+      },
+      {
+        "wrong": "More you practice, better you get.",
+        "right": "The more you practice, the better you get.",
+        "why": "Both parts begin with “the”."
+      },
+      {
+        "wrong": "Their house is twice bigger than ours.",
+        "right": "Their house is twice as big as ours.",
+        "why": "After “twice” comes “as … as”."
+      }
+    ],
+    "links": [
+      {
+        "topic": "comparisons",
+        "text": "bigger, the biggest"
+      },
+      {
+        "topic": "so-such",
+        "text": "so good, such a good"
+      }
+    ]
+  },
+  "rules": {
+    "big": "A big difference: “much”, “far” or “a lot” before the comparison. Never “very”.",
+    "small": "A small difference: “slightly” or “a bit” before the comparison.",
+    "as": "Between “as” and “as” stands the simple word, without -er or “more”.",
+    "the": "Two things change together: both parts begin with “the” and a comparison.",
+    "times": "After “twice” and “three times” comes “as … as”.",
+    "by": "“By far” makes the strongest form stronger: by far the best.",
+    "grow": "It changes little by little: the comparison is repeated.",
+    "few": "“Fewer” is for things you can count, “less” for things you can't.",
+    "prefer": "We “prefer” one thing “to” another, and we'd “rather” do one thing “than” another."
+  },
+  "sort": [
+    {
+      "title": "How big is the difference?",
+      "baskets": [
+        "Big",
+        "Small"
+      ],
+      "hints": [
+        "Far, much, a lot and “nowhere near” show a big difference.",
+        "Slightly, a bit and “almost as” show a small one."
+      ],
+      "items": [
+        {
+          "text": "It's far cheaper.",
+          "basket": 0
+        },
+        {
+          "text": "She's much older.",
+          "basket": 0
+        },
+        {
+          "text": "It's nowhere near as good.",
+          "basket": 0
+        },
+        {
+          "text": "It's a lot easier now.",
+          "basket": 0
+        },
+        {
+          "text": "It's slightly cheaper.",
+          "basket": 1
+        },
+        {
+          "text": "She's a bit older.",
+          "basket": 1
+        },
+        {
+          "text": "It's almost as good.",
+          "basket": 1
+        },
+        {
+          "text": "It's a little easier now.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Fewer or less?",
+      "baskets": [
+        "fewer",
+        "less"
+      ],
+      "hints": [
+        "You can count them.",
+        "You can't count it."
+      ],
+      "items": [
+        {
+          "text": "_ cars",
+          "basket": 0
+        },
+        {
+          "text": "_ mistakes",
+          "basket": 0
+        },
+        {
+          "text": "_ meetings",
+          "basket": 0
+        },
+        {
+          "text": "_ emails",
+          "basket": 0
+        },
+        {
+          "text": "_ traffic",
+          "basket": 1
+        },
+        {
+          "text": "_ stress",
+          "basket": 1
+        },
+        {
+          "text": "_ work",
+          "basket": 1
+        },
+        {
+          "text": "_ sugar",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Which hotel is better: A or B?",
+      "baskets": [
+        "A",
+        "B"
+      ],
+      "hints": [
+        "Read again: A is the better one here.",
+        "Read again: B is the better one here."
+      ],
+      "items": [
+        {
+          "text": "B is nowhere near as good as A.",
+          "basket": 0
+        },
+        {
+          "text": "A is by far the best in town.",
+          "basket": 0
+        },
+        {
+          "text": "B isn't quite as good as A.",
+          "basket": 0
+        },
+        {
+          "text": "A is twice as nice as B.",
+          "basket": 0
+        },
+        {
+          "text": "A isn't nearly as good as B.",
+          "basket": 1
+        },
+        {
+          "text": "A is slightly worse than B.",
+          "basket": 1
+        },
+        {
+          "text": "B is considerably better than A.",
+          "basket": 1
+        },
+        {
+          "text": "A can't compare with B.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "My new chair is _ more comfortable than the old one.",
+        "answer": "much",
+        "rule": "big",
+        "wrong": [
+          {
+            "text": "very",
+            "rule": "big"
+          },
+          {
+            "text": "many",
+            "rule": "big"
+          },
+          {
+            "text": "more",
+            "rule": "big"
+          }
+        ]
+      },
+      {
+        "text": "The _ you practice, the better you play.",
+        "answer": "more",
+        "rule": "the",
+        "wrong": [
+          {
+            "text": "most",
+            "rule": "the"
+          },
+          {
+            "text": "much",
+            "rule": "the"
+          },
+          {
+            "text": "many",
+            "rule": "the"
+          }
+        ]
+      },
+      {
+        "text": "This café is just as _ as the famous one.",
+        "answer": "good",
+        "rule": "as",
+        "wrong": [
+          {
+            "text": "better",
+            "rule": "as"
+          },
+          {
+            "text": "best",
+            "rule": "as"
+          },
+          {
+            "text": "well",
+            "rule": "as"
+          }
+        ]
+      },
+      {
+        "text": "The days are getting longer and _.",
+        "answer": "longer",
+        "rule": "grow",
+        "wrong": [
+          {
+            "text": "long",
+            "rule": "grow"
+          },
+          {
+            "text": "longest",
+            "rule": "grow"
+          },
+          {
+            "text": "more long",
+            "rule": "grow"
+          }
+        ]
+      },
+      {
+        "text": "The red one is _ cheaper: only a dollar less.",
+        "answer": "slightly",
+        "rule": "small",
+        "wrong": [
+          {
+            "text": "very",
+            "rule": "small"
+          },
+          {
+            "text": "far",
+            "rule": "small"
+          },
+          {
+            "text": "by far",
+            "rule": "small"
+          }
+        ]
+      },
+      {
+        "text": "There are _ people here in winter.",
+        "answer": "fewer",
+        "rule": "few",
+        "wrong": [
+          {
+            "text": "less",
+            "rule": "few"
+          },
+          {
+            "text": "little",
+            "rule": "few"
+          },
+          {
+            "text": "much",
+            "rule": "few"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "Their garden is twice _ as ours.",
+        "answer": "as big",
+        "rule": "times",
+        "wrong": [
+          {
+            "text": "bigger",
+            "rule": "times"
+          },
+          {
+            "text": "big",
+            "rule": "times"
+          },
+          {
+            "text": "the biggest",
+            "rule": "times"
+          }
+        ]
+      },
+      {
+        "text": "It was _ the worst film I've ever seen.",
+        "answer": "by far",
+        "rule": "by",
+        "wrong": [
+          {
+            "text": "very",
+            "rule": "by"
+          },
+          {
+            "text": "far more",
+            "rule": "by"
+          },
+          {
+            "text": "much more",
+            "rule": "by"
+          }
+        ]
+      },
+      {
+        "text": "The earlier we leave, _ traffic there will be.",
+        "answer": "the less",
+        "rule": "the",
+        "wrong": [
+          {
+            "text": "less",
+            "rule": "the"
+          },
+          {
+            "text": "the fewer",
+            "rule": "few"
+          },
+          {
+            "text": "the least",
+            "rule": "the"
+          }
+        ]
+      },
+      {
+        "text": "The test was nowhere near as _ as I had expected.",
+        "answer": "hard",
+        "rule": "as",
+        "wrong": [
+          {
+            "text": "harder",
+            "rule": "as"
+          },
+          {
+            "text": "hardest",
+            "rule": "as"
+          },
+          {
+            "text": "hardly",
+            "rule": "as"
+          }
+        ]
+      },
+      {
+        "text": "I prefer walking _ driving.",
+        "answer": "to",
+        "rule": "prefer",
+        "wrong": [
+          {
+            "text": "than",
+            "rule": "prefer"
+          },
+          {
+            "text": "from",
+            "rule": "prefer"
+          },
+          {
+            "text": "over than",
+            "rule": "prefer"
+          }
+        ]
+      },
+      {
+        "text": "Rents are becoming more and _ expensive.",
+        "answer": "more",
+        "rule": "grow",
+        "wrong": [
+          {
+            "text": "most",
+            "rule": "grow"
+          },
+          {
+            "text": "much",
+            "rule": "grow"
+          },
+          {
+            "text": "the more",
+            "rule": "grow"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "The longer I waited, _ I got.",
+        "answer": "the angrier",
+        "rule": "the",
+        "wrong": [
+          {
+            "text": "angrier",
+            "rule": "the"
+          },
+          {
+            "text": "the angriest",
+            "rule": "the"
+          },
+          {
+            "text": "more angry",
+            "rule": "the"
+          }
+        ]
+      },
+      {
+        "text": "Electric buses are _ quieter than the old ones.",
+        "answer": "considerably",
+        "rule": "big",
+        "wrong": [
+          {
+            "text": "very",
+            "rule": "big"
+          },
+          {
+            "text": "by far",
+            "rule": "big"
+          },
+          {
+            "text": "nearly",
+            "rule": "big"
+          }
+        ]
+      },
+      {
+        "text": "He earns three times as _ as he did ten years ago.",
+        "answer": "much",
+        "rule": "times",
+        "wrong": [
+          {
+            "text": "more",
+            "rule": "times"
+          },
+          {
+            "text": "many",
+            "rule": "times"
+          },
+          {
+            "text": "most",
+            "rule": "times"
+          }
+        ]
+      },
+      {
+        "text": "We made _ mistakes this time.",
+        "answer": "far fewer",
+        "rule": "few",
+        "wrong": [
+          {
+            "text": "far less",
+            "rule": "few"
+          },
+          {
+            "text": "very fewer",
+            "rule": "big"
+          },
+          {
+            "text": "much few",
+            "rule": "few"
+          }
+        ]
+      },
+      {
+        "text": "I'd rather cook at home _ eat out.",
+        "answer": "than",
+        "rule": "prefer",
+        "wrong": [
+          {
+            "text": "to",
+            "rule": "prefer"
+          },
+          {
+            "text": "as",
+            "rule": "prefer"
+          },
+          {
+            "text": "from",
+            "rule": "prefer"
+          }
+        ]
+      },
+      {
+        "text": "This one isn't _ bright as the other, but it's close.",
+        "answer": "quite as",
+        "rule": "as",
+        "wrong": [
+          {
+            "text": "quite more",
+            "rule": "as"
+          },
+          {
+            "text": "so quite",
+            "rule": "as"
+          },
+          {
+            "text": "as quite",
+            "rule": "as"
+          }
+        ]
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "Your idea is very better than mine.",
+        "wrong": "very",
+        "right": [
+          "much",
+          "far",
+          "a lot"
+        ],
+        "rule": "big"
+      },
+      {
+        "text": "My coffee is as stronger as yours.",
+        "wrong": "stronger",
+        "right": [
+          "strong"
+        ],
+        "rule": "as"
+      },
+      {
+        "text": "The more you sleep, the better you feel.",
+        "rule": "the"
+      },
+      {
+        "text": "It's getting cold and colder.",
+        "wrong": "cold",
+        "right": [
+          "colder"
+        ],
+        "rule": "grow"
+      },
+      {
+        "text": "She's slightly taller than her brother.",
+        "rule": "small"
+      }
+    ],
+    [
+      {
+        "text": "We had less visitors this summer.",
+        "wrong": "less",
+        "right": [
+          "fewer"
+        ],
+        "rule": "few"
+      },
+      {
+        "text": "Sooner we start, the sooner we finish.",
+        "wrong": "Sooner",
+        "right": [
+          "The sooner"
+        ],
+        "rule": "the"
+      },
+      {
+        "text": "It's by far the best pizza in town.",
+        "rule": "by"
+      },
+      {
+        "text": "This bag costs twice more as that one.",
+        "wrong": "more",
+        "right": [
+          "as much"
+        ],
+        "rule": "times"
+      },
+      {
+        "text": "I prefer trains than planes.",
+        "wrong": "than",
+        "right": [
+          "to"
+        ],
+        "rule": "prefer"
+      }
+    ],
+    [
+      {
+        "text": "The older I get, more I like silence.",
+        "wrong": "more",
+        "right": [
+          "the more"
+        ],
+        "rule": "the"
+      },
+      {
+        "text": "The book isn't nearly as better as the film.",
+        "wrong": "better",
+        "right": [
+          "good"
+        ],
+        "rule": "as"
+      },
+      {
+        "text": "The new road is considerably safe.",
+        "wrong": "safe",
+        "right": [
+          "safer"
+        ],
+        "rule": "big"
+      },
+      {
+        "text": "He'd rather be late than drive too fast.",
+        "rule": "prefer"
+      },
+      {
+        "text": "There is far fewer noise here at night.",
+        "wrong": "fewer",
+        "right": [
+          "less"
+        ],
+        "rule": "few"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "Two apartments",
+        "options": [
+          "far",
+          "slightly",
+          "as",
+          "than",
+          "fewer",
+          "less"
+        ],
+        "lines": [
+          {
+            "text": "— The first apartment is _ bigger. It has three more rooms! — But I'd rather pay less _ have three more rooms.",
+            "gaps": [
+              {
+                "answers": [
+                  "far"
+                ],
+                "rule": "big"
+              },
+              {
+                "answers": [
+                  "than"
+                ],
+                "rule": "prefer"
+              }
+            ]
+          },
+          {
+            "text": "— True. And the second one isn't _ noisy as the first.",
+            "gaps": [
+              {
+                "answers": [
+                  "as"
+                ],
+                "rule": "as"
+              }
+            ]
+          },
+          {
+            "text": "— It has _ windows, though. — I can live with that.",
+            "gaps": [
+              {
+                "answers": [
+                  "fewer"
+                ],
+                "rule": "few"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Learning the guitar",
+        "options": [
+          "more",
+          "the",
+          "as",
+          "most",
+          "best",
+          "easier"
+        ],
+        "lines": [
+          {
+            "text": "At first my fingers hurt. But the _ I played, the _ it got.",
+            "gaps": [
+              {
+                "answers": [
+                  "more"
+                ],
+                "rule": "the"
+              },
+              {
+                "answers": [
+                  "easier"
+                ],
+                "rule": "the"
+              }
+            ]
+          },
+          {
+            "text": "Now I'm almost _ good as my brother. Well, almost!",
+            "gaps": [
+              {
+                "answers": [
+                  "as"
+                ],
+                "rule": "as"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "City or country?",
+        "options": [
+          "far",
+          "by far",
+          "as",
+          "the",
+          "fewer",
+          "less"
+        ],
+        "lines": [
+          {
+            "text": "Ten years ago I moved to a village. It was _ the best decision I've ever made.",
+            "gaps": [
+              {
+                "answers": [
+                  "by far"
+                ],
+                "rule": "by"
+              }
+            ]
+          },
+          {
+            "text": "There is _ noise and there are _ people.",
+            "gaps": [
+              {
+                "answers": [
+                  "less"
+                ],
+                "rule": "few"
+              },
+              {
+                "answers": [
+                  "fewer"
+                ],
+                "rule": "few"
+              }
+            ]
+          },
+          {
+            "text": "Life isn't _ exciting as in the city, of course. But the longer I stay, _ happier I am.",
+            "gaps": [
+              {
+                "answers": [
+                  "as"
+                ],
+                "rule": "as"
+              },
+              {
+                "answers": [
+                  "the"
+                ],
+                "rule": "the"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Which laptop?",
+        "options": [
+          "much",
+          "slightly",
+          "twice",
+          "very",
+          "by far",
+          "the"
+        ],
+        "lines": [
+          {
+            "text": "— This one costs _ as much as that one. Is it really _ better?",
+            "gaps": [
+              {
+                "answers": [
+                  "twice"
+                ],
+                "rule": "times"
+              },
+              {
+                "answers": [
+                  "much"
+                ],
+                "rule": "big"
+              }
+            ]
+          },
+          {
+            "text": "— To be honest, it's only _ faster. You won't notice.",
+            "gaps": [
+              {
+                "answers": [
+                  "slightly"
+                ],
+                "rule": "small"
+              }
+            ]
+          },
+          {
+            "text": "— And this one? — That's _ the most popular one we sell.",
+            "gaps": [
+              {
+                "answers": [
+                  "by far"
+                ],
+                "rule": "by"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "What the numbers say",
+        "options": [
+          "considerably",
+          "slightly",
+          "twice",
+          "as",
+          "fewer",
+          "less",
+          "more"
+        ],
+        "lines": [
+          {
+            "text": "The report compares two schools. School A has _ smaller classes: twelve students, not thirty.",
+            "gaps": [
+              {
+                "answers": [
+                  "considerably"
+                ],
+                "rule": "big"
+              }
+            ]
+          },
+          {
+            "text": "Its students read _ as many books, and _ of them leave school early.",
+            "gaps": [
+              {
+                "answers": [
+                  "twice"
+                ],
+                "rule": "times"
+              },
+              {
+                "answers": [
+                  "fewer"
+                ],
+                "rule": "few"
+              }
+            ]
+          },
+          {
+            "text": "In math the difference is small: School B is only _ behind.",
+            "gaps": [
+              {
+                "answers": [
+                  "slightly"
+                ],
+                "rule": "small"
+              }
+            ]
+          },
+          {
+            "text": "So are small classes always better? Not necessarily. They also cost more money, because they need _ as many teachers.",
+            "gaps": [
+              {
+                "answers": [
+                  "twice"
+                ],
+                "rule": "times"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Advice from a runner",
+        "options": [
+          "the",
+          "as",
+          "far",
+          "than",
+          "less",
+          "by far",
+          "to"
+        ],
+        "lines": [
+          {
+            "text": "People think that the faster you run, _ fitter you get. It isn't that simple.",
+            "gaps": [
+              {
+                "answers": [
+                  "the"
+                ],
+                "rule": "the"
+              }
+            ]
+          },
+          {
+            "text": "Slow runs are just _ important as fast ones, and they're _ safer.",
+            "gaps": [
+              {
+                "answers": [
+                  "as"
+                ],
+                "rule": "as"
+              },
+              {
+                "answers": [
+                  "far"
+                ],
+                "rule": "big"
+              }
+            ]
+          },
+          {
+            "text": "I'd rather run slowly for an hour _ hurt myself in ten minutes.",
+            "gaps": [
+              {
+                "answers": [
+                  "than"
+                ],
+                "rule": "prefer"
+              }
+            ]
+          },
+          {
+            "text": "Rest is _ the most underrated part of training.",
+            "gaps": [
+              {
+                "answers": [
+                  "by far"
+                ],
+                "rule": "by"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

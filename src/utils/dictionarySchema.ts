@@ -90,7 +90,7 @@ const isShadowText = (item: unknown): item is ShadowText =>
   isText(item.id) &&
   isText(item.english) &&
   isText(item.ukrainian) &&
-  isText(item.source) &&
+  (item.source === undefined || isText(item.source)) &&
   isTextList(item.easy, 2) &&
   isTextList(item.original, 2);
 

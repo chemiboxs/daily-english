@@ -1,0 +1,1071 @@
+{
+  "id": "ing-or-to",
+  "title": "Stop doing or stop to do?",
+  "group": "Verb patterns",
+  "example": "I stopped to rest. I stopped eating sugar.",
+  "keywords": "gerund infinitive remember forget try regret be used to get used to герундій інфінітив",
+  "badge": [
+    "to do",
+    "doing"
+  ],
+  "explanation": {
+    "gist": "After some verbs both “to” and -ing are right, but the meaning is different.",
+    "same": {
+      "ukrainian": "Він зупинився, щоб подзвонити. / Він перестав дзвонити.",
+      "english": "He stopped [to] {call}. / He stopped {calling}."
+    },
+    "path": [
+      {
+        "when": "Something you have to do, and you don't forget it",
+        "word": "remember to do",
+        "example": "Remember to lock the door."
+      },
+      {
+        "when": "A memory of the past",
+        "word": "remember doing",
+        "example": "I remember locking the door."
+      },
+      {
+        "when": "You want to do something, so you make a stop",
+        "word": "stop to do",
+        "example": "We stopped to take a photo."
+      },
+      {
+        "when": "You don't do it any more",
+        "word": "stop doing",
+        "example": "We stopped taking photos."
+      }
+    ],
+    "uses": [
+      {
+        "title": "Remember and forget",
+        "examples": [
+          "Don't forget to call Grandma.",
+          "I'll never forget meeting her."
+        ]
+      },
+      {
+        "title": "Try",
+        "examples": [
+          "Try to sleep: it is an effort.",
+          "Try drinking warm milk: it may help."
+        ]
+      },
+      {
+        "title": "Regret",
+        "examples": [
+          "I regret selling my guitar.",
+          "We regret to say that the concert is canceled."
+        ]
+      },
+      {
+        "title": "Be used to, get used to",
+        "examples": [
+          "I'm used to getting up early.",
+          "You'll get used to driving here."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "“To” that is a preposition",
+        "text": "In “be used to”, “look forward to” and “object to” it is like “for” or “with”, so -ing comes after it: I look forward to hearing from you."
+      },
+      {
+        "title": "Used to do",
+        "text": "“I used to get up early” is about the past. “I'm used to getting up early” means that it is normal for me now."
+      },
+      {
+        "title": "Would rather, had better",
+        "text": "After them there is no “to”: I'd rather stay. You'd better go."
+      },
+      {
+        "title": "Need",
+        "text": "“The car needs washing” means that somebody has to wash it."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I look forward to meet you.",
+        "right": "I look forward to meeting you.",
+        "why": "“To” is a preposition here, so -ing."
+      },
+      {
+        "wrong": "I remember to see him last year.",
+        "right": "I remember seeing him last year.",
+        "why": "It is a memory, so -ing."
+      },
+      {
+        "wrong": "You'd better to call her.",
+        "right": "You'd better call her.",
+        "why": "After “had better” there is no “to”."
+      }
+    ],
+    "links": [
+      {
+        "topic": "to-ing",
+        "text": "want to go, enjoy going"
+      },
+      {
+        "topic": "used-to",
+        "text": "I used to play"
+      },
+      {
+        "topic": "reporting-verbs",
+        "text": "offered to, admitted doing"
+      }
+    ]
+  },
+  "rules": {
+    "mem": "It is a memory of something that happened, so -ing.",
+    "duty": "It is something to do, and it should not be forgotten, so “to”.",
+    "stopto": "Somebody makes a stop because they want to do it, so “stop to do”.",
+    "stoping": "It is not done any more, so “stop doing”.",
+    "effort": "It is difficult, and somebody makes an effort: “try to do”.",
+    "test": "It is an idea that may help: “try doing”.",
+    "regret": "We are sorry about something in the past: “regret doing”.",
+    "sorry": "In formal bad news we say “regret to say” or “regret to inform you”.",
+    "used": "After “be used to” and “get used to” comes -ing: it is normal for somebody.",
+    "prep": "In “look forward to” and “object to”, “to” is a preposition, so -ing comes after it.",
+    "bare": "After “would rather” and “had better” there is no “to”.",
+    "past": "It was so in the past and is over: “used to do”.",
+    "need": "“Needs doing” means that somebody has to do it."
+  },
+  "sort": [
+    {
+      "title": "To do or doing?",
+      "baskets": [
+        "to do",
+        "doing"
+      ],
+      "hints": [
+        "It is still to be done, or it is the reason for a stop.",
+        "It is already a fact, or a habit that is over."
+      ],
+      "items": [
+        {
+          "text": "Remember to buy milk.",
+          "basket": 0
+        },
+        {
+          "text": "He stopped to buy water.",
+          "basket": 0
+        },
+        {
+          "text": "Don't forget to lock up.",
+          "basket": 0
+        },
+        {
+          "text": "She tried to lift the box.",
+          "basket": 0
+        },
+        {
+          "text": "I remember buying it.",
+          "basket": 1
+        },
+        {
+          "text": "He stopped buying candy.",
+          "basket": 1
+        },
+        {
+          "text": "I'll never forget seeing it.",
+          "basket": 1
+        },
+        {
+          "text": "She regrets lifting the box.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Did it happen?",
+      "baskets": [
+        "It happened",
+        "It didn't"
+      ],
+      "hints": [
+        "-ing after “remember”, “forget” and “regret” is about something real.",
+        "“Forgot to do” and “didn't remember to do” mean that it was not done."
+      ],
+      "items": [
+        {
+          "text": "I remember paying him.",
+          "basket": 0
+        },
+        {
+          "text": "She regrets telling us.",
+          "basket": 0
+        },
+        {
+          "text": "He'll never forget winning the race.",
+          "basket": 0
+        },
+        {
+          "text": "I remembered to pay.",
+          "basket": 0
+        },
+        {
+          "text": "I forgot to pay him.",
+          "basket": 1
+        },
+        {
+          "text": "She didn't remember to tell us.",
+          "basket": 1
+        },
+        {
+          "text": "He forgot to answer.",
+          "basket": 1
+        },
+        {
+          "text": "I didn't remember to lock the door.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Then or now?",
+      "baskets": [
+        "Over now",
+        "Normal now"
+      ],
+      "hints": [
+        "“Used to do”: it was so in the past.",
+        "“Be used to doing”: nobody is surprised by it any more."
+      ],
+      "items": [
+        {
+          "text": "I used to work nights.",
+          "basket": 0
+        },
+        {
+          "text": "She used to live alone.",
+          "basket": 0
+        },
+        {
+          "text": "He used to drive a bus.",
+          "basket": 0
+        },
+        {
+          "text": "We used to share a room.",
+          "basket": 0
+        },
+        {
+          "text": "I'm used to working nights.",
+          "basket": 1
+        },
+        {
+          "text": "She's used to living alone.",
+          "basket": 1
+        },
+        {
+          "text": "He's used to driving a bus.",
+          "basket": 1
+        },
+        {
+          "text": "We're used to sharing a room.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "Please remember _ off the lights when you leave.",
+        "answer": "to turn",
+        "rule": "duty",
+        "wrong": [
+          {
+            "text": "turning",
+            "rule": "duty"
+          },
+          {
+            "text": "turned",
+            "rule": "duty"
+          },
+          {
+            "text": "turn",
+            "rule": "duty"
+          }
+        ]
+      },
+      {
+        "text": "I remember _ you at Emma's wedding.",
+        "answer": "meeting",
+        "rule": "mem",
+        "wrong": [
+          {
+            "text": "to meet",
+            "rule": "mem"
+          },
+          {
+            "text": "meet",
+            "rule": "mem"
+          },
+          {
+            "text": "to have meet",
+            "rule": "mem"
+          }
+        ]
+      },
+      {
+        "text": "We were hungry, so we stopped _ lunch.",
+        "answer": "to have",
+        "rule": "stopto",
+        "wrong": [
+          {
+            "text": "having",
+            "rule": "stopto"
+          },
+          {
+            "text": "have",
+            "rule": "stopto"
+          },
+          {
+            "text": "had",
+            "rule": "stopto"
+          }
+        ]
+      },
+      {
+        "text": "Stop _! The movie has started.",
+        "answer": "talking",
+        "rule": "stoping",
+        "wrong": [
+          {
+            "text": "to talk",
+            "rule": "stoping"
+          },
+          {
+            "text": "talk",
+            "rule": "stoping"
+          },
+          {
+            "text": "talked",
+            "rule": "stoping"
+          }
+        ]
+      },
+      {
+        "text": "I'm sorry, I forgot _ your book.",
+        "answer": "to bring",
+        "rule": "duty",
+        "wrong": [
+          {
+            "text": "bringing",
+            "rule": "duty"
+          },
+          {
+            "text": "bring",
+            "rule": "duty"
+          },
+          {
+            "text": "brought",
+            "rule": "duty"
+          }
+        ]
+      },
+      {
+        "text": "I look forward to _ you on Monday.",
+        "answer": "seeing",
+        "rule": "prep",
+        "wrong": [
+          {
+            "text": "see",
+            "rule": "prep"
+          },
+          {
+            "text": "seen",
+            "rule": "prep"
+          },
+          {
+            "text": "be seen",
+            "rule": "prep"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "If your phone freezes, try _ it off and on again.",
+        "answer": "turning",
+        "rule": "test",
+        "wrong": [
+          {
+            "text": "turned",
+            "rule": "test"
+          },
+          {
+            "text": "to turning",
+            "rule": "test"
+          },
+          {
+            "text": "turn",
+            "rule": "test"
+          }
+        ]
+      },
+      {
+        "text": "I regret _ piano lessons. I really miss it.",
+        "answer": "quitting",
+        "rule": "regret",
+        "wrong": [
+          {
+            "text": "to quit",
+            "rule": "regret"
+          },
+          {
+            "text": "quit",
+            "rule": "regret"
+          },
+          {
+            "text": "to quitting",
+            "rule": "regret"
+          }
+        ]
+      },
+      {
+        "text": "She's from Norway, so she's used to _ on snow.",
+        "answer": "driving",
+        "rule": "used",
+        "wrong": [
+          {
+            "text": "drive",
+            "rule": "used"
+          },
+          {
+            "text": "drove",
+            "rule": "used"
+          },
+          {
+            "text": "be driving",
+            "rule": "used"
+          }
+        ]
+      },
+      {
+        "text": "It's late. We'd better _.",
+        "answer": "go",
+        "rule": "bare",
+        "wrong": [
+          {
+            "text": "to go",
+            "rule": "bare"
+          },
+          {
+            "text": "going",
+            "rule": "bare"
+          },
+          {
+            "text": "went",
+            "rule": "bare"
+          }
+        ]
+      },
+      {
+        "text": "I'd rather _ home tonight.",
+        "answer": "stay",
+        "rule": "bare",
+        "wrong": [
+          {
+            "text": "to stay",
+            "rule": "bare"
+          },
+          {
+            "text": "staying",
+            "rule": "bare"
+          },
+          {
+            "text": "stayed at",
+            "rule": "bare"
+          }
+        ]
+      },
+      {
+        "text": "I'll never forget _ the sun come up over the sea.",
+        "answer": "watching",
+        "rule": "mem",
+        "wrong": [
+          {
+            "text": "to watch",
+            "rule": "mem"
+          },
+          {
+            "text": "watch",
+            "rule": "mem"
+          },
+          {
+            "text": "watched",
+            "rule": "mem"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "Dear customer, we regret _ you that your flight has been canceled.",
+        "answer": "to inform",
+        "rule": "sorry",
+        "wrong": [
+          {
+            "text": "informing",
+            "rule": "sorry"
+          },
+          {
+            "text": "inform",
+            "rule": "sorry"
+          },
+          {
+            "text": "to informing",
+            "rule": "sorry"
+          }
+        ]
+      },
+      {
+        "text": "It took me a month to get used to _ from home.",
+        "answer": "working",
+        "rule": "used",
+        "wrong": [
+          {
+            "text": "work",
+            "rule": "used"
+          },
+          {
+            "text": "worked",
+            "rule": "used"
+          },
+          {
+            "text": "have worked",
+            "rule": "used"
+          }
+        ]
+      },
+      {
+        "text": "He _ the drums, but he sold them years ago.",
+        "answer": "used to play",
+        "rule": "past",
+        "wrong": [
+          {
+            "text": "is used to play",
+            "rule": "past"
+          },
+          {
+            "text": "is used to playing",
+            "rule": "past"
+          },
+          {
+            "text": "used to playing",
+            "rule": "past"
+          }
+        ]
+      },
+      {
+        "text": "The windows need _. I can hardly see out.",
+        "answer": "cleaning",
+        "rule": "need",
+        "wrong": [
+          {
+            "text": "to clean",
+            "rule": "need"
+          },
+          {
+            "text": "clean",
+            "rule": "need"
+          },
+          {
+            "text": "be cleaned",
+            "rule": "need"
+          }
+        ]
+      },
+      {
+        "text": "Halfway up the hill, she stopped _ her breath.",
+        "answer": "to catch",
+        "rule": "stopto",
+        "wrong": [
+          {
+            "text": "catching",
+            "rule": "stopto"
+          },
+          {
+            "text": "catch",
+            "rule": "stopto"
+          },
+          {
+            "text": "caught",
+            "rule": "stopto"
+          }
+        ]
+      },
+      {
+        "text": "Nobody objected to _ an hour earlier.",
+        "answer": "starting",
+        "rule": "prep",
+        "wrong": [
+          {
+            "text": "start",
+            "rule": "prep"
+          },
+          {
+            "text": "started",
+            "rule": "prep"
+          },
+          {
+            "text": "be start",
+            "rule": "prep"
+          }
+        ]
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "I look forward to hear from you.",
+        "wrong": "hear",
+        "right": [
+          "hearing"
+        ],
+        "rule": "prep"
+      },
+      {
+        "text": "Don't forget calling the dentist tomorrow.",
+        "wrong": "calling",
+        "right": [
+          "to call"
+        ],
+        "rule": "duty"
+      },
+      {
+        "text": "We stopped to look at the map.",
+        "rule": "stopto"
+      },
+      {
+        "text": "You'd better to take an umbrella.",
+        "wrong": "to take",
+        "right": [
+          "take"
+        ],
+        "rule": "bare"
+      },
+      {
+        "text": "Please stop to shout. I can hear you.",
+        "wrong": "to shout",
+        "right": [
+          "shouting"
+        ],
+        "rule": "stoping"
+      }
+    ],
+    [
+      {
+        "text": "I'm not used to get up so early.",
+        "wrong": "get",
+        "right": [
+          "getting"
+        ],
+        "rule": "used"
+      },
+      {
+        "text": "I clearly remember to lock the door last night.",
+        "wrong": "to lock",
+        "right": [
+          "locking"
+        ],
+        "rule": "mem"
+      },
+      {
+        "text": "I'd rather to walk than wait for the bus.",
+        "wrong": "to walk",
+        "right": [
+          "walk"
+        ],
+        "rule": "bare"
+      },
+      {
+        "text": "Have you tried asking her?",
+        "rule": "test"
+      },
+      {
+        "text": "I regret to say that to him last week. He was hurt.",
+        "wrong": "to say",
+        "right": [
+          "saying"
+        ],
+        "rule": "regret"
+      }
+    ],
+    [
+      {
+        "text": "When I was a student, I was used to live on pasta.",
+        "wrong": "was used to",
+        "right": [
+          "used to"
+        ],
+        "rule": "past"
+      },
+      {
+        "text": "On the way home he stopped getting gas.",
+        "wrong": "getting",
+        "right": [
+          "to get"
+        ],
+        "rule": "stopto"
+      },
+      {
+        "text": "We regret to say that the tickets are sold out.",
+        "rule": "sorry"
+      },
+      {
+        "text": "Your bike needs to repair.",
+        "wrong": "to repair",
+        "right": [
+          "repairing",
+          "to be repaired"
+        ],
+        "rule": "need"
+      },
+      {
+        "text": "She tried hard not laughing.",
+        "wrong": "not laughing",
+        "right": [
+          "not to laugh"
+        ],
+        "rule": "effort"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "Did you lock the door?",
+        "options": [
+          "to lock",
+          "locking",
+          "to check",
+          "checking",
+          "to turn",
+          "turning"
+        ],
+        "lines": [
+          {
+            "text": "— Did you remember _ the door? — Yes, I remember _ it.",
+            "gaps": [
+              {
+                "answers": [
+                  "to lock"
+                ],
+                "rule": "duty"
+              },
+              {
+                "answers": [
+                  "locking"
+                ],
+                "rule": "mem"
+              }
+            ]
+          },
+          {
+            "text": "— And the lights? — Oh. I forgot _ them off.",
+            "gaps": [
+              {
+                "answers": [
+                  "to turn"
+                ],
+                "rule": "duty"
+              }
+            ]
+          },
+          {
+            "text": "— Please stop the car. — Again? You always stop _ something!",
+            "gaps": [
+              {
+                "answers": [
+                  "to check"
+                ],
+                "rule": "stopto"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "New glasses",
+        "options": [
+          "to read",
+          "reading",
+          "to wear",
+          "wearing",
+          "to ask",
+          "asking"
+        ],
+        "lines": [
+          {
+            "text": "My eyes hurt, so I stopped _ in bed.",
+            "gaps": [
+              {
+                "answers": [
+                  "reading"
+                ],
+                "rule": "stoping"
+              }
+            ]
+          },
+          {
+            "text": "My sister said, “Try _ my glasses.”",
+            "gaps": [
+              {
+                "answers": [
+                  "wearing"
+                ],
+                "rule": "test"
+              }
+            ]
+          },
+          {
+            "text": "At first it felt strange, but I soon got used to _ glasses. I only regret not _ for help sooner.",
+            "gaps": [
+              {
+                "answers": [
+                  "wearing"
+                ],
+                "rule": "used"
+              },
+              {
+                "answers": [
+                  "asking"
+                ],
+                "rule": "regret"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A new city",
+        "lines": [
+          {
+            "text": "When we moved to London, I wasn't used to _ with so much noise.",
+            "gaps": [
+              {
+                "verb": "live",
+                "answers": [
+                  "living"
+                ],
+                "rule": "used"
+              }
+            ]
+          },
+          {
+            "text": "I tried _ with the window closed, but then it was too hot.",
+            "gaps": [
+              {
+                "verb": "sleep",
+                "answers": [
+                  "sleeping",
+                  "to sleep"
+                ],
+                "rule": "test"
+              }
+            ]
+          },
+          {
+            "text": "After a month I simply stopped _ it.",
+            "gaps": [
+              {
+                "verb": "notice",
+                "answers": [
+                  "noticing"
+                ],
+                "rule": "stoping"
+              }
+            ]
+          },
+          {
+            "text": "Now when I visit my parents, it's too quiet. I lie in bed and try _ asleep for hours!",
+            "gaps": [
+              {
+                "verb": "fall",
+                "answers": [
+                  "to fall"
+                ],
+                "rule": "effort"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "An email to a teacher",
+        "lines": [
+          {
+            "text": "Dear Ms. Brown, I am sorry that I forgot _ my essay on Friday.",
+            "gaps": [
+              {
+                "verb": "send",
+                "answers": [
+                  "to send"
+                ],
+                "rule": "duty"
+              }
+            ]
+          },
+          {
+            "text": "I remember _ it on Thursday evening, so it must be on my laptop.",
+            "gaps": [
+              {
+                "verb": "finish",
+                "answers": [
+                  "finishing"
+                ],
+                "rule": "mem"
+              }
+            ]
+          },
+          {
+            "text": "I would rather _ it today than wait until the next class.",
+            "gaps": [
+              {
+                "verb": "send",
+                "answers": [
+                  "send"
+                ],
+                "rule": "bare"
+              }
+            ]
+          },
+          {
+            "text": "I look forward to _ from you. Emma",
+            "gaps": [
+              {
+                "verb": "hear",
+                "answers": [
+                  "hearing"
+                ],
+                "rule": "prep"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Running with Dad",
+        "lines": [
+          {
+            "text": "My father _ hate sports. Then his doctor told him he'd better _ moving.",
+            "gaps": [
+              {
+                "verb": "use",
+                "answers": [
+                  "used to"
+                ],
+                "rule": "past"
+              },
+              {
+                "verb": "start",
+                "answers": [
+                  "start"
+                ],
+                "rule": "bare"
+              }
+            ]
+          },
+          {
+            "text": "He tried _, but he didn't enjoy it. So he started running in the park.",
+            "gaps": [
+              {
+                "verb": "swim",
+                "answers": [
+                  "swimming"
+                ],
+                "rule": "test"
+              }
+            ]
+          },
+          {
+            "text": "On the first day he had to stop every two minutes _.",
+            "gaps": [
+              {
+                "verb": "rest",
+                "answers": [
+                  "to rest"
+                ],
+                "rule": "stopto"
+              }
+            ]
+          },
+          {
+            "text": "Now he is used to _ ten kilometers, and I'm the one who can't keep up.",
+            "gaps": [
+              {
+                "verb": "run",
+                "answers": [
+                  "running"
+                ],
+                "rule": "used"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Bad news, politely",
+        "lines": [
+          {
+            "text": "Dear guests, we regret _ you that the pool will be closed until Friday.",
+            "gaps": [
+              {
+                "verb": "tell",
+                "answers": [
+                  "to tell"
+                ],
+                "rule": "sorry"
+              }
+            ]
+          },
+          {
+            "text": "The heating needs _, and the work is taking longer than we expected.",
+            "gaps": [
+              {
+                "verb": "repair",
+                "answers": [
+                  "repairing",
+                  "to be repaired"
+                ],
+                "rule": "need"
+              }
+            ]
+          },
+          {
+            "text": "Please remember _ the side door while the work is going on.",
+            "gaps": [
+              {
+                "verb": "use",
+                "answers": [
+                  "to use"
+                ],
+                "rule": "duty"
+              }
+            ]
+          },
+          {
+            "text": "We look forward to _ you back to the pool on Saturday.",
+            "gaps": [
+              {
+                "verb": "welcome",
+                "answers": [
+                  "welcoming"
+                ],
+                "rule": "prep"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

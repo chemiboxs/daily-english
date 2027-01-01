@@ -1,0 +1,1167 @@
+{
+  "id": "passive-more",
+  "title": "Harder passives – is being built, is said to be",
+  "group": "Passive and reporting",
+  "example": "The bridge is being repaired.",
+  "keywords": "passive continuous perfect modal it is said reported news пасив новини кажуть що",
+  "badge": [
+    "being",
+    "been"
+  ],
+  "explanation": {
+    "gist": "The passive works in every tense. In news and formal texts it also shows that we only repeat what others say.",
+    "same": {
+      "ukrainian": "Кажуть, що він дуже багатий.",
+      "english": "He [is said] to {be} very rich."
+    },
+    "path": [
+      {
+        "when": "In progress now",
+        "word": "is being done",
+        "example": "The road is being repaired."
+      },
+      {
+        "when": "Finished, and we see the result",
+        "word": "has been done",
+        "example": "The road has been repaired."
+      },
+      {
+        "when": "After can, must, should, will",
+        "word": "must be done",
+        "example": "The road must be repaired."
+      },
+      {
+        "when": "Others say or think it",
+        "word": "is said to, is thought to",
+        "example": "The road is said to be dangerous."
+      }
+    ],
+    "uses": [
+      {
+        "title": "News",
+        "examples": [
+          "Two people have been rescued.",
+          "A new station is being built."
+        ]
+      },
+      {
+        "title": "Rules and instructions",
+        "examples": [
+          "Phones must be turned off.",
+          "Forms can be sent by email."
+        ]
+      },
+      {
+        "title": "We don't say who told us",
+        "examples": [
+          "It is said that the castle has a secret room.",
+          "The castle is said to have a secret room."
+        ]
+      },
+      {
+        "title": "Get, in everyday talk",
+        "examples": [
+          "We got stopped at the border.",
+          "My bag got stolen."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "Two ways to report",
+        "text": "“It is thought that she lives in Rome” and “She is thought to live in Rome” mean the same."
+      },
+      {
+        "title": "About the past",
+        "text": "Then “to have” and the third form: He is believed to have left the country."
+      },
+      {
+        "title": "Verbs for it",
+        "text": "say, think, believe, know, expect, report, consider."
+      },
+      {
+        "title": "Don't overdo it",
+        "text": "If it matters who did it, a normal sentence is clearer: “We made a mistake” is more honest than “Mistakes were made”."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "The house is building now.",
+        "right": "The house is being built now.",
+        "why": "The house doesn't build. Somebody builds it."
+      },
+      {
+        "wrong": "The problem has solved.",
+        "right": "The problem has been solved.",
+        "why": "“Been” is missing."
+      },
+      {
+        "wrong": "It is said him to be rich.",
+        "right": "He is said to be rich.",
+        "why": "Begin with “he”, or say “It is said that he is rich”."
+      }
+    ],
+    "links": [
+      {
+        "topic": "passive",
+        "text": "It was made"
+      },
+      {
+        "topic": "have-done",
+        "text": "I had my car fixed"
+      },
+      {
+        "topic": "careful-claims",
+        "text": "Careful opinions"
+      }
+    ]
+  },
+  "rules": {
+    "being": "It is in progress, so “being” stands before the third form: is being built, was being built.",
+    "been": "After “has”, “have” and “had” we need “been” and the third form.",
+    "modal": "After “can”, “must”, “should” and “will” stand “be” and the third form.",
+    "third": "The passive always ends with the third form: built, sent, stolen.",
+    "itis": "After “it is said” comes “that” and a whole sentence.",
+    "saidto": "After “he is said” comes “to” and a verb.",
+    "have": "It is about the past, so “to have” and the third form.",
+    "active": "The person or thing in front does it, so no passive is needed.",
+    "get": "In everyday talk “got” can stand instead of “was”."
+  },
+  "sort": [
+    {
+      "title": "Still going on or finished?",
+      "baskets": [
+        "Still going on",
+        "Finished"
+      ],
+      "hints": [
+        "“Being” shows that somebody is doing it now.",
+        "“Been” shows that it is done."
+      ],
+      "items": [
+        {
+          "text": "The room is being cleaned.",
+          "basket": 0
+        },
+        {
+          "text": "The car is being washed.",
+          "basket": 0
+        },
+        {
+          "text": "Dinner is being served.",
+          "basket": 0
+        },
+        {
+          "text": "The song is being recorded.",
+          "basket": 0
+        },
+        {
+          "text": "The room has been cleaned.",
+          "basket": 1
+        },
+        {
+          "text": "The car has been washed.",
+          "basket": 1
+        },
+        {
+          "text": "Dinner has been served.",
+          "basket": 1
+        },
+        {
+          "text": "The song has been recorded.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "A fact or only what people say?",
+      "baskets": [
+        "A fact",
+        "People say"
+      ],
+      "hints": [
+        "The writer is sure.",
+        "The writer repeats what others say."
+      ],
+      "items": [
+        {
+          "text": "The castle was built in 1480.",
+          "basket": 0
+        },
+        {
+          "text": "The painting has been sold.",
+          "basket": 0
+        },
+        {
+          "text": "The show was canceled.",
+          "basket": 0
+        },
+        {
+          "text": "She was chosen as director.",
+          "basket": 0
+        },
+        {
+          "text": "The castle is said to be empty.",
+          "basket": 1
+        },
+        {
+          "text": "The painting is thought to be old.",
+          "basket": 1
+        },
+        {
+          "text": "He is believed to be in Rome.",
+          "basket": 1
+        },
+        {
+          "text": "She is said to work at night.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Now or earlier?",
+      "baskets": [
+        "Now",
+        "Earlier"
+      ],
+      "hints": [
+        "“To be”, “to live”: it is so now.",
+        "“To have been”, “to have lived”: it was so before."
+      ],
+      "items": [
+        {
+          "text": "He is said to be a great cook.",
+          "basket": 0
+        },
+        {
+          "text": "She is thought to live in Paris.",
+          "basket": 0
+        },
+        {
+          "text": "They are known to have money.",
+          "basket": 0
+        },
+        {
+          "text": "It is believed to work well.",
+          "basket": 0
+        },
+        {
+          "text": "He is said to have been a cook.",
+          "basket": 1
+        },
+        {
+          "text": "She is thought to have lived in Paris.",
+          "basket": 1
+        },
+        {
+          "text": "They are known to have lost money.",
+          "basket": 1
+        },
+        {
+          "text": "It is believed to have worked well.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "You can't use the elevator. It _ repaired.",
+        "answer": "is being",
+        "rule": "being",
+        "wrong": [
+          {
+            "text": "is",
+            "rule": "being"
+          },
+          {
+            "text": "has",
+            "rule": "being"
+          },
+          {
+            "text": "has being",
+            "rule": "being"
+          }
+        ]
+      },
+      {
+        "text": "All the tickets _ sold.",
+        "answer": "have been",
+        "rule": "been",
+        "wrong": [
+          {
+            "text": "have",
+            "rule": "been"
+          },
+          {
+            "text": "are being been",
+            "rule": "been"
+          },
+          {
+            "text": "has been",
+            "rule": "been"
+          }
+        ]
+      },
+      {
+        "text": "Helmets must _ at all times.",
+        "answer": "be worn",
+        "rule": "modal",
+        "wrong": [
+          {
+            "text": "wear",
+            "rule": "modal"
+          },
+          {
+            "text": "be wore",
+            "rule": "modal"
+          },
+          {
+            "text": "been worn",
+            "rule": "modal"
+          }
+        ]
+      },
+      {
+        "text": "The thief has been _.",
+        "answer": "caught",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "catch",
+            "rule": "third"
+          },
+          {
+            "text": "catching",
+            "rule": "third"
+          },
+          {
+            "text": "catched",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "My laptop _ on the train.",
+        "answer": "got stolen",
+        "rule": "get",
+        "wrong": [
+          {
+            "text": "got stole",
+            "rule": "get"
+          },
+          {
+            "text": "got steal",
+            "rule": "get"
+          },
+          {
+            "text": "has stolen",
+            "rule": "get"
+          }
+        ]
+      },
+      {
+        "text": "Dinner is _ served in the garden right now.",
+        "answer": "being",
+        "rule": "being",
+        "wrong": [
+          {
+            "text": "been",
+            "rule": "being"
+          },
+          {
+            "text": "be",
+            "rule": "being"
+          },
+          {
+            "text": "to be",
+            "rule": "being"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "When we arrived, the hall was still _.",
+        "answer": "being decorated",
+        "rule": "being",
+        "wrong": [
+          {
+            "text": "been decorated",
+            "rule": "being"
+          },
+          {
+            "text": "decorating",
+            "rule": "being"
+          },
+          {
+            "text": "be decorated",
+            "rule": "being"
+          }
+        ]
+      },
+      {
+        "text": "_ that the old theater has a ghost.",
+        "answer": "It is said",
+        "rule": "itis",
+        "wrong": [
+          {
+            "text": "It says",
+            "rule": "itis"
+          },
+          {
+            "text": "He is said",
+            "rule": "itis"
+          },
+          {
+            "text": "It is saying",
+            "rule": "itis"
+          }
+        ]
+      },
+      {
+        "text": "The new drug _ to help thousands of patients.",
+        "answer": "is expected",
+        "rule": "saidto",
+        "wrong": [
+          {
+            "text": "expects",
+            "rule": "saidto"
+          },
+          {
+            "text": "it is expected",
+            "rule": "saidto"
+          },
+          {
+            "text": "is expecting",
+            "rule": "saidto"
+          }
+        ]
+      },
+      {
+        "text": "This problem should have _ months ago.",
+        "answer": "been noticed",
+        "rule": "been",
+        "wrong": [
+          {
+            "text": "be noticed",
+            "rule": "been"
+          },
+          {
+            "text": "being noticed",
+            "rule": "been"
+          },
+          {
+            "text": "noticed",
+            "rule": "been"
+          }
+        ]
+      },
+      {
+        "text": "Your order has been _ and should arrive on Tuesday.",
+        "answer": "sent",
+        "rule": "third",
+        "wrong": [
+          {
+            "text": "send",
+            "rule": "third"
+          },
+          {
+            "text": "sending",
+            "rule": "third"
+          },
+          {
+            "text": "sended",
+            "rule": "third"
+          }
+        ]
+      },
+      {
+        "text": "Applications can _ online until May 1.",
+        "answer": "be submitted",
+        "rule": "modal",
+        "wrong": [
+          {
+            "text": "submit",
+            "rule": "modal"
+          },
+          {
+            "text": "been submitted",
+            "rule": "modal"
+          },
+          {
+            "text": "be submit",
+            "rule": "modal"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "The singer is said _ the song in ten minutes, back in 1998.",
+        "answer": "to have written",
+        "rule": "have",
+        "wrong": [
+          {
+            "text": "to write",
+            "rule": "have"
+          },
+          {
+            "text": "that she wrote",
+            "rule": "have"
+          },
+          {
+            "text": "to be written",
+            "rule": "have"
+          }
+        ]
+      },
+      {
+        "text": "Nobody _ about the change yet.",
+        "answer": "has been told",
+        "rule": "been",
+        "wrong": [
+          {
+            "text": "has told",
+            "rule": "been"
+          },
+          {
+            "text": "was been told",
+            "rule": "been"
+          },
+          {
+            "text": "is being tell",
+            "rule": "been"
+          }
+        ]
+      },
+      {
+        "text": "The coffee _ wonderful.",
+        "answer": "smells",
+        "rule": "active",
+        "wrong": [
+          {
+            "text": "is smelled",
+            "rule": "active"
+          },
+          {
+            "text": "is being smelled",
+            "rule": "active"
+          },
+          {
+            "text": "has been smelled",
+            "rule": "active"
+          }
+        ]
+      },
+      {
+        "text": "She is known _ a tough negotiator.",
+        "answer": "to be",
+        "rule": "saidto",
+        "wrong": [
+          {
+            "text": "that she is",
+            "rule": "saidto"
+          },
+          {
+            "text": "being",
+            "rule": "saidto"
+          },
+          {
+            "text": "for to be",
+            "rule": "saidto"
+          }
+        ]
+      },
+      {
+        "text": "It _ that the fire started in the kitchen.",
+        "answer": "is believed",
+        "rule": "itis",
+        "wrong": [
+          {
+            "text": "believes",
+            "rule": "itis"
+          },
+          {
+            "text": "is believing",
+            "rule": "itis"
+          },
+          {
+            "text": "has believed",
+            "rule": "itis"
+          }
+        ]
+      },
+      {
+        "text": "The letter is thought to _ written in 1820.",
+        "answer": "have been",
+        "rule": "have",
+        "wrong": [
+          {
+            "text": "been",
+            "rule": "have"
+          },
+          {
+            "text": "be",
+            "rule": "have"
+          },
+          {
+            "text": "being",
+            "rule": "have"
+          }
+        ]
+      }
+    ]
+  ],
+  "change": [
+    [
+      {
+        "task": "start",
+        "from": "They are painting the kitchen.",
+        "about": "the kitchen",
+        "to": [
+          "The kitchen is being painted.",
+          "The kitchen's being painted."
+        ],
+        "rule": "being"
+      },
+      {
+        "task": "start",
+        "from": "Somebody has eaten my lunch.",
+        "about": "my lunch",
+        "to": [
+          "My lunch has been eaten.",
+          "My lunch has been eaten by somebody."
+        ],
+        "rule": "been"
+      },
+      {
+        "task": "start",
+        "from": "You must wash this shirt by hand.",
+        "about": "this shirt",
+        "to": [
+          "This shirt must be washed by hand."
+        ],
+        "rule": "modal"
+      },
+      {
+        "task": "start",
+        "from": "They have found the missing dog.",
+        "about": "the missing dog",
+        "to": [
+          "The missing dog has been found."
+        ],
+        "rule": "been"
+      }
+    ],
+    [
+      {
+        "task": "start",
+        "from": "They are building two new schools.",
+        "about": "two new schools",
+        "to": [
+          "Two new schools are being built."
+        ],
+        "rule": "being"
+      },
+      {
+        "task": "start",
+        "from": "People say that Tom is very rich.",
+        "about": "Tom",
+        "to": [
+          "Tom is said to be very rich."
+        ],
+        "rule": "saidto"
+      },
+      {
+        "task": "start",
+        "from": "We can solve the problem.",
+        "about": "the problem",
+        "to": [
+          "The problem can be solved."
+        ],
+        "rule": "modal"
+      },
+      {
+        "task": "start",
+        "from": "They were repairing the road.",
+        "about": "the road",
+        "to": [
+          "The road was being repaired."
+        ],
+        "rule": "being"
+      }
+    ],
+    [
+      {
+        "task": "start",
+        "from": "People think that the house is empty.",
+        "about": "the house",
+        "to": [
+          "The house is thought to be empty."
+        ],
+        "rule": "saidto"
+      },
+      {
+        "task": "start",
+        "from": "They should have told us.",
+        "about": "us",
+        "to": [
+          "We should have been told."
+        ],
+        "rule": "been"
+      },
+      {
+        "task": "start",
+        "from": "People believe that the king died here.",
+        "about": "the king",
+        "to": [
+          "The king is believed to have died here."
+        ],
+        "rule": "have"
+      },
+      {
+        "task": "start",
+        "from": "Nobody has cleaned this room.",
+        "about": "this room",
+        "to": [
+          "This room has not been cleaned.",
+          "This room hasn't been cleaned.",
+          "This room has not been cleaned by anybody.",
+          "This room hasn't been cleaned by anyone."
+        ],
+        "rule": "been"
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "The road is repairing this week.",
+        "wrong": "repairing",
+        "right": [
+          "being repaired"
+        ],
+        "rule": "being"
+      },
+      {
+        "text": "Two of the windows have broken by the storm.",
+        "wrong": "broken",
+        "right": [
+          "been broken"
+        ],
+        "rule": "been"
+      },
+      {
+        "text": "Breakfast is being served until ten today.",
+        "rule": "being"
+      },
+      {
+        "text": "Dogs must keep on a leash.",
+        "wrong": "keep",
+        "right": [
+          "be kept"
+        ],
+        "rule": "modal"
+      },
+      {
+        "text": "My bike got stole last night.",
+        "wrong": "stole",
+        "right": [
+          "stolen"
+        ],
+        "rule": "third"
+      }
+    ],
+    [
+      {
+        "text": "The results will announce tomorrow.",
+        "wrong": "announce",
+        "right": [
+          "be announced"
+        ],
+        "rule": "modal"
+      },
+      {
+        "text": "Is said that the lake has no bottom.",
+        "wrong": "Is said",
+        "right": [
+          "It is said",
+          "It's said"
+        ],
+        "rule": "itis"
+      },
+      {
+        "text": "The hotel is thought to be the oldest in town.",
+        "rule": "saidto"
+      },
+      {
+        "text": "We waited while our room was been cleaned.",
+        "wrong": "been",
+        "right": [
+          "being"
+        ],
+        "rule": "being"
+      },
+      {
+        "text": "The price has already been pay.",
+        "wrong": "pay",
+        "right": [
+          "paid"
+        ],
+        "rule": "third"
+      }
+    ],
+    [
+      {
+        "text": "He is said that he owns ten houses.",
+        "wrong": "that he owns",
+        "right": [
+          "to own"
+        ],
+        "rule": "saidto"
+      },
+      {
+        "text": "The accident was happened at six in the morning.",
+        "wrong": "was happened",
+        "right": [
+          "happened"
+        ],
+        "rule": "active"
+      },
+      {
+        "text": "The painting is believed to have been lost in a fire.",
+        "rule": "have"
+      },
+      {
+        "text": "She is known to win two gold medals in 2012.",
+        "wrong": "win",
+        "right": [
+          "have won"
+        ],
+        "rule": "have"
+      },
+      {
+        "text": "It believes that the city is two thousand years old.",
+        "wrong": "believes",
+        "right": [
+          "is believed"
+        ],
+        "rule": "itis"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "The hotel is almost ready",
+        "lines": [
+          {
+            "text": "— Is our room ready? — Almost. It _ right now.",
+            "gaps": [
+              {
+                "verb": "clean",
+                "answers": [
+                  "is being cleaned",
+                  "'s being cleaned"
+                ],
+                "rule": "being"
+              }
+            ]
+          },
+          {
+            "text": "— Can we leave our bags? — Of course. They can _ here.",
+            "gaps": [
+              {
+                "verb": "leave",
+                "answers": [
+                  "be left"
+                ],
+                "rule": "modal"
+              }
+            ]
+          },
+          {
+            "text": "— Where is the pool? — Sorry, it _ since Monday.",
+            "gaps": [
+              {
+                "verb": "close",
+                "answers": [
+                  "has been closed",
+                  "'s been closed"
+                ],
+                "rule": "been"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A package problem",
+        "lines": [
+          {
+            "text": "— Hi, my package isn't here. — Let me look. It _ already.",
+            "gaps": [
+              {
+                "verb": "send",
+                "answers": [
+                  "has been sent",
+                  "was sent"
+                ],
+                "rule": "been"
+              }
+            ]
+          },
+          {
+            "text": "— Where is it now? — It _ at the moment. It should arrive within the hour.",
+            "gaps": [
+              {
+                "verb": "deliver",
+                "answers": [
+                  "is being delivered",
+                  "'s being delivered"
+                ],
+                "rule": "being"
+              }
+            ]
+          },
+          {
+            "text": "— And if nobody is home? — It can _ with a neighbor.",
+            "gaps": [
+              {
+                "verb": "leave",
+                "answers": [
+                  "be left"
+                ],
+                "rule": "modal"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Local news",
+        "lines": [
+          {
+            "text": "Good evening. The old bridge in the center _ this week, so please allow extra time.",
+            "gaps": [
+              {
+                "verb": "repair",
+                "answers": [
+                  "is being repaired",
+                  "will be repaired"
+                ],
+                "rule": "being"
+              }
+            ]
+          },
+          {
+            "text": "A dog that was lost in the mountains _ after ten days.",
+            "gaps": [
+              {
+                "verb": "find",
+                "answers": [
+                  "has been found",
+                  "was found"
+                ],
+                "rule": "been"
+              }
+            ]
+          },
+          {
+            "text": "And a famous actor is said _ for a house in our town. The mayor says he knows nothing.",
+            "gaps": [
+              {
+                "verb": "look",
+                "answers": [
+                  "to be looking",
+                  "to look"
+                ],
+                "rule": "saidto"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The missing painting",
+        "lines": [
+          {
+            "text": "A small museum in Rome is looking for a painting that _ on Sunday night.",
+            "gaps": [
+              {
+                "verb": "steal",
+                "answers": [
+                  "was stolen",
+                  "had been stolen",
+                  "has been stolen"
+                ],
+                "rule": "third"
+              }
+            ]
+          },
+          {
+            "text": "The painting is believed _ worth over a million euros.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "to be"
+                ],
+                "rule": "saidto"
+              }
+            ]
+          },
+          {
+            "text": "Everyone who works there _.",
+            "gaps": [
+              {
+                "verb": "question",
+                "answers": [
+                  "is being questioned",
+                  "has been questioned",
+                  "was questioned",
+                  "will be questioned"
+                ],
+                "rule": "being"
+              }
+            ]
+          },
+          {
+            "text": "Visitors can still come, but one room must _ closed.",
+            "gaps": [
+              {
+                "verb": "keep",
+                "answers": [
+                  "be kept"
+                ],
+                "rule": "modal"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "The house on the hill",
+        "lines": [
+          {
+            "text": "The house on the hill _ for thirty years.",
+            "gaps": [
+              {
+                "verb": "not use",
+                "answers": [
+                  "has not been used",
+                  "hasn't been used"
+                ],
+                "rule": "been"
+              }
+            ]
+          },
+          {
+            "text": "It is said _ to a writer who died in 1990.",
+            "gaps": [
+              {
+                "verb": "belong",
+                "answers": [
+                  "to have belonged"
+                ],
+                "rule": "have"
+              }
+            ]
+          },
+          {
+            "text": "Last month it was sold, and now the roof _.",
+            "gaps": [
+              {
+                "verb": "replace",
+                "answers": [
+                  "is being replaced"
+                ],
+                "rule": "being"
+              }
+            ]
+          },
+          {
+            "text": "The new owners are thought _ from Canada, but nobody _ them yet.",
+            "gaps": [
+              {
+                "verb": "come",
+                "answers": [
+                  "to come",
+                  "to have come",
+                  "to be coming"
+                ],
+                "rule": "saidto"
+              },
+              {
+                "verb": "meet",
+                "answers": [
+                  "has met"
+                ],
+                "rule": "active"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A report on the school kitchen",
+        "lines": [
+          {
+            "text": "The school kitchen was checked in March. Two problems were found, and one of them _.",
+            "gaps": [
+              {
+                "verb": "already solve",
+                "answers": [
+                  "has already been solved"
+                ],
+                "rule": "been"
+              }
+            ]
+          },
+          {
+            "text": "The second one is being _ into.",
+            "gaps": [
+              {
+                "verb": "look",
+                "answers": [
+                  "looked"
+                ],
+                "rule": "third"
+              }
+            ]
+          },
+          {
+            "text": "The report says that new ovens should _ before the summer.",
+            "gaps": [
+              {
+                "verb": "buy",
+                "answers": [
+                  "be bought"
+                ],
+                "rule": "modal"
+              }
+            ]
+          },
+          {
+            "text": "It is _ that the kitchen will open again in September.",
+            "gaps": [
+              {
+                "verb": "hope",
+                "answers": [
+                  "hoped"
+                ],
+                "rule": "itis"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

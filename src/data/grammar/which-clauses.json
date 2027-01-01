@@ -1,0 +1,1221 @@
+{
+  "id": "which-clauses",
+  "title": "…, which was a surprise – extra information",
+  "group": "Longer sentences",
+  "example": "He passed the exam, which surprised everyone.",
+  "keywords": "non-defining relative clauses whose whom most of which comma підрядне речення кома що",
+  "badge": [
+    ", which"
+  ],
+  "explanation": {
+    "gist": "Between commas we add something extra. Without it the sentence still makes sense.",
+    "same": {
+      "ukrainian": "Він здав іспит, що всіх здивувало.",
+      "english": "He passed the exam, {which} surprised everyone."
+    },
+    "path": [
+      {
+        "when": "More about a person",
+        "word": ", who",
+        "example": "My boss, who is from Rome, loves tea."
+      },
+      {
+        "when": "More about a thing",
+        "word": ", which",
+        "example": "The castle, which is 800 years old, is open all year."
+      },
+      {
+        "when": "More about the whole sentence",
+        "word": ", which",
+        "example": "She forgot my birthday, which never happens."
+      },
+      {
+        "when": "How many of them",
+        "word": "most of whom, some of which",
+        "example": "He has five cousins, all of whom are doctors."
+      }
+    ],
+    "uses": [
+      {
+        "title": "A comment on everything before it",
+        "examples": [
+          "It rained all week, which ruined our trip.",
+          "He said sorry, which was nice of him."
+        ]
+      },
+      {
+        "title": "His, her, their, its",
+        "examples": [
+          "Anna, whose parents live in Paris, speaks perfect French.",
+          "We chose the hotel whose photos looked best."
+        ]
+      },
+      {
+        "title": "With a preposition",
+        "examples": [
+          "The people with whom I work are great. (formal)",
+          "The people I work with are great. (everyday)"
+        ]
+      },
+      {
+        "title": "Places and times",
+        "examples": [
+          "We moved to London, where I found a job.",
+          "Come in May, when it's warmer."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "No “that” after a comma",
+        "text": "We say “my car, which is old”, never “my car, that is old”."
+      },
+      {
+        "title": "The comma changes the meaning",
+        "text": "“My brother, who lives in Rome” means I have one brother. “My brother who lives in Rome” means I have others too."
+      },
+      {
+        "title": "Never “what”",
+        "text": "Ukrainian “що” about the whole sentence is “which”: He was late, which made me angry."
+      },
+      {
+        "title": "We can't leave it out",
+        "text": "Between commas “who” and “which” must stay."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "He didn't call, what worried me.",
+        "right": "He didn't call, which worried me.",
+        "why": "About the whole sentence we say “which”."
+      },
+      {
+        "wrong": "My laptop, that is new, doesn't work.",
+        "right": "My laptop, which is new, doesn't work.",
+        "why": "After a comma there is no “that”."
+      },
+      {
+        "wrong": "I have two sisters, both of them are teachers.",
+        "right": "I have two sisters, both of whom are teachers.",
+        "why": "A comma alone can't join two sentences. “Whom” does it."
+      }
+    ],
+    "links": [
+      {
+        "topic": "relative-clauses",
+        "text": "The man who called"
+      },
+      {
+        "topic": "participle-clauses",
+        "text": "Feeling tired, I left"
+      }
+    ]
+  },
+  "rules": {
+    "which": "It adds something about a thing, so “which”.",
+    "who": "It adds something about a person, so “who”.",
+    "whole": "It is about everything that was said before, so “which”. Never “what”.",
+    "that": "After a comma there is no “that”.",
+    "whose": "It means “his”, “her”, “its” or “their”, so “whose”.",
+    "of": "After “all of”, “most of” and “some of” comes “whom” for people and “which” for things.",
+    "where": "It adds what happens or is true in that place, so “where”.",
+    "when": "It adds something about a time, so “when”.",
+    "prep": "After a preposition comes “whom” for people and “which” for things."
+  },
+  "sort": [
+    {
+      "title": "Do we need it?",
+      "baskets": [
+        "Needed",
+        "Extra"
+      ],
+      "hints": [
+        "Without these words we don't know which one.",
+        "We know who or what it is already. The commas show that it is extra."
+      ],
+      "items": [
+        {
+          "text": "The man who called you is here.",
+          "basket": 0
+        },
+        {
+          "text": "I lost the pen that you gave me.",
+          "basket": 0
+        },
+        {
+          "text": "The shop that sells maps is closed.",
+          "basket": 0
+        },
+        {
+          "text": "People who smile get more help.",
+          "basket": 0
+        },
+        {
+          "text": "Tom, who called you, is here.",
+          "basket": 1
+        },
+        {
+          "text": "My pen, which was a gift, is lost.",
+          "basket": 1
+        },
+        {
+          "text": "Paris, which I love, is expensive.",
+          "basket": 1
+        },
+        {
+          "text": "My mom, who is 60, still skis.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "What does “which” mean?",
+      "baskets": [
+        "One thing",
+        "Everything"
+      ],
+      "hints": [
+        "“Which” is about the thing right before it.",
+        "“Which” is about everything that was said before."
+      ],
+      "items": [
+        {
+          "text": "He sold his car, which was old.",
+          "basket": 0
+        },
+        {
+          "text": "I read her book, which is long.",
+          "basket": 0
+        },
+        {
+          "text": "We saw the castle, which is huge.",
+          "basket": 0
+        },
+        {
+          "text": "Try the soup, which is homemade.",
+          "basket": 0
+        },
+        {
+          "text": "He sold his car, which was sad.",
+          "basket": 1
+        },
+        {
+          "text": "I read it in a day, which is rare.",
+          "basket": 1
+        },
+        {
+          "text": "We got lost, which was fun.",
+          "basket": 1
+        },
+        {
+          "text": "She paid for us, which was kind.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "How many brothers does Emma have?",
+      "baskets": [
+        "Just one",
+        "More than one"
+      ],
+      "hints": [
+        "With commas: there is only one, and we learn more about him.",
+        "Without commas: these words tell us which of them."
+      ],
+      "items": [
+        {
+          "text": "Emma's brother, who lives in Rome, called.",
+          "basket": 0
+        },
+        {
+          "text": "Her brother, who is a chef, cooked for us.",
+          "basket": 0
+        },
+        {
+          "text": "Her brother, whose car broke down, walked.",
+          "basket": 0
+        },
+        {
+          "text": "Emma's brother, who I like a lot, is 30.",
+          "basket": 0
+        },
+        {
+          "text": "Emma's brother who lives in Rome called.",
+          "basket": 1
+        },
+        {
+          "text": "The brother who is a chef cooked for us.",
+          "basket": 1
+        },
+        {
+          "text": "The brother whose car broke down walked.",
+          "basket": 1
+        },
+        {
+          "text": "Emma's brother who I like best is 30.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "My grandmother, _ is ninety, swims every day.",
+        "answer": "who",
+        "rule": "who",
+        "wrong": [
+          {
+            "text": "which",
+            "rule": "who"
+          },
+          {
+            "text": "that",
+            "rule": "that"
+          },
+          {
+            "text": "what",
+            "rule": "who"
+          }
+        ]
+      },
+      {
+        "text": "He was late again, _ made the boss angry.",
+        "answer": "which",
+        "rule": "whole",
+        "wrong": [
+          {
+            "text": "what",
+            "rule": "whole"
+          },
+          {
+            "text": "that",
+            "rule": "that"
+          },
+          {
+            "text": "who",
+            "rule": "whole"
+          }
+        ]
+      },
+      {
+        "text": "The museum, _ opened in May, is free on Sundays.",
+        "answer": "which",
+        "rule": "which",
+        "wrong": [
+          {
+            "text": "who",
+            "rule": "which"
+          },
+          {
+            "text": "that",
+            "rule": "that"
+          },
+          {
+            "text": "what",
+            "rule": "which"
+          }
+        ]
+      },
+      {
+        "text": "Anna, _ father is a pilot, has been everywhere.",
+        "answer": "whose",
+        "rule": "whose",
+        "wrong": [
+          {
+            "text": "who",
+            "rule": "whose"
+          },
+          {
+            "text": "which",
+            "rule": "whose"
+          },
+          {
+            "text": "that",
+            "rule": "whose"
+          }
+        ]
+      },
+      {
+        "text": "We stopped in Rome, _ we had the best pizza ever.",
+        "answer": "where",
+        "rule": "where",
+        "wrong": [
+          {
+            "text": "which",
+            "rule": "where"
+          },
+          {
+            "text": "what",
+            "rule": "where"
+          },
+          {
+            "text": "who",
+            "rule": "where"
+          }
+        ]
+      },
+      {
+        "text": "She didn't say thank you, _ was rude.",
+        "answer": "which",
+        "rule": "whole",
+        "wrong": [
+          {
+            "text": "what",
+            "rule": "whole"
+          },
+          {
+            "text": "who",
+            "rule": "whole"
+          },
+          {
+            "text": "that",
+            "rule": "that"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "I have three sisters, all of _ are taller than me.",
+        "answer": "whom",
+        "rule": "of",
+        "wrong": [
+          {
+            "text": "them",
+            "rule": "of"
+          },
+          {
+            "text": "who",
+            "rule": "of"
+          },
+          {
+            "text": "which",
+            "rule": "of"
+          }
+        ]
+      },
+      {
+        "text": "He told us a lot of stories, most of _ weren't true.",
+        "answer": "which",
+        "rule": "of",
+        "wrong": [
+          {
+            "text": "them",
+            "rule": "of"
+          },
+          {
+            "text": "whom",
+            "rule": "of"
+          },
+          {
+            "text": "that",
+            "rule": "of"
+          }
+        ]
+      },
+      {
+        "text": "Come in spring, _ the park is full of flowers.",
+        "answer": "when",
+        "rule": "when",
+        "wrong": [
+          {
+            "text": "which",
+            "rule": "when"
+          },
+          {
+            "text": "where",
+            "rule": "when"
+          },
+          {
+            "text": "what",
+            "rule": "when"
+          }
+        ]
+      },
+      {
+        "text": "The colleague _ I share an office is on vacation.",
+        "answer": "with whom",
+        "rule": "prep",
+        "wrong": [
+          {
+            "text": "with who",
+            "rule": "prep"
+          },
+          {
+            "text": "with that",
+            "rule": "prep"
+          },
+          {
+            "text": "whom",
+            "rule": "prep"
+          }
+        ]
+      },
+      {
+        "text": "Our flight was canceled, _ means we need a hotel.",
+        "answer": "which",
+        "rule": "whole",
+        "wrong": [
+          {
+            "text": "what",
+            "rule": "whole"
+          },
+          {
+            "text": "that",
+            "rule": "that"
+          },
+          {
+            "text": "it",
+            "rule": "whole"
+          }
+        ]
+      },
+      {
+        "text": "The company, _ products are sold everywhere, started in a garage.",
+        "answer": "whose",
+        "rule": "whose",
+        "wrong": [
+          {
+            "text": "which",
+            "rule": "whose"
+          },
+          {
+            "text": "who",
+            "rule": "whose"
+          },
+          {
+            "text": "what",
+            "rule": "whose"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "The novel, _ took her ten years to write, was an instant success.",
+        "answer": "which",
+        "rule": "which",
+        "wrong": [
+          {
+            "text": "that",
+            "rule": "that"
+          },
+          {
+            "text": "what",
+            "rule": "which"
+          },
+          {
+            "text": "who",
+            "rule": "which"
+          }
+        ]
+      },
+      {
+        "text": "He admitted his mistake, _ I respect.",
+        "answer": "which",
+        "rule": "whole",
+        "wrong": [
+          {
+            "text": "what",
+            "rule": "whole"
+          },
+          {
+            "text": "that",
+            "rule": "that"
+          },
+          {
+            "text": "whom",
+            "rule": "whole"
+          }
+        ]
+      },
+      {
+        "text": "There were forty guests, _ I had never met.",
+        "answer": "half of whom",
+        "rule": "of",
+        "wrong": [
+          {
+            "text": "half of them",
+            "rule": "of"
+          },
+          {
+            "text": "half of who",
+            "rule": "of"
+          },
+          {
+            "text": "half of which",
+            "rule": "of"
+          }
+        ]
+      },
+      {
+        "text": "The topic _ she spoke is close to my heart.",
+        "answer": "about which",
+        "rule": "prep",
+        "wrong": [
+          {
+            "text": "about that",
+            "rule": "prep"
+          },
+          {
+            "text": "about what",
+            "rule": "prep"
+          },
+          {
+            "text": "which",
+            "rule": "prep"
+          }
+        ]
+      },
+      {
+        "text": "2020 was the year _ everyone learned to work from home.",
+        "answer": "when",
+        "rule": "when",
+        "wrong": [
+          {
+            "text": "which",
+            "rule": "when"
+          },
+          {
+            "text": "where",
+            "rule": "when"
+          },
+          {
+            "text": "what",
+            "rule": "when"
+          }
+        ]
+      },
+      {
+        "text": "My neighbor, _ dog you met, is moving out.",
+        "answer": "whose",
+        "rule": "whose",
+        "wrong": [
+          {
+            "text": "who",
+            "rule": "whose"
+          },
+          {
+            "text": "which",
+            "rule": "whose"
+          },
+          {
+            "text": "whom",
+            "rule": "whose"
+          }
+        ]
+      }
+    ]
+  ],
+  "change": [
+    [
+      {
+        "task": "join",
+        "from": "The soup was cold. This was a pity.",
+        "to": [
+          "The soup was cold, which was a pity."
+        ],
+        "extra": [
+          "what",
+          "this",
+          "that"
+        ],
+        "rule": "whole"
+      },
+      {
+        "task": "join",
+        "from": "Tom is always late. He missed the start.",
+        "to": [
+          "Tom, who is always late, missed the start."
+        ],
+        "extra": [
+          "which",
+          "he"
+        ],
+        "rule": "who"
+      },
+      {
+        "task": "join",
+        "from": "The bag was new. It got wet.",
+        "to": [
+          "The bag, which was new, got wet."
+        ],
+        "extra": [
+          "that",
+          "it"
+        ],
+        "rule": "which"
+      },
+      {
+        "task": "join",
+        "from": "We went to Paris. We met Anna there.",
+        "to": [
+          "We went to Paris, where we met Anna."
+        ],
+        "extra": [
+          "which",
+          "there"
+        ],
+        "rule": "where"
+      }
+    ],
+    [
+      {
+        "task": "join",
+        "from": "She has two sons. Both of them are doctors.",
+        "to": [
+          "She has two sons, both of whom are doctors."
+        ],
+        "extra": [
+          "them",
+          "who"
+        ],
+        "rule": "of"
+      },
+      {
+        "task": "join",
+        "from": "Jack got the job. This made him happy.",
+        "to": [
+          "Jack got the job, which made him happy."
+        ],
+        "extra": [
+          "what",
+          "this"
+        ],
+        "rule": "whole"
+      },
+      {
+        "task": "join",
+        "from": "My friend speaks French. Her mother is from Paris.",
+        "to": [
+          "My friend, whose mother is from Paris, speaks French."
+        ],
+        "extra": [
+          "her",
+          "who"
+        ],
+        "rule": "whose"
+      },
+      {
+        "task": "join",
+        "from": "He bought ten books. Most of them are old.",
+        "to": [
+          "He bought ten books, most of which are old."
+        ],
+        "extra": [
+          "them",
+          "whom"
+        ],
+        "rule": "of"
+      }
+    ],
+    [
+      {
+        "task": "join",
+        "from": "Nobody complained. This surprised me.",
+        "to": [
+          "Nobody complained, which surprised me."
+        ],
+        "extra": [
+          "what",
+          "that"
+        ],
+        "rule": "whole"
+      },
+      {
+        "task": "join",
+        "from": "Emma is a vet. Her dogs are well trained.",
+        "to": [
+          "Emma, whose dogs are well trained, is a vet."
+        ],
+        "extra": [
+          "her",
+          "who"
+        ],
+        "rule": "whose"
+      },
+      {
+        "task": "join",
+        "from": "I took many photos. None of them are good.",
+        "to": [
+          "I took many photos, none of which are good."
+        ],
+        "extra": [
+          "them",
+          "what"
+        ],
+        "rule": "of"
+      },
+      {
+        "task": "join",
+        "from": "We arrived in July. It was very hot then.",
+        "to": [
+          "We arrived in July, when it was very hot."
+        ],
+        "extra": [
+          "which",
+          "then"
+        ],
+        "rule": "when"
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "He forgot my name, what was a bit sad.",
+        "wrong": "what",
+        "right": [
+          "which"
+        ],
+        "rule": "whole"
+      },
+      {
+        "text": "My sister, that lives in London, is visiting us.",
+        "wrong": "that",
+        "right": [
+          "who"
+        ],
+        "rule": "that"
+      },
+      {
+        "text": "The hotel, which was full, sent us next door.",
+        "rule": "which"
+      },
+      {
+        "text": "Jack, who wife is a doctor, never goes to the doctor.",
+        "wrong": "who",
+        "right": [
+          "whose"
+        ],
+        "rule": "whose"
+      },
+      {
+        "text": "We visited Rome, which we met old friends.",
+        "wrong": "which",
+        "right": [
+          "where"
+        ],
+        "rule": "where"
+      }
+    ],
+    [
+      {
+        "text": "She has two brothers, both of them play the guitar.",
+        "wrong": "them",
+        "right": [
+          "whom"
+        ],
+        "rule": "of"
+      },
+      {
+        "text": "The plan, that looked perfect, didn't work.",
+        "wrong": "that",
+        "right": [
+          "which"
+        ],
+        "rule": "that"
+      },
+      {
+        "text": "It snowed in May, which almost never happens.",
+        "rule": "whole"
+      },
+      {
+        "text": "The person with who you spoke was the director.",
+        "wrong": "who",
+        "right": [
+          "whom"
+        ],
+        "rule": "prep"
+      },
+      {
+        "text": "He won the race, what nobody had expected.",
+        "wrong": "what",
+        "right": [
+          "which"
+        ],
+        "rule": "whole"
+      }
+    ],
+    [
+      {
+        "text": "I got fifty messages, most of whom were ads.",
+        "wrong": "whom",
+        "right": [
+          "which"
+        ],
+        "rule": "of"
+      },
+      {
+        "text": "My phone, whose screen is broken, still works.",
+        "rule": "whose"
+      },
+      {
+        "text": "The reason for that she left is not clear.",
+        "wrong": "that",
+        "right": [
+          "which"
+        ],
+        "rule": "prep"
+      },
+      {
+        "text": "They offered me the job, it was a complete surprise.",
+        "wrong": "it",
+        "right": [
+          "which"
+        ],
+        "rule": "whole"
+      },
+      {
+        "text": "Our teacher, who has written two books, is very patient.",
+        "rule": "who"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "My street",
+        "options": [
+          "who",
+          "which",
+          "where",
+          "whose"
+        ],
+        "lines": [
+          {
+            "text": "I live on a small street near the river, _ is very quiet at night.",
+            "gaps": [
+              {
+                "answers": [
+                  "which"
+                ],
+                "rule": "which"
+              }
+            ]
+          },
+          {
+            "text": "My neighbor Jack, _ is a baker, gets up at three in the morning.",
+            "gaps": [
+              {
+                "answers": [
+                  "who"
+                ],
+                "rule": "who"
+              }
+            ]
+          },
+          {
+            "text": "He often leaves warm bread at our door, _ is very kind of him.",
+            "gaps": [
+              {
+                "answers": [
+                  "which"
+                ],
+                "rule": "whole"
+              }
+            ]
+          },
+          {
+            "text": "His sister, _ café is next door, makes the best coffee in town.",
+            "gaps": [
+              {
+                "answers": [
+                  "whose"
+                ],
+                "rule": "whose"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A trip to London",
+        "options": [
+          "who",
+          "which",
+          "where",
+          "whose"
+        ],
+        "lines": [
+          {
+            "text": "Last week we went to London, _ my aunt lives.",
+            "gaps": [
+              {
+                "answers": [
+                  "where"
+                ],
+                "rule": "where"
+              }
+            ]
+          },
+          {
+            "text": "Our train was two hours late, _ meant that we missed lunch.",
+            "gaps": [
+              {
+                "answers": [
+                  "which"
+                ],
+                "rule": "whole"
+              }
+            ]
+          },
+          {
+            "text": "My aunt, _ is a wonderful cook, had kept everything warm.",
+            "gaps": [
+              {
+                "answers": [
+                  "who"
+                ],
+                "rule": "who"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "The reunion",
+        "options": [
+          "who",
+          "which",
+          "whom",
+          "whose",
+          "what"
+        ],
+        "lines": [
+          {
+            "text": "We met again after twenty years, _ felt very strange.",
+            "gaps": [
+              {
+                "answers": [
+                  "which"
+                ],
+                "rule": "whole"
+              }
+            ]
+          },
+          {
+            "text": "There were thirty of us, most of _ I recognized at once.",
+            "gaps": [
+              {
+                "answers": [
+                  "whom"
+                ],
+                "rule": "of"
+              }
+            ]
+          },
+          {
+            "text": "Tom, _ jokes used to drive our teachers crazy, is a teacher now.",
+            "gaps": [
+              {
+                "answers": [
+                  "whose"
+                ],
+                "rule": "whose"
+              }
+            ]
+          },
+          {
+            "text": "We had planned to stay until ten. We left at two, _ tells you everything.",
+            "gaps": [
+              {
+                "answers": [
+                  "which"
+                ],
+                "rule": "whole"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A review: “The Long Road”",
+        "options": [
+          "who",
+          "which",
+          "whom",
+          "whose",
+          "when"
+        ],
+        "lines": [
+          {
+            "text": "This film, _ won three prizes, is worth seeing for the music alone.",
+            "gaps": [
+              {
+                "answers": [
+                  "which"
+                ],
+                "rule": "which"
+              }
+            ]
+          },
+          {
+            "text": "It follows Anna, _ brother has gone missing, across four countries.",
+            "gaps": [
+              {
+                "answers": [
+                  "whose"
+                ],
+                "rule": "whose"
+              }
+            ]
+          },
+          {
+            "text": "On the way she meets many people, some of _ want to help her. Others don't.",
+            "gaps": [
+              {
+                "answers": [
+                  "whom"
+                ],
+                "rule": "of"
+              }
+            ]
+          },
+          {
+            "text": "It slows down in winter, _ almost nothing happens for half an hour.",
+            "gaps": [
+              {
+                "answers": [
+                  "when"
+                ],
+                "rule": "when"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Why the library stayed",
+        "options": [
+          "who",
+          "which",
+          "whom",
+          "whose",
+          "where",
+          "what"
+        ],
+        "lines": [
+          {
+            "text": "In 2019 the town decided to close its library, _ had been open since 1921.",
+            "gaps": [
+              {
+                "answers": [
+                  "which"
+                ],
+                "rule": "which"
+              }
+            ]
+          },
+          {
+            "text": "The news spread quickly, _ the council hadn't expected.",
+            "gaps": [
+              {
+                "answers": [
+                  "which"
+                ],
+                "rule": "whole"
+              }
+            ]
+          },
+          {
+            "text": "Hundreds of people, many of _ had never been to a town meeting, came to speak.",
+            "gaps": [
+              {
+                "answers": [
+                  "whom"
+                ],
+                "rule": "of"
+              }
+            ]
+          },
+          {
+            "text": "One was an old man for _ the library was the only warm place in winter.",
+            "gaps": [
+              {
+                "answers": [
+                  "whom"
+                ],
+                "rule": "prep"
+              }
+            ]
+          },
+          {
+            "text": "The library is still there, in the building _ it has always been.",
+            "gaps": [
+              {
+                "answers": [
+                  "where"
+                ],
+                "rule": "where"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "An email to a colleague",
+        "options": [
+          "who",
+          "which",
+          "whom",
+          "whose",
+          "when",
+          "what"
+        ],
+        "lines": [
+          {
+            "text": "Hi Emma, thanks for the report, _ I read on the train this morning.",
+            "gaps": [
+              {
+                "answers": [
+                  "which"
+                ],
+                "rule": "which"
+              }
+            ]
+          },
+          {
+            "text": "You compare two offers, both of _ look good.",
+            "gaps": [
+              {
+                "answers": [
+                  "which"
+                ],
+                "rule": "of"
+              }
+            ]
+          },
+          {
+            "text": "I'd choose the second one, mainly because of the company, _ service I know.",
+            "gaps": [
+              {
+                "answers": [
+                  "whose"
+                ],
+                "rule": "whose"
+              }
+            ]
+          },
+          {
+            "text": "I'll be in the office on Tuesday, _ we could talk about it. Jack",
+            "gaps": [
+              {
+                "answers": [
+                  "when"
+                ],
+                "rule": "when"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

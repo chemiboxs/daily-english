@@ -1,0 +1,1212 @@
+{
+  "id": "participle-clauses",
+  "title": "Shorter sentences – Feeling tired, I left",
+  "group": "Longer sentences",
+  "example": "Feeling tired, I went home early.",
+  "keywords": "participle clauses reduced relative -ing -ed having done дієприкметник дієприслівник коротше",
+  "badge": [
+    "-ing",
+    "-ed"
+  ],
+  "explanation": {
+    "gist": "With -ing or the third form we can join two sentences and say more in fewer words. It is typical of stories, news and good writing.",
+    "same": {
+      "ukrainian": "Відчувши втому, я пішов додому.",
+      "english": "{Feeling} tired, I went home."
+    },
+    "path": [
+      {
+        "when": "The person does it",
+        "word": "-ing",
+        "example": "The woman talking to Tom is my boss."
+      },
+      {
+        "when": "It is done to the person or thing",
+        "word": "third form",
+        "example": "The cake made by Emma was the best."
+      },
+      {
+        "when": "One action is finished before the next",
+        "word": "having done",
+        "example": "Having finished the test, she left the room."
+      }
+    ],
+    "uses": [
+      {
+        "title": "Instead of “who” and “which”",
+        "examples": [
+          "The people waiting outside are cold.",
+          "We live in a house built in 1900."
+        ]
+      },
+      {
+        "title": "Instead of “because”",
+        "examples": [
+          "Not knowing the way, we asked a stranger.",
+          "Being the oldest, I had to help."
+        ]
+      },
+      {
+        "title": "At the same time",
+        "examples": [
+          "He sat in the corner, reading a book.",
+          "She left the room smiling."
+        ]
+      },
+      {
+        "title": "First one thing, then the other",
+        "examples": [
+          "Having lost the key, I called a neighbor."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "The same person",
+        "text": "The person who “feels” must be the person after the comma: Feeling tired, I went home. Not: Feeling tired, the bed looked great."
+      },
+      {
+        "title": "Not",
+        "text": "It comes first: Not wanting to wake him, I closed the door quietly."
+      },
+      {
+        "title": "In talk",
+        "text": "People use it less when they speak: they say “I was tired, so I went home”."
+      },
+      {
+        "title": "After “when”, “while”, “before”, “after”",
+        "text": "-ing can follow them too: Look both ways before crossing the street."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Walking home, the rain started.",
+        "right": "Walking home, I got caught in the rain.",
+        "why": "The rain didn't walk home. The same person must do both."
+      },
+      {
+        "wrong": "The car parking outside is mine.",
+        "right": "The car parked outside is mine.",
+        "why": "Somebody parked it, so the third form."
+      },
+      {
+        "wrong": "Having finish dinner, we went out.",
+        "right": "Having finished dinner, we went out.",
+        "why": "After “having” stands the third form."
+      }
+    ],
+    "links": [
+      {
+        "topic": "relative-clauses",
+        "text": "The man who called"
+      },
+      {
+        "topic": "which-clauses",
+        "text": "…, which was a surprise"
+      },
+      {
+        "topic": "past-perfect",
+        "text": "The train had left"
+      }
+    ]
+  },
+  "rules": {
+    "act": "The person or thing does it, so -ing.",
+    "pass": "It is done to the person or thing, so the third form.",
+    "having": "This action was finished first: “having” and the third form.",
+    "not": "“Not” stands in front: not knowing, not wanting.",
+    "same": "The person after the comma must be the one who does the first action.",
+    "conj": "After “before”, “after”, “while” and “without” the verb takes -ing.",
+    "verb": "The sentence still needs its main verb."
+  },
+  "sort": [
+    {
+      "title": "Who does it?",
+      "baskets": [
+        "Does it",
+        "It is done to them"
+      ],
+      "hints": [
+        "-ing: the person or thing does something.",
+        "The third form: somebody does it to them."
+      ],
+      "items": [
+        {
+          "text": "a boy eating pizza",
+          "basket": 0
+        },
+        {
+          "text": "people living abroad",
+          "basket": 0
+        },
+        {
+          "text": "a dog chasing a ball",
+          "basket": 0
+        },
+        {
+          "text": "a train leaving at six",
+          "basket": 0
+        },
+        {
+          "text": "a pizza eaten cold",
+          "basket": 1
+        },
+        {
+          "text": "a house sold last week",
+          "basket": 1
+        },
+        {
+          "text": "a ball thrown too far",
+          "basket": 1
+        },
+        {
+          "text": "a bag left on a train",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Because or after?",
+      "baskets": [
+        "Because",
+        "After"
+      ],
+      "hints": [
+        "It gives the reason.",
+        "“Having done”: one thing is over, and the next begins."
+      ],
+      "items": [
+        {
+          "text": "Being shy, she said nothing.",
+          "basket": 0
+        },
+        {
+          "text": "Not having a map, we got lost.",
+          "basket": 0
+        },
+        {
+          "text": "Feeling ill, he stayed home.",
+          "basket": 0
+        },
+        {
+          "text": "Knowing him well, I wasn't surprised.",
+          "basket": 0
+        },
+        {
+          "text": "Having eaten, we washed the dishes.",
+          "basket": 1
+        },
+        {
+          "text": "Having parked, he called us.",
+          "basket": 1
+        },
+        {
+          "text": "Having read it, she closed the book.",
+          "basket": 1
+        },
+        {
+          "text": "Having said goodbye, they left.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Right or funny?",
+      "baskets": [
+        "Right",
+        "Funny"
+      ],
+      "hints": [
+        "The same person does both things.",
+        "Read it again: who is really doing the first thing?"
+      ],
+      "items": [
+        {
+          "text": "Looking up, I saw a plane.",
+          "basket": 0
+        },
+        {
+          "text": "Crossing the street, he dropped his phone.",
+          "basket": 0
+        },
+        {
+          "text": "Opening the box, she laughed.",
+          "basket": 0
+        },
+        {
+          "text": "Driving home, we saw a fox.",
+          "basket": 0
+        },
+        {
+          "text": "Looking up, a plane flew over me.",
+          "basket": 1
+        },
+        {
+          "text": "Crossing the street, his phone fell.",
+          "basket": 1
+        },
+        {
+          "text": "Opening the box, a cat jumped out.",
+          "basket": 1
+        },
+        {
+          "text": "Driving home, a fox ran past.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "The girl _ next to Jack is my cousin.",
+        "answer": "sitting",
+        "rule": "act",
+        "wrong": [
+          {
+            "text": "sat",
+            "rule": "act"
+          },
+          {
+            "text": "sits",
+            "rule": "act"
+          },
+          {
+            "text": "is sitting",
+            "rule": "verb"
+          }
+        ]
+      },
+      {
+        "text": "I got a letter _ by hand.",
+        "answer": "written",
+        "rule": "pass",
+        "wrong": [
+          {
+            "text": "writing",
+            "rule": "pass"
+          },
+          {
+            "text": "wrote",
+            "rule": "pass"
+          },
+          {
+            "text": "was written",
+            "rule": "verb"
+          }
+        ]
+      },
+      {
+        "text": "_ hungry, I made a sandwich.",
+        "answer": "Feeling",
+        "rule": "act",
+        "wrong": [
+          {
+            "text": "Felt",
+            "rule": "act"
+          },
+          {
+            "text": "Feel",
+            "rule": "act"
+          },
+          {
+            "text": "I felt",
+            "rule": "act"
+          }
+        ]
+      },
+      {
+        "text": "He left without _ goodbye.",
+        "answer": "saying",
+        "rule": "conj",
+        "wrong": [
+          {
+            "text": "say",
+            "rule": "conj"
+          },
+          {
+            "text": "said",
+            "rule": "conj"
+          },
+          {
+            "text": "to say",
+            "rule": "conj"
+          }
+        ]
+      },
+      {
+        "text": "The photos _ in Rome are the best.",
+        "answer": "taken",
+        "rule": "pass",
+        "wrong": [
+          {
+            "text": "taking",
+            "rule": "pass"
+          },
+          {
+            "text": "took",
+            "rule": "pass"
+          },
+          {
+            "text": "were taken",
+            "rule": "verb"
+          }
+        ]
+      },
+      {
+        "text": "She sat by the window, _ tea.",
+        "answer": "drinking",
+        "rule": "act",
+        "wrong": [
+          {
+            "text": "drank",
+            "rule": "act"
+          },
+          {
+            "text": "drunk",
+            "rule": "act"
+          },
+          {
+            "text": "drinks",
+            "rule": "act"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "_ what to say, I just smiled.",
+        "answer": "Not knowing",
+        "rule": "not",
+        "wrong": [
+          {
+            "text": "Knowing not",
+            "rule": "not"
+          },
+          {
+            "text": "Don't knowing",
+            "rule": "not"
+          },
+          {
+            "text": "Not known",
+            "rule": "not"
+          }
+        ]
+      },
+      {
+        "text": "_ his homework, Tom went outside.",
+        "answer": "Having finished",
+        "rule": "having",
+        "wrong": [
+          {
+            "text": "Having finish",
+            "rule": "having"
+          },
+          {
+            "text": "Have finished",
+            "rule": "having"
+          },
+          {
+            "text": "Finished",
+            "rule": "having"
+          }
+        ]
+      },
+      {
+        "text": "Always read the contract before _ it.",
+        "answer": "signing",
+        "rule": "conj",
+        "wrong": [
+          {
+            "text": "sign",
+            "rule": "conj"
+          },
+          {
+            "text": "signed",
+            "rule": "conj"
+          },
+          {
+            "text": "to sign",
+            "rule": "conj"
+          }
+        ]
+      },
+      {
+        "text": "The bridge _ the two islands is closed today.",
+        "answer": "connecting",
+        "rule": "act",
+        "wrong": [
+          {
+            "text": "connected",
+            "rule": "act"
+          },
+          {
+            "text": "connects",
+            "rule": "verb"
+          },
+          {
+            "text": "is connecting",
+            "rule": "verb"
+          }
+        ]
+      },
+      {
+        "text": "Most of the people _ to the wedding were relatives.",
+        "answer": "invited",
+        "rule": "pass",
+        "wrong": [
+          {
+            "text": "inviting",
+            "rule": "pass"
+          },
+          {
+            "text": "invite",
+            "rule": "pass"
+          },
+          {
+            "text": "were invited",
+            "rule": "verb"
+          }
+        ]
+      },
+      {
+        "text": "_ a nurse, she knew exactly what to do.",
+        "answer": "Being",
+        "rule": "act",
+        "wrong": [
+          {
+            "text": "Been",
+            "rule": "act"
+          },
+          {
+            "text": "Be",
+            "rule": "act"
+          },
+          {
+            "text": "To being",
+            "rule": "act"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "_ in simple English, the book is perfect for beginners.",
+        "answer": "Written",
+        "rule": "pass",
+        "wrong": [
+          {
+            "text": "Writing",
+            "rule": "pass"
+          },
+          {
+            "text": "Having written",
+            "rule": "pass"
+          },
+          {
+            "text": "Wrote",
+            "rule": "pass"
+          }
+        ]
+      },
+      {
+        "text": "Having _ abroad for years, she speaks three languages.",
+        "answer": "lived",
+        "rule": "having",
+        "wrong": [
+          {
+            "text": "live",
+            "rule": "having"
+          },
+          {
+            "text": "living",
+            "rule": "having"
+          },
+          {
+            "text": "been live",
+            "rule": "having"
+          }
+        ]
+      },
+      {
+        "text": "Walking through the park, _ an old friend.",
+        "answer": "I saw",
+        "rule": "same",
+        "wrong": [
+          {
+            "text": "an old friend saw",
+            "rule": "same"
+          },
+          {
+            "text": "there was",
+            "rule": "same"
+          },
+          {
+            "text": "it was",
+            "rule": "same"
+          }
+        ]
+      },
+      {
+        "text": "Anyone _ without a ticket has to pay a fine.",
+        "answer": "caught",
+        "rule": "pass",
+        "wrong": [
+          {
+            "text": "catching",
+            "rule": "pass"
+          },
+          {
+            "text": "is caught",
+            "rule": "verb"
+          },
+          {
+            "text": "catches",
+            "rule": "verb"
+          }
+        ]
+      },
+      {
+        "text": "_ all night, he could hardly keep his eyes open.",
+        "answer": "Not having slept",
+        "rule": "not",
+        "wrong": [
+          {
+            "text": "Having not sleep",
+            "rule": "not"
+          },
+          {
+            "text": "Not have slept",
+            "rule": "not"
+          },
+          {
+            "text": "Didn't having slept",
+            "rule": "not"
+          }
+        ]
+      },
+      {
+        "text": "The company, _ in 1985, now has offices in ten countries.",
+        "answer": "founded",
+        "rule": "pass",
+        "wrong": [
+          {
+            "text": "founding",
+            "rule": "pass"
+          },
+          {
+            "text": "founds",
+            "rule": "pass"
+          },
+          {
+            "text": "was founded",
+            "rule": "verb"
+          }
+        ]
+      }
+    ]
+  ],
+  "change": [
+    [
+      {
+        "task": "join",
+        "from": "I know the man. He is standing over there.",
+        "to": [
+          "I know the man standing over there."
+        ],
+        "extra": [
+          "he",
+          "is",
+          "stood"
+        ],
+        "rule": "act"
+      },
+      {
+        "task": "join",
+        "from": "She sat on the sofa. She was reading.",
+        "to": [
+          "She sat on the sofa reading."
+        ],
+        "extra": [
+          "was",
+          "and",
+          "read"
+        ],
+        "rule": "act"
+      },
+      {
+        "task": "join",
+        "from": "I felt cold. I closed the window.",
+        "to": [
+          "Feeling cold, I closed the window."
+        ],
+        "extra": [
+          "felt",
+          "so"
+        ],
+        "rule": "act"
+      },
+      {
+        "task": "join",
+        "from": "We bought a table. It was made in Italy.",
+        "to": [
+          "We bought a table made in Italy."
+        ],
+        "extra": [
+          "making",
+          "it",
+          "was"
+        ],
+        "rule": "pass"
+      }
+    ],
+    [
+      {
+        "task": "join",
+        "from": "I didn't want to wake you. I left a note.",
+        "to": [
+          "Not wanting to wake you, I left a note."
+        ],
+        "extra": [
+          "didn't",
+          "want",
+          "so"
+        ],
+        "rule": "not"
+      },
+      {
+        "task": "join",
+        "from": "He had lost his phone. He couldn't call us.",
+        "to": [
+          "Having lost his phone, he couldn't call us."
+        ],
+        "extra": [
+          "lose",
+          "losing"
+        ],
+        "rule": "having"
+      },
+      {
+        "task": "join",
+        "from": "The people live here. They are friendly.",
+        "to": [
+          "The people living here are friendly."
+        ],
+        "extra": [
+          "live",
+          "they"
+        ],
+        "rule": "act"
+      },
+      {
+        "task": "join",
+        "from": "Wash your hands. Then cook.",
+        "to": [
+          "Wash your hands before cooking."
+        ],
+        "extra": [
+          "cook.",
+          "after"
+        ],
+        "rule": "conj"
+      }
+    ],
+    [
+      {
+        "task": "join",
+        "from": "The car was parked outside. It was stolen.",
+        "to": [
+          "The car parked outside was stolen."
+        ],
+        "extra": [
+          "parking",
+          "it"
+        ],
+        "rule": "pass"
+      },
+      {
+        "task": "join",
+        "from": "She is a doctor. She knew what to do.",
+        "to": [
+          "Being a doctor, she knew what to do."
+        ],
+        "extra": [
+          "is",
+          "been"
+        ],
+        "rule": "act"
+      },
+      {
+        "task": "join",
+        "from": "We had seen the movie. We knew the end.",
+        "to": [
+          "Having seen the movie, we knew the end."
+        ],
+        "extra": [
+          "seeing",
+          "saw"
+        ],
+        "rule": "having"
+      },
+      {
+        "task": "join",
+        "from": "I didn't know anyone. I felt nervous.",
+        "to": [
+          "Not knowing anyone, I felt nervous."
+        ],
+        "extra": [
+          "known",
+          "didn't"
+        ],
+        "rule": "not"
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "The man stands at the door is our new neighbor.",
+        "wrong": "stands",
+        "right": [
+          "standing",
+          "who stands",
+          "who is standing"
+        ],
+        "rule": "act"
+      },
+      {
+        "text": "It's a song writing in 1965.",
+        "wrong": "writing",
+        "right": [
+          "written"
+        ],
+        "rule": "pass"
+      },
+      {
+        "text": "Feeling nervous, she took a deep breath.",
+        "rule": "act"
+      },
+      {
+        "text": "Turn off the light before leave.",
+        "wrong": "leave",
+        "right": [
+          "leaving",
+          "you leave"
+        ],
+        "rule": "conj"
+      },
+      {
+        "text": "We saw a boy flew a kite.",
+        "wrong": "flew",
+        "right": [
+          "flying",
+          "fly",
+          "who flew",
+          "who was flying"
+        ],
+        "rule": "act"
+      }
+    ],
+    [
+      {
+        "text": "Knowing not anyone, I stood by the door.",
+        "wrong": "Knowing not",
+        "right": [
+          "Not knowing"
+        ],
+        "rule": "not"
+      },
+      {
+        "text": "Having eat too much, we couldn't move.",
+        "wrong": "eat",
+        "right": [
+          "eaten"
+        ],
+        "rule": "having"
+      },
+      {
+        "text": "The documents attaching to this email are important.",
+        "wrong": "attaching",
+        "right": [
+          "attached"
+        ],
+        "rule": "pass"
+      },
+      {
+        "text": "Being tall, he can reach the top shelf.",
+        "rule": "act"
+      },
+      {
+        "text": "He hurt his back while lift a box.",
+        "wrong": "lift",
+        "right": [
+          "lifting"
+        ],
+        "rule": "conj"
+      }
+    ],
+    [
+      {
+        "text": "Having forget her password, she couldn't log in.",
+        "wrong": "forget",
+        "right": [
+          "forgotten"
+        ],
+        "rule": "having"
+      },
+      {
+        "text": "Everyone is working here gets a free lunch.",
+        "wrong": "is working",
+        "right": [
+          "working",
+          "who works",
+          "who is working"
+        ],
+        "rule": "verb"
+      },
+      {
+        "text": "Built in 1890, the house still has its old windows.",
+        "rule": "pass"
+      },
+      {
+        "text": "Students interesting in the trip should talk to Ms. Brown.",
+        "wrong": "interesting",
+        "right": [
+          "interested"
+        ],
+        "rule": "pass"
+      },
+      {
+        "text": "Not have any cash, I paid by card.",
+        "wrong": "have",
+        "right": [
+          "having"
+        ],
+        "rule": "not"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "A cold morning",
+        "lines": [
+          {
+            "text": "I saw a woman _ at the bus stop.",
+            "gaps": [
+              {
+                "verb": "stand",
+                "answers": [
+                  "standing"
+                ],
+                "rule": "act"
+              }
+            ]
+          },
+          {
+            "text": "She was holding a dog _ a red coat.",
+            "gaps": [
+              {
+                "verb": "wear",
+                "answers": [
+                  "wearing"
+                ],
+                "rule": "act"
+              }
+            ]
+          },
+          {
+            "text": "_ sorry for them, I offered my umbrella.",
+            "gaps": [
+              {
+                "verb": "feel",
+                "answers": [
+                  "Feeling"
+                ],
+                "rule": "act"
+              }
+            ]
+          },
+          {
+            "text": "The dog, _ in snow, looked at me and wagged its tail.",
+            "gaps": [
+              {
+                "verb": "cover",
+                "answers": [
+                  "covered"
+                ],
+                "rule": "pass"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Found on a train",
+        "lines": [
+          {
+            "text": "A bag _ on a train yesterday had a big surprise inside.",
+            "gaps": [
+              {
+                "verb": "leave",
+                "answers": [
+                  "left"
+                ],
+                "rule": "pass"
+              }
+            ]
+          },
+          {
+            "text": "A cleaner _ on the train opened it and found ten thousand dollars.",
+            "gaps": [
+              {
+                "verb": "work",
+                "answers": [
+                  "working"
+                ],
+                "rule": "act"
+              }
+            ]
+          },
+          {
+            "text": "She called the police without _ twice.",
+            "gaps": [
+              {
+                "verb": "think",
+                "answers": [
+                  "thinking"
+                ],
+                "rule": "conj"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "The marathon",
+        "lines": [
+          {
+            "text": "_ for a year, Anna was ready for her first marathon.",
+            "gaps": [
+              {
+                "verb": "train",
+                "answers": [
+                  "Having trained"
+                ],
+                "rule": "having"
+              }
+            ]
+          },
+          {
+            "text": "The streets were full of people _ for the runners.",
+            "gaps": [
+              {
+                "verb": "cheer",
+                "answers": [
+                  "cheering"
+                ],
+                "rule": "act"
+              }
+            ]
+          },
+          {
+            "text": "After thirty kilometers she slowed down, _ if she could finish.",
+            "gaps": [
+              {
+                "verb": "not/know",
+                "answers": [
+                  "not knowing"
+                ],
+                "rule": "not"
+              }
+            ]
+          },
+          {
+            "text": "Then she saw a sign _ up by her daughter: “Go, Mom!”",
+            "gaps": [
+              {
+                "verb": "hold",
+                "answers": [
+                  "held"
+                ],
+                "rule": "pass"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A review of a small restaurant",
+        "lines": [
+          {
+            "text": "_ behind the station, this restaurant is easy to miss.",
+            "gaps": [
+              {
+                "verb": "hide",
+                "answers": [
+                  "Hidden"
+                ],
+                "rule": "pass"
+              }
+            ]
+          },
+          {
+            "text": "The dishes, all _ by the owner himself, change every day.",
+            "gaps": [
+              {
+                "verb": "cook",
+                "answers": [
+                  "cooked"
+                ],
+                "rule": "pass"
+              }
+            ]
+          },
+          {
+            "text": "_ booked, we waited twenty minutes, but it was worth it.",
+            "gaps": [
+              {
+                "verb": "not/have",
+                "answers": [
+                  "Not having"
+                ],
+                "rule": "not"
+              }
+            ]
+          },
+          {
+            "text": "Before _, ask for the lemon cake.",
+            "gaps": [
+              {
+                "verb": "leave",
+                "answers": [
+                  "leaving"
+                ],
+                "rule": "conj"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "The lost manuscript",
+        "lines": [
+          {
+            "text": "A story _ by a famous author has been found in a kitchen drawer in London.",
+            "gaps": [
+              {
+                "verb": "write",
+                "answers": [
+                  "written"
+                ],
+                "rule": "pass"
+              }
+            ]
+          },
+          {
+            "text": "The family _ there found it while _ for a spoon.",
+            "gaps": [
+              {
+                "verb": "live",
+                "answers": [
+                  "living"
+                ],
+                "rule": "act"
+              },
+              {
+                "verb": "look",
+                "answers": [
+                  "looking"
+                ],
+                "rule": "conj"
+              }
+            ]
+          },
+          {
+            "text": "_ the first page, they realized what it was.",
+            "gaps": [
+              {
+                "verb": "read",
+                "answers": [
+                  "Having read",
+                  "Reading"
+                ],
+                "rule": "having"
+              }
+            ]
+          },
+          {
+            "text": "The pages, now _ in a museum, will be shown to the public in May.",
+            "gaps": [
+              {
+                "verb": "keep",
+                "answers": [
+                  "kept"
+                ],
+                "rule": "pass"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Starting again at fifty",
+        "lines": [
+          {
+            "text": "_ his job at fifty, Jack decided to do something new.",
+            "gaps": [
+              {
+                "verb": "lose",
+                "answers": [
+                  "Having lost",
+                  "Losing"
+                ],
+                "rule": "having"
+              }
+            ]
+          },
+          {
+            "text": "_ to sit in an office again, he learned to repair old bikes.",
+            "gaps": [
+              {
+                "verb": "not/want",
+                "answers": [
+                  "Not wanting"
+                ],
+                "rule": "not"
+              }
+            ]
+          },
+          {
+            "text": "Today he has a small shop _ with bikes that other people threw away.",
+            "gaps": [
+              {
+                "verb": "fill",
+                "answers": [
+                  "filled"
+                ],
+                "rule": "pass"
+              }
+            ]
+          },
+          {
+            "text": "Customers _ in for the first time often stay for coffee.",
+            "gaps": [
+              {
+                "verb": "come",
+                "answers": [
+                  "coming"
+                ],
+                "rule": "act"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

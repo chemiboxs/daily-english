@@ -1,0 +1,366 @@
+[
+  {
+    "id": "7323",
+    "ukrainian": "суттєвий",
+    "english": "significant",
+    "phrases": [
+      "There's a significant difference.",
+      "We've made significant progress.",
+      "The change wasn't significant.",
+      "It's a significant amount of money.",
+      "She played a significant role in the project.",
+      "Prices went up by a significant amount."
+    ]
+  },
+  {
+    "id": "7324",
+    "ukrainian": "ледь відчутний",
+    "english": "slight",
+    "phrases": [
+      "I have a slight headache.",
+      "There's been a slight change of plan.",
+      "She has a slight accent.",
+      "There's a slight chance of rain.",
+      "We have a slight problem.",
+      "He noticed a slight smell of smoke."
+    ]
+  },
+  {
+    "id": "7325",
+    "ukrainian": "поступово",
+    "english": "gradually",
+    "phrases": [
+      "The pain gradually went away.",
+      "It gradually got darker.",
+      "Add the milk gradually.",
+      "She's gradually getting better.",
+      "Things changed gradually.",
+      "He gradually learned to trust them."
+    ]
+  },
+  {
+    "id": "7326",
+    "ukrainian": "стрімко",
+    "english": "rapidly",
+    "phrases": [
+      "The city is growing rapidly.",
+      "Technology is changing rapidly.",
+      "The fire spread rapidly.",
+      "Prices are rising rapidly.",
+      "His health improved rapidly.",
+      "The ice is rapidly melting."
+    ]
+  },
+  {
+    "id": "7327",
+    "ukrainian": "стабільно, рівномірно",
+    "english": "steadily",
+    "phrases": [
+      "Sales have grown steadily.",
+      "It rained steadily all day.",
+      "She's steadily improving.",
+      "The number has risen steadily since May.",
+      "He worked steadily until noon.",
+      "Our town is steadily getting bigger."
+    ]
+  },
+  {
+    "id": "7328",
+    "ukrainian": "занепад, спад; ввічливо відмовлятися",
+    "english": "decline",
+    "phrases": [
+      "There's been a decline in sales.",
+      "The number of bees is in decline.",
+      "She politely declined the invitation.",
+      "The old town is in decline.",
+      "The decline started ten years ago.",
+      "I had to decline the offer."
+    ]
+  },
+  {
+    "id": "7329",
+    "ukrainian": "стабільний",
+    "english": "stable",
+    "phrases": [
+      "Is this ladder stable?",
+      "She wants a stable job.",
+      "His condition is stable.",
+      "Prices have been stable this year.",
+      "They have a stable relationship.",
+      "The table isn't very stable."
+    ]
+  },
+  {
+    "id": "7330",
+    "ukrainian": "середній (показник)",
+    "english": "average",
+    "phrases": [
+      "The average temperature is twenty degrees.",
+      "He's of average height.",
+      "What's the average price of an apartment here?",
+      "It was just an average film.",
+      "My grades are above average.",
+      "The average family has two children."
+    ]
+  },
+  {
+    "id": "7331",
+    "ukrainian": "більшість",
+    "english": "majority",
+    "phrases": [
+      "The majority voted yes.",
+      "The majority of students walk to school.",
+      "We're in the majority.",
+      "The vast majority agreed.",
+      "A small majority wanted to stay.",
+      "The majority of our clients are women."
+    ]
+  },
+  {
+    "id": "7332",
+    "ukrainian": "меншість",
+    "english": "minority",
+    "phrases": [
+      "Only a minority disagreed.",
+      "We were in the minority.",
+      "A small minority of people still pay by check.",
+      "She belongs to an ethnic minority.",
+      "The law protects minorities.",
+      "Men are a minority in this job."
+    ]
+  },
+  {
+    "id": "7333",
+    "ukrainian": "частка, пропорція",
+    "english": "proportion",
+    "phrases": [
+      "A large proportion of visitors are tourists.",
+      "The proportion of women is growing.",
+      "Only a small proportion of the waste is recycled.",
+      "Mix oil and vinegar in equal proportions.",
+      "The head is out of proportion to the body.",
+      "What proportion of your income goes to rent?"
+    ]
+  },
+  {
+    "id": "7334",
+    "ukrainian": "приблизно (офіційніше)",
+    "english": "approximately",
+    "phrases": [
+      "The flight takes approximately three hours.",
+      "It costs approximately fifty dollars.",
+      "Approximately half of them agreed.",
+      "The bridge is approximately a mile long.",
+      "We need approximately ten chairs.",
+      "The repair will take approximately two weeks."
+    ]
+  },
+  {
+    "id": "7335",
+    "ukrainian": "оцінювати (приблизно); приблизна оцінка",
+    "english": "estimate",
+    "phrases": [
+      "Experts estimate that it will take a year.",
+      "Can you give me an estimate?",
+      "I estimate it'll cost about a hundred dollars.",
+      "That's only a rough estimate.",
+      "We estimated the time badly.",
+      "The estimate was far too low."
+    ]
+  },
+  {
+    "id": "7336",
+    "ukrainian": "перевищувати",
+    "english": "exceed",
+    "phrases": [
+      "Don't exceed the speed limit.",
+      "The results exceeded our expectations.",
+      "The cost exceeded the budget.",
+      "Your bag must not exceed ten kilos.",
+      "Demand exceeds supply.",
+      "The file exceeds the size limit."
+    ]
+  },
+  {
+    "id": "7337",
+    "ukrainian": "подвоїти; подвійний",
+    "english": "double",
+    "phrases": [
+      "The price has doubled.",
+      "We need to double the recipe.",
+      "I'd like a double room.",
+      "The city doubled in size.",
+      "They doubled my salary!",
+      "Fold it to make a double layer."
+    ]
+  },
+  {
+    "id": "7338",
+    "ukrainian": "зсістися (про одяг); поменшати",
+    "english": "shrink",
+    "phrases": [
+      "Did your sweater shrink in the wash?",
+      "Wool can shrink in hot water.",
+      "The team is shrinking.",
+      "The lake shrinks every summer.",
+      "Will these jeans shrink?",
+      "Our budget is shrinking."
+    ]
+  },
+  {
+    "id": "7339",
+    "ukrainian": "різнитися, змінюватися",
+    "english": "vary",
+    "phrases": [
+      "Prices vary from shop to shop.",
+      "The menu varies with the season.",
+      "Opinions vary on this.",
+      "My working hours vary.",
+      "The weather varies a lot here.",
+      "Try to vary your diet."
+    ]
+  },
+  {
+    "id": "7340",
+    "ukrainian": "діапазон, асортимент",
+    "english": "range",
+    "phrases": [
+      "We sell a wide range of shoes.",
+      "It's out of my price range.",
+      "The age range is six to twelve.",
+      "There's a range of options.",
+      "Her voice has an amazing range.",
+      "They offer a full range of services."
+    ]
+  },
+  {
+    "id": "7341",
+    "ukrainian": "темп; показник (безробіття, успіху)",
+    "english": "rate",
+    "phrases": [
+      "The unemployment rate is falling.",
+      "His heart rate is normal.",
+      "At this rate, we'll never finish.",
+      "The birth rate is low here.",
+      "What's the exchange rate today?",
+      "The success rate is very high."
+    ]
+  },
+  {
+    "id": "7342",
+    "ukrainian": "кількість, обсяг",
+    "english": "amount",
+    "phrases": [
+      "That's a huge amount of work.",
+      "You need a small amount of salt.",
+      "We spent the same amount.",
+      "No amount of money can buy time.",
+      "Check the total amount first.",
+      "The right amount of light is important."
+    ]
+  },
+  {
+    "id": "7343",
+    "ukrainian": "чинник, фактор",
+    "english": "factor",
+    "phrases": [
+      "Price is an important factor.",
+      "Luck was a big factor.",
+      "Several factors led to this.",
+      "The weather was the main factor.",
+      "Age isn't the only factor.",
+      "Sleep is a key factor in health."
+    ]
+  },
+  {
+    "id": "7344",
+    "ukrainian": "опитування (анкета)",
+    "english": "survey",
+    "phrases": [
+      "We did a survey at school.",
+      "Could you answer a short survey?",
+      "The survey shows that people want more parks.",
+      "A thousand people took part in the survey.",
+      "I hate phone surveys.",
+      "The results of the survey surprised us."
+    ]
+  },
+  {
+    "id": "7345",
+    "ukrainian": "великий і важливий",
+    "english": "major",
+    "phrases": [
+      "It's a major problem.",
+      "They made major changes.",
+      "Every major city has an airport.",
+      "Traffic is a major cause of stress.",
+      "It was a major success.",
+      "There are no major differences."
+    ]
+  },
+  {
+    "id": "7346",
+    "ukrainian": "дрібний (неважливий)",
+    "english": "minor",
+    "phrases": [
+      "It's only a minor injury.",
+      "I made a few minor changes.",
+      "He had a minor role in the film.",
+      "It's a minor detail.",
+      "There were some minor problems.",
+      "The car has minor damage."
+    ]
+  },
+  {
+    "id": "7347",
+    "ukrainian": "тимчасовий",
+    "english": "temporary",
+    "phrases": [
+      "It's only a temporary job.",
+      "We need a temporary solution.",
+      "The closure is temporary.",
+      "They live in temporary housing.",
+      "She found temporary work in a shop.",
+      "The pain is usually temporary."
+    ]
+  },
+  {
+    "id": "7348",
+    "ukrainian": "початковий",
+    "english": "initial",
+    "phrases": [
+      "My initial reaction was no.",
+      "The initial cost is high.",
+      "After the initial shock, she laughed.",
+      "Our initial plan didn't work.",
+      "The initial results look good.",
+      "His initial idea was much simpler."
+    ]
+  },
+  {
+    "id": "7349",
+    "ukrainian": "частий",
+    "english": "frequent",
+    "phrases": [
+      "Trains are frequent here.",
+      "She's a frequent visitor.",
+      "Take frequent breaks.",
+      "Frequent use will damage it.",
+      "He gets frequent headaches.",
+      "The buses are less frequent at night."
+    ]
+  },
+  {
+    "id": "7350",
+    "ukrainian": "довгостроковий",
+    "english": "long-term",
+    "phrases": [
+      "What are your long-term goals?",
+      "It's a long-term project.",
+      "We need a long-term solution.",
+      "They're in a long-term relationship.",
+      "Nobody knows the long-term effects.",
+      "It's a good long-term investment."
+    ]
+  }
+]

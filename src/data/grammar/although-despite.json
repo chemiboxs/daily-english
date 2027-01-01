@@ -1,0 +1,1242 @@
+{
+  "id": "although-despite",
+  "title": "Although, despite, however",
+  "group": "Making a point",
+  "example": "Although it rained, we went out. We went out despite the rain.",
+  "keywords": "contrast linking words in spite of even though whereas while хоча попри незважаючи проте",
+  "badge": [
+    "although",
+    "despite"
+  ],
+  "explanation": {
+    "gist": "All these words show that something is a surprise or a contrast. They differ in what comes after them.",
+    "same": {
+      "ukrainian": "Попри дощ, ми пішли гуляти.",
+      "english": "[Despite] {the rain}, we went for a walk."
+    },
+    "path": [
+      {
+        "when": "A whole sentence follows",
+        "word": "although, even though",
+        "example": "Although I was tired, I stayed."
+      },
+      {
+        "when": "A thing or -ing follows",
+        "word": "despite, in spite of",
+        "example": "Despite the cold, we swam."
+      },
+      {
+        "when": "A new sentence begins",
+        "word": "However,",
+        "example": "It was late. However, nobody left."
+      },
+      {
+        "when": "Two different things side by side",
+        "word": "while, whereas",
+        "example": "I love heat, whereas my wife prefers snow."
+      }
+    ],
+    "uses": [
+      {
+        "title": "Although, though, even though",
+        "examples": [
+          "Even though I called twice, nobody answered.",
+          "It was expensive. It was worth it, though."
+        ]
+      },
+      {
+        "title": "Despite and in spite of",
+        "examples": [
+          "Despite feeling ill, she went to work.",
+          "In spite of the traffic, we arrived on time."
+        ]
+      },
+      {
+        "title": "However, on the other hand, still",
+        "examples": [
+          "The plan is good. However, it needs more money.",
+          "It's a small apartment. Still, it's ours."
+        ]
+      },
+      {
+        "title": "Despite the fact that",
+        "examples": [
+          "Despite the fact that he's seventy, he runs every day."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "Only one of them",
+        "text": "In Ukrainian we say “хоча…, але…”. In English “although” and “but” never stand together."
+      },
+      {
+        "title": "Never “despite of”",
+        "text": "It is “despite” or “in spite of”."
+      },
+      {
+        "title": "The comma",
+        "text": "“However” has a comma after it, and a period or a semicolon before it."
+      },
+      {
+        "title": "In talk",
+        "text": "Friends say “though” at the end: It was fun, though. “Whereas” and “however” are more formal."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Although it was late, but we stayed.",
+        "right": "Although it was late, we stayed.",
+        "why": "“Although” is enough. There is no “but”."
+      },
+      {
+        "wrong": "Despite it was raining, we went out.",
+        "right": "Despite the rain, we went out.",
+        "why": "After “despite” comes a thing or -ing, not a sentence."
+      },
+      {
+        "wrong": "Despite of the noise, I slept well.",
+        "right": "Despite the noise, I slept well.",
+        "why": "It is “despite” or “in spite of”."
+      }
+    ],
+    "links": [
+      {
+        "topic": "argument",
+        "text": "Build an argument"
+      },
+      {
+        "topic": "what-i-need",
+        "text": "Make a point stronger"
+      }
+    ]
+  },
+  "rules": {
+    "sent": "A whole sentence follows, so “although” or “even though”.",
+    "thing": "A thing or -ing follows, so “despite” or “in spite of”.",
+    "of": "It is “despite”, but “in spite of”.",
+    "but": "“Although” and “but” never stand in one sentence together.",
+    "however": "A new sentence begins, with a comma after the first word: “However,”.",
+    "while": "Two different things stand side by side: “while” or “whereas”.",
+    "though": "In talk “though” can stand at the end.",
+    "cause": "There is no contrast here. One thing is the reason for the other."
+  },
+  "sort": [
+    {
+      "title": "What comes after it?",
+      "baskets": [
+        "although",
+        "despite"
+      ],
+      "hints": [
+        "A whole sentence with its own verb follows “although”.",
+        "A thing or -ing follows “despite”."
+      ],
+      "items": [
+        {
+          "text": "_ it was late",
+          "basket": 0
+        },
+        {
+          "text": "_ she was tired",
+          "basket": 0
+        },
+        {
+          "text": "_ he knew the way",
+          "basket": 0
+        },
+        {
+          "text": "_ we had no map",
+          "basket": 0
+        },
+        {
+          "text": "_ the late hour",
+          "basket": 1
+        },
+        {
+          "text": "_ being tired",
+          "basket": 1
+        },
+        {
+          "text": "_ the bad weather",
+          "basket": 1
+        },
+        {
+          "text": "_ having no map",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "A surprise or a reason?",
+      "baskets": [
+        "A surprise",
+        "A reason"
+      ],
+      "hints": [
+        "You expect something else after the first part.",
+        "The first part explains the second one."
+      ],
+      "items": [
+        {
+          "text": "Though he's rich, he takes the bus.",
+          "basket": 0
+        },
+        {
+          "text": "Despite the noise, she fell asleep.",
+          "basket": 0
+        },
+        {
+          "text": "It was hot. Still, he wore a coat.",
+          "basket": 0
+        },
+        {
+          "text": "Even though we won, he was sad.",
+          "basket": 0
+        },
+        {
+          "text": "As he's rich, he travels a lot.",
+          "basket": 1
+        },
+        {
+          "text": "Because of the noise, she woke up.",
+          "basket": 1
+        },
+        {
+          "text": "It was hot, so he took off his coat.",
+          "basket": 1
+        },
+        {
+          "text": "Since we won, he was happy.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Chat or report?",
+      "baskets": [
+        "A chat",
+        "A report"
+      ],
+      "hints": [
+        "“Though” at the end and “still” are for talking.",
+        "“However”, “whereas” and “despite the fact that” are for writing."
+      ],
+      "items": [
+        {
+          "text": "It was fun, though.",
+          "basket": 0
+        },
+        {
+          "text": "Still, I like him.",
+          "basket": 0
+        },
+        {
+          "text": "Nice place. Bit noisy, though.",
+          "basket": 0
+        },
+        {
+          "text": "But hey, we made it!",
+          "basket": 0
+        },
+        {
+          "text": "However, costs have increased.",
+          "basket": 1
+        },
+        {
+          "text": "Sales rose, whereas profits fell.",
+          "basket": 1
+        },
+        {
+          "text": "Despite the delay, work continues.",
+          "basket": 1
+        },
+        {
+          "text": "In spite of this, demand is high.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "_ it was cold, we ate outside.",
+        "answer": "Although",
+        "rule": "sent",
+        "wrong": [
+          {
+            "text": "Despite",
+            "rule": "sent"
+          },
+          {
+            "text": "However",
+            "rule": "sent"
+          },
+          {
+            "text": "In spite of",
+            "rule": "sent"
+          }
+        ]
+      },
+      {
+        "text": "_ the rain, the concert went on.",
+        "answer": "Despite",
+        "rule": "thing",
+        "wrong": [
+          {
+            "text": "Although",
+            "rule": "thing"
+          },
+          {
+            "text": "Even though",
+            "rule": "thing"
+          },
+          {
+            "text": "Despite of",
+            "rule": "of"
+          }
+        ]
+      },
+      {
+        "text": "The room is small. _, it has a great view.",
+        "answer": "However",
+        "rule": "however",
+        "wrong": [
+          {
+            "text": "Although",
+            "rule": "however"
+          },
+          {
+            "text": "Despite",
+            "rule": "however"
+          },
+          {
+            "text": "Whereas",
+            "rule": "however"
+          }
+        ]
+      },
+      {
+        "text": "We arrived on time in spite _ the traffic.",
+        "answer": "of",
+        "rule": "of",
+        "wrong": [
+          {
+            "text": "the",
+            "rule": "of"
+          },
+          {
+            "text": "to",
+            "rule": "of"
+          },
+          {
+            "text": "from",
+            "rule": "of"
+          }
+        ]
+      },
+      {
+        "text": "Although he's only ten, _ plays like a professional.",
+        "answer": "he",
+        "rule": "but",
+        "wrong": [
+          {
+            "text": "but he",
+            "rule": "but"
+          },
+          {
+            "text": "however he",
+            "rule": "but"
+          },
+          {
+            "text": "and he",
+            "rule": "but"
+          }
+        ]
+      },
+      {
+        "text": "I love dogs, _ my brother loves cats.",
+        "answer": "whereas",
+        "rule": "while",
+        "wrong": [
+          {
+            "text": "despite",
+            "rule": "while"
+          },
+          {
+            "text": "however",
+            "rule": "however"
+          },
+          {
+            "text": "in spite of",
+            "rule": "while"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "Despite _ nervous, she gave a great speech.",
+        "answer": "feeling",
+        "rule": "thing",
+        "wrong": [
+          {
+            "text": "she felt",
+            "rule": "thing"
+          },
+          {
+            "text": "felt",
+            "rule": "thing"
+          },
+          {
+            "text": "feel",
+            "rule": "thing"
+          }
+        ]
+      },
+      {
+        "text": "_ I had set two alarms, I overslept.",
+        "answer": "Even though",
+        "rule": "sent",
+        "wrong": [
+          {
+            "text": "Despite",
+            "rule": "sent"
+          },
+          {
+            "text": "Even",
+            "rule": "sent"
+          },
+          {
+            "text": "In spite",
+            "rule": "sent"
+          }
+        ]
+      },
+      {
+        "text": "The hotel was noisy. The breakfast was great, _.",
+        "answer": "though",
+        "rule": "though",
+        "wrong": [
+          {
+            "text": "although",
+            "rule": "though"
+          },
+          {
+            "text": "despite",
+            "rule": "though"
+          },
+          {
+            "text": "however that",
+            "rule": "though"
+          }
+        ]
+      },
+      {
+        "text": "The flight was canceled _ the fog.",
+        "answer": "because of",
+        "rule": "cause",
+        "wrong": [
+          {
+            "text": "despite",
+            "rule": "cause"
+          },
+          {
+            "text": "although",
+            "rule": "cause"
+          },
+          {
+            "text": "in spite of",
+            "rule": "cause"
+          }
+        ]
+      },
+      {
+        "text": "He got the job despite _ no experience.",
+        "answer": "having",
+        "rule": "thing",
+        "wrong": [
+          {
+            "text": "he had",
+            "rule": "thing"
+          },
+          {
+            "text": "had",
+            "rule": "thing"
+          },
+          {
+            "text": "has",
+            "rule": "thing"
+          }
+        ]
+      },
+      {
+        "text": "_ the north is rainy, the south is dry most of the year.",
+        "answer": "While",
+        "rule": "while",
+        "wrong": [
+          {
+            "text": "Despite",
+            "rule": "while"
+          },
+          {
+            "text": "However",
+            "rule": "while"
+          },
+          {
+            "text": "In spite of",
+            "rule": "while"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "In spite of _ he apologized, she's still angry.",
+        "answer": "the fact that",
+        "rule": "thing",
+        "wrong": [
+          {
+            "text": "he",
+            "rule": "thing"
+          },
+          {
+            "text": "that",
+            "rule": "thing"
+          },
+          {
+            "text": "the fact",
+            "rule": "thing"
+          }
+        ]
+      },
+      {
+        "text": "Online classes are cheap. _, they require a lot of discipline.",
+        "answer": "On the other hand",
+        "rule": "however",
+        "wrong": [
+          {
+            "text": "Although",
+            "rule": "however"
+          },
+          {
+            "text": "Despite",
+            "rule": "however"
+          },
+          {
+            "text": "Whereas",
+            "rule": "however"
+          }
+        ]
+      },
+      {
+        "text": "She kept smiling, _ the news had upset her.",
+        "answer": "even though",
+        "rule": "sent",
+        "wrong": [
+          {
+            "text": "despite",
+            "rule": "sent"
+          },
+          {
+            "text": "in spite of",
+            "rule": "sent"
+          },
+          {
+            "text": "however",
+            "rule": "sent"
+          }
+        ]
+      },
+      {
+        "text": "_ nobody complained, we didn't change anything.",
+        "answer": "Since",
+        "rule": "cause",
+        "wrong": [
+          {
+            "text": "Although",
+            "rule": "cause"
+          },
+          {
+            "text": "Despite",
+            "rule": "cause"
+          },
+          {
+            "text": "Even though",
+            "rule": "cause"
+          }
+        ]
+      },
+      {
+        "text": "Prices went up by ten percent, _ salaries stayed the same.",
+        "answer": "while",
+        "rule": "while",
+        "wrong": [
+          {
+            "text": "despite",
+            "rule": "while"
+          },
+          {
+            "text": "however",
+            "rule": "however"
+          },
+          {
+            "text": "in spite of",
+            "rule": "while"
+          }
+        ]
+      },
+      {
+        "text": "_ not speaking the language, he made friends quickly.",
+        "answer": "Despite",
+        "rule": "thing",
+        "wrong": [
+          {
+            "text": "Although he",
+            "rule": "thing"
+          },
+          {
+            "text": "Even though",
+            "rule": "thing"
+          },
+          {
+            "text": "However",
+            "rule": "thing"
+          }
+        ]
+      }
+    ]
+  ],
+  "change": [
+    [
+      {
+        "task": "join",
+        "from": "It was raining. We played. (Although …)",
+        "to": [
+          "Although it was raining, we played."
+        ],
+        "extra": [
+          "but",
+          "despite"
+        ],
+        "rule": "sent"
+      },
+      {
+        "task": "join",
+        "from": "She was ill. She went to work. (Despite …)",
+        "to": [
+          "Despite being ill, she went to work."
+        ],
+        "extra": [
+          "was",
+          "although"
+        ],
+        "rule": "thing"
+      },
+      {
+        "task": "join",
+        "from": "I like tea. Tom prefers coffee. (whereas)",
+        "to": [
+          "I like tea, whereas Tom prefers coffee."
+        ],
+        "extra": [
+          "despite",
+          "but"
+        ],
+        "rule": "while"
+      },
+      {
+        "task": "join",
+        "from": "There was fog. We drove on. (Despite …)",
+        "to": [
+          "Despite the fog, we drove on."
+        ],
+        "extra": [
+          "was",
+          "of"
+        ],
+        "rule": "thing"
+      }
+    ],
+    [
+      {
+        "task": "join",
+        "from": "He is rich. He lives simply. (Although …)",
+        "to": [
+          "Although he is rich, he lives simply."
+        ],
+        "extra": [
+          "but",
+          "being"
+        ],
+        "rule": "sent"
+      },
+      {
+        "task": "join",
+        "from": "I had no ticket. I got in. (Despite …)",
+        "to": [
+          "Despite having no ticket, I got in."
+        ],
+        "extra": [
+          "had",
+          "although"
+        ],
+        "rule": "thing"
+      },
+      {
+        "task": "join",
+        "from": "It was noisy. I slept well. (In spite of …)",
+        "to": [
+          "In spite of the noise, I slept well."
+        ],
+        "extra": [
+          "noisy,",
+          "was"
+        ],
+        "rule": "of"
+      },
+      {
+        "task": "join",
+        "from": "I knew the answer. I said nothing. (Even though …)",
+        "to": [
+          "Even though I knew the answer, I said nothing."
+        ],
+        "extra": [
+          "but",
+          "despite"
+        ],
+        "rule": "sent"
+      }
+    ],
+    [
+      {
+        "task": "join",
+        "from": "He didn't study. He passed. (Despite …)",
+        "to": [
+          "Despite not studying, he passed."
+        ],
+        "extra": [
+          "didn't",
+          "although"
+        ],
+        "rule": "thing"
+      },
+      {
+        "task": "join",
+        "from": "The film is long. It is never boring. (Although …)",
+        "to": [
+          "Although the film is long, it is never boring."
+        ],
+        "extra": [
+          "but",
+          "despite"
+        ],
+        "rule": "sent"
+      },
+      {
+        "task": "join",
+        "from": "Anna speaks French. Her sister speaks Italian. (while)",
+        "to": [
+          "Anna speaks French, while her sister speaks Italian."
+        ],
+        "extra": [
+          "despite",
+          "however"
+        ],
+        "rule": "while"
+      },
+      {
+        "task": "join",
+        "from": "The traffic was heavy. We arrived early. (In spite of …)",
+        "to": [
+          "In spite of the heavy traffic, we arrived early."
+        ],
+        "extra": [
+          "was",
+          "although"
+        ],
+        "rule": "of"
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "Although it was late, but we kept talking.",
+        "wrong": "but we",
+        "right": [
+          "we"
+        ],
+        "rule": "but"
+      },
+      {
+        "text": "Despite of the cold, she wore a dress.",
+        "wrong": "Despite of",
+        "right": [
+          "Despite",
+          "In spite of"
+        ],
+        "rule": "of"
+      },
+      {
+        "text": "Even though I was hungry, I waited for you.",
+        "rule": "sent"
+      },
+      {
+        "text": "Despite he is young, he knows a lot.",
+        "wrong": "Despite he is",
+        "right": [
+          "Although he is",
+          "Though he is",
+          "Even though he is",
+          "Despite being",
+          "In spite of being"
+        ],
+        "rule": "sent"
+      },
+      {
+        "text": "The car is old. However, it still runs well.",
+        "rule": "however"
+      }
+    ],
+    [
+      {
+        "text": "In spite the delay, we caught our train.",
+        "wrong": "In spite",
+        "right": [
+          "In spite of",
+          "Despite"
+        ],
+        "rule": "of"
+      },
+      {
+        "text": "Despite I was tired, I finished the book.",
+        "wrong": "Despite I was",
+        "right": [
+          "Despite being",
+          "In spite of being",
+          "Although I was",
+          "Though I was",
+          "Even though I was"
+        ],
+        "rule": "thing"
+      },
+      {
+        "text": "My sister is outgoing, whereas I'm quite shy.",
+        "rule": "while"
+      },
+      {
+        "text": "It's a great job. The pay isn't good, although.",
+        "wrong": "although",
+        "right": [
+          "though"
+        ],
+        "rule": "though"
+      },
+      {
+        "text": "We lost the game despite my mistake. I'm so sorry.",
+        "wrong": "despite",
+        "right": [
+          "because of"
+        ],
+        "rule": "cause"
+      }
+    ],
+    [
+      {
+        "text": "Even though the rain, we had a picnic.",
+        "wrong": "Even though",
+        "right": [
+          "Despite",
+          "In spite of"
+        ],
+        "rule": "thing"
+      },
+      {
+        "text": "The food is excellent. Whereas, the service is slow.",
+        "wrong": "Whereas",
+        "right": [
+          "However"
+        ],
+        "rule": "however"
+      },
+      {
+        "text": "Despite the fact that we had booked, there was no table.",
+        "rule": "thing"
+      },
+      {
+        "text": "Even he's my best friend, I don't always agree with him.",
+        "wrong": "Even",
+        "right": [
+          "Even though",
+          "Although",
+          "Though"
+        ],
+        "rule": "sent"
+      },
+      {
+        "text": "Some like it hot, while others can't stand the heat.",
+        "rule": "while"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "A day at the beach",
+        "options": [
+          "although",
+          "despite",
+          "however",
+          "because"
+        ],
+        "lines": [
+          {
+            "text": "_ the forecast was bad, we drove to the beach.",
+            "gaps": [
+              {
+                "answers": [
+                  "Although"
+                ],
+                "rule": "sent"
+              }
+            ]
+          },
+          {
+            "text": "_ the wind, the kids swam for an hour.",
+            "gaps": [
+              {
+                "answers": [
+                  "Despite"
+                ],
+                "rule": "thing"
+              }
+            ]
+          },
+          {
+            "text": "We wanted to stay until the evening. _, at four it started to rain.",
+            "gaps": [
+              {
+                "answers": [
+                  "However"
+                ],
+                "rule": "however"
+              }
+            ]
+          },
+          {
+            "text": "We had ice cream anyway, _ some rules never change.",
+            "gaps": [
+              {
+                "answers": [
+                  "because"
+                ],
+                "rule": "cause"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A hotel review",
+        "options": [
+          "although",
+          "despite",
+          "though",
+          "whereas"
+        ],
+        "lines": [
+          {
+            "text": "The hotel is lovely _ its age.",
+            "gaps": [
+              {
+                "answers": [
+                  "despite"
+                ],
+                "rule": "thing"
+              }
+            ]
+          },
+          {
+            "text": "Our room was big, _ the bathroom was tiny.",
+            "gaps": [
+              {
+                "answers": [
+                  "whereas",
+                  "though",
+                  "although"
+                ],
+                "rule": "while"
+              }
+            ]
+          },
+          {
+            "text": "_ breakfast is simple, everything is fresh. The coffee could be better, _.",
+            "gaps": [
+              {
+                "answers": [
+                  "Although",
+                  "though"
+                ],
+                "rule": "sent"
+              },
+              {
+                "answers": [
+                  "though"
+                ],
+                "rule": "though"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Working from home",
+        "options": [
+          "although",
+          "despite",
+          "however",
+          "whereas",
+          "because of"
+        ],
+        "lines": [
+          {
+            "text": "_ I miss my colleagues, I wouldn't go back to the office.",
+            "gaps": [
+              {
+                "answers": [
+                  "Although"
+                ],
+                "rule": "sent"
+              }
+            ]
+          },
+          {
+            "text": "At home I can work in silence, _ the office was always loud.",
+            "gaps": [
+              {
+                "answers": [
+                  "whereas"
+                ],
+                "rule": "while"
+              }
+            ]
+          },
+          {
+            "text": "_ having two small children, I get more done. _, I have to be strict about my hours.",
+            "gaps": [
+              {
+                "answers": [
+                  "Despite"
+                ],
+                "rule": "thing"
+              },
+              {
+                "answers": [
+                  "However"
+                ],
+                "rule": "however"
+              }
+            ]
+          },
+          {
+            "text": "Last month I nearly forgot my own birthday _ a deadline.",
+            "gaps": [
+              {
+                "answers": [
+                  "because of"
+                ],
+                "rule": "cause"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Two brothers",
+        "options": [
+          "even though",
+          "in spite of",
+          "while",
+          "however",
+          "since"
+        ],
+        "lines": [
+          {
+            "text": "Jack and Tom are twins. Jack is tidy, _ Tom can't find his own shoes.",
+            "gaps": [
+              {
+                "answers": [
+                  "while"
+                ],
+                "rule": "while"
+              }
+            ]
+          },
+          {
+            "text": "_ they argue every day, they call each other every night.",
+            "gaps": [
+              {
+                "answers": [
+                  "Even though",
+                  "while"
+                ],
+                "rule": "sent"
+              }
+            ]
+          },
+          {
+            "text": "_ all their differences, they opened a café together. It opened in March. _, they still haven't agreed on its name.",
+            "gaps": [
+              {
+                "answers": [
+                  "In spite of"
+                ],
+                "rule": "thing"
+              },
+              {
+                "answers": [
+                  "However"
+                ],
+                "rule": "however"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Should museums be free?",
+        "options": [
+          "although",
+          "despite",
+          "however",
+          "whereas",
+          "since",
+          "because of"
+        ],
+        "lines": [
+          {
+            "text": "Many people believe that museums should be free. _ I like the idea, it isn't so simple.",
+            "gaps": [
+              {
+                "answers": [
+                  "Although"
+                ],
+                "rule": "sent"
+              }
+            ]
+          },
+          {
+            "text": "Free entry brings in more visitors. _, most of them are people who would come anyway.",
+            "gaps": [
+              {
+                "answers": [
+                  "However"
+                ],
+                "rule": "however"
+              }
+            ]
+          },
+          {
+            "text": "Tickets pay for new exhibitions, _ free museums depend on the state.",
+            "gaps": [
+              {
+                "answers": [
+                  "whereas"
+                ],
+                "rule": "while"
+              }
+            ]
+          },
+          {
+            "text": "_ these doubts, I would support one free day a week, _ everybody can plan for it.",
+            "gaps": [
+              {
+                "answers": [
+                  "Despite"
+                ],
+                "rule": "thing"
+              },
+              {
+                "answers": [
+                  "since"
+                ],
+                "rule": "cause"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The small bookstore",
+        "options": [
+          "even though",
+          "in spite of",
+          "however",
+          "while",
+          "because",
+          "still"
+        ],
+        "lines": [
+          {
+            "text": "Everybody told Anna not to open a bookstore. She did it _ all the warnings.",
+            "gaps": [
+              {
+                "answers": [
+                  "in spite of"
+                ],
+                "rule": "thing"
+              }
+            ]
+          },
+          {
+            "text": "The first year was hard. _, she never thought of giving up.",
+            "gaps": [
+              {
+                "answers": [
+                  "Still",
+                  "however"
+                ],
+                "rule": "however"
+              }
+            ]
+          },
+          {
+            "text": "_ books are cheaper online, people come _ she remembers what they like to read.",
+            "gaps": [
+              {
+                "answers": [
+                  "Even though",
+                  "while"
+                ],
+                "rule": "sent"
+              },
+              {
+                "answers": [
+                  "because"
+                ],
+                "rule": "cause"
+              }
+            ]
+          },
+          {
+            "text": "Big stores sell books, _ Anna sells advice.",
+            "gaps": [
+              {
+                "answers": [
+                  "while"
+                ],
+                "rule": "while"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

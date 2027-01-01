@@ -1,0 +1,220 @@
+[
+  {
+    "id": "5214",
+    "tip": "Affect — дієслово: впливати. Effect — іменник: вплив, ефект (have an effect on).",
+    "words": [
+      {
+        "english": "affect",
+        "ukrainian": "впливати на (дієслово)",
+        "phrases": [
+          "The weather can affect your mood.",
+          "Will this affect my grade?",
+          "Stress may affect your sleep.",
+          "These changes don't affect us."
+        ]
+      },
+      {
+        "english": "effect",
+        "ukrainian": "вплив, ефект (іменник)",
+        "phrases": [
+          "The pills had no effect.",
+          "Music has a calming effect on me.",
+          "We saw the effect of the storm.",
+          "The change had a positive effect."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5215",
+    "tip": "Economic — пов'язаний з економікою: economic growth. Economical — ощадливий: an economical car.",
+    "words": [
+      {
+        "english": "economic",
+        "ukrainian": "економічний (про економіку)",
+        "phrases": [
+          "The country has economic problems.",
+          "The economic situation is getting better.",
+          "They study the economic history of Europe.",
+          "The new factory brought economic growth."
+        ]
+      },
+      {
+        "english": "economical",
+        "ukrainian": "ощадливий, економний",
+        "phrases": [
+          "We bought a small, economical car.",
+          "This lamp is more economical than the old one.",
+          "It's economical to cook for two days at once.",
+          "She's very economical with water."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5216",
+    "tip": "Historic — важливий для історії: a historic moment. Historical — про минуле: a historical novel.",
+    "words": [
+      {
+        "english": "historic",
+        "ukrainian": "історичний, дуже важливий",
+        "phrases": [
+          "It was a historic victory for the team.",
+          "The first step on the Moon was a historic moment.",
+          "Today is a historic day: women can vote at last.",
+          "They signed a historic agreement to end hunger."
+        ]
+      },
+      {
+        "english": "historical",
+        "ukrainian": "історичний (про минуле)",
+        "phrases": [
+          "The museum has a historical map of London from 1750.",
+          "The film isn't good on historical facts.",
+          "The actors wore historical costumes.",
+          "Do you prefer historical novels or science fiction?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5217",
+    "tip": "Besides — крім того, крім. Beside — поруч із.",
+    "words": [
+      {
+        "english": "besides",
+        "ukrainian": "крім того; окрім",
+        "phrases": [
+          "Besides English, she speaks Polish.",
+          "I'm too tired to go out. Besides, it's raining.",
+          "Who knows about it besides you?",
+          "Besides being cheap, it's healthy."
+        ]
+      },
+      {
+        "english": "beside",
+        "ukrainian": "поруч із",
+        "phrases": [
+          "Come and sit beside me.",
+          "There's a lamp beside the bed.",
+          "The dog walked beside his owner.",
+          "We had lunch beside the river."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5218",
+    "tip": "Advice — порада (іменник, без a). Advise — радити (дієслово, звук «з»).",
+    "words": [
+      {
+        "english": "advice",
+        "ukrainian": "порада, поради (іменник)",
+        "phrases": [
+          "Can you give me some advice?",
+          "That was good advice.",
+          "I followed my doctor's advice.",
+          "Let me give you a piece of advice."
+        ]
+      },
+      {
+        "english": "advise",
+        "ukrainian": "радити (дієслово)",
+        "phrases": [
+          "I'd advise you to wait.",
+          "What would you advise me to do?",
+          "Doctors advise people to walk more.",
+          "My parents always advise me to save money."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5219",
+    "tip": "Lay — класти ЩОСЬ: lay the book on the table, lay it down. Lie — лежати самому.",
+    "words": [
+      {
+        "english": "lay",
+        "ukrainian": "класти (щось)",
+        "phrases": [
+          "Lay the baby on the bed.",
+          "Please lay your coats on the chair.",
+          "Hens lay eggs.",
+          "Lay the map on the table so we can all see it."
+        ]
+      },
+      {
+        "english": "lie",
+        "ukrainian": "лежати",
+        "phrases": [
+          "I just want to lie on the beach.",
+          "Don't lie in the sun too long.",
+          "Cats love to lie on warm laptops.",
+          "You should lie down for an hour."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5220",
+    "tip": "Sometimes — іноді. Some time — якийсь час. Sometime — колись, коли-небудь.",
+    "words": [
+      {
+        "english": "sometimes",
+        "ukrainian": "іноді",
+        "phrases": [
+          "Sometimes I work from home.",
+          "We sometimes eat out on Fridays.",
+          "She's sometimes late for class.",
+          "Even good cooks sometimes burn the soup."
+        ]
+      },
+      {
+        "english": "some time",
+        "ukrainian": "якийсь час",
+        "phrases": [
+          "I need some time to think.",
+          "We spent some time in Rome last year.",
+          "It will take some time to get better.",
+          "Give her some time, she's upset."
+        ]
+      },
+      {
+        "english": "sometime",
+        "ukrainian": "колись, коли-небудь",
+        "phrases": [
+          "Let's have lunch sometime next week.",
+          "Let's go hiking sometime in May.",
+          "The house was built sometime in the 1920s.",
+          "I'd like to see Japan sometime in the future."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5221",
+    "tip": "Everyday — буденний, щоденний (перед іменником). Every day — щодня.",
+    "words": [
+      {
+        "english": "everyday",
+        "ukrainian": "щоденний, буденний (прикметник)",
+        "phrases": [
+          "These are my everyday shoes.",
+          "Phones are part of everyday life.",
+          "The book is written in everyday language.",
+          "He takes photos of everyday things."
+        ]
+      },
+      {
+        "english": "every day",
+        "ukrainian": "щодня",
+        "phrases": [
+          "I walk to work every day.",
+          "She calls her mom every day.",
+          "You learn something new every day.",
+          "It rained every day last week."
+        ]
+      }
+    ]
+  }
+]

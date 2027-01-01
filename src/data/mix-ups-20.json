@@ -1,0 +1,220 @@
+[
+  {
+    "id": "5222",
+    "tip": "Actually — насправді. «Актуальний» англійською — relevant, «наразі» — currently.",
+    "words": [
+      {
+        "english": "actually",
+        "ukrainian": "насправді, власне",
+        "phrases": [
+          "I thought he was a teacher, but he's actually a doctor.",
+          "It looks hard, but it's actually quite easy.",
+          "Did you actually read the book, or just see the film?",
+          "Actually, I've changed my mind."
+        ]
+      },
+      {
+        "english": "currently",
+        "ukrainian": "наразі, зараз",
+        "phrases": [
+          "Last year we had ten workers, and currently we have thirty.",
+          "In the past the house was a school, but currently it's a museum.",
+          "The ticket was ten dollars last month, and currently it's fifteen.",
+          "She worked in a bank until May, and currently she's looking for a new job."
+        ]
+      },
+      {
+        "english": "relevant",
+        "ukrainian": "доречний, який стосується справи",
+        "phrases": [
+          "That's not relevant to our discussion.",
+          "Her old songs are still relevant to young people.",
+          "Send us only the relevant documents.",
+          "Do you have any relevant experience?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5223",
+    "tip": "Accurate — точний (про дані). «Акуратний» англійською — neat.",
+    "words": [
+      {
+        "english": "accurate",
+        "ukrainian": "точний, без помилок",
+        "phrases": [
+          "Is this clock accurate?",
+          "We need accurate numbers for the report.",
+          "The weather forecast wasn't very accurate.",
+          "Her description of the thief was accurate."
+        ]
+      },
+      {
+        "english": "neat",
+        "ukrainian": "акуратний, охайний",
+        "phrases": [
+          "His room is always neat and clean.",
+          "Your handwriting is so neat!",
+          "She put the clothes in a neat pile.",
+          "He looked neat in his new suit."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5224",
+    "tip": "Sympathetic — співчутливий. «Симпатичний» — nice або good-looking.",
+    "words": [
+      {
+        "english": "sympathetic",
+        "ukrainian": "співчутливий",
+        "phrases": [
+          "My boss was very sympathetic when my dad got sick.",
+          "I told her about my problems, and she was sympathetic.",
+          "The nurse gave him a sympathetic smile.",
+          "Nobody was sympathetic when I lost my job."
+        ]
+      },
+      {
+        "english": "good-looking",
+        "ukrainian": "симпатичний, гарний (на вигляд)",
+        "phrases": [
+          "Your brother is so good-looking, he should be a model!",
+          "The actor is good-looking, but he can't act.",
+          "They're a good-looking couple, like two film stars.",
+          "He was tall, good-looking and very vain."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5225",
+    "tip": "Eventually — зрештою, врешті. «Можливо, за певних умов» — possibly.",
+    "words": [
+      {
+        "english": "eventually",
+        "ukrainian": "зрештою, урешті-решт",
+        "phrases": [
+          "We waited for an hour, and eventually the bus came.",
+          "He looked everywhere and eventually found his keys.",
+          "It took years, but eventually she became a doctor.",
+          "Don't worry, the pain will eventually go away."
+        ]
+      },
+      {
+        "english": "possibly",
+        "ukrainian": "можливо",
+        "phrases": [
+          "It's possibly the best film of the year, but I'm not sure.",
+          "Could you possibly help me with this?",
+          "He's possibly at home, but he isn't answering.",
+          "She'll be here at six, possibly earlier."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5226",
+    "tip": "Fabric — тканина. «Фабрика» — factory.",
+    "words": [
+      {
+        "english": "fabric",
+        "ukrainian": "тканина",
+        "phrases": [
+          "This shirt is made of soft fabric.",
+          "We need two meters of blue fabric for the curtains.",
+          "The fabric feels like silk.",
+          "You can wash this fabric by hand."
+        ]
+      },
+      {
+        "english": "factory",
+        "ukrainian": "фабрика, завод",
+        "phrases": [
+          "My uncle works in a car factory.",
+          "The factory makes bicycles.",
+          "They closed the old factory last year.",
+          "Three hundred people work at the factory."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5227",
+    "tip": "Pretend — вдавати. «Претендувати на посаду» — apply for.",
+    "words": [
+      {
+        "english": "pretend",
+        "ukrainian": "вдавати, прикидатися",
+        "phrases": [
+          "Let's pretend we're pirates!",
+          "He likes to pretend he's asleep.",
+          "Don't pretend you didn't hear me.",
+          "I can't pretend that I'm happy about it."
+        ]
+      },
+      {
+        "english": "apply for",
+        "ukrainian": "претендувати на, подаватися на",
+        "phrases": [
+          "I want to apply for this job.",
+          "You can apply for a visa online.",
+          "She's going to apply for a loan.",
+          "How many people will apply for the course?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5228",
+    "tip": "Novel — роман (книжка). «Новела» — short story.",
+    "words": [
+      {
+        "english": "novel",
+        "ukrainian": "роман (книжка)",
+        "phrases": [
+          "It took him three years to write his first novel.",
+          "I'm on page 400 of a long novel.",
+          "Her new novel is 600 pages long.",
+          "She's reading a thick novel about the sea."
+        ]
+      },
+      {
+        "english": "short story",
+        "ukrainian": "оповідання, новела",
+        "phrases": [
+          "I read a short story on the bus, it's only five pages long.",
+          "He wrote a short story in one evening.",
+          "Our homework is to write a short story of 300 words.",
+          "It's not a whole book, just a short story."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5229",
+    "tip": "Replica — точна копія. «Репліка» в розмові — remark.",
+    "words": [
+      {
+        "english": "replica",
+        "ukrainian": "копія (предмета)",
+        "phrases": [
+          "It's not the real crown, it's a replica.",
+          "They built a replica of the ship.",
+          "The museum shop sells a replica of the statue.",
+          "He has a replica of a racing car in his garage."
+        ]
+      },
+      {
+        "english": "remark",
+        "ukrainian": "зауваження, репліка",
+        "phrases": [
+          "He made a rude remark about her dress.",
+          "It was just a casual remark.",
+          "Her last remark made everybody laugh.",
+          "I'm sorry, that was a silly remark."
+        ]
+      }
+    ]
+  }
+]

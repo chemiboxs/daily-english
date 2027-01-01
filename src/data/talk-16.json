@@ -1,0 +1,236 @@
+[
+  {
+    "id": "6811",
+    "items": [
+      {
+        "english": "I see your point, but",
+        "ukrainian": "розумію вашу думку (але…)",
+        "tip": "Спершу погодьтеся з частиною, а тоді — своя думка.",
+        "meaning": "You may be right, but I think something else.",
+        "wrongMeanings": [
+          "I can see you, but I can't hear you.",
+          "I completely agree with you."
+        ],
+        "choice": {
+          "situation": "A colleague wants to cancel the event because of the cost. You think it's still worth it.",
+          "line": "It's just too expensive.",
+          "reply": "I see your point, but we'd lose a lot of customers without it.",
+          "wrongReplies": [
+            "It depends on my shoes.",
+            "What makes you say that? I agree, cancel it."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Cars make our lives easier.",
+            "reply": "I see your point, but they also make the city loud."
+          },
+          {
+            "line": "We should wait another year.",
+            "reply": "I see your point, but we can't afford to wait.",
+            "ukrainian": "Я розумію вашу думку, але ми не можемо чекати."
+          },
+          {
+            "line": "Kids need strict rules.",
+            "reply": "I see your point, but they need freedom too."
+          },
+          {
+            "line": "It's only a small mistake.",
+            "reply": "I see your point, but small mistakes add up."
+          }
+        ]
+      },
+      {
+        "english": "It depends on",
+        "ukrainian": "залежить від",
+        "meaning": "The answer isn't always the same. Something decides it.",
+        "wrongMeanings": [
+          "You can always trust it.",
+          "It's hanging on the wall."
+        ],
+        "choice": {
+          "situation": "Someone asks if you walk to work. On sunny days you do, on rainy days you don't.",
+          "line": "Do you usually walk to work?",
+          "reply": "It depends on the weather.",
+          "wrongReplies": [
+            "I see your point, but I have no feet.",
+            "What makes you say that? I work at home."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Is living abroad a good idea?",
+            "reply": "It depends on the person."
+          },
+          {
+            "line": "How long does the trip take?",
+            "reply": "It depends on the traffic.",
+            "ukrainian": "Залежить від заторів."
+          },
+          {
+            "line": "Would you work weekends?",
+            "reply": "It depends on how much you pay!"
+          },
+          {
+            "line": "Is coffee bad for you?",
+            "reply": "It depends on how much you drink."
+          }
+        ]
+      },
+      {
+        "english": "What makes you say that",
+        "ukrainian": "чому ви так вважаєте?",
+        "tip": "Ввічливіше, ніж Why?",
+        "meaning": "Why do you think so?",
+        "wrongMeanings": [
+          "Who told you to say it?",
+          "Please say it again."
+        ],
+        "choice": {
+          "situation": "A friend says that your plan will fail. You want to know the reason.",
+          "line": "I don't think this is going to work.",
+          "reply": "Really? What makes you say that?",
+          "wrongReplies": [
+            "It depends on the work. I like it.",
+            "I see your point, but what is a plan?"
+          ]
+        },
+        "talks": [
+          {
+            "line": "I think Emma is angry with us.",
+            "reply": "What makes you say that?"
+          },
+          {
+            "line": "This neighborhood is going to change a lot.",
+            "reply": "What makes you say that? Have you heard something?",
+            "ukrainian": "Чому ти так вважаєш? Ти щось чув?"
+          },
+          {
+            "line": "He won't stay in this job for long.",
+            "reply": "Hmm, what makes you say that?"
+          },
+          {
+            "line": "You'd be a great teacher.",
+            "reply": "Thanks! What makes you say that?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6812",
+    "items": [
+      {
+        "english": "I hadn't thought of that",
+        "ukrainian": "я про це не подумав",
+        "meaning": "It's a new idea for me, and it may be a good one.",
+        "wrongMeanings": [
+          "I forgot your name.",
+          "I never think."
+        ],
+        "choice": {
+          "situation": "You want to rent a bigger office. A colleague says that half the team works from home anyway.",
+          "line": "Do we really need more desks if nobody uses them?",
+          "reply": "Good point. I hadn't thought of that.",
+          "wrongReplies": [
+            "I'm torn between the desk and the chair.",
+            "Now that you mention it, I want forty desks."
+          ]
+        },
+        "talks": [
+          {
+            "line": "If we leave at five, we'll miss the traffic.",
+            "reply": "Oh, I hadn't thought of that!"
+          },
+          {
+            "line": "What if it rains during the picnic?",
+            "reply": "Hmm, I hadn't thought of that. We need a plan B.",
+            "ukrainian": "Гм, я про це не подумав. Нам потрібен план Б."
+          },
+          {
+            "line": "You could just ask her.",
+            "reply": "You know what? I hadn't thought of that."
+          },
+          {
+            "line": "The dog can't fly with us.",
+            "reply": "I hadn't thought of that. Who can look after him?"
+          }
+        ]
+      },
+      {
+        "english": "I'm torn between",
+        "ukrainian": "розриваюся між, не можу вибрати між",
+        "meaning": "I like two things and can't choose.",
+        "wrongMeanings": [
+          "Somebody broke it into two pieces.",
+          "I'm standing between two people."
+        ],
+        "choice": {
+          "situation": "You love both the sea and the mountains, and you have only one week of vacation.",
+          "line": "Where are you going this summer?",
+          "reply": "I don't know. I'm torn between the sea and the mountains.",
+          "wrongReplies": [
+            "I hadn't thought of that. Summer is over.",
+            "Now that you mention it, I was there. It's fine."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Have you picked a color yet?",
+            "reply": "No, I'm torn between green and blue."
+          },
+          {
+            "line": "Which course will you take?",
+            "reply": "I'm torn between design and law.",
+            "ukrainian": "Розриваюся між дизайном і правом."
+          },
+          {
+            "line": "Ready to order?",
+            "reply": "Not yet. I'm torn between the fish and the soup."
+          },
+          {
+            "line": "Will you accept the offer?",
+            "reply": "I'm torn between the money and my free time."
+          }
+        ]
+      },
+      {
+        "english": "Now that you mention it",
+        "ukrainian": "тепер, коли ви це сказали",
+        "meaning": "You said it, and now I notice or remember it too.",
+        "wrongMeanings": [
+          "You shouldn't talk about it.",
+          "You've said it too many times."
+        ],
+        "choice": {
+          "situation": "A friend says that the kitchen smells strange. You didn't notice it before, but it's true.",
+          "line": "Is something burning?",
+          "reply": "Now that you mention it, I do smell something.",
+          "wrongReplies": [
+            "I'm torn between the kitchen and the smell.",
+            "I hadn't thought of that. I never cook."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Isn't Anna very quiet today?",
+            "reply": "Now that you mention it, she hasn't said a word."
+          },
+          {
+            "line": "Have we met before?",
+            "reply": "Now that you mention it, you do look familiar.",
+            "ukrainian": "Тепер, коли ви це сказали, ваше обличчя справді знайоме."
+          },
+          {
+            "line": "Aren't you hungry?",
+            "reply": "Now that you mention it, I haven't eaten all day."
+          },
+          {
+            "line": "This song sounds like an old one.",
+            "reply": "Now that you mention it, yes!"
+          }
+        ]
+      }
+    ]
+  }
+]

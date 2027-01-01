@@ -12,7 +12,7 @@ import {
   saveRun,
   saveTypingLevel,
 } from '../progress/typing';
-import { LEVELS, Level } from '../shadowing';
+import { LEVELS, Level, getSourceLine } from '../shadowing';
 import { getTrickyKeys } from '../trickyKeys';
 import { TypingText, getAccuracy, getSpeed, pressKey } from '../typing';
 import { Button } from './Button';
@@ -96,7 +96,7 @@ const TypingRound: React.FC<TypingRoundProps> = ({ item: { text }, level, onAgai
       <ProgressLine done={run.piece} total={pieces.length} label="sentences" className="mt-3" />
       <TypingField piece={pieces[run.piece]} run={run} onKey={handleKey} isLong />
       <p className="mt-4 text-[15px] text-muted">
-        {level === 'easy' ? 'Adapted from' : 'From'} {text.source}
+        {getSourceLine(text, level === 'easy')}
         {best && `. Your best: ${best.speed} characters a minute.`}
       </p>
       {run.piece > 0 && (

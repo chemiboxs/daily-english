@@ -1,0 +1,995 @@
+{
+  "id": "between-the-lines",
+  "title": "Read between the lines",
+  "group": "Reading",
+  "example": "“Interesting,” she said, and looked at her watch.",
+  "keywords": "implied meaning inference irony attitude reading comprehension hint підтекст натяк читання іронія",
+  "badge": [
+    "“…”"
+  ],
+  "explanation": {
+    "gist": "People often don't say directly what they think. The details tell you.",
+    "same": {
+      "ukrainian": "«Цікаво», — сказала вона й глянула на годинник.",
+      "english": "“Interesting,” she said, and {looked at her watch}."
+    },
+    "path": [
+      {
+        "when": "The words are nice, but the actions aren't",
+        "word": "Believe the actions",
+        "example": "“I love it!” she said, and put it in a drawer."
+      },
+      {
+        "when": "Praise for something small",
+        "word": "The main thing was not good",
+        "example": "“How was the film?” “The popcorn was great.”"
+      },
+      {
+        "when": "A word like “only”, “even” or “at last”",
+        "word": "It shows what the writer expected",
+        "example": "Only six people came."
+      },
+      {
+        "when": "The opposite of what is true",
+        "word": "It is a joke",
+        "example": "“Lovely weather!” he said, as the rain ran down his neck."
+      }
+    ],
+    "uses": [
+      {
+        "title": "Small words with a big meaning",
+        "examples": [
+          "He managed to call me. (It was difficult.)",
+          "She claims to be a doctor. (I'm not sure it's true.)"
+        ]
+      },
+      {
+        "title": "Softer than they mean",
+        "examples": [
+          "It's not the cheapest place. = It's expensive.",
+          "He's not exactly a morning person. = He hates mornings."
+        ]
+      },
+      {
+        "title": "What is the writer's aim?",
+        "examples": [
+          "To inform, to persuade, to warn, to complain, to amuse.",
+          "“You deserve better coffee” wants to sell you something."
+        ]
+      },
+      {
+        "title": "Fact or opinion",
+        "examples": [
+          "The film lasts three hours. (a fact)",
+          "The film feels endless. (an opinion)"
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "Three questions",
+        "text": "Who is speaking? To whom? What do they want?"
+      },
+      {
+        "title": "Words with a feeling",
+        "text": "“Slim” is nice, “skinny” is not. “Curious” is nice, “nosy” is not. The writer's choice shows the writer's opinion."
+      },
+      {
+        "title": "You don't need every word",
+        "text": "If you don't know a word, look at what happens before and after it."
+      },
+      {
+        "title": "British and American “quite good”",
+        "text": "In Britain “quite good” is often weaker than “good”. In the US it means “very good”."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "“The food was… interesting.” So he liked it.",
+        "right": "“The food was… interesting.” So he didn't like it much.",
+        "why": "The pause and the careful word say “no” politely."
+      },
+      {
+        "wrong": "“He claims he paid.” So he paid.",
+        "right": "“He claims he paid.” So the writer has doubts.",
+        "why": "“Claim” means that we have only his word."
+      },
+      {
+        "wrong": "“You shouldn't have!” So it was a mistake.",
+        "right": "“You shouldn't have!” So she is happy about the present.",
+        "why": "It is a warm way to say “thank you”."
+      }
+    ],
+    "links": [
+      {
+        "topic": "careful-claims",
+        "text": "Careful opinions"
+      },
+      {
+        "section": "idioms",
+        "text": "Idioms"
+      },
+      {
+        "section": "shadowing",
+        "text": "Shadowing: read whole texts"
+      }
+    ]
+  },
+  "rules": {
+    "action": "What people do tells more than what they say.",
+    "avoid": "The person praises something small and says nothing about the main thing. So the main thing was not good.",
+    "irony": "The words say one thing, and the situation shows the opposite. It is irony.",
+    "small": "A small word like “only”, “even”, “finally” or “claims” shows the opinion.",
+    "polite": "It is a polite way to say something unpleasant.",
+    "aim": "Ask what the writer wants from you: to know, to buy, to do or to laugh.",
+    "fact": "A fact can be checked. An opinion can't.",
+    "tone": "The writer chose a word with a feeling in it.",
+    "guess": "The details before and after help to guess."
+  },
+  "sort": [
+    {
+      "title": "A fact or an opinion?",
+      "baskets": [
+        "Fact",
+        "Opinion"
+      ],
+      "hints": [
+        "You can check it.",
+        "Another person could see it differently."
+      ],
+      "items": [
+        {
+          "text": "The bridge is 300 meters long.",
+          "basket": 0
+        },
+        {
+          "text": "Tickets cost twelve dollars.",
+          "basket": 0
+        },
+        {
+          "text": "She was born in Rome.",
+          "basket": 0
+        },
+        {
+          "text": "The shop closes at six.",
+          "basket": 0
+        },
+        {
+          "text": "The bridge is ugly.",
+          "basket": 1
+        },
+        {
+          "text": "Tickets are too expensive.",
+          "basket": 1
+        },
+        {
+          "text": "Rome is the best city to live in.",
+          "basket": 1
+        },
+        {
+          "text": "The shop should open earlier.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Did they like it?",
+      "baskets": [
+        "Yes",
+        "Not really"
+      ],
+      "hints": [
+        "Here the praise is real.",
+        "This is polite, but it is not praise."
+      ],
+      "items": [
+        {
+          "text": "I couldn't put the book down.",
+          "basket": 0
+        },
+        {
+          "text": "I'd go back tomorrow.",
+          "basket": 0
+        },
+        {
+          "text": "It was worth every cent.",
+          "basket": 0
+        },
+        {
+          "text": "I wish it had been longer.",
+          "basket": 0
+        },
+        {
+          "text": "Well, it was… different.",
+          "basket": 1
+        },
+        {
+          "text": "The chairs were comfortable.",
+          "basket": 1
+        },
+        {
+          "text": "I've seen worse.",
+          "basket": 1
+        },
+        {
+          "text": "It was nice of them to try.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "What does the writer feel?",
+      "baskets": [
+        "Likes it",
+        "Doesn't like it"
+      ],
+      "hints": [
+        "The word has a warm feeling.",
+        "The word has a cold feeling."
+      ],
+      "items": [
+        {
+          "text": "a cozy room",
+          "basket": 0
+        },
+        {
+          "text": "a curious child",
+          "basket": 0
+        },
+        {
+          "text": "a confident speaker",
+          "basket": 0
+        },
+        {
+          "text": "a lively street",
+          "basket": 0
+        },
+        {
+          "text": "a cramped room",
+          "basket": 1
+        },
+        {
+          "text": "a nosy child",
+          "basket": 1
+        },
+        {
+          "text": "an arrogant speaker",
+          "basket": 1
+        },
+        {
+          "text": "a noisy street",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "“I love it,” said Emma, and she never wore the hat. Emma _ the hat.",
+        "answer": "didn't like",
+        "rule": "action",
+        "wrong": [
+          {
+            "text": "loved",
+            "rule": "action"
+          },
+          {
+            "text": "lost",
+            "rule": "action"
+          },
+          {
+            "text": "had bought",
+            "rule": "action"
+          }
+        ]
+      },
+      {
+        "text": "“How was the concert?” — “Well, it was easy to park.” The concert was _.",
+        "answer": "not very good",
+        "rule": "avoid",
+        "wrong": [
+          {
+            "text": "wonderful",
+            "rule": "avoid"
+          },
+          {
+            "text": "canceled",
+            "rule": "avoid"
+          },
+          {
+            "text": "too far",
+            "rule": "avoid"
+          }
+        ]
+      },
+      {
+        "text": "“Great, another meeting,” said Tom and closed his eyes. Tom is _.",
+        "answer": "annoyed",
+        "rule": "irony",
+        "wrong": [
+          {
+            "text": "happy",
+            "rule": "irony"
+          },
+          {
+            "text": "curious",
+            "rule": "irony"
+          },
+          {
+            "text": "proud",
+            "rule": "irony"
+          }
+        ]
+      },
+      {
+        "text": "Only ten people came to the show. The writer had expected _ people.",
+        "answer": "more",
+        "rule": "small",
+        "wrong": [
+          {
+            "text": "fewer",
+            "rule": "small"
+          },
+          {
+            "text": "no",
+            "rule": "small"
+          },
+          {
+            "text": "ten",
+            "rule": "small"
+          }
+        ]
+      },
+      {
+        "text": "After three hours the train finally arrived. They were _.",
+        "answer": "tired of waiting",
+        "rule": "small",
+        "wrong": [
+          {
+            "text": "surprised it came early",
+            "rule": "small"
+          },
+          {
+            "text": "on the train",
+            "rule": "small"
+          },
+          {
+            "text": "late for it",
+            "rule": "small"
+          }
+        ]
+      },
+      {
+        "text": "“Is there a window we could open?” said Grandma in the hot room. She wants _.",
+        "answer": "somebody to open a window",
+        "rule": "polite",
+        "wrong": [
+          {
+            "text": "to count the windows",
+            "rule": "polite"
+          },
+          {
+            "text": "to buy a window",
+            "rule": "polite"
+          },
+          {
+            "text": "to leave the house",
+            "rule": "polite"
+          }
+        ]
+      },
+      {
+        "text": "“The film lasts two hours” is _. “The film is too long” isn't.",
+        "answer": "a fact",
+        "rule": "fact",
+        "wrong": [
+          {
+            "text": "an opinion",
+            "rule": "fact"
+          },
+          {
+            "text": "a joke",
+            "rule": "fact"
+          },
+          {
+            "text": "a promise",
+            "rule": "fact"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "He claims he wrote the song himself. The writer _.",
+        "answer": "isn't sure it's true",
+        "rule": "small",
+        "wrong": [
+          {
+            "text": "is sure it's true",
+            "rule": "small"
+          },
+          {
+            "text": "wrote the song",
+            "rule": "small"
+          },
+          {
+            "text": "likes the song",
+            "rule": "small"
+          }
+        ]
+      },
+      {
+        "text": "“Your essay has a lot of… energy,” said the teacher, and reached for her red pen. The essay has _.",
+        "answer": "many mistakes",
+        "rule": "polite",
+        "wrong": [
+          {
+            "text": "no mistakes",
+            "rule": "polite"
+          },
+          {
+            "text": "a red cover",
+            "rule": "polite"
+          },
+          {
+            "text": "too few words",
+            "rule": "polite"
+          }
+        ]
+      },
+      {
+        "text": "“Sure, take the last slice. I only had breakfast at six.” The speaker _.",
+        "answer": "wants the slice",
+        "rule": "irony",
+        "wrong": [
+          {
+            "text": "isn't hungry",
+            "rule": "irony"
+          },
+          {
+            "text": "hates pizza",
+            "rule": "irony"
+          },
+          {
+            "text": "had a late breakfast",
+            "rule": "irony"
+          }
+        ]
+      },
+      {
+        "text": "Hurry! Only today: two for the price of one! The writer wants to _.",
+        "answer": "sell something",
+        "rule": "aim",
+        "wrong": [
+          {
+            "text": "tell a story",
+            "rule": "aim"
+          },
+          {
+            "text": "say sorry",
+            "rule": "aim"
+          },
+          {
+            "text": "ask for advice",
+            "rule": "aim"
+          }
+        ]
+      },
+      {
+        "text": "She read the letter twice, folded it and looked out of the window for a long time. The letter was _.",
+        "answer": "important to her",
+        "rule": "action",
+        "wrong": [
+          {
+            "text": "boring",
+            "rule": "action"
+          },
+          {
+            "text": "an ad",
+            "rule": "action"
+          },
+          {
+            "text": "too long",
+            "rule": "action"
+          }
+        ]
+      },
+      {
+        "text": "Even Jack passed the test. The test was _.",
+        "answer": "easy",
+        "rule": "small",
+        "wrong": [
+          {
+            "text": "hard",
+            "rule": "small"
+          },
+          {
+            "text": "long",
+            "rule": "small"
+          },
+          {
+            "text": "canceled",
+            "rule": "small"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "“With friends like you, who needs enemies?” said Anna when Tom told everyone her secret. Anna is _.",
+        "answer": "hurt",
+        "rule": "irony",
+        "wrong": [
+          {
+            "text": "grateful",
+            "rule": "irony"
+          },
+          {
+            "text": "proud of him",
+            "rule": "irony"
+          },
+          {
+            "text": "bored",
+            "rule": "irony"
+          }
+        ]
+      },
+      {
+        "text": "The mayor promised a new school. That was in 2015. The children still learn in the old one. The writer _ the mayor.",
+        "answer": "criticizes",
+        "rule": "aim",
+        "wrong": [
+          {
+            "text": "praises",
+            "rule": "aim"
+          },
+          {
+            "text": "thanks",
+            "rule": "aim"
+          },
+          {
+            "text": "advertises",
+            "rule": "aim"
+          }
+        ]
+      },
+      {
+        "text": "The hotel is “a short walk from the beach”, if you happen to be a marathon runner. The beach is _.",
+        "answer": "far away",
+        "rule": "irony",
+        "wrong": [
+          {
+            "text": "very near",
+            "rule": "irony"
+          },
+          {
+            "text": "closed",
+            "rule": "irony"
+          },
+          {
+            "text": "full of runners",
+            "rule": "irony"
+          }
+        ]
+      },
+      {
+        "text": "“I'm sure he did his best,” said the coach after the game. The coach thinks that he played _.",
+        "answer": "badly",
+        "rule": "polite",
+        "wrong": [
+          {
+            "text": "perfectly",
+            "rule": "polite"
+          },
+          {
+            "text": "too long",
+            "rule": "polite"
+          },
+          {
+            "text": "alone",
+            "rule": "polite"
+          }
+        ]
+      },
+      {
+        "text": "Three chairs, a lamp without a bulb and a view of a wall: the “luxury suite” had it all. The room was _.",
+        "answer": "disappointing",
+        "rule": "tone",
+        "wrong": [
+          {
+            "text": "luxurious",
+            "rule": "tone"
+          },
+          {
+            "text": "huge",
+            "rule": "tone"
+          },
+          {
+            "text": "well lit",
+            "rule": "tone"
+          }
+        ]
+      },
+      {
+        "text": "He checked the door, went back to bed, got up and checked it again. He was _.",
+        "answer": "worried",
+        "rule": "action",
+        "wrong": [
+          {
+            "text": "asleep",
+            "rule": "action"
+          },
+          {
+            "text": "bored",
+            "rule": "action"
+          },
+          {
+            "text": "cheerful",
+            "rule": "action"
+          }
+        ]
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "The birthday dinner",
+        "options": [
+          "cook",
+          "waiter",
+          "polite",
+          "hungry",
+          "awful",
+          "delicious"
+        ],
+        "lines": [
+          {
+            "text": "Jack had cooked for the first time. “It's so… original,” said Anna. She drank three glasses of water.",
+            "gaps": []
+          },
+          {
+            "text": "Anna was being _.",
+            "gaps": [
+              {
+                "answers": [
+                  "polite"
+                ],
+                "rule": "polite"
+              }
+            ]
+          },
+          {
+            "text": "Tom gave his plate to the dog. The dog looked at it and walked away.",
+            "gaps": []
+          },
+          {
+            "text": "The food was _.",
+            "gaps": [
+              {
+                "answers": [
+                  "awful"
+                ],
+                "rule": "action"
+              }
+            ]
+          },
+          {
+            "text": "“Is anyone still _?” asked Jack. “There's a pizza place downstairs.” Everybody stood up at once.",
+            "gaps": [
+              {
+                "answers": [
+                  "hungry"
+                ],
+                "rule": "guess"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A message from Mom",
+        "options": [
+          "visit",
+          "angry",
+          "misses",
+          "cook",
+          "busy",
+          "sad"
+        ],
+        "lines": [
+          {
+            "text": "“Don't worry about me. I know you're busy. The phone still works, by the way.”",
+            "gaps": []
+          },
+          {
+            "text": "Mom _ her son.",
+            "gaps": [
+              {
+                "answers": [
+                  "misses"
+                ],
+                "rule": "polite"
+              }
+            ]
+          },
+          {
+            "text": "“I made your favorite soup on Sunday. Three liters. I'm still eating it.”",
+            "gaps": []
+          },
+          {
+            "text": "She hopes that he will _.",
+            "gaps": [
+              {
+                "answers": [
+                  "visit"
+                ],
+                "rule": "polite"
+              }
+            ]
+          },
+          {
+            "text": "He read it, smiled and bought a train ticket. He wasn't too _ after all.",
+            "gaps": [
+              {
+                "answers": [
+                  "busy"
+                ],
+                "rule": "action"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "The perfect apartment",
+        "options": [
+          "small",
+          "noisy",
+          "old",
+          "cheap",
+          "honest",
+          "sell",
+          "rent",
+          "warn"
+        ],
+        "lines": [
+          {
+            "text": "The ad said: “Charming, cozy home in a lively area, full of history.”",
+            "gaps": []
+          },
+          {
+            "text": "“Cozy” meant that it was _. “Lively” meant that it was _.",
+            "gaps": [
+              {
+                "answers": [
+                  "small"
+                ],
+                "rule": "tone"
+              },
+              {
+                "answers": [
+                  "noisy"
+                ],
+                "rule": "tone"
+              }
+            ]
+          },
+          {
+            "text": "“Full of history” meant that the kitchen was very _.",
+            "gaps": [
+              {
+                "answers": [
+                  "old"
+                ],
+                "rule": "tone"
+              }
+            ]
+          },
+          {
+            "text": "The ad wanted to _ the place out quickly.",
+            "gaps": [
+              {
+                "answers": [
+                  "rent"
+                ],
+                "rule": "aim"
+              }
+            ]
+          },
+          {
+            "text": "“At least the photos are _,” I said. They showed only the tree outside.",
+            "gaps": [
+              {
+                "answers": [
+                  "honest"
+                ],
+                "rule": "irony"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The new colleague",
+        "options": [
+          "late",
+          "early",
+          "impressed",
+          "worried",
+          "liked",
+          "lazy",
+          "hard"
+        ],
+        "lines": [
+          {
+            "text": "On his first day Mark arrived at ten. “Traffic,” he said. He lives across the street.",
+            "gaps": []
+          },
+          {
+            "text": "Mark was _, and his reason wasn't a good one.",
+            "gaps": [
+              {
+                "answers": [
+                  "late"
+                ],
+                "rule": "irony"
+              }
+            ]
+          },
+          {
+            "text": "By Friday he had a list of all the cafés nearby and had not opened his laptop once.",
+            "gaps": []
+          },
+          {
+            "text": "The writer thinks that he is _.",
+            "gaps": [
+              {
+                "answers": [
+                  "lazy"
+                ],
+                "rule": "action"
+              }
+            ]
+          },
+          {
+            "text": "On Monday there was a free desk again. “What a surprise,” said my boss. She wasn't _ by Mark.",
+            "gaps": [
+              {
+                "answers": [
+                  "impressed"
+                ],
+                "rule": "irony"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A speech at the opening",
+        "options": [
+          "proud",
+          "doubtful",
+          "late",
+          "over",
+          "free",
+          "useful",
+          "believes",
+          "doubts"
+        ],
+        "lines": [
+          {
+            "text": "The mayor opened the new bridge with a smile. “We promised it in five years,” he said. “And here it is.” Nobody mentioned that it had taken eleven.",
+            "gaps": []
+          },
+          {
+            "text": "The bridge was six years _.",
+            "gaps": [
+              {
+                "answers": [
+                  "late"
+                ],
+                "rule": "small"
+              }
+            ]
+          },
+          {
+            "text": "“It cost a little more than planned,” he added, looking at his shoes.",
+            "gaps": []
+          },
+          {
+            "text": "The costs were well _ the plan.",
+            "gaps": [
+              {
+                "answers": [
+                  "over"
+                ],
+                "rule": "action"
+              }
+            ]
+          },
+          {
+            "text": "A woman next to me clapped twice and put her hands back in her pockets. “I'm sure it will last forever,” she said. “Like the last one.”",
+            "gaps": []
+          },
+          {
+            "text": "The woman _ that the bridge will last.",
+            "gaps": [
+              {
+                "answers": [
+                  "doubts"
+                ],
+                "rule": "irony"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Grandpa and the tablet",
+        "options": [
+          "fun",
+          "secret",
+          "proud",
+          "curious",
+          "angry",
+          "useless",
+          "uses",
+          "sold"
+        ],
+        "lines": [
+          {
+            "text": "“What would I need that for?” said Grandpa when we gave him the tablet. He put it on the shelf, next to the other presents.",
+            "gaps": []
+          },
+          {
+            "text": "He thought that the tablet was _.",
+            "gaps": [
+              {
+                "answers": [
+                  "useless"
+                ],
+                "rule": "action"
+              }
+            ]
+          },
+          {
+            "text": "A month later I called him. “I can't talk now,” he said. “My Italian lesson starts in two minutes.”",
+            "gaps": []
+          },
+          {
+            "text": "Now he _ it every day.",
+            "gaps": [
+              {
+                "answers": [
+                  "uses"
+                ],
+                "rule": "action"
+              }
+            ]
+          },
+          {
+            "text": "When I asked about it, he said that the tablet “happened to be on”. But on the kitchen table there was a list of sixty Italian words, learned and crossed out.",
+            "gaps": []
+          },
+          {
+            "text": "He is a little _ of himself, but he won't say so.",
+            "gaps": [
+              {
+                "answers": [
+                  "proud"
+                ],
+                "rule": "action"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

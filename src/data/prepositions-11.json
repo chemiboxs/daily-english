@@ -1,0 +1,218 @@
+[
+  {
+    "id": "5435",
+    "tip": "In advance, in detail, in debt. On average, on strike, on display. At risk, at first sight, at all costs.",
+    "words": [
+      {
+        "english": "in",
+        "ukrainian": "in advance — заздалегідь; in detail — детально; in debt — у боргах",
+        "phrases": [
+          "Please pay in advance.",
+          "She explained the plan in detail.",
+          "They're deep in debt.",
+          "Book your tickets well in advance.",
+          "Can we discuss it in detail tomorrow?",
+          "Nobody wants to live in debt."
+        ],
+        "short": [
+          "pay _ advance",
+          "explain _ detail",
+          "be _ debt"
+        ]
+      },
+      {
+        "english": "on",
+        "ukrainian": "on average — у середньому; on strike — страйкує; on display — виставлений",
+        "phrases": [
+          "On average, I sleep seven hours.",
+          "The bus drivers are on strike.",
+          "Her paintings are on display until May.",
+          "We get, on average, ten calls a day.",
+          "The teachers went on strike.",
+          "The king's crown is on display here."
+        ],
+        "short": [
+          "_ average",
+          "be _ strike",
+          "be _ display"
+        ]
+      },
+      {
+        "english": "at",
+        "ukrainian": "at risk — під загрозою; at first sight — з першого погляду; at all costs — за будь-яку ціну",
+        "phrases": [
+          "These animals are at risk.",
+          "It was love at first sight.",
+          "She wants to win at all costs.",
+          "Old houses are at risk from the storm.",
+          "At first sight, the plan looked easy.",
+          "We must avoid mistakes at all costs."
+        ],
+        "short": [
+          "be _ risk",
+          "love _ first sight",
+          "win _ all costs"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "People on strike don't work.",
+        "isTrue": true
+      },
+      {
+        "text": "If you pay in advance, you pay after the trip.",
+        "isTrue": false,
+        "right": "If you pay in advance, you pay before the trip."
+      },
+      {
+        "text": "Museums have many things on display.",
+        "isTrue": true
+      }
+    ]
+  },
+  {
+    "id": "5436",
+    "tip": "Under pressure, under control, under construction. By accident, by hand, by law. Out of date, out of reach, out of practice.",
+    "words": [
+      {
+        "english": "under",
+        "ukrainian": "under pressure — під тиском; under control — під контролем",
+        "phrases": [
+          "She works well under pressure.",
+          "Don't worry, everything is under control.",
+          "The new station is still under construction.",
+          "The firefighters got the fire under control.",
+          "He made mistakes under pressure.",
+          "The bridge has been under construction for years."
+        ],
+        "short": [
+          "work _ pressure",
+          "keep it _ control",
+          "be _ construction"
+        ]
+      },
+      {
+        "english": "by",
+        "ukrainian": "by accident — випадково; by hand — вручну; by law — за законом",
+        "phrases": [
+          "I deleted the file by accident.",
+          "This sweater was made by hand.",
+          "By law, drivers must wear a seat belt.",
+          "We met by accident at the airport.",
+          "Wash this shirt by hand.",
+          "Children must go to school by law."
+        ],
+        "short": [
+          "delete it _ accident",
+          "made _ hand",
+          "required _ law"
+        ]
+      },
+      {
+        "english": "out of",
+        "ukrainian": "out of date — застарілий; out of reach — поза досяжністю; out of practice — без практики",
+        "phrases": [
+          "This map is out of date.",
+          "Keep medicine out of reach of children.",
+          "My French is bad, I'm out of practice.",
+          "Your passport is out of date.",
+          "The top shelf is out of reach.",
+          "I haven't skied for years, so I'm out of practice."
+        ],
+        "short": [
+          "be _ date",
+          "keep it _ reach",
+          "be _ practice"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "A sweater made by hand usually costs more than one from a factory.",
+        "isTrue": true
+      },
+      {
+        "text": "A building under construction is finished.",
+        "isTrue": false,
+        "right": "A building under construction isn't finished yet."
+      },
+      {
+        "text": "You can't fly abroad if your passport is out of date.",
+        "isTrue": true
+      }
+    ]
+  },
+  {
+    "id": "5437",
+    "tip": "In terms of, in favor of, in addition to. On behalf of, on top of, on account of. With the aim of, with the exception of.",
+    "words": [
+      {
+        "english": "in",
+        "ukrainian": "in terms of — з погляду; in favor of — на користь, за; in addition to — крім",
+        "phrases": [
+          "In terms of price, this one is better.",
+          "Most people are in favor of the change.",
+          "In addition to English, she speaks Polish.",
+          "I'm in favor of a shorter week.",
+          "It's a good job in terms of hours.",
+          "They sell tea in addition to coffee."
+        ],
+        "short": [
+          "_ terms of cost",
+          "_ favor of the plan",
+          "_ addition to this"
+        ]
+      },
+      {
+        "english": "on",
+        "ukrainian": "on behalf of — від імені; on top of — на додачу до",
+        "phrases": [
+          "I'm calling on behalf of my mother.",
+          "On top of everything else, the car broke down.",
+          "I'd like to thank you on behalf of the team.",
+          "She has evening classes on top of a full-time job.",
+          "He spoke on behalf of all parents.",
+          "The game was canceled on account of the rain."
+        ],
+        "short": [
+          "_ behalf of the team",
+          "_ top of everything",
+          "_ account of the rain"
+        ]
+      },
+      {
+        "english": "with",
+        "ukrainian": "with the aim of — з метою; with the exception of — за винятком",
+        "phrases": [
+          "She started the club with the aim of helping new students.",
+          "Everyone came, with the exception of Jack.",
+          "We met with the aim of finding a solution.",
+          "With the help of a friend, I found an apartment.",
+          "It's open daily, with the exception of Monday.",
+          "She learned to walk again with the help of her doctors."
+        ],
+        "short": [
+          "_ the aim of helping",
+          "_ the exception of Tom",
+          "_ the help of friends"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "text": "If you speak on behalf of a team, you speak for all its members.",
+        "isTrue": true
+      },
+      {
+        "text": "If you are in favor of a plan, you don't like it.",
+        "isTrue": false,
+        "right": "If you are in favor of a plan, you like it."
+      },
+      {
+        "text": "“With the exception of Monday” means “not on Monday”.",
+        "isTrue": true
+      }
+    ]
+  }
+]

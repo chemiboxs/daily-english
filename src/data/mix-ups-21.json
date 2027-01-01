@@ -1,0 +1,210 @@
+[
+  {
+    "id": "5230",
+    "tip": "Opportunity — нагода, шанс щось зробити. Possibility — можливість, що щось станеться.",
+    "words": [
+      {
+        "english": "opportunity",
+        "ukrainian": "нагода, шанс",
+        "phrases": [
+          "This job is a great opportunity for you.",
+          "I had the opportunity to meet the author.",
+          "Don't miss this opportunity!",
+          "The trip gave us an opportunity to practice our French."
+        ]
+      },
+      {
+        "english": "possibility",
+        "ukrainian": "можливість, імовірність",
+        "phrases": [
+          "There's a possibility of snow tonight.",
+          "One possibility is that he forgot.",
+          "We can't rule out the possibility of a mistake.",
+          "There's a strong possibility that they'll be late."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5231",
+    "tip": "Prevent — зробити так, щоб не сталося. Avoid — триматися подалі, уникати.",
+    "words": [
+      {
+        "english": "prevent",
+        "ukrainian": "запобігти, не допустити",
+        "phrases": [
+          "Vaccines prevent serious diseases.",
+          "The new traffic lights prevent accidents.",
+          "The fence will prevent the dog from running away.",
+          "Nothing could prevent him from going."
+        ]
+      },
+      {
+        "english": "avoid",
+        "ukrainian": "уникати",
+        "phrases": [
+          "I try to avoid driving at night.",
+          "Are you trying to avoid me?",
+          "Let's leave early to avoid the traffic.",
+          "She wears a hat to avoid getting sunburned."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5232",
+    "tip": "Refuse — відмовитися щось робити. Deny — заперечувати, що це правда.",
+    "words": [
+      {
+        "english": "refuse",
+        "ukrainian": "відмовлятися (робити)",
+        "phrases": [
+          "I refuse to pay for bad service.",
+          "The kids refuse to eat fish.",
+          "If they refuse to help, we'll do it alone.",
+          "You can't refuse such an offer!"
+        ]
+      },
+      {
+        "english": "deny",
+        "ukrainian": "заперечувати (що це правда)",
+        "phrases": [
+          "He can't deny that he was there.",
+          "I don't deny making a mistake.",
+          "They deny breaking the window.",
+          "Nobody can deny that she's talented."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5233",
+    "tip": "Expect — очікувати: думаю, що так буде. Wait for — чекати: час минає, а я стою і чекаю.",
+    "words": [
+      {
+        "english": "expect",
+        "ukrainian": "очікувати, сподіватися",
+        "phrases": [
+          "I didn't expect to see you here!",
+          "We expect about fifty guests.",
+          "What did you expect, a miracle?",
+          "They expect the work to be finished by May."
+        ]
+      },
+      {
+        "english": "wait for",
+        "ukrainian": "чекати на",
+        "phrases": [
+          "I'll wait for you outside.",
+          "How long did you wait for the bus?",
+          "Wait for me, I'm almost ready!",
+          "We had to wait for a table."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5234",
+    "tip": "Notice — помітити. Note — занотувати; звернути увагу (офіційно).",
+    "words": [
+      {
+        "english": "notice",
+        "ukrainian": "помічати",
+        "phrases": [
+          "Did you notice her new haircut?",
+          "I didn't notice that the door was open.",
+          "He was too busy to notice the time.",
+          "Did anybody notice I was gone?"
+        ]
+      },
+      {
+        "english": "note down",
+        "ukrainian": "занотувати, записати",
+        "phrases": [
+          "Let me note down your address.",
+          "I always note down new words.",
+          "Please note down any questions you have.",
+          "She took out a pen to note down the number."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5235",
+    "tip": "Economy — економіка. Economics — наука. Savings — заощадження.",
+    "words": [
+      {
+        "english": "economy",
+        "ukrainian": "економіка (країни)",
+        "phrases": [
+          "The economy is growing again.",
+          "Tourism is important for the local economy.",
+          "High prices hurt the country's economy.",
+          "A strong economy creates jobs."
+        ]
+      },
+      {
+        "english": "economics",
+        "ukrainian": "економічна наука",
+        "phrases": [
+          "She studies economics at college.",
+          "He teaches economics and math.",
+          "I have an economics exam on Friday.",
+          "She has a degree in economics."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5236",
+    "tip": "Policy — правила, політика компанії. Politics — політика (партії, вибори). Police — поліція.",
+    "words": [
+      {
+        "english": "policy",
+        "ukrainian": "правила, політика (компанії)",
+        "phrases": [
+          "What's your return policy?",
+          "The school has a strict phone policy.",
+          "It's our policy to answer within a day.",
+          "The company changed its vacation policy."
+        ]
+      },
+      {
+        "english": "politics",
+        "ukrainian": "політика (партії, вибори)",
+        "phrases": [
+          "They always argue about politics.",
+          "He went into politics after law school.",
+          "I'm not interested in politics.",
+          "She left politics to write books."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5237",
+    "tip": "Lack — чогось бракує (сну, терпіння). Shortage — дефіцит: не вистачає на всіх (води, житла, вчителів).",
+    "words": [
+      {
+        "english": "lack",
+        "ukrainian": "брак (чогось)",
+        "phrases": [
+          "I'm tired from a lack of sleep.",
+          "His lack of patience is a problem.",
+          "The plan failed because of a lack of interest.",
+          "His biggest problem is a lack of confidence."
+        ]
+      },
+      {
+        "english": "shortage",
+        "ukrainian": "дефіцит, нестача",
+        "phrases": [
+          "There's a housing shortage in the city.",
+          "The dry summer caused a water shortage.",
+          "During the flour shortage, bakeries had to close.",
+          "The teacher shortage is getting worse."
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,1115 @@
+{
+  "id": "formal-informal",
+  "title": "Formal or friendly? – emails and messages",
+  "group": "Writing and speaking",
+  "example": "I would be grateful for your help. — Thanks a lot!",
+  "keywords": "register email letter complaint apply polite Dear regards офіційний лист неформальний стиль",
+  "badge": [
+    "Dear",
+    "Hi"
+  ],
+  "explanation": {
+    "gist": "The same message needs other words for a friend, a colleague and a stranger.",
+    "same": {
+      "ukrainian": "Вибачте за незручності.",
+      "english": "We {apologize} for the inconvenience. / Sorry about that!"
+    },
+    "path": [
+      {
+        "when": "A friend",
+        "word": "Hi, thanks, can you…?",
+        "example": "Hi Tom, can you send me the photos?"
+      },
+      {
+        "when": "A colleague",
+        "word": "Could you…? Best,",
+        "example": "Hi Anna, could you check this by Friday? Best, Jack"
+      },
+      {
+        "when": "A company or a stranger",
+        "word": "I am writing to…, I would be grateful…",
+        "example": "I am writing to ask about the course."
+      }
+    ],
+    "uses": [
+      {
+        "title": "Begin",
+        "examples": [
+          "Dear Ms. Brown, / Dear Sir or Madam,",
+          "Hi Emma, / Hello everyone,"
+        ]
+      },
+      {
+        "title": "Say why you write",
+        "examples": [
+          "I am writing to apply for the position of designer.",
+          "Just a quick question about Friday."
+        ]
+      },
+      {
+        "title": "Ask",
+        "examples": [
+          "I would be grateful if you could send me the details.",
+          "Could you let me know by Monday?"
+        ]
+      },
+      {
+        "title": "End",
+        "examples": [
+          "I look forward to hearing from you. Kind regards, Anna Smith",
+          "See you soon! Love, Anna"
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "What makes it formal",
+        "text": "Full forms (“I am”, not “I'm”), one long word instead of a phrasal verb (“discover”, not “find out”), no slang and no emojis."
+      },
+      {
+        "title": "Too formal is a mistake too",
+        "text": "“I would be grateful if you could pass the salt” sounds like a joke at home."
+      },
+      {
+        "title": "Dear, Yours",
+        "text": "With a name: “Dear Ms. Brown … Sincerely” or “Kind regards”. In Britain “Yours sincerely”."
+      },
+      {
+        "title": "Polite is not weak",
+        "text": "In a complaint say what happened, what you want and by when. Anger doesn't help."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Hi, I want the money back!",
+        "right": "Dear Sir or Madam, I would like to request a refund.",
+        "why": "To a company we write politely and with full sentences."
+      },
+      {
+        "wrong": "I look forward to hear from you.",
+        "right": "I look forward to hearing from you.",
+        "why": "After “look forward to” comes -ing."
+      },
+      {
+        "wrong": "Dear Ms. Anna,",
+        "right": "Dear Ms. Smith,",
+        "why": "“Mr.” and “Ms.” stand before the last name."
+      }
+    ],
+    "links": [
+      {
+        "topic": "argument",
+        "text": "Build an argument"
+      },
+      {
+        "topic": "polite-questions",
+        "text": "Could you tell me…?"
+      },
+      {
+        "topic": "ing-or-to",
+        "text": "look forward to hearing"
+      }
+    ]
+  },
+  "rules": {
+    "formal": "The reader is a stranger or a company, so the words are formal.",
+    "friend": "The reader is a friend, so everyday words are better.",
+    "ask": "We ask politely with “could you” or “I would be grateful if you could”.",
+    "start": "The beginning must fit the reader: “Dear Ms. Brown” or “Hi Tom”.",
+    "end": "The end must fit the beginning: “Kind regards” for a stranger, “See you!” for a friend.",
+    "forward": "After “look forward to” comes a thing or -ing.",
+    "full": "In a formal text we write full forms: “I am”, “do not”.",
+    "verb": "One longer word is more formal than a phrasal verb: “discover”, not “find out”.",
+    "polite": "We say what went wrong, but not who is stupid."
+  },
+  "sort": [
+    {
+      "title": "Who gets this message?",
+      "baskets": [
+        "A friend",
+        "A company"
+      ],
+      "hints": [
+        "Short forms and everyday words: it is for a friend.",
+        "Full forms and careful words: it is for a stranger."
+      ],
+      "items": [
+        {
+          "text": "Hey, what's up?",
+          "basket": 0
+        },
+        {
+          "text": "Can't make it tonight, sorry!",
+          "basket": 0
+        },
+        {
+          "text": "Thanks a million!",
+          "basket": 0
+        },
+        {
+          "text": "Let me know, OK?",
+          "basket": 0
+        },
+        {
+          "text": "I am writing to ask about prices.",
+          "basket": 1
+        },
+        {
+          "text": "Unfortunately, I am unable to attend.",
+          "basket": 1
+        },
+        {
+          "text": "Thank you for your assistance.",
+          "basket": 1
+        },
+        {
+          "text": "Please confirm your order.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Which word is more formal?",
+      "baskets": [
+        "Formal",
+        "Everyday"
+      ],
+      "hints": [
+        "One longer word, often from Latin or French.",
+        "A short word or a phrasal verb."
+      ],
+      "items": [
+        {
+          "text": "purchase",
+          "basket": 0
+        },
+        {
+          "text": "require",
+          "basket": 0
+        },
+        {
+          "text": "receive",
+          "basket": 0
+        },
+        {
+          "text": "inform",
+          "basket": 0
+        },
+        {
+          "text": "buy",
+          "basket": 1
+        },
+        {
+          "text": "need",
+          "basket": 1
+        },
+        {
+          "text": "get",
+          "basket": 1
+        },
+        {
+          "text": "tell",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "How does it sound in an email to your boss?",
+      "baskets": [
+        "Just right",
+        "Not right"
+      ],
+      "hints": [
+        "Polite and clear.",
+        "Too bossy, too friendly, or much too formal."
+      ],
+      "items": [
+        {
+          "text": "Could we talk on Monday?",
+          "basket": 0
+        },
+        {
+          "text": "I'm afraid I need one more day.",
+          "basket": 0
+        },
+        {
+          "text": "Would Tuesday work for you?",
+          "basket": 0
+        },
+        {
+          "text": "Thanks for your quick reply.",
+          "basket": 0
+        },
+        {
+          "text": "I need an answer. Now.",
+          "basket": 1
+        },
+        {
+          "text": "Hey boss, gimme a day off!",
+          "basket": 1
+        },
+        {
+          "text": "I most humbly beg your pardon.",
+          "basket": 1
+        },
+        {
+          "text": "You forgot my email again!",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "Formal: I would _ ask about the price.",
+        "answer": "like to",
+        "rule": "formal",
+        "wrong": [
+          {
+            "text": "wanna",
+            "rule": "friend"
+          },
+          {
+            "text": "want",
+            "rule": "formal"
+          },
+          {
+            "text": "like",
+            "rule": "formal"
+          }
+        ]
+      },
+      {
+        "text": "To a friend: _, how are things?",
+        "answer": "Hi Tom",
+        "rule": "start",
+        "wrong": [
+          {
+            "text": "Dear Sir",
+            "rule": "start"
+          },
+          {
+            "text": "Dear Mr. Tom",
+            "rule": "start"
+          },
+          {
+            "text": "To whom it may concern",
+            "rule": "start"
+          }
+        ]
+      },
+      {
+        "text": "Formal: I look forward to _ from you.",
+        "answer": "hearing",
+        "rule": "forward",
+        "wrong": [
+          {
+            "text": "hear",
+            "rule": "forward"
+          },
+          {
+            "text": "heard",
+            "rule": "forward"
+          },
+          {
+            "text": "your hear",
+            "rule": "forward"
+          }
+        ]
+      },
+      {
+        "text": "To a company: _ send me a new key?",
+        "answer": "Could you please",
+        "rule": "ask",
+        "wrong": [
+          {
+            "text": "You must",
+            "rule": "ask"
+          },
+          {
+            "text": "Send",
+            "rule": "ask"
+          },
+          {
+            "text": "Why don't you",
+            "rule": "ask"
+          }
+        ]
+      },
+      {
+        "text": "Formal: We _ for the delay.",
+        "answer": "apologize",
+        "rule": "formal",
+        "wrong": [
+          {
+            "text": "are so sorry guys",
+            "rule": "formal"
+          },
+          {
+            "text": "feel bad",
+            "rule": "formal"
+          },
+          {
+            "text": "say sorry",
+            "rule": "formal"
+          }
+        ]
+      },
+      {
+        "text": "To a stranger: Kind _, Anna Smith",
+        "answer": "regards",
+        "rule": "end",
+        "wrong": [
+          {
+            "text": "kisses",
+            "rule": "end"
+          },
+          {
+            "text": "bye",
+            "rule": "end"
+          },
+          {
+            "text": "hugs",
+            "rule": "end"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "Formal: I am writing to _ you that the office has moved.",
+        "answer": "inform",
+        "rule": "verb",
+        "wrong": [
+          {
+            "text": "let you know",
+            "rule": "verb"
+          },
+          {
+            "text": "say",
+            "rule": "verb"
+          },
+          {
+            "text": "give",
+            "rule": "verb"
+          }
+        ]
+      },
+      {
+        "text": "Formal: We regret that we are _ to help.",
+        "answer": "unable",
+        "rule": "formal",
+        "wrong": [
+          {
+            "text": "not gonna",
+            "rule": "formal"
+          },
+          {
+            "text": "can't",
+            "rule": "formal"
+          },
+          {
+            "text": "no able",
+            "rule": "formal"
+          }
+        ]
+      },
+      {
+        "text": "To a friend: Sorry, I _ tonight.",
+        "answer": "can't come",
+        "rule": "friend",
+        "wrong": [
+          {
+            "text": "am unable to attend",
+            "rule": "friend"
+          },
+          {
+            "text": "regret to inform you",
+            "rule": "friend"
+          },
+          {
+            "text": "must decline",
+            "rule": "friend"
+          }
+        ]
+      },
+      {
+        "text": "Formal: I would be grateful if you _ reply by Friday.",
+        "answer": "could",
+        "rule": "ask",
+        "wrong": [
+          {
+            "text": "can",
+            "rule": "ask"
+          },
+          {
+            "text": "will",
+            "rule": "ask"
+          },
+          {
+            "text": "must",
+            "rule": "ask"
+          }
+        ]
+      },
+      {
+        "text": "Formal: Please do not hesitate to _ us.",
+        "answer": "contact",
+        "rule": "verb",
+        "wrong": [
+          {
+            "text": "ping",
+            "rule": "verb"
+          },
+          {
+            "text": "hit",
+            "rule": "verb"
+          },
+          {
+            "text": "get at",
+            "rule": "verb"
+          }
+        ]
+      },
+      {
+        "text": "To a hotel: Unfortunately, the room _.",
+        "answer": "was not as clean as expected",
+        "rule": "polite",
+        "wrong": [
+          {
+            "text": "was disgusting, shame on you",
+            "rule": "polite"
+          },
+          {
+            "text": "was super gross",
+            "rule": "polite"
+          },
+          {
+            "text": "wasn't clean, you idiots",
+            "rule": "polite"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "Formal: The results will be _ at the next meeting.",
+        "answer": "discussed",
+        "rule": "verb",
+        "wrong": [
+          {
+            "text": "talked",
+            "rule": "verb"
+          },
+          {
+            "text": "chatted about",
+            "rule": "verb"
+          },
+          {
+            "text": "said",
+            "rule": "verb"
+          }
+        ]
+      },
+      {
+        "text": "Formal: I am writing _ your advertisement.",
+        "answer": "with regard to",
+        "rule": "formal",
+        "wrong": [
+          {
+            "text": "about of",
+            "rule": "formal"
+          },
+          {
+            "text": "regards",
+            "rule": "formal"
+          },
+          {
+            "text": "because",
+            "rule": "formal"
+          }
+        ]
+      },
+      {
+        "text": "To a colleague: _ this for me?",
+        "answer": "Would you mind checking",
+        "rule": "ask",
+        "wrong": [
+          {
+            "text": "You check",
+            "rule": "ask"
+          },
+          {
+            "text": "I hereby request you check",
+            "rule": "ask"
+          },
+          {
+            "text": "Check",
+            "rule": "ask"
+          }
+        ]
+      },
+      {
+        "text": "Formal complaint: I _ a full refund.",
+        "answer": "would like to request",
+        "rule": "polite",
+        "wrong": [
+          {
+            "text": "want back",
+            "rule": "polite"
+          },
+          {
+            "text": "demand now",
+            "rule": "polite"
+          },
+          {
+            "text": "am begging for",
+            "rule": "polite"
+          }
+        ]
+      },
+      {
+        "text": "Formal: Several customers have _ about the noise.",
+        "answer": "complained",
+        "rule": "verb",
+        "wrong": [
+          {
+            "text": "kicked off",
+            "rule": "verb"
+          },
+          {
+            "text": "gone crazy",
+            "rule": "verb"
+          },
+          {
+            "text": "moaned",
+            "rule": "verb"
+          }
+        ]
+      },
+      {
+        "text": "Formal: _ any questions, please call us.",
+        "answer": "Should you have",
+        "rule": "formal",
+        "wrong": [
+          {
+            "text": "You got",
+            "rule": "formal"
+          },
+          {
+            "text": "Do you have",
+            "rule": "formal"
+          },
+          {
+            "text": "If you would had",
+            "rule": "formal"
+          }
+        ]
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "Dear Mr. Brown, thanks a bunch for your letter.",
+        "wrong": "thanks a bunch",
+        "right": [
+          "thank you",
+          "thank you very much"
+        ],
+        "rule": "formal"
+      },
+      {
+        "text": "I look forward to meet you.",
+        "wrong": "meet",
+        "right": [
+          "meeting"
+        ],
+        "rule": "forward"
+      },
+      {
+        "text": "Hi Emma, are you free tonight?",
+        "rule": "friend"
+      },
+      {
+        "text": "Dear Brown, I am writing about the room.",
+        "wrong": "Brown",
+        "right": [
+          "Ms. Brown",
+          "Mr. Brown"
+        ],
+        "rule": "start"
+      },
+      {
+        "text": "I would be grateful if you can call me.",
+        "wrong": "can",
+        "right": [
+          "could",
+          "would"
+        ],
+        "rule": "ask"
+      }
+    ],
+    [
+      {
+        "text": "Dear Sir or Madam, I wanna apply for the job.",
+        "wrong": "wanna",
+        "right": [
+          "would like to",
+          "want to"
+        ],
+        "rule": "formal"
+      },
+      {
+        "text": "Dear Ms. Lee, I am writing to ask about the course.",
+        "rule": "start"
+      },
+      {
+        "text": "We are sorry, but we gotta cancel your order.",
+        "wrong": "gotta",
+        "right": [
+          "have to",
+          "must"
+        ],
+        "rule": "formal"
+      },
+      {
+        "text": "Hey Jack, I would be grateful if you could grab me a coffee?",
+        "wrong": "I would be grateful if you could",
+        "right": [
+          "can you",
+          "could you"
+        ],
+        "rule": "friend"
+      },
+      {
+        "text": "Thank you for your email. I will reply by Monday.",
+        "rule": "formal"
+      }
+    ],
+    [
+      {
+        "text": "Formal: The team will look into the accident.",
+        "wrong": "look into",
+        "right": [
+          "investigate",
+          "examine"
+        ],
+        "rule": "verb"
+      },
+      {
+        "text": "Please find attach my resume.",
+        "wrong": "attach",
+        "right": [
+          "attached"
+        ],
+        "rule": "formal"
+      },
+      {
+        "text": "Unfortunately, we have not received your payment yet.",
+        "rule": "polite"
+      },
+      {
+        "text": "Formal: We would like to say sorry for the inconvenience.",
+        "wrong": "say sorry",
+        "right": [
+          "apologize"
+        ],
+        "rule": "verb"
+      },
+      {
+        "text": "I am writing for complain about my order.",
+        "wrong": "for complain",
+        "right": [
+          "to complain"
+        ],
+        "rule": "formal"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "An email to a language school",
+        "options": [
+          "dear",
+          "hi",
+          "am writing",
+          "write",
+          "could",
+          "regards",
+          "kisses"
+        ],
+        "lines": [
+          {
+            "text": "_ Ms. Brown,",
+            "gaps": [
+              {
+                "answers": [
+                  "Dear"
+                ],
+                "rule": "start"
+              }
+            ]
+          },
+          {
+            "text": "I _ to ask about your evening course. _ you please tell me when it starts?",
+            "gaps": [
+              {
+                "answers": [
+                  "am writing"
+                ],
+                "rule": "full"
+              },
+              {
+                "answers": [
+                  "Could"
+                ],
+                "rule": "ask"
+              }
+            ]
+          },
+          {
+            "text": "Thank you in advance. Kind _, Tom White",
+            "gaps": [
+              {
+                "answers": [
+                  "regards"
+                ],
+                "rule": "end"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A message to a friend",
+        "options": [
+          "hi",
+          "dear",
+          "can't wait",
+          "look forward",
+          "could you possibly",
+          "can you",
+          "see you",
+          "yours sincerely"
+        ],
+        "lines": [
+          {
+            "text": "_ Emma! Guess what, I got the tickets!",
+            "gaps": [
+              {
+                "answers": [
+                  "Hi"
+                ],
+                "rule": "start"
+              }
+            ]
+          },
+          {
+            "text": "_ bring some snacks? I _!",
+            "gaps": [
+              {
+                "answers": [
+                  "Can you"
+                ],
+                "rule": "friend"
+              },
+              {
+                "answers": [
+                  "can't wait"
+                ],
+                "rule": "friend"
+              }
+            ]
+          },
+          {
+            "text": "_ on Friday! Jack",
+            "gaps": [
+              {
+                "answers": [
+                  "See you"
+                ],
+                "rule": "end"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A complaint",
+        "options": [
+          "purchased",
+          "got",
+          "unfortunately",
+          "what a mess",
+          "would like",
+          "wanna",
+          "hearing",
+          "hear",
+          "contact",
+          "ping"
+        ],
+        "lines": [
+          {
+            "text": "Dear Sir or Madam, on May 5 I _ a coffee machine from your website.",
+            "gaps": [
+              {
+                "answers": [
+                  "purchased"
+                ],
+                "rule": "verb"
+              }
+            ]
+          },
+          {
+            "text": "_, it stopped working after two days.",
+            "gaps": [
+              {
+                "answers": [
+                  "Unfortunately"
+                ],
+                "rule": "polite"
+              }
+            ]
+          },
+          {
+            "text": "I _ to request a refund. You can _ me by email or phone.",
+            "gaps": [
+              {
+                "answers": [
+                  "would like"
+                ],
+                "rule": "formal"
+              },
+              {
+                "answers": [
+                  "contact"
+                ],
+                "rule": "verb"
+              }
+            ]
+          },
+          {
+            "text": "I look forward to _ from you. Anna Smith",
+            "gaps": [
+              {
+                "answers": [
+                  "hearing"
+                ],
+                "rule": "forward"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "An apology to a client",
+        "options": [
+          "apologize",
+          "feel bad",
+          "due to",
+          "cuz",
+          "assure",
+          "bet",
+          "inconvenience",
+          "troublemaker",
+          "receive",
+          "grab"
+        ],
+        "lines": [
+          {
+            "text": "Dear Mr. Lee, we _ for the delay with your order.",
+            "gaps": [
+              {
+                "answers": [
+                  "apologize"
+                ],
+                "rule": "formal"
+              }
+            ]
+          },
+          {
+            "text": "It was _ a problem at our warehouse, which has now been solved.",
+            "gaps": [
+              {
+                "answers": [
+                  "due to"
+                ],
+                "rule": "formal"
+              }
+            ]
+          },
+          {
+            "text": "You will _ your order on Friday, and we have taken ten percent off the price.",
+            "gaps": [
+              {
+                "answers": [
+                  "receive"
+                ],
+                "rule": "verb"
+              }
+            ]
+          },
+          {
+            "text": "We are sorry for the _ and _ you that it will not happen again.",
+            "gaps": [
+              {
+                "answers": [
+                  "inconvenience"
+                ],
+                "rule": "formal"
+              },
+              {
+                "answers": [
+                  "assure"
+                ],
+                "rule": "formal"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A job application",
+        "options": [
+          "position",
+          "gig",
+          "am",
+          "experience",
+          "stuff",
+          "responsible",
+          "attached",
+          "stuck",
+          "opportunity",
+          "available",
+          "free as a bird"
+        ],
+        "lines": [
+          {
+            "text": "Dear Ms. Harris, I am writing to apply for the _ of project assistant.",
+            "gaps": [
+              {
+                "answers": [
+                  "position"
+                ],
+                "rule": "formal"
+              }
+            ]
+          },
+          {
+            "text": "I have three years of _ in a small design company, where I was _ for planning and contact with clients.",
+            "gaps": [
+              {
+                "answers": [
+                  "experience"
+                ],
+                "rule": "formal"
+              },
+              {
+                "answers": [
+                  "responsible"
+                ],
+                "rule": "formal"
+              }
+            ]
+          },
+          {
+            "text": "Please find my resume _. I would welcome the _ to meet you in person.",
+            "gaps": [
+              {
+                "answers": [
+                  "attached"
+                ],
+                "rule": "formal"
+              },
+              {
+                "answers": [
+                  "opportunity"
+                ],
+                "rule": "formal"
+              }
+            ]
+          },
+          {
+            "text": "I am _ for an interview at any time next week. Sincerely, Emma Clark",
+            "gaps": [
+              {
+                "answers": [
+                  "available"
+                ],
+                "rule": "formal"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The same news, two readers",
+        "options": [
+          "attend",
+          "make it",
+          "resign",
+          "quit",
+          "inform",
+          "guess what",
+          "grateful",
+          "thanks"
+        ],
+        "lines": [
+          {
+            "text": "To the boss: Dear Mr. Hill, I am writing to _ you that I have decided to _. I am _ for everything I have learned here.",
+            "gaps": [
+              {
+                "answers": [
+                  "inform"
+                ],
+                "rule": "verb"
+              },
+              {
+                "answers": [
+                  "resign"
+                ],
+                "rule": "verb"
+              },
+              {
+                "answers": [
+                  "grateful"
+                ],
+                "rule": "formal"
+              }
+            ]
+          },
+          {
+            "text": "To a friend: Hey Tom, _, I _ my job! Party on Saturday. Can you _?",
+            "gaps": [
+              {
+                "answers": [
+                  "guess what"
+                ],
+                "rule": "friend"
+              },
+              {
+                "answers": [
+                  "quit"
+                ],
+                "rule": "friend"
+              },
+              {
+                "answers": [
+                  "make it"
+                ],
+                "rule": "friend"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

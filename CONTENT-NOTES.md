@@ -36,6 +36,15 @@ How to change the lists in `src/data`. `npm run build` stops if a file is broken
   English, each about 100 words. Each piece is one sentence, or half of a very long one. Read the pieces of `original` one after another before recording:
   a cut can match the book word for word and still not read on ("Bristol. we'll have"). Ten texts had to be completed, which cost 62 more recordings. The book must be out of
   copyright, see [Books and copyright](#books-and-copyright). An `id` is used only once in all texts.
+  The B2 group "Modern life" (`shadowing-91.json` and on) has our own texts in different styles: article, opinion, review, letter, interview, podcast, story. There `original` is B2 English,
+  nothing is copied, and the people are invented. They have no `source`: the app shows "Written for Daily Lingo".
+  What they say about the real world needs a source. Checked on 1 January 2027:
+  - 92, four-day week: [University of Cambridge](https://www.cam.ac.uk/stories/fourdayweek) on the British trial of 2022 (less tired, fewer sick days, fewer people leaving, 56 of 61 companies going on);
+    the growing number in Britain: [Fortune](https://fortune.com/2026/12/20/four-day-work-week-did-it-last/) (200 employers with the label in January 2025, 253 in January 2026; read only in search results). In Ireland it fell, so the text names Britain.
+  - 95, birds: [higher](https://www.sciencenews.org/article/city-song-birds-sing-higher-near-urban-traffic) (great tits in Leiden) and [louder](https://www.iol.co.za/news/world/city-birds-forced-to-turn-up-the-volume-211728) (nightingales in Berlin), both read only in search results.
+    Noise, sleep and the heart: [European Environment Agency](https://www.eea.europa.eu/en/european-zero-pollution-dashboards/indicators/the-health-effects-of-transport-noise-and-implications-for-future-health-risk-assessments-signal).
+    Slower cars and quieter surfaces: [Swiss environment office](https://www.bafu.admin.ch/en/speed-reductions). Quiet areas: [EEA guide](https://www.eea.europa.eu/publications/good-practice-guide-on-quiet-areas/download).
+    Trees were left out: no source showed that they make a street quieter.
 - In grammar (`grammar/`, one file for each topic, format in `src/types/grammar.ts`), every task names its `rule`: one short sentence that is shown after the answer.
   Only one answer may fit, so add a word like "now" or "every day" if two tenses would. With articles, check that neither "a" nor "the" fits too. If no word is needed, the answer is "nothing". An answer never begins with a part of a word: "am having", not "'m having", which was shown as "I 'm having". Every right answer stands in `to`, `right` or `answers`, the best one first.
   Change also has `start` ("Begin with the underlined words", for the passive), `imagine` ("if I had"), `report` (reported speech) and `join` (one sentence from two).
@@ -147,4 +156,4 @@ like the one for *Peter Pan* is known. When one is used, move it to the table ab
 
 ## Not checked by a teacher or native speaker
 
-The example sentences, the easier Shadowing texts, the levels of texts, lists and grammar topics, the Ukrainian tips, the explanations in English, the grammar and the meanings in `src/glossary.json`.
+The example sentences, the easier Shadowing texts, our own modern texts, the levels of texts, lists and grammar topics, the Ukrainian tips, the explanations in English, the grammar and the meanings in `src/glossary.json`.

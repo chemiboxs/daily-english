@@ -1,0 +1,34 @@
+[
+  {
+    "id": "98",
+    "ukrainian": "Запитати в машини",
+    "english": "Asking a machine",
+    "easy": [
+      "“You teach at a college. Do your students use artificial intelligence?”",
+      "“Of course they do. I use it too.”",
+      "“And is that a problem?”",
+      "“It depends on how they use it.",
+      "If a student asks it to explain something difficult, that is great.",
+      "If it writes the whole essay, the student learns nothing.”",
+      "“So what do you do?”",
+      "“I ask them to talk to me about their essay for five minutes.”",
+      "“And that works?”",
+      "“Very well. You can't talk about something that you did not think about.”",
+      "“Are you worried about the future?”",
+      "“A little. But people also worried about the calculator.”"
+    ],
+    "original": [
+      "“You've been teaching at a college for twenty years. Be honest: are your students letting artificial intelligence do their homework?”",
+      "“Some of them, sure. And before you ask, yes, I use it myself.”",
+      "“So you don't see it as a threat?”",
+      "“Well, it depends on what you ask it for.",
+      "If someone uses it to get a difficult idea explained three different ways, I'm all for it.",
+      "But if it does the thinking for you, you might as well send a friend to the gym in your place.”",
+      "“I like that! So how do you tell the difference?”",
+      "“I have them talk me through their essay for five minutes.",
+      "It's amazing how quickly you find out.”",
+      "“And what about the long term? Aren't you worried?”",
+      "“To some extent, yes. Then again, people said the calculator would be the end of math.”"
+    ]
+  }
+]

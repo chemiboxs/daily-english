@@ -1,0 +1,1066 @@
+{
+  "id": "word-building",
+  "title": "Build new words – decide, decision, decisive",
+  "group": "Precise words",
+  "example": "She decided quickly. It was a good decision.",
+  "keywords": "word formation prefix suffix noun adjective adverb un- in- mis- over- -tion -ness -able словотвір префікс суфікс",
+  "badge": [
+    "-tion",
+    "un-"
+  ],
+  "explanation": {
+    "gist": "From one word you can make a whole family. The place in the sentence shows which member you need.",
+    "same": {
+      "ukrainian": "Її рішення було неочікуваним.",
+      "english": "Her {decision} was [un]{expected}."
+    },
+    "path": [
+      {
+        "when": "After “a”, “the”, “my” or an adjective",
+        "word": "noun: -tion, -ment, -ness, -ity",
+        "example": "It was a difficult decision."
+      },
+      {
+        "when": "Before a noun or after “is”",
+        "word": "adjective: -ful, -less, -able, -ive",
+        "example": "She is very creative."
+      },
+      {
+        "when": "It tells how somebody does it",
+        "word": "adverb: -ly",
+        "example": "He spoke honestly."
+      },
+      {
+        "when": "The opposite",
+        "word": "un-, in-, im-, dis-",
+        "example": "That's impossible!"
+      }
+    ],
+    "uses": [
+      {
+        "title": "Nouns from verbs",
+        "examples": [
+          "decide, decision; improve, improvement; arrive, arrival",
+          "There has been a big improvement."
+        ]
+      },
+      {
+        "title": "Nouns from adjectives",
+        "examples": [
+          "kind, kindness; able, ability; strong, strength",
+          "Thank you for your kindness."
+        ]
+      },
+      {
+        "title": "Adjectives",
+        "examples": [
+          "use, useful, useless; rely, reliable; attract, attractive",
+          "This old map is useless."
+        ]
+      },
+      {
+        "title": "Small parts in front",
+        "examples": [
+          "misunderstand: wrongly; overpay: too much; rewrite: again; underestimate: too little",
+          "I misunderstood the question."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "Which “not”?",
+        "text": "There is no sure rule. Often: im- before p (impossible), ir- before r (irregular), il- before l (illegal), un- for many others."
+      },
+      {
+        "title": "-ful and -less",
+        "text": "Not every word has both: we say “helpful” and “helpless”, but “grateful” has no “grateless”."
+      },
+      {
+        "title": "-ed and -ing",
+        "text": "I'm bored, the film is boring. The first is a feeling, the second is the reason for it."
+      },
+      {
+        "title": "Learn families",
+        "text": "When you meet a new word, look for its relatives: succeed, success, successful, successfully."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "He made a quick decide.",
+        "right": "He made a quick decision.",
+        "why": "After “a quick” stands a noun."
+      },
+      {
+        "wrong": "She sings beautiful.",
+        "right": "She sings beautifully.",
+        "why": "It tells how she sings, so -ly."
+      },
+      {
+        "wrong": "It is unpossible.",
+        "right": "It is impossible.",
+        "why": "The opposite of “possible” is “impossible”. Im- often stands before “p”."
+      }
+    ],
+    "links": [
+      {
+        "topic": "articles-more",
+        "text": "Harder articles"
+      },
+      {
+        "section": "mixups",
+        "text": "Word Traps"
+      }
+    ]
+  },
+  "rules": {
+    "noun": "A noun is needed here: after “a”, “the”, “my” or an adjective.",
+    "adj": "An adjective is needed here: before a noun or after “be”.",
+    "adv": "It tells how or how much, so an adverb with -ly.",
+    "neg": "The sentence says the opposite, so a small part like un-, im- or dis- stands in front.",
+    "mis": "“Mis-” means “wrongly”.",
+    "over": "“Over-” means “too much”, “under-” means “too little”.",
+    "re": "“Re-” means “again”.",
+    "less": "“-less” means “without”, “-ful” means “with”.",
+    "person": "It is about a person who does it: -er, -or, -ist.",
+    "verb": "A verb is needed here."
+  },
+  "sort": [
+    {
+      "title": "A thing or a quality?",
+      "baskets": [
+        "Noun",
+        "Adjective"
+      ],
+      "hints": [
+        "-tion, -ment, -ness and -ity make nouns.",
+        "-ful, -ive, -able and -ous make adjectives."
+      ],
+      "items": [
+        {
+          "text": "improvement",
+          "basket": 0
+        },
+        {
+          "text": "kindness",
+          "basket": 0
+        },
+        {
+          "text": "ability",
+          "basket": 0
+        },
+        {
+          "text": "invitation",
+          "basket": 0
+        },
+        {
+          "text": "creative",
+          "basket": 1
+        },
+        {
+          "text": "reliable",
+          "basket": 1
+        },
+        {
+          "text": "peaceful",
+          "basket": 1
+        },
+        {
+          "text": "dangerous",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Un- or im-?",
+      "baskets": [
+        "un-",
+        "im-"
+      ],
+      "hints": [
+        "Most words take un-.",
+        "Im- stands before “p” and “m”."
+      ],
+      "items": [
+        {
+          "text": "_expected",
+          "basket": 0
+        },
+        {
+          "text": "_fair",
+          "basket": 0
+        },
+        {
+          "text": "_healthy",
+          "basket": 0
+        },
+        {
+          "text": "_usual",
+          "basket": 0
+        },
+        {
+          "text": "_possible",
+          "basket": 1
+        },
+        {
+          "text": "_patient",
+          "basket": 1
+        },
+        {
+          "text": "_polite",
+          "basket": 1
+        },
+        {
+          "text": "_mature",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Too much or wrongly?",
+      "baskets": [
+        "too much",
+        "wrongly"
+      ],
+      "hints": [
+        "“Over-” means “too much”.",
+        "“Mis-” means “wrongly”."
+      ],
+      "items": [
+        {
+          "text": "overpay",
+          "basket": 0
+        },
+        {
+          "text": "overcook",
+          "basket": 0
+        },
+        {
+          "text": "oversleep",
+          "basket": 0
+        },
+        {
+          "text": "overreact",
+          "basket": 0
+        },
+        {
+          "text": "misspell",
+          "basket": 1
+        },
+        {
+          "text": "misunderstand",
+          "basket": 1
+        },
+        {
+          "text": "misjudge",
+          "basket": 1
+        },
+        {
+          "text": "misread",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "Thank you for your _.",
+        "answer": "kindness",
+        "rule": "noun",
+        "wrong": [
+          {
+            "text": "kind",
+            "rule": "noun"
+          },
+          {
+            "text": "kindly",
+            "rule": "noun"
+          },
+          {
+            "text": "kindful",
+            "rule": "noun"
+          }
+        ]
+      },
+      {
+        "text": "It was a _ road.",
+        "answer": "dangerous",
+        "rule": "adj",
+        "wrong": [
+          {
+            "text": "danger",
+            "rule": "adj"
+          },
+          {
+            "text": "dangerously",
+            "rule": "adj"
+          },
+          {
+            "text": "endanger",
+            "rule": "adj"
+          }
+        ]
+      },
+      {
+        "text": "She answered the question _.",
+        "answer": "honestly",
+        "rule": "adv",
+        "wrong": [
+          {
+            "text": "honest",
+            "rule": "adv"
+          },
+          {
+            "text": "honesty",
+            "rule": "adv"
+          },
+          {
+            "text": "honestness",
+            "rule": "adv"
+          }
+        ]
+      },
+      {
+        "text": "It's _ to read his handwriting.",
+        "answer": "impossible",
+        "rule": "neg",
+        "wrong": [
+          {
+            "text": "unpossible",
+            "rule": "neg"
+          },
+          {
+            "text": "inpossible",
+            "rule": "neg"
+          },
+          {
+            "text": "dispossible",
+            "rule": "neg"
+          }
+        ]
+      },
+      {
+        "text": "We have to make a _.",
+        "answer": "decision",
+        "rule": "noun",
+        "wrong": [
+          {
+            "text": "decide",
+            "rule": "noun"
+          },
+          {
+            "text": "decisive",
+            "rule": "noun"
+          },
+          {
+            "text": "deciding",
+            "rule": "noun"
+          }
+        ]
+      },
+      {
+        "text": "Be _ with that glass!",
+        "answer": "careful",
+        "rule": "adj",
+        "wrong": [
+          {
+            "text": "careless",
+            "rule": "less"
+          },
+          {
+            "text": "carefully",
+            "rule": "adj"
+          },
+          {
+            "text": "care",
+            "rule": "adj"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "There has been a big _ in her health.",
+        "answer": "improvement",
+        "rule": "noun",
+        "wrong": [
+          {
+            "text": "improve",
+            "rule": "noun"
+          },
+          {
+            "text": "improving",
+            "rule": "noun"
+          },
+          {
+            "text": "improved",
+            "rule": "noun"
+          }
+        ]
+      },
+      {
+        "text": "Sorry, I _ you. I thought you said Tuesday.",
+        "answer": "misunderstood",
+        "rule": "mis",
+        "wrong": [
+          {
+            "text": "overunderstood",
+            "rule": "mis"
+          },
+          {
+            "text": "disunderstood",
+            "rule": "mis"
+          },
+          {
+            "text": "ununderstood",
+            "rule": "mis"
+          }
+        ]
+      },
+      {
+        "text": "The old charger is completely _. It doesn't work with any phone.",
+        "answer": "useless",
+        "rule": "less",
+        "wrong": [
+          {
+            "text": "useful",
+            "rule": "less"
+          },
+          {
+            "text": "unuse",
+            "rule": "less"
+          },
+          {
+            "text": "usefully",
+            "rule": "less"
+          }
+        ]
+      },
+      {
+        "text": "He's a famous _.",
+        "answer": "scientist",
+        "rule": "person",
+        "wrong": [
+          {
+            "text": "science",
+            "rule": "person"
+          },
+          {
+            "text": "scientific",
+            "rule": "person"
+          },
+          {
+            "text": "sciencer",
+            "rule": "person"
+          }
+        ]
+      },
+      {
+        "text": "The results were _ good.",
+        "answer": "surprisingly",
+        "rule": "adv",
+        "wrong": [
+          {
+            "text": "surprising",
+            "rule": "adv"
+          },
+          {
+            "text": "surprise",
+            "rule": "adv"
+          },
+          {
+            "text": "surprised",
+            "rule": "adv"
+          }
+        ]
+      },
+      {
+        "text": "Don't _ her. She's stronger than she looks.",
+        "answer": "underestimate",
+        "rule": "over",
+        "wrong": [
+          {
+            "text": "overestimate",
+            "rule": "over"
+          },
+          {
+            "text": "misestimated",
+            "rule": "over"
+          },
+          {
+            "text": "estimation",
+            "rule": "over"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "Her _ from the meeting was noticed at once.",
+        "answer": "absence",
+        "rule": "noun",
+        "wrong": [
+          {
+            "text": "absent",
+            "rule": "noun"
+          },
+          {
+            "text": "absently",
+            "rule": "noun"
+          },
+          {
+            "text": "absentness",
+            "rule": "noun"
+          }
+        ]
+      },
+      {
+        "text": "The instructions were so _ that I gave up.",
+        "answer": "confusing",
+        "rule": "adj",
+        "wrong": [
+          {
+            "text": "confused",
+            "rule": "adj"
+          },
+          {
+            "text": "confusion",
+            "rule": "adj"
+          },
+          {
+            "text": "confuse",
+            "rule": "adj"
+          }
+        ]
+      },
+      {
+        "text": "We need to _ the bridge before winter.",
+        "answer": "strengthen",
+        "rule": "verb",
+        "wrong": [
+          {
+            "text": "strength",
+            "rule": "verb"
+          },
+          {
+            "text": "strong",
+            "rule": "verb"
+          },
+          {
+            "text": "strongly",
+            "rule": "verb"
+          }
+        ]
+      },
+      {
+        "text": "There is no _ that he took the money.",
+        "answer": "proof",
+        "rule": "noun",
+        "wrong": [
+          {
+            "text": "prove",
+            "rule": "noun"
+          },
+          {
+            "text": "proven",
+            "rule": "noun"
+          },
+          {
+            "text": "provable",
+            "rule": "noun"
+          }
+        ]
+      },
+      {
+        "text": "It was _ to leave the kids alone.",
+        "answer": "irresponsible",
+        "rule": "neg",
+        "wrong": [
+          {
+            "text": "unresponsible",
+            "rule": "neg"
+          },
+          {
+            "text": "disresponsible",
+            "rule": "neg"
+          },
+          {
+            "text": "responsibly",
+            "rule": "neg"
+          }
+        ]
+      },
+      {
+        "text": "The company is known for the _ of its cars.",
+        "answer": "reliability",
+        "rule": "noun",
+        "wrong": [
+          {
+            "text": "reliable",
+            "rule": "noun"
+          },
+          {
+            "text": "rely",
+            "rule": "noun"
+          },
+          {
+            "text": "reliably",
+            "rule": "noun"
+          }
+        ]
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "He made a big different in my life.",
+        "wrong": "different",
+        "right": [
+          "difference"
+        ],
+        "rule": "noun"
+      },
+      {
+        "text": "She drives very careful.",
+        "wrong": "careful",
+        "right": [
+          "carefully"
+        ],
+        "rule": "adv"
+      },
+      {
+        "text": "Your explain was very clear.",
+        "wrong": "explain",
+        "right": [
+          "explanation"
+        ],
+        "rule": "noun"
+      },
+      {
+        "text": "That's very kind of you.",
+        "rule": "adj"
+      },
+      {
+        "text": "It's unpossible to park here.",
+        "wrong": "unpossible",
+        "right": [
+          "impossible"
+        ],
+        "rule": "neg"
+      }
+    ],
+    [
+      {
+        "text": "I'm sorry for the misunderstand.",
+        "wrong": "misunderstand",
+        "right": [
+          "misunderstanding"
+        ],
+        "rule": "noun"
+      },
+      {
+        "text": "The food was incredible good.",
+        "wrong": "incredible",
+        "right": [
+          "incredibly"
+        ],
+        "rule": "adv"
+      },
+      {
+        "text": "Please rewrite the last part.",
+        "rule": "re"
+      },
+      {
+        "text": "He is a very success writer.",
+        "wrong": "success",
+        "right": [
+          "successful"
+        ],
+        "rule": "adj"
+      },
+      {
+        "text": "We undercooked the fish. It's as dry as paper.",
+        "wrong": "undercooked",
+        "right": [
+          "overcooked"
+        ],
+        "rule": "over"
+      }
+    ],
+    [
+      {
+        "text": "There is a strong possible of rain.",
+        "wrong": "possible",
+        "right": [
+          "possibility"
+        ],
+        "rule": "noun"
+      },
+      {
+        "text": "Her honest surprised everybody.",
+        "wrong": "honest",
+        "right": [
+          "honesty"
+        ],
+        "rule": "noun"
+      },
+      {
+        "text": "The price is surprisingly low.",
+        "rule": "adv"
+      },
+      {
+        "text": "It would be unresponsible to drive now.",
+        "wrong": "unresponsible",
+        "right": [
+          "irresponsible"
+        ],
+        "rule": "neg"
+      },
+      {
+        "text": "They want to wide the road.",
+        "wrong": "wide",
+        "right": [
+          "widen"
+        ],
+        "rule": "verb"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "A thank-you note",
+        "lines": [
+          {
+            "text": "Dear Anna, thank you for the lovely _. The dinner was _.",
+            "gaps": [
+              {
+                "verb": "invite",
+                "answers": [
+                  "invitation"
+                ],
+                "rule": "noun"
+              },
+              {
+                "verb": "wonder",
+                "answers": [
+                  "wonderful"
+                ],
+                "rule": "adj"
+              }
+            ]
+          },
+          {
+            "text": "Your _ made me feel at home at once.",
+            "gaps": [
+              {
+                "verb": "kind",
+                "answers": [
+                  "kindness"
+                ],
+                "rule": "noun"
+              }
+            ]
+          },
+          {
+            "text": "I _ hope that we can cook together soon.",
+            "gaps": [
+              {
+                "verb": "real",
+                "answers": [
+                  "really"
+                ],
+                "rule": "adv"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The new teacher",
+        "lines": [
+          {
+            "text": "Our new teacher is very _. She explains everything _.",
+            "gaps": [
+              {
+                "verb": "patience",
+                "answers": [
+                  "patient"
+                ],
+                "rule": "adj"
+              },
+              {
+                "verb": "clear",
+                "answers": [
+                  "clearly"
+                ],
+                "rule": "adv"
+              }
+            ]
+          },
+          {
+            "text": "She says that mistakes are _, and her _ in us helps a lot.",
+            "gaps": [
+              {
+                "verb": "use",
+                "answers": [
+                  "useful"
+                ],
+                "rule": "adj"
+              },
+              {
+                "verb": "believe",
+                "answers": [
+                  "belief"
+                ],
+                "rule": "noun"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A review of a headset",
+        "lines": [
+          {
+            "text": "I bought this headset for work. The _ was quick, and the sound is _ good.",
+            "gaps": [
+              {
+                "verb": "deliver",
+                "answers": [
+                  "delivery"
+                ],
+                "rule": "noun"
+              },
+              {
+                "verb": "surprise",
+                "answers": [
+                  "surprisingly"
+                ],
+                "rule": "adv"
+              }
+            ]
+          },
+          {
+            "text": "It's _ even after hours. The only _ is the battery.",
+            "gaps": [
+              {
+                "verb": "comfort",
+                "answers": [
+                  "comfortable"
+                ],
+                "rule": "adj"
+              },
+              {
+                "verb": "weak",
+                "answers": [
+                  "weakness"
+                ],
+                "rule": "noun"
+              }
+            ]
+          },
+          {
+            "text": "At this price, I can _ recommend it.",
+            "gaps": [
+              {
+                "verb": "definite",
+                "answers": [
+                  "definitely"
+                ],
+                "rule": "adv"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A new start",
+        "lines": [
+          {
+            "text": "Jack was _ for a year. Every _ hurt.",
+            "gaps": [
+              {
+                "verb": "employ",
+                "answers": [
+                  "unemployed"
+                ],
+                "rule": "neg"
+              },
+              {
+                "verb": "refuse",
+                "answers": [
+                  "refusal"
+                ],
+                "rule": "noun"
+              }
+            ]
+          },
+          {
+            "text": "Then he made an important _: he loved baking.",
+            "gaps": [
+              {
+                "verb": "discover",
+                "answers": [
+                  "discovery"
+                ],
+                "rule": "noun"
+              }
+            ]
+          },
+          {
+            "text": "Today he is the _ of a small bakery, and his _ cinnamon rolls sell out by nine.",
+            "gaps": [
+              {
+                "verb": "own",
+                "answers": [
+                  "owner"
+                ],
+                "rule": "person"
+              },
+              {
+                "verb": "success",
+                "answers": [
+                  "successful"
+                ],
+                "rule": "adj"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Why we need boredom",
+        "lines": [
+          {
+            "text": "Nobody likes to be bored. Yet _ can be good for our _.",
+            "gaps": [
+              {
+                "verb": "bore",
+                "answers": [
+                  "boredom"
+                ],
+                "rule": "noun"
+              },
+              {
+                "verb": "create",
+                "answers": [
+                  "creativity"
+                ],
+                "rule": "noun"
+              }
+            ]
+          },
+          {
+            "text": "When nothing happens, the mind begins to wander, often in _ directions.",
+            "gaps": [
+              {
+                "verb": "expect",
+                "answers": [
+                  "unexpected"
+                ],
+                "rule": "neg"
+              }
+            ]
+          },
+          {
+            "text": "_ studies suggest that people have better ideas after a dull task.",
+            "gaps": [
+              {
+                "verb": "science",
+                "answers": [
+                  "Scientific"
+                ],
+                "rule": "adj"
+              }
+            ]
+          },
+          {
+            "text": "So the next time you're waiting in line, try to leave your phone in your pocket. It's _ hard!",
+            "gaps": [
+              {
+                "verb": "surprise",
+                "answers": [
+                  "surprisingly"
+                ],
+                "rule": "adv"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A letter of complaint",
+        "lines": [
+          {
+            "text": "Dear Sir or Madam, I was very _ with my stay at your hotel.",
+            "gaps": [
+              {
+                "verb": "disappoint",
+                "answers": [
+                  "disappointed"
+                ],
+                "rule": "adj"
+              }
+            ]
+          },
+          {
+            "text": "The room was _ and noisy, and my _ on the first evening was ignored.",
+            "gaps": [
+              {
+                "verb": "comfort",
+                "answers": [
+                  "uncomfortable"
+                ],
+                "rule": "neg"
+              },
+              {
+                "verb": "complain",
+                "answers": [
+                  "complaint"
+                ],
+                "rule": "noun"
+              }
+            ]
+          },
+          {
+            "text": "When I asked for an _, the manager answered _ and walked away.",
+            "gaps": [
+              {
+                "verb": "explain",
+                "answers": [
+                  "explanation"
+                ],
+                "rule": "noun"
+              },
+              {
+                "verb": "polite",
+                "answers": [
+                  "impolitely"
+                ],
+                "rule": "adv"
+              }
+            ]
+          },
+          {
+            "text": "I would like a refund, and I hope that you will take this _.",
+            "gaps": [
+              {
+                "verb": "serious",
+                "answers": [
+                  "seriously"
+                ],
+                "rule": "adv"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}
