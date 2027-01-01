@@ -105,7 +105,7 @@ Do this after every change of English text in `src/data/`. Changes of Ukrainian 
    Commit it together with the recordings.
 
    Many texts: three terminals, `THREADS=2 npm run voices -- --part 1/3`, then `2/3` and `3/3`, started at the same time. Four are slower:
-   they need more than 16 GB of memory. The shell of an AI assistant may stop a long command, so run it in the background. Not for Shadowing: all would write `src/wordTimes.json`. Afterwards `--check`.
+   they need more than 16 GB of memory. The shell of an AI assistant may stop a long command, so run it in the background. Afterwards `--check`.
 
    If you stop it, start it again: it goes on where it was. Record the text shown last after `now:` again with `--again`.
    `--again` also records everything that is missing; add `--list` to stay in one list.

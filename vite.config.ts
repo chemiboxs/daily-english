@@ -124,6 +124,8 @@ export default defineConfig(({ command }) => ({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,ico,png,svg,woff2}'],
+        // The app with all its texts is more than 2 MiB, the default limit: the build would stop
+        maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
         runtimeCaching: [
           {
             // Recorded sentences that were played once are there without the internet too. A recording that was

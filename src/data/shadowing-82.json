@@ -1,0 +1,33 @@
+[
+  {
+    "id": "82",
+    "ukrainian": "Карта острова",
+    "english": "The map",
+    "source": "Robert Louis Stevenson, “Treasure Island” (1883)",
+    "easy": [
+      "The old captain died, and we opened his box.",
+      "I found some papers there and took them to Dr. Livesey.",
+      "The doctor opened them very carefully.",
+      "It was a map of an island!",
+      "There were hills and trees on it, and three red crosses.",
+      "“The treasure is here,” somebody had written next to one cross.",
+      "“Tomorrow I’ll go and buy a ship!” cried Mr. Trelawney.",
+      "“I’ll go with you,” said the doctor, “and so will Jim.",
+      "But I’m afraid of one man.”",
+      "“Who is he?” asked Mr. Trelawney.",
+      "“You,” said the doctor, “because you talk too much.”"
+    ],
+    "original": [
+      "The doctor opened the seals with great care, and there fell out the map of an island,",
+      "with latitude and longitude, soundings, names of hills and bays and inlets,",
+      "and every particular that would be needed to bring a ship to a safe anchorage upon its shores.",
+      "“Livesey,” said the squire, “you will give up this wretched practice at once. Tomorrow I start for Bristol.",
+      "In three weeks’ time—three weeks!—two weeks—ten days—we’ll have the best ship, sir, and the choicest crew in England.",
+      "Hawkins shall come as cabin-boy. You’ll make a famous cabin-boy, Hawkins.”",
+      "“Trelawney,” said the doctor, “I’ll go with you;",
+      "There’s only one man I’m afraid of.”",
+      "“And who’s that?” cried the squire.",
+      "“You,” replied the doctor; “for you cannot hold your tongue.”"
+    ]
+  }
+]

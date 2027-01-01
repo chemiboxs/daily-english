@@ -58,6 +58,8 @@ December 2026; this is not legal advice.
 | J. M. Barrie | 1937 | *Peter and Wendy* (1911), the novel about Peter Pan, [16](https://www.gutenberg.org/ebooks/16), not published. See the royalty below |
 | Joseph Jacobs | 1916 | *English Fairy Tales* (1890), [7439](https://www.gutenberg.org/ebooks/7439), The Three Little Pigs and Jack and the Beanstalk used. Other people wrote down some of the other tales |
 | Mark Twain | 1910 | *The Adventures of Tom Sawyer* (1876), [74](https://www.gutenberg.org/ebooks/74), used. Left out: racist words, pipes and the murder |
+| Frances Hodgson Burnett | 1924 | *The Secret Garden* (1911), [113](https://www.gutenberg.org/ebooks/113), used. Left out: the Yorkshire dialect and the racist words about India |
+| Robert Louis Stevenson | 1894 | *Treasure Island* (1883), [120](https://www.gutenberg.org/ebooks/120), used. Left out: rum, killings and the sailors' slang |
 | Edgar Allan Poe | 1849 | Works in five volumes, [2147](https://www.gutenberg.org/ebooks/2147)–[2151](https://www.gutenberg.org/ebooks/2151), not used yet |
 
 - Take only the author's own text. Introductions, notes, pictures, translations and retellings have their own copyright. The easier
@@ -80,15 +82,13 @@ December 2026; this is not legal advice.
 
 ### Free books to add next
 
-Eighteen that people know, the best for the app first. A book must be **well known** (Wikipedia has it in at least 35 languages, counted in December 2026),
+Sixteen that people know, the best for the app first. A book must be **well known** (Wikipedia has it in at least 35 languages, counted in December 2026),
 have scenes that suit the [rules](#rules), and be free in the USA (published before 1931), the UK, the EU and Ukraine (the author died more
 than 70 years ago, and before 1945, because Spain has 80 years). All were written in English, so no translator has rights. No special right
 like the one for *Peter Pan* is known. When one is used, move it to the table above.
 
 | Book | Author, died | Text | Level | Languages | Good to know |
 | --- | --- | --- | --- | --- | --- |
-| *The Secret Garden* (1911) | Frances Hodgson Burnett, 1924 | [113](https://www.gutenberg.org/ebooks/113) | B1–B2 | 35 | Very easy, short sentences. Leave out the Yorkshire dialect |
-| *Treasure Island* (1883) | Robert Louis Stevenson, 1894 | [120](https://www.gutenberg.org/ebooks/120) | B2–C1 | 68 | Exciting. Leave out the sailors' slang and the rum |
 | *Through the Looking-Glass* (1871) | Lewis Carroll, 1898 | [12](https://www.gutenberg.org/ebooks/12) | B2 | 52 | The next book after *Alice*. Leave out the poems with invented words |
 | *The Jungle Book* (1894) | Rudyard Kipling, 1936 | [236](https://www.gutenberg.org/ebooks/236) | B2 | 62 | Mowgli. Has old words like "thee" and "thou" |
 | *Black Beauty* (1877) | Anna Sewell, 1878 | [271](https://www.gutenberg.org/ebooks/271) | B1–B2 | 36 | Simple words, longer sentences |
