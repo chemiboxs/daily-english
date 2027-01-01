@@ -1,0 +1,314 @@
+[
+  {
+    "id": "781",
+    "ukrainian": "пам'ять",
+    "english": "memory",
+    "phrases": [
+      "I have a terrible memory for names.",
+      "That song brings back happy memories.",
+      "My first memory is of a big red ball.",
+      "This photo is a nice memory of our trip.",
+      "An elephant has a very good memory.",
+      "She knows the whole poem from memory."
+    ]
+  },
+  {
+    "id": "934",
+    "ukrainian": "вірити",
+    "english": "believe",
+    "phrases": [
+      "I don't believe you!",
+      "Do you believe in ghosts?",
+      "I can't believe it's already Friday.",
+      "Believe me, it's not a good idea.",
+      "Nobody believed his story.",
+      "Believe in yourself!"
+    ]
+  },
+  {
+    "id": "567",
+    "ukrainian": "вирішувати (приймати рішення)",
+    "english": "decide",
+    "phrases": [
+      "I can't decide what to wear.",
+      "We decided to stay at home.",
+      "It's hard to decide. They're both great.",
+      "Who decides what we watch?",
+      "Have you decided yet?",
+      "I've decided to learn the guitar."
+    ]
+  },
+  {
+    "id": "1013",
+    "ukrainian": "стурбований; занепокоєний",
+    "english": "worried",
+    "phrases": [
+      "I was so worried about you!",
+      "You look worried. What's wrong?",
+      "I'm not worried. We've got lots of time.",
+      "Mom gets worried when I don't answer.",
+      "We were worried that we might miss the train.",
+      "The vet looked worried."
+    ]
+  },
+  {
+    "id": "1010",
+    "ukrainian": "знервований; нервовий",
+    "english": "nervous",
+    "phrases": [
+      "I always feel nervous before an exam.",
+      "Were you nervous before the show?",
+      "Dogs make me nervous.",
+      "He laughs when he's nervous.",
+      "I was so nervous that I forgot my words.",
+      "There's nothing to be nervous about."
+    ]
+  },
+  {
+    "id": "585",
+    "ukrainian": "думка (особистий погляд)",
+    "english": "opinion",
+    "phrases": [
+      "What's your opinion of the new teacher?",
+      "In my opinion, the book is better.",
+      "We asked everyone for their opinion.",
+      "That's just your opinion!",
+      "Nobody asked for my opinion.",
+      "My sister has an opinion about everything."
+    ]
+  },
+  {
+    "id": "1014",
+    "ukrainian": "порада",
+    "english": "advice",
+    "alternatives": [
+      "tip"
+    ],
+    "phrases": [
+      "I need some advice.",
+      "Thanks for the advice!",
+      "Take my advice and bring a coat.",
+      "His advice helped me make a decision.",
+      "He never listens to my advice.",
+      "Let me give you a piece of advice."
+    ]
+  },
+  {
+    "id": "6154",
+    "ukrainian": "пропонувати (ідею)",
+    "english": "suggest",
+    "phrases": [
+      "I suggest a short break.",
+      "She suggested going to the beach.",
+      "What do you suggest?",
+      "He suggested a better plan.",
+      "Can you suggest a good movie?",
+      "I suggest that we leave early."
+    ]
+  },
+  {
+    "id": "912",
+    "ukrainian": "віддавати перевагу; більше любити",
+    "english": "prefer",
+    "phrases": [
+      "Which one do you prefer?",
+      "I prefer the blue one.",
+      "My brother prefers cats to dogs.",
+      "Would you prefer to sit inside?",
+      "I prefer walking to taking the bus.",
+      "I'd prefer to stay at home tonight."
+    ]
+  },
+  {
+    "id": "908",
+    "ukrainian": "удача; везіння",
+    "english": "luck",
+    "phrases": [
+      "Good luck with your test!",
+      "Bad luck! Try again.",
+      "Wish me luck!",
+      "These are my lucky socks. They bring me luck.",
+      "With a bit of luck, we'll catch the last bus.",
+      "I never have any luck in games."
+    ]
+  },
+  {
+    "id": "909",
+    "ukrainian": "щасливий (якому щастить); удачливий",
+    "english": "lucky",
+    "phrases": [
+      "You're so lucky!",
+      "That was a lucky guess.",
+      "Seven is my lucky number.",
+      "You were lucky that nobody saw you.",
+      "He was lucky enough to find his lost phone.",
+      "I was lucky to get a ticket."
+    ]
+  },
+  {
+    "id": "671",
+    "ukrainian": "бідний",
+    "english": "poor",
+    "phrases": [
+      "His family was very poor.",
+      "Poor you! Does it hurt?",
+      "The poor dog was out in the rain all night.",
+      "In the story, a poor boy finds some magic beans.",
+      "They were poor, but they always had enough to eat.",
+      "They give food to poor families."
+    ]
+  },
+  {
+    "id": "1005",
+    "ukrainian": "зручний; комфортний",
+    "english": "comfortable",
+    "alternatives": [
+      "comfy"
+    ],
+    "phrases": [
+      "This couch is so comfortable!",
+      "Are you comfortable there?",
+      "I can't get comfortable in this bed.",
+      "The hotel room was clean and comfortable.",
+      "Make yourself comfortable.",
+      "These boots aren't very comfortable."
+    ]
+  },
+  {
+    "id": "798",
+    "ukrainian": "звичний; типовий",
+    "english": "usual",
+    "alternatives": [
+      "normal",
+      "common"
+    ],
+    "phrases": [
+      "I'll have my usual, please.",
+      "He was late, as usual.",
+      "The bus was more crowded than usual.",
+      "We met at the usual place.",
+      "I woke up earlier than usual today.",
+      "She wasn't her usual happy self."
+    ]
+  },
+  {
+    "id": "799",
+    "ukrainian": "незвичайний; нетиповий",
+    "english": "unusual",
+    "phrases": [
+      "That's an unusual name!",
+      "It's unusual for him to be so quiet.",
+      "I found an unusual shell on the beach.",
+      "Did you see anything unusual?",
+      "It's unusual to have snow in May.",
+      "My uncle has an unusual job. He tastes ice cream!"
+    ]
+  },
+  {
+    "id": "6174",
+    "ukrainian": "привабливий",
+    "english": "attractive",
+    "phrases": [
+      "She is an attractive woman.",
+      "The price is very attractive.",
+      "The city center is old and attractive.",
+      "He looks attractive in that suit.",
+      "They made me an attractive offer.",
+      "Bright flowers are attractive to bees."
+    ]
+  },
+  {
+    "id": "1180",
+    "ukrainian": "персонаж; характер",
+    "english": "character",
+    "phrases": [
+      "Who's your favorite character?",
+      "You can choose your character here.",
+      "My character can fly!",
+      "The main character is a brave girl.",
+      "I gave my character green hair.",
+      "Our dog has a funny character."
+    ]
+  },
+  {
+    "id": "870",
+    "ukrainian": "проблема",
+    "english": "problem",
+    "alternatives": [
+      "issue"
+    ],
+    "phrases": [
+      "No problem!",
+      "What's the problem?",
+      "I've got a problem with my computer.",
+      "The problem is that we don't have a car.",
+      "We had a few problems on the way.",
+      "That's your problem, not mine!"
+    ]
+  },
+  {
+    "id": "408",
+    "ukrainian": "небезпека",
+    "english": "danger",
+    "phrases": [
+      "The sign says \"Danger! Keep out!\"",
+      "The dog knew that we were in danger.",
+      "You're out of danger now.",
+      "He put his own life in danger to save her.",
+      "The children didn't see the danger.",
+      "There's no danger if you stay on the path."
+    ]
+  },
+  {
+    "id": "467",
+    "ukrainian": "корисний (можна використати для певної мети, практичний, потрібний)",
+    "english": "useful",
+    "phrases": [
+      "This pocket knife is really useful.",
+      "Take a map. It might be useful.",
+      "A dictionary is more useful than you think.",
+      "I learned some useful words for our trip.",
+      "My phone's flashlight is so useful at night.",
+      "That's the most useful present I've ever got!"
+    ]
+  },
+  {
+    "id": "592",
+    "ukrainian": "корисний (той, що допомагає)",
+    "english": "helpful",
+    "phrases": [
+      "Thanks, that was really helpful.",
+      "The man at the station was very helpful.",
+      "It's helpful to write things down.",
+      "That's not very helpful!",
+      "I found a helpful video about it.",
+      "You've been so helpful today."
+    ]
+  },
+  {
+    "id": "596",
+    "ukrainian": "покращувати",
+    "english": "improve",
+    "phrases": [
+      "My swimming has really improved.",
+      "I want to improve my English this year.",
+      "The weather is improving, so we can go out.",
+      "You'll improve if you practice every day.",
+      "This picture is good, but you could improve the colors.",
+      "A bit of salt will improve the soup."
+    ]
+  },
+  {
+    "id": "684",
+    "ukrainian": "відкривати (щось невідоме); виявляти",
+    "english": "discover",
+    "phrases": [
+      "We discovered a little café around the corner.",
+      "She discovered a new favorite book at the school library.",
+      "I was surprised to discover that she speaks Chinese.",
+      "They discovered a secret door behind the bookcase.",
+      "Who discovered America?",
+      "He discovered that he was good at drawing."
+    ]
+  }
+]

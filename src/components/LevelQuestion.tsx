@@ -8,6 +8,7 @@ const CHOICES: { level: StudyLevel; about: string; ukrainian: string; example: s
   { level: 'A2', about: 'I can talk about myself in a simple way: family, work, my day', ukrainian: 'Можу просто розповісти про себе: сім’я, робота, мій день', example: 'We watched a movie last night.' },
   { level: 'B1', about: 'I can keep up a conversation on familiar topics', ukrainian: 'Можу підтримати розмову на знайомі теми', example: 'The train had left before we came.' },
   { level: 'B2', about: 'I can talk freely about almost anything, and I want to sound more natural', ukrainian: 'Можу вільно говорити майже про все й хочу звучати природніше', example: 'If I had known, I would have called you.' },
+  { level: 'C1', about: 'I speak with ease, and I want to be exact: fine differences, tone, formal texts', ukrainian: 'Говорю без зусиль і хочу точності: відтінки значень, тон, офіційні тексти', example: 'Not only did she call, she apologized.' },
 ];
 
 /** Shown once, before the home screen of a new learner. */

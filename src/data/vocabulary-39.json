@@ -1,31 +1,5 @@
 [
   {
-    "id": "7117",
-    "ukrainian": "попри",
-    "english": "despite",
-    "phrases": [
-      "Despite the rain, we had fun.",
-      "We went out despite the cold.",
-      "He came to work despite his headache.",
-      "Despite her age, she runs every day.",
-      "I love her despite her mistakes.",
-      "Despite everything, we're still friends."
-    ]
-  },
-  {
-    "id": "7118",
-    "ukrainian": "будь-коли; кожного разу як",
-    "english": "whenever",
-    "phrases": [
-      "Call me whenever you want.",
-      "Come whenever you like.",
-      "Whenever I see him, he's eating.",
-      "I smile whenever I hear this song.",
-      "You can leave whenever you're ready.",
-      "Whenever it rains, the roof leaks."
-    ]
-  },
-  {
     "id": "7119",
     "ukrainian": "якщо тільки (за умови)",
     "english": "provided",
@@ -36,19 +10,6 @@
       "You can borrow it, provided you bring it back.",
       "We'll be on time, provided there's no traffic.",
       "Provided it doesn't rain, we'll eat outside."
-    ]
-  },
-  {
-    "id": "7120",
-    "ukrainian": "протягом усього; по всьому",
-    "english": "throughout",
-    "phrases": [
-      "It rained throughout the day.",
-      "The baby slept throughout the flight.",
-      "She smiled throughout the interview.",
-      "He is known throughout the country.",
-      "The museum is open throughout the year.",
-      "There are cameras throughout the building."
     ]
   },
   {
@@ -101,19 +62,6 @@
       "Don't use a permanent marker on the board!",
       "He's looking for a permanent home.",
       "The damage isn't permanent."
-    ]
-  },
-  {
-    "id": "7125",
-    "ukrainian": "різноманітність; різновид",
-    "english": "variety",
-    "phrases": [
-      "The store has a wide variety of cheese.",
-      "I like variety in my work.",
-      "There's a variety of games to play.",
-      "You need variety in your diet.",
-      "This is a new variety of apple.",
-      "The menu doesn't have much variety."
     ]
   },
   {

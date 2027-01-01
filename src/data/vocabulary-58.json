@@ -1,0 +1,223 @@
+[
+  {
+    "id": "6595",
+    "ukrainian": "передбачати, прогнозувати",
+    "english": "predict",
+    "phrases": [
+      "Nobody can predict the future.",
+      "They predict snow for tomorrow.",
+      "I predicted that they would win!",
+      "It's hard to predict how he'll react.",
+      "Scientists predict warmer winters.",
+      "The app predicts when the bus will come."
+    ]
+  },
+  {
+    "id": "7117",
+    "ukrainian": "попри",
+    "english": "despite",
+    "phrases": [
+      "Despite the rain, we had fun.",
+      "We went out despite the cold.",
+      "He came to work despite his headache.",
+      "Despite her age, she runs every day.",
+      "I love her despite her mistakes.",
+      "Despite everything, we're still friends."
+    ]
+  },
+  {
+    "id": "7118",
+    "ukrainian": "будь-коли; кожного разу як",
+    "english": "whenever",
+    "phrases": [
+      "Call me whenever you want.",
+      "Come whenever you like.",
+      "Whenever I see him, he's eating.",
+      "I smile whenever I hear this song.",
+      "You can leave whenever you're ready.",
+      "Whenever it rains, the roof leaks."
+    ]
+  },
+  {
+    "id": "7120",
+    "ukrainian": "протягом усього; по всьому",
+    "english": "throughout",
+    "phrases": [
+      "It rained throughout the day.",
+      "The baby slept throughout the flight.",
+      "She smiled throughout the interview.",
+      "He is known throughout the country.",
+      "The museum is open throughout the year.",
+      "There are cameras throughout the building."
+    ]
+  },
+  {
+    "id": "7125",
+    "ukrainian": "різноманітність; різновид",
+    "english": "variety",
+    "phrases": [
+      "The store has a wide variety of cheese.",
+      "I like variety in my work.",
+      "There's a variety of games to play.",
+      "You need variety in your diet.",
+      "This is a new variety of apple.",
+      "The menu doesn't have much variety."
+    ]
+  },
+  {
+    "id": "7295",
+    "ukrainian": "аргумент, довід",
+    "english": "argument",
+    "phrases": [
+      "That's a strong argument.",
+      "Her main argument is the cost.",
+      "I don't buy that argument.",
+      "Give me one good argument for it.",
+      "His argument makes no sense.",
+      "There are good arguments on both sides."
+    ]
+  },
+  {
+    "id": "7309",
+    "ukrainian": "висновок",
+    "english": "conclusion",
+    "phrases": [
+      "What's your conclusion?",
+      "I came to the conclusion that he was right.",
+      "Don't rush to a conclusion.",
+      "The report ends with a short conclusion.",
+      "We all reached the same conclusion.",
+      "That's an interesting conclusion."
+    ]
+  },
+  {
+    "id": "7330",
+    "ukrainian": "середній (показник)",
+    "english": "average",
+    "phrases": [
+      "The average temperature is twenty degrees.",
+      "He's of average height.",
+      "What's the average price of an apartment here?",
+      "It was just an average film.",
+      "My grades are above average.",
+      "The average family has two children."
+    ]
+  },
+  {
+    "id": "7334",
+    "ukrainian": "приблизно (офіційніше)",
+    "english": "approximately",
+    "phrases": [
+      "The flight takes approximately three hours.",
+      "It costs approximately fifty dollars.",
+      "Approximately half of them agreed.",
+      "The bridge is approximately a mile long.",
+      "We need approximately ten chairs.",
+      "The repair will take approximately two weeks."
+    ]
+  },
+  {
+    "id": "7342",
+    "ukrainian": "кількість, обсяг",
+    "english": "amount",
+    "phrases": [
+      "That's a huge amount of work.",
+      "You need a small amount of salt.",
+      "We spent the same amount.",
+      "No amount of money can buy time.",
+      "Check the total amount first.",
+      "The right amount of light is important."
+    ]
+  },
+  {
+    "id": "7356",
+    "ukrainian": "есе, твір",
+    "english": "essay",
+    "phrases": [
+      "I have to write an essay on climate change.",
+      "Your essay is well organized.",
+      "The essay should be 200 words long.",
+      "She got an A on her essay.",
+      "My essay needs a better ending.",
+      "He wrote an essay about his grandfather."
+    ]
+  },
+  {
+    "id": "7374",
+    "ukrainian": "обладнання, спорядження",
+    "english": "equipment",
+    "phrases": [
+      "The gym has modern equipment.",
+      "We rented camping equipment.",
+      "Check your equipment before you dive.",
+      "The lab needs new equipment.",
+      "All the equipment is in the van.",
+      "This is an expensive piece of equipment."
+    ]
+  },
+  {
+    "id": "7390",
+    "ukrainian": "пальне",
+    "english": "fuel",
+    "phrases": [
+      "The car needs fuel.",
+      "Fuel is getting more expensive.",
+      "We ran out of fuel on the highway.",
+      "This bus uses clean fuel.",
+      "Wood was the only fuel they had.",
+      "We stopped for fuel and coffee."
+    ]
+  },
+  {
+    "id": "7105",
+    "ukrainian": "визначати, давати визначення",
+    "english": "define",
+    "phrases": [
+      "Can you define this word?",
+      "How do you define success?",
+      "The dictionary defines it differently.",
+      "One mistake doesn't define you.",
+      "First, define the problem.",
+      "It's hard to define love."
+    ]
+  },
+  {
+    "id": "7394",
+    "ukrainian": "теорія",
+    "english": "theory",
+    "phrases": [
+      "It's only a theory.",
+      "In theory, it should work.",
+      "I have a theory about that.",
+      "There are many theories about the pyramids.",
+      "She studied music theory.",
+      "The theory was proved wrong."
+    ]
+  },
+  {
+    "id": "7359",
+    "ukrainian": "навчальний, академічний",
+    "english": "academic",
+    "phrases": [
+      "The academic year starts in September.",
+      "She has an excellent academic record.",
+      "It's an academic text, so it's hard to read.",
+      "He's practical, not academic.",
+      "My academic adviser helped me.",
+      "They offer academic support."
+    ]
+  },
+  {
+    "id": "7381",
+    "ukrainian": "вимерлий",
+    "english": "extinct",
+    "phrases": [
+      "Dinosaurs are extinct.",
+      "The bird became extinct in 1900.",
+      "Bees could become extinct.",
+      "It's an extinct volcano.",
+      "Scientists thought the fish was extinct.",
+      "Many animals have gone extinct."
+    ]
+  }
+]

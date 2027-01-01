@@ -1,6 +1,6 @@
 # Daily Lingo
 
-Helps Ukrainian speakers (levels A1–B2) learn the English alphabet, words, phrases, prepositions, irregular verbs, grammar and
+Helps Ukrainian speakers (levels A1–C1) learn the English alphabet, words, phrases, prepositions, irregular verbs, grammar and
 easily confused words, read aloud after a voice and type. It runs in the browser, works offline and has no server:
 <https://daily-lingo.github.io/>
 
@@ -26,7 +26,7 @@ Node 22.12 or newer.
 | --- | --- |
 | `src/data/` | Word lists, one JSON file per list |
 | `src/topics.ts` | Names, groups and levels of the lists |
-| `src/levels.ts`, `src/progress/level.ts` | The levels, from Start to B2, and how much of each is done |
+| `src/levels.ts`, `src/progress/level.ts` | The levels, from Start to C1, and how much of each is done |
 | `src/sections.ts` | The cards of the home screen |
 | `src/modes.ts` | What is different for each kind of list: reviews, search, summary |
 | `src/hooks/useApp.ts`, `src/components/AppPage.tsx`, `src/appHeader.ts` | What is open and what leads where, the screen for it, and its title |
@@ -47,7 +47,7 @@ Node 22.12 or newer.
 - One look means one thing: a tile is a section, a row is a list or a word, a border can be tapped, a soft card (`read-card`) is only to
   read, and a bar is progress ("done" = learned or known). The steps of a group are text.
 - A list has one level (`src/topics.ts`), a grammar topic too (`src/grammar.ts`); single words have none. The home screen shows the sections of the chosen level.
-  A section shows only the lists of this level too, with the same switch above them. Nothing is locked, and the chosen level tapped again is unselected: then everything is shown. After a list or topic of another level, "Back" shows that level, but the chosen one stays. "Continue", Daily mix, reviews and search are the same at every level. The A2 texts of Shadowing are shown at B1 too, but count at A2; B2 has its own.
+  A section shows only the lists of this level too, with the same switch above them. Nothing is locked, and the chosen level tapped again is unselected: then everything is shown. After a list or topic of another level, "Back" shows that level, but the chosen one stays. "Continue", Daily mix, reviews and search are the same at every level. The A2 texts of Shadowing are shown at B1 too, but count at A2; B2 has its own. C1 is smaller on purpose, and its words and phrases come from published C1 lists ([sources](CONTENT-NOTES.md#sources-of-c1)).
 - A new learner is asked for the level once, in English and Ukrainian. Who began before there were levels gets the level of the last list. "Start" is below A1: the alphabet and the first words.
 - The summary shows how much of each level is done (`src/progress/level.ts`). One exercise is, for example, "Write" in one list, "Sort" in one topic or one text of Shadowing. It counts
   the whole list. What is only begun counts in the percentage, not in the number. Known words count as done, and "New" and Typing do not count.

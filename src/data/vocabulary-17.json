@@ -13,19 +13,6 @@
     ]
   },
   {
-    "id": "843",
-    "ukrainian": "світ",
-    "english": "world",
-    "phrases": [
-      "My dream is to travel around the world.",
-      "I want to see the world.",
-      "You're the best dad in the world!",
-      "English is spoken in many parts of the world.",
-      "What's the smallest country in the world?",
-      "It's a small world!"
-    ]
-  },
-  {
     "id": "857",
     "ukrainian": "Європа",
     "english": "Europe",
@@ -227,35 +214,6 @@
     ]
   },
   {
-    "id": "1091",
-    "ukrainian": "супермаркет",
-    "english": "supermarket",
-    "alternatives": [
-      "grocery store"
-    ],
-    "phrases": [
-      "We need to stop at the supermarket.",
-      "The supermarket closes at nine.",
-      "I got lost in the supermarket when I was three.",
-      "Can you get some milk from the supermarket?",
-      "There's a big supermarket across the street.",
-      "I met my teacher at the supermarket!"
-    ]
-  },
-  {
-    "id": "763",
-    "ukrainian": "будівля",
-    "english": "building",
-    "phrases": [
-      "What's the tallest building in the world?",
-      "There's a swimming pool in our building.",
-      "Everyone had to leave the building.",
-      "That old building used to be a school.",
-      "My friend lives in the building opposite.",
-      "This building is over 500 years old."
-    ]
-  },
-  {
     "id": "1047",
     "ukrainian": "канікули; відпустка",
     "english": "vacation",
@@ -406,19 +364,6 @@
     ]
   },
   {
-    "id": "376",
-    "ukrainian": "подорожувати",
-    "english": "travel",
-    "phrases": [
-      "I'd love to travel around the world.",
-      "We traveled all night to get here.",
-      "My uncle travels a lot for work.",
-      "Is it cheaper to travel by bus?",
-      "We're traveling with my grandparents this year.",
-      "Light travels faster than sound."
-    ]
-  },
-  {
     "id": "613",
     "ukrainian": "входити",
     "english": "enter",
@@ -556,19 +501,6 @@
       "The last train leaves at midnight.",
       "I heard a strange noise just after midnight.",
       "At midnight everyone went outside to watch the fireworks."
-    ]
-  },
-  {
-    "id": "521",
-    "ukrainian": "день (після обіду)",
-    "english": "afternoon",
-    "phrases": [
-      "Are you free this afternoon?",
-      "I fell asleep in the afternoon, and now I can't sleep.",
-      "We spent the afternoon at the pool.",
-      "Good afternoon! How can I help you?",
-      "It's too hot to play football in the afternoon.",
-      "I've got a dentist appointment tomorrow afternoon."
     ]
   },
   {

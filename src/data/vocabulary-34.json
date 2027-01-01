@@ -221,32 +221,6 @@
     ]
   },
   {
-    "id": "6594",
-    "ukrainian": "стверджувати",
-    "english": "claim",
-    "phrases": [
-      "He claims that he saw a bear.",
-      "They claim it works in a week.",
-      "She claims to be an expert.",
-      "Nobody believed what he claimed.",
-      "The company claims it didn't know.",
-      "He claimed he was at home that night."
-    ]
-  },
-  {
-    "id": "6595",
-    "ukrainian": "передбачати, прогнозувати",
-    "english": "predict",
-    "phrases": [
-      "Nobody can predict the future.",
-      "They predict snow for tomorrow.",
-      "I predicted that they would win!",
-      "It's hard to predict how he'll react.",
-      "Scientists predict warmer winters.",
-      "The app predicts when the bus will come."
-    ]
-  },
-  {
     "id": "6596",
     "ukrainian": "припускати, вважати (без доказів)",
     "english": "assume",

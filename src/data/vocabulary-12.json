@@ -1,31 +1,5 @@
 [
   {
-    "id": "18",
-    "ukrainian": "дерево (рослина)",
-    "english": "tree",
-    "phrases": [
-      "Our cat climbed the tree and couldn't get down.",
-      "There's a bird's nest in the tree near our house.",
-      "We sat under the big tree because it was very hot.",
-      "My dad and I planted this tree when I was five.",
-      "The tree behind our school is more than a hundred years old.",
-      "The ball got stuck in a tree, so we shook it."
-    ]
-  },
-  {
-    "id": "98",
-    "ukrainian": "квітка",
-    "english": "flower",
-    "phrases": [
-      "This flower smells very nice.",
-      "She put a yellow flower in her hair.",
-      "A bee is sitting on the flower.",
-      "We gave our teacher a flower on the last day of school.",
-      "Don't pick that flower! It's my grandma's favorite.",
-      "There was only one flower left on the plant."
-    ]
-  },
-  {
     "id": "527",
     "ukrainian": "трава",
     "english": "grass",
@@ -95,19 +69,6 @@
     ]
   },
   {
-    "id": "234",
-    "ukrainian": "річка",
-    "english": "river",
-    "phrases": [
-      "Is it safe to swim in this river?",
-      "My shoe fell into the river and floated away.",
-      "The river freezes in winter, and people walk across it.",
-      "We sat by the river and ate our sandwiches.",
-      "What's the longest river in the world?",
-      "The bridge goes across the river near the town."
-    ]
-  },
-  {
     "id": "235",
     "ukrainian": "озеро",
     "english": "lake",
@@ -121,32 +82,6 @@
     ]
   },
   {
-    "id": "199",
-    "ukrainian": "море",
-    "english": "sea",
-    "phrases": [
-      "The sea was too cold for swimming.",
-      "The sea is really calm today, so let's take the boat out.",
-      "We could hear the sea from our hotel room.",
-      "I'd love to live near the sea.",
-      "There's a lot of plastic in the sea, and it hurts the animals.",
-      "I ran straight into the sea with my T-shirt on!"
-    ]
-  },
-  {
-    "id": "200",
-    "ukrainian": "гора",
-    "english": "mountain",
-    "phrases": [
-      "It took us five hours to climb the mountain.",
-      "There's snow on top of that mountain, even in summer.",
-      "Everest is the highest mountain in the world.",
-      "We could see the whole town from the top of the mountain.",
-      "They got lost on the mountain in the fog.",
-      "We're going to the mountains to ski."
-    ]
-  },
-  {
     "id": "433",
     "ukrainian": "пагорб",
     "english": "hill",
@@ -157,32 +92,6 @@
       "The ball rolled all the way down the hill.",
       "You can see the sea from that hill.",
       "There's a great hill for sledding near our house."
-    ]
-  },
-  {
-    "id": "236",
-    "ukrainian": "острів",
-    "english": "island",
-    "phrases": [
-      "You can only get to the island by boat.",
-      "Only about a hundred people live on the island.",
-      "In the story, a boy is left alone on an island.",
-      "What would you take to a desert island?",
-      "We walked around the whole island in one day.",
-      "I'd like to have my own island one day!"
-    ]
-  },
-  {
-    "id": "703",
-    "ukrainian": "пляж",
-    "english": "beach",
-    "phrases": [
-      "Let's go to the beach!",
-      "We had the whole beach to ourselves.",
-      "I found a message in a bottle on the beach!",
-      "The beach is only five minutes away.",
-      "Dogs aren't allowed on this beach.",
-      "We played on the beach until dark."
     ]
   },
   {
@@ -254,19 +163,6 @@
     ]
   },
   {
-    "id": "917",
-    "ukrainian": "лід",
-    "english": "ice",
-    "phrases": [
-      "Can I have some ice in my drink?",
-      "I slipped on the ice.",
-      "Be careful! There's ice on the road.",
-      "The ice is too thin to walk on.",
-      "My hands are like ice!",
-      "There was ice on the inside of the window!"
-    ]
-  },
-  {
     "id": "237",
     "ukrainian": "земля (планета)",
     "english": "earth",
@@ -290,19 +186,6 @@
       "You can sometimes see the moon during the day.",
       "The moon is very bright tonight.",
       "We walked home by the light of the moon."
-    ]
-  },
-  {
-    "id": "95",
-    "ukrainian": "зірка",
-    "english": "star",
-    "phrases": [
-      "I saw a shooting star last night and made a wish.",
-      "That star is very bright tonight.",
-      "The sun is a star.",
-      "My teacher put a gold star next to my name.",
-      "She drew a yellow star at the top of the page.",
-      "He wants to be a football star, so he trains every day."
     ]
   },
   {
@@ -342,61 +225,6 @@
       "We always decorate the house for the holidays.",
       "Happy holidays, everyone!",
       "What do you usually eat on this holiday?"
-    ]
-  },
-  {
-    "id": "1164",
-    "ukrainian": "поїздка; подорож",
-    "english": "trip",
-    "alternatives": [
-      "journey"
-    ],
-    "phrases": [
-      "Have a good trip!",
-      "How was your trip?",
-      "We're planning a trip to the mountains.",
-      "I took a hundred photos on our trip.",
-      "The class trip is next Friday.",
-      "It was a long trip, but it was worth it."
-    ]
-  },
-  {
-    "id": "320",
-    "ukrainian": "будувати",
-    "english": "build",
-    "phrases": [
-      "They're building a new bridge over the river.",
-      "We built a treehouse with my grandpa.",
-      "It took a hundred years to build this castle.",
-      "Birds are building a nest on our balcony.",
-      "Let's build a fort out of pillows!",
-      "My brother builds robots in his room."
-    ]
-  },
-  {
-    "id": "621",
-    "ukrainian": "ламати",
-    "english": "break",
-    "phrases": [
-      "I broke my arm last summer.",
-      "Who broke this?",
-      "Be careful! You'll break it!",
-      "The chair broke when he sat on it.",
-      "My phone is broken again.",
-      "We broke the window with a snowball."
-    ]
-  },
-  {
-    "id": "558",
-    "ukrainian": "нести",
-    "english": "carry",
-    "phrases": [
-      "Can you carry this for me?",
-      "He carried the shopping up five floors.",
-      "I can't carry all these books.",
-      "Dad was carrying my sister because she was asleep.",
-      "That ant is carrying a leaf!",
-      "I'll carry the bags, and you open the door."
     ]
   },
   {
@@ -492,19 +320,6 @@
       "It was a bright, cold morning.",
       "I like bright colors.",
       "The screen is too bright. Turn it down."
-    ]
-  },
-  {
-    "id": "1109",
-    "ukrainian": "вище; над (на вищому рівні)",
-    "english": "above",
-    "phrases": [
-      "There's a clock above the door.",
-      "We flew above the clouds.",
-      "My neighbors above me are so noisy.",
-      "The picture above my bed is crooked.",
-      "It's two degrees above zero.",
-      "Hold it above your head."
     ]
   },
   {
@@ -635,19 +450,6 @@
       "I can't move my arm. It really hurts.",
       "My best friend moved away last year.",
       "Help me move this table, please."
-    ]
-  },
-  {
-    "id": "865",
-    "ukrainian": "човен",
-    "english": "boat",
-    "phrases": [
-      "The boat was going up and down, and I felt sick.",
-      "There's water in the boat!",
-      "My uncle taught me how to drive a boat.",
-      "The boat leaves at nine, so don't be late.",
-      "The boat turned over, but everyone was fine.",
-      "My grandpa has a small fishing boat."
     ]
   },
   {

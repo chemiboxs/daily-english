@@ -1,0 +1,295 @@
+[
+  {
+    "id": "263",
+    "ukrainian": "футбол",
+    "english": "football",
+    "alternatives": [
+      "soccer"
+    ],
+    "phrases": [
+      "My brother never stops talking about football.",
+      "I'm not very good at football, but I love it.",
+      "We couldn't play football because the field was too wet.",
+      "My dad gets really excited when he watches football.",
+      "My brother hurt his knee playing football.",
+      "Which football team do you support?"
+    ]
+  },
+  {
+    "id": "266",
+    "ukrainian": "теніс",
+    "english": "tennis",
+    "phrases": [
+      "Do you want to play tennis on Saturday?",
+      "I lost my tennis ball over the fence again.",
+      "She's been playing tennis since she was five.",
+      "The final tennis match lasted almost five hours.",
+      "My friend wants to learn how to play tennis.",
+      "I prefer table tennis because it's faster."
+    ]
+  },
+  {
+    "id": "143",
+    "ukrainian": "музика",
+    "english": "music",
+    "phrases": [
+      "Turn the music down, please! I'm trying to sleep.",
+      "What kind of music do you like?",
+      "I can't do my homework without music.",
+      "The music was so good that everyone started dancing.",
+      "Our music teacher can play five instruments.",
+      "I always listen to music when I'm on the bus."
+    ]
+  },
+  {
+    "id": "144",
+    "ukrainian": "пісня",
+    "english": "song",
+    "phrases": [
+      "This is my favorite song.",
+      "I can't get that song out of my head!",
+      "She sang a beautiful song at the concert.",
+      "Do you know the words of this song?",
+      "I heard this song on the radio.",
+      "He wrote a song about his home town."
+    ]
+  },
+  {
+    "id": "844",
+    "ukrainian": "гітара",
+    "english": "guitar",
+    "phrases": [
+      "Can you play the guitar?",
+      "I've been learning the guitar for a year.",
+      "I broke a string on my guitar.",
+      "My dad plays the guitar in a band.",
+      "She got a guitar for Christmas.",
+      "My fingers hurt from playing the guitar."
+    ]
+  },
+  {
+    "id": "845",
+    "ukrainian": "музичний гурт",
+    "english": "band",
+    "alternatives": [
+      "group"
+    ],
+    "phrases": [
+      "My cousin sings in a band.",
+      "He plays guitar in a local band.",
+      "The band played for three hours.",
+      "They need a drummer for their band.",
+      "I've never heard of that band.",
+      "The school band played at the party."
+    ]
+  },
+  {
+    "id": "846",
+    "ukrainian": "фільм",
+    "english": "movie",
+    "british": [
+      "film"
+    ],
+    "phrases": [
+      "The movie was so funny that I cried.",
+      "What's the movie about?",
+      "I've seen that movie three times.",
+      "It's the best movie I've ever seen.",
+      "I fell asleep during the movie.",
+      "Is it a scary movie?"
+    ]
+  },
+  {
+    "id": "847",
+    "ukrainian": "картина; фотографія; зображення",
+    "english": "picture",
+    "alternatives": [
+      "photo",
+      "painting",
+      "image"
+    ],
+    "phrases": [
+      "Can you take a picture of us?",
+      "Who's that in the picture?",
+      "I drew a picture of our cat.",
+      "That's a great picture of you!",
+      "This book has no pictures!",
+      "I hung the picture above my bed."
+    ]
+  },
+  {
+    "id": "947",
+    "ukrainian": "хобі; захоплення",
+    "english": "hobby",
+    "phrases": [
+      "Do you have any hobbies?",
+      "My dad has a strange hobby. He collects spoons!",
+      "It started as a hobby, but now it's his job.",
+      "My new hobby is baking.",
+      "It's an expensive hobby.",
+      "Having a hobby is a good way to relax."
+    ]
+  },
+  {
+    "id": "1147",
+    "ukrainian": "тренуватися (щоб навчитися)",
+    "english": "practice",
+    "british": [
+      "practise"
+    ],
+    "phrases": [
+      "You need to practice every day.",
+      "I'm practicing for the concert.",
+      "We practice in the gym after school.",
+      "She practiced the song until it was perfect.",
+      "I practice my English with my cousin.",
+      "The band practices in our garage every weekend."
+    ]
+  },
+  {
+    "id": "875",
+    "ukrainian": "радіо",
+    "english": "radio",
+    "phrases": [
+      "Turn up the radio! I love this song.",
+      "There's nothing good on the radio.",
+      "I heard it on the radio this morning.",
+      "The radio in our car doesn't work.",
+      "My grandpa always falls asleep with the radio on.",
+      "Can you turn the radio down?"
+    ]
+  },
+  {
+    "id": "1098",
+    "ukrainian": "відео",
+    "english": "video",
+    "phrases": [
+      "Watch this video! It's so funny.",
+      "We made a video for the school project.",
+      "This video is ten minutes long.",
+      "Can you send me the video?",
+      "My video has a hundred likes!",
+      "I learned this trick from a video."
+    ]
+  },
+  {
+    "id": "291",
+    "ukrainian": "камера",
+    "english": "camera",
+    "phrases": [
+      "Smile for the camera!",
+      "This phone has a really good camera.",
+      "I dropped my camera in the water.",
+      "Is your camera on? I can't see you.",
+      "I got my first camera when I was eight.",
+      "He never goes anywhere without his camera."
+    ]
+  },
+  {
+    "id": "874",
+    "ukrainian": "повідомлення",
+    "english": "message",
+    "phrases": [
+      "I sent you a message this morning.",
+      "I got a strange message from someone.",
+      "Can I leave a message?",
+      "There was a secret message in the letter.",
+      "I read your message, but I forgot to answer.",
+      "Twenty new messages! What happened?"
+    ]
+  },
+  {
+    "id": "1096",
+    "ukrainian": "електронний лист",
+    "english": "email",
+    "phrases": [
+      "I'll send you an email.",
+      "Did you get my email?",
+      "Dad reads his emails at breakfast.",
+      "There was a funny photo in the email.",
+      "I forgot to answer her email.",
+      "Don't open emails from strangers."
+    ]
+  },
+  {
+    "id": "876",
+    "ukrainian": "адреса",
+    "english": "address",
+    "phrases": [
+      "What's your address?",
+      "I wrote the wrong address on the envelope.",
+      "I don't know the address of the hotel.",
+      "What's your email address?",
+      "I know the street, but not the exact address.",
+      "The dog has our address on his collar."
+    ]
+  },
+  {
+    "id": "871",
+    "ukrainian": "речення",
+    "english": "sentence",
+    "phrases": [
+      "Can you finish my sentence?",
+      "This sentence is too long.",
+      "Write three sentences about your family.",
+      "She made a mistake in the last sentence.",
+      "Can you translate this sentence into Ukrainian?",
+      "Start every sentence with a capital letter."
+    ]
+  },
+  {
+    "id": "1022",
+    "ukrainian": "приклад",
+    "english": "example",
+    "phrases": [
+      "Can you give me an example?",
+      "I love winter sports, for example, skiing.",
+      "That's a bad example.",
+      "Look at the example first.",
+      "For example, you could take the bus.",
+      "Follow your sister's example!"
+    ]
+  },
+  {
+    "id": "925",
+    "ukrainian": "додавати",
+    "english": "add",
+    "phrases": [
+      "Add a bit of salt.",
+      "Can you add me to the group?",
+      "If you add five and six, you get eleven.",
+      "Do you want to add anything?",
+      "First add the eggs, then the milk.",
+      "I added your number to my phone."
+    ]
+  },
+  {
+    "id": "83",
+    "ukrainian": "найкращий",
+    "english": "best",
+    "phrases": [
+      "It's best to go early, before the line gets too long.",
+      "She's the best student in our class.",
+      "This is the best cake I have ever eaten.",
+      "Today was the best day of my vacation.",
+      "I did my best, but the other team was too strong.",
+      "Anna is my best friend."
+    ]
+  },
+  {
+    "id": "121",
+    "ukrainian": "годинник (наручний)",
+    "english": "watch",
+    "alternatives": [
+      "wristwatch"
+    ],
+    "phrases": [
+      "I got a new watch for my birthday.",
+      "My watch says it's half past three.",
+      "He looked at his watch because he was in a hurry.",
+      "My grandfather has an old gold watch.",
+      "I take off my watch before I swim.",
+      "My watch is five minutes slow, so I nearly missed the bus."
+    ]
+  }
+]

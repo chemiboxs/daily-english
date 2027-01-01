@@ -1,18 +1,5 @@
 [
   {
-    "id": "7295",
-    "ukrainian": "аргумент, довід",
-    "english": "argument",
-    "phrases": [
-      "That's a strong argument.",
-      "Her main argument is the cost.",
-      "I don't buy that argument.",
-      "Give me one good argument for it.",
-      "His argument makes no sense.",
-      "There are good arguments on both sides."
-    ]
-  },
-  {
     "id": "7296",
     "ukrainian": "точка зору",
     "english": "point of view",
@@ -185,19 +172,6 @@
     ]
   },
   {
-    "id": "7309",
-    "ukrainian": "висновок",
-    "english": "conclusion",
-    "phrases": [
-      "What's your conclusion?",
-      "I came to the conclusion that he was right.",
-      "Don't rush to a conclusion.",
-      "The report ends with a short conclusion.",
-      "We all reached the same conclusion.",
-      "That's an interesting conclusion."
-    ]
-  },
-  {
     "id": "7310",
     "ukrainian": "глибоке розуміння, цінне спостереження",
     "english": "insight",
@@ -221,19 +195,6 @@
       "There's a tendency to blame the young.",
       "Cats have a tendency to hide when they're ill.",
       "He has an annoying tendency to interrupt."
-    ]
-  },
-  {
-    "id": "7312",
-    "ukrainian": "контекст",
-    "english": "context",
-    "phrases": [
-      "You can guess the word from the context.",
-      "His words were taken out of context.",
-      "In this context, it means something else.",
-      "It depends on the context.",
-      "Let me give you some context.",
-      "Without the context, it sounds rude."
     ]
   },
   {

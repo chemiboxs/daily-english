@@ -304,48 +304,6 @@
     ]
   },
   {
-    "id": "720",
-    "ukrainian": "музикант",
-    "english": "musician",
-    "phrases": [
-      "A musician was playing in the street.",
-      "My cousin is a musician in a band.",
-      "The musicians were getting ready to play.",
-      "You have to practice a lot to be a musician.",
-      "All the musicians wore black.",
-      "He's a great musician, but he can't sing."
-    ]
-  },
-  {
-    "id": "1088",
-    "ukrainian": "вчений",
-    "english": "scientist",
-    "phrases": [
-      "The scientist discovered a new planet.",
-      "I want to be a scientist and study sharks.",
-      "Scientists still don't know why.",
-      "She's a famous scientist.",
-      "The scientist was working in her lab all night.",
-      "Ask a scientist, not me!"
-    ]
-  },
-  {
-    "id": "758",
-    "ukrainian": "керівник; менеджер",
-    "english": "manager",
-    "alternatives": [
-      "boss"
-    ],
-    "phrases": [
-      "I'd like to speak to the manager.",
-      "The manager gave us a free dessert.",
-      "The team has a new manager.",
-      "Are you the manager here?",
-      "My aunt is the manager of a hotel.",
-      "The manager said sorry for the mistake."
-    ]
-  },
-  {
     "id": "707",
     "ukrainian": "підборіддя",
     "english": "chin",
@@ -398,38 +356,6 @@
       "There's too much garlic in this sauce.",
       "Fry the garlic for one minute.",
       "I love garlic, but my friends don't!"
-    ]
-  },
-  {
-    "id": "729",
-    "ukrainian": "форма (одяг)",
-    "english": "uniform",
-    "phrases": [
-      "Do you have to wear a uniform?",
-      "I hate my school uniform!",
-      "My uniform is still wet.",
-      "He looks so different in uniform.",
-      "I got paint on my new uniform.",
-      "Our uniform is blue and gray."
-    ]
-  },
-  {
-    "id": "737",
-    "ukrainian": "кольоровий олівець",
-    "english": "crayon",
-    "alternatives": [
-      "colored pencil"
-    ],
-    "british": [
-      "coloured pencil"
-    ],
-    "phrases": [
-      "My sister drew on the wall with a crayon!",
-      "Pass me the red crayon, please.",
-      "The baby was eating a crayon.",
-      "The crayons melted in the hot car.",
-      "Who broke my green crayon?",
-      "We drew a big picture with crayons."
     ]
   },
   {
@@ -540,19 +466,6 @@
     ]
   },
   {
-    "id": "932",
-    "ukrainian": "музичний інструмент; інструмент",
-    "english": "instrument",
-    "phrases": [
-      "Do you play an instrument?",
-      "The drums are the loudest instrument.",
-      "What's the easiest instrument to learn?",
-      "He can play five different instruments!",
-      "That's a strange instrument. What is it?",
-      "We made our own instruments out of bottles."
-    ]
-  },
-  {
     "id": "937",
     "ukrainian": "кут (у геометрії); кутова частина",
     "english": "angle",
@@ -579,32 +492,6 @@
     ]
   },
   {
-    "id": "673",
-    "ukrainian": "місцевий",
-    "english": "local",
-    "phrases": [
-      "We get our bread from the local bakery.",
-      "I play for the local team.",
-      "All the local kids swim here.",
-      "Our local cinema is very small.",
-      "It was in the local newspaper.",
-      "A local man showed us the way."
-    ]
-  },
-  {
-    "id": "674",
-    "ukrainian": "іноземний",
-    "english": "foreign",
-    "phrases": [
-      "It's not easy to learn a foreign language.",
-      "I love trying foreign food.",
-      "He speaks with a foreign accent.",
-      "I collect foreign coins.",
-      "Have you ever been to a foreign country?",
-      "There are lots of foreign students here."
-    ]
-  },
-  {
     "id": "1011",
     "ukrainian": "звичайний (нічим не особливий)",
     "english": "ordinary",
@@ -618,32 +505,6 @@
     ]
   },
   {
-    "id": "999",
-    "ukrainian": "писати по буквах; вимовляти по буквах",
-    "english": "spell",
-    "phrases": [
-      "How do you spell that?",
-      "You've spelled my name wrong.",
-      "I can't spell this word!",
-      "It's spelled with two Ts.",
-      "Please spell your last name.",
-      "My name is hard to spell."
-    ]
-  },
-  {
-    "id": "926",
-    "ukrainian": "складати іспит; проходити; передавати",
-    "english": "pass",
-    "phrases": [
-      "Can you pass me the salt?",
-      "I passed my swimming test!",
-      "Pass the ball!",
-      "We pass the park on the way to school.",
-      "We passed a beautiful village on the way home.",
-      "Time passes so quickly in the holidays."
-    ]
-  },
-  {
     "id": "904",
     "ukrainian": "крастися; пробиратися непомітно",
     "english": "sneak",
@@ -654,32 +515,6 @@
       "I tried to sneak past my parents.",
       "He sneaked a look at his presents.",
       "They sneaked out of the party early."
-    ]
-  },
-  {
-    "id": "853",
-    "ukrainian": "народження",
-    "english": "birth",
-    "phrases": [
-      "What's your date of birth?",
-      "She weighed four kilos at birth.",
-      "We got a card for the birth of the baby.",
-      "My dad was there for my birth.",
-      "A giraffe can stand an hour after its birth.",
-      "Write your name and place of birth here."
-    ]
-  },
-  {
-    "id": "900",
-    "ukrainian": "одружений; заміжня",
-    "english": "married",
-    "phrases": [
-      "Is your sister married?",
-      "He's been married twice.",
-      "They got married on the beach.",
-      "My grandparents have been married for fifty years.",
-      "They aren't married, but they live together.",
-      "She's married to my dad's best friend."
     ]
   },
   {

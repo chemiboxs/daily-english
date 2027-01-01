@@ -1,0 +1,807 @@
+{
+  "id": "hear-the-tone",
+  "title": "Hear the tone – irony, tact, loaded words",
+  "group": "Reading",
+  "example": "“Slim” is a compliment. “Skinny” often isn't.",
+  "keywords": "tone irony sarcasm understatement connotation loaded words attitude so-called supposedly тон іронія підтекст конотація ставлення",
+  "badge": [
+    "slim",
+    "skinny"
+  ],
+  "explanation": {
+    "gist": "Two words can name the same thing and judge it differently. At this level the question is not only what people say, but what they think of it.",
+    "same": {
+      "ukrainian": "Він ощадливий. Він скупий.",
+      "english": "He is {thrifty}. He is {stingy}."
+    },
+    "path": [
+      {
+        "when": "The word praises",
+        "word": "slim, confident, thrifty",
+        "example": "She is a confident speaker."
+      },
+      {
+        "when": "The word criticizes",
+        "word": "skinny, arrogant, stingy",
+        "example": "He is an arrogant speaker."
+      },
+      {
+        "when": "The speaker doesn't believe it",
+        "word": "so-called, supposedly",
+        "example": "His so-called friends never called."
+      },
+      {
+        "when": "The speaker means the opposite",
+        "word": "irony",
+        "example": "Oh great, another meeting."
+      }
+    ],
+    "uses": [
+      {
+        "title": "Understatement: less is said than meant",
+        "examples": [
+          "It wasn't exactly cheap.",
+          "He's not the fastest worker I've met."
+        ]
+      },
+      {
+        "title": "“With respect”, “interesting”, “brave”",
+        "examples": [
+          "That's a brave decision. = I think it is a risky one."
+        ]
+      },
+      {
+        "title": "News that takes sides",
+        "examples": [
+          "The minister admitted that costs had risen.",
+          "The minister claimed that costs had fallen."
+        ]
+      },
+      {
+        "title": "Praise with a hole in it",
+        "examples": [
+          "The costumes were lovely. = What about the play?"
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "How do you notice irony?",
+        "text": "The words don't fit the situation: “Lovely weather,” she said, and closed her broken umbrella."
+      },
+      {
+        "title": "Claim, admit, point out",
+        "text": "“Claim”: the writer isn't sure that it is true. “Admit”: it was unpleasant to say. “Point out”: the writer agrees."
+      },
+      {
+        "title": "Tone depends on people",
+        "text": "“Brave” or “interesting” may also be honest praise. Look at what comes before and after."
+      },
+      {
+        "title": "Be careful yourself",
+        "text": "A dictionary gives you the meaning. Look at the examples in it for the tone."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "You look so skinny in this dress!",
+        "right": "You look so slim in this dress!",
+        "why": "“Skinny” often sounds like “too thin”."
+      },
+      {
+        "wrong": "Our cheap restaurant welcomes you!",
+        "right": "Our affordable restaurant welcomes you!",
+        "why": "“Cheap” can also mean bad quality. “Affordable” only speaks about the price."
+      },
+      {
+        "wrong": "She is notorious for her kindness.",
+        "right": "She is famous for her kindness.",
+        "why": "“Notorious” means famous for something bad."
+      }
+    ],
+    "links": [
+      {
+        "topic": "between-the-lines",
+        "text": "Read between the lines"
+      },
+      {
+        "topic": "careful-claims",
+        "text": "Careful opinions"
+      },
+      {
+        "topic": "reporting-verbs",
+        "text": "Offer, admit, warn"
+      }
+    ]
+  },
+  "rules": {
+    "plus": "This word praises or sounds neutral.",
+    "minus": "This word criticizes.",
+    "doubt": "“So-called”, “supposedly” and “claim” show that the writer doesn't quite believe it.",
+    "irony": "The words and the situation don't fit: the speaker means the opposite.",
+    "under": "The speaker says less than they mean, to be polite or funny.",
+    "agree": "“Point out” shows that the writer thinks it is true. “Admit” shows that it was unpleasant to say.",
+    "hole": "Something important is not mentioned. That is the real message."
+  },
+  "sort": [
+    {
+      "title": "Praise or criticism?",
+      "baskets": [
+        "Praise",
+        "Criticism"
+      ],
+      "hints": [
+        "You would like to hear this about yourself.",
+        "You wouldn't."
+      ],
+      "items": [
+        {
+          "text": "She is determined.",
+          "basket": 0
+        },
+        {
+          "text": "He is generous.",
+          "basket": 0
+        },
+        {
+          "text": "She is curious.",
+          "basket": 0
+        },
+        {
+          "text": "He is confident.",
+          "basket": 0
+        },
+        {
+          "text": "She is stubborn.",
+          "basket": 1
+        },
+        {
+          "text": "He is stingy.",
+          "basket": 1
+        },
+        {
+          "text": "She is nosy.",
+          "basket": 1
+        },
+        {
+          "text": "He is arrogant.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Does the writer believe it?",
+      "baskets": [
+        "The writer believes it",
+        "The writer has doubts"
+      ],
+      "hints": [
+        "“Point out”, “show”, “explain” support it.",
+        "“Claim”, “supposedly”, “so-called” keep a distance."
+      ],
+      "items": [
+        {
+          "text": "She pointed out that the bridge was old.",
+          "basket": 0
+        },
+        {
+          "text": "The study shows that naps help.",
+          "basket": 0
+        },
+        {
+          "text": "He explained why the plan had failed.",
+          "basket": 0
+        },
+        {
+          "text": "As she rightly says, time is short.",
+          "basket": 0
+        },
+        {
+          "text": "He claims that the bridge was safe.",
+          "basket": 1
+        },
+        {
+          "text": "These pills supposedly help you sleep.",
+          "basket": 1
+        },
+        {
+          "text": "The so-called expert had no degree.",
+          "basket": 1
+        },
+        {
+          "text": "She is, in her own words, “the best”.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Meant or ironic?",
+      "baskets": [
+        "Meant",
+        "Ironic"
+      ],
+      "hints": [
+        "The words fit the situation.",
+        "The words don't fit the situation."
+      ],
+      "items": [
+        {
+          "text": "You passed? That's wonderful!",
+          "basket": 0
+        },
+        {
+          "text": "Thanks for waiting, that was kind of you.",
+          "basket": 0
+        },
+        {
+          "text": "What a view! I could sit here all day.",
+          "basket": 0
+        },
+        {
+          "text": "You fixed it? You're a genius!",
+          "basket": 0
+        },
+        {
+          "text": "My flight's canceled. Wonderful!",
+          "basket": 1
+        },
+        {
+          "text": "Thanks for waiting! I had to take the bus.",
+          "basket": 1
+        },
+        {
+          "text": "What a view! Three garbage cans and a wall.",
+          "basket": 1
+        },
+        {
+          "text": "You washed it with the red socks? You're a genius!",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "Which word is a compliment? She is _.",
+        "answer": "slim",
+        "rule": "plus",
+        "wrong": [
+          {
+            "text": "skinny",
+            "rule": "minus"
+          },
+          {
+            "text": "bony",
+            "rule": "minus"
+          },
+          {
+            "text": "scrawny",
+            "rule": "minus"
+          }
+        ]
+      },
+      {
+        "text": "“Well, that went well,” said Tom, and picked up the pieces of the vase. Tom thinks that it went _.",
+        "answer": "badly",
+        "rule": "irony",
+        "wrong": [
+          {
+            "text": "well",
+            "rule": "irony"
+          },
+          {
+            "text": "as planned",
+            "rule": "irony"
+          },
+          {
+            "text": "perfectly",
+            "rule": "irony"
+          }
+        ]
+      },
+      {
+        "text": "“His so-called friends never visited him.” The writer thinks that they _.",
+        "answer": "weren't real friends",
+        "rule": "doubt",
+        "wrong": [
+          {
+            "text": "were good friends",
+            "rule": "doubt"
+          },
+          {
+            "text": "lived too far away",
+            "rule": "doubt"
+          },
+          {
+            "text": "had another name",
+            "rule": "doubt"
+          }
+        ]
+      },
+      {
+        "text": "“It wasn't exactly cheap.” It was _.",
+        "answer": "expensive",
+        "rule": "under",
+        "wrong": [
+          {
+            "text": "cheap",
+            "rule": "under"
+          },
+          {
+            "text": "free",
+            "rule": "under"
+          },
+          {
+            "text": "a bargain",
+            "rule": "under"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "The minister _ that she had made a mistake. It wasn't easy for her to say.",
+        "answer": "admitted",
+        "rule": "agree",
+        "wrong": [
+          {
+            "text": "boasted",
+            "rule": "agree"
+          },
+          {
+            "text": "joked",
+            "rule": "agree"
+          },
+          {
+            "text": "supposed",
+            "rule": "doubt"
+          }
+        ]
+      },
+      {
+        "text": "“The costumes were lovely,” she said about the play, and nothing more. She probably _.",
+        "answer": "didn't like the play",
+        "rule": "hole",
+        "wrong": [
+          {
+            "text": "loved the play",
+            "rule": "hole"
+          },
+          {
+            "text": "made the costumes",
+            "rule": "hole"
+          },
+          {
+            "text": "didn't see the play",
+            "rule": "hole"
+          }
+        ]
+      },
+      {
+        "text": "He _ to be a doctor, but nobody has seen his diploma.",
+        "answer": "claims",
+        "rule": "doubt",
+        "wrong": [
+          {
+            "text": "proves",
+            "rule": "doubt"
+          },
+          {
+            "text": "shows",
+            "rule": "doubt"
+          },
+          {
+            "text": "points out",
+            "rule": "agree"
+          }
+        ]
+      },
+      {
+        "text": "Which headline is neutral? _",
+        "answer": "City council raises parking fees",
+        "rule": "plus",
+        "wrong": [
+          {
+            "text": "Greedy council robs drivers again",
+            "rule": "minus"
+          },
+          {
+            "text": "Council dares to touch our wallets",
+            "rule": "minus"
+          },
+          {
+            "text": "Drivers bled dry by council",
+            "rule": "minus"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "“That's a brave choice of color,” said my sister, looking at my orange walls. She most likely thinks that the color is _.",
+        "answer": "too bold",
+        "rule": "under",
+        "wrong": [
+          {
+            "text": "boring",
+            "rule": "under"
+          },
+          {
+            "text": "perfect for any room",
+            "rule": "under"
+          },
+          {
+            "text": "cheap",
+            "rule": "under"
+          }
+        ]
+      },
+      {
+        "text": "Which word fits a neutral text? The crowd _ in front of the town hall.",
+        "answer": "gathered",
+        "rule": "plus",
+        "wrong": [
+          {
+            "text": "swarmed",
+            "rule": "minus"
+          },
+          {
+            "text": "lurked",
+            "rule": "minus"
+          },
+          {
+            "text": "mobbed",
+            "rule": "minus"
+          }
+        ]
+      },
+      {
+        "text": "“He's not the most punctual person.” In other words, he _.",
+        "answer": "is often late",
+        "rule": "under",
+        "wrong": [
+          {
+            "text": "is always on time",
+            "rule": "under"
+          },
+          {
+            "text": "hates people",
+            "rule": "under"
+          },
+          {
+            "text": "is never late",
+            "rule": "under"
+          }
+        ]
+      },
+      {
+        "text": "As the author rightly _, the law is unclear.",
+        "answer": "points out",
+        "rule": "agree",
+        "wrong": [
+          {
+            "text": "claims",
+            "rule": "doubt"
+          },
+          {
+            "text": "pretends",
+            "rule": "doubt"
+          },
+          {
+            "text": "imagines",
+            "rule": "doubt"
+          }
+        ]
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "Same man, two opinions",
+        "options": [
+          "thrifty",
+          "stingy",
+          "confident",
+          "arrogant"
+        ],
+        "lines": [
+          {
+            "text": "— I like your uncle. He never wastes a cent. He's so _! — Are you serious? He gave me half a cookie for my birthday. He's _.",
+            "gaps": [
+              {
+                "answers": [
+                  "thrifty"
+                ],
+                "rule": "plus"
+              },
+              {
+                "answers": [
+                  "stingy"
+                ],
+                "rule": "minus"
+              }
+            ]
+          },
+          {
+            "text": "— But he's a good speaker. You can see he's _. — He told the professor to sit down and listen. He's _.",
+            "gaps": [
+              {
+                "answers": [
+                  "confident"
+                ],
+                "rule": "plus"
+              },
+              {
+                "answers": [
+                  "arrogant"
+                ],
+                "rule": "minus"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Two reviews",
+        "options": [
+          "lively",
+          "noisy",
+          "cozy",
+          "cramped"
+        ],
+        "lines": [
+          {
+            "text": "Anna loved the hotel: “Our room was small but _, and the street was delightfully _, so we'll be back.”",
+            "gaps": [
+              {
+                "answers": [
+                  "cozy"
+                ],
+                "rule": "plus"
+              },
+              {
+                "answers": [
+                  "lively"
+                ],
+                "rule": "plus"
+              }
+            ]
+          },
+          {
+            "text": "Jack hated it: “The room was so _ that we couldn't open the suitcase. The street was so _ that nobody slept.”",
+            "gaps": [
+              {
+                "answers": [
+                  "cramped"
+                ],
+                "rule": "minus"
+              },
+              {
+                "answers": [
+                  "noisy"
+                ],
+                "rule": "minus"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "After the play",
+        "options": [
+          "interesting",
+          "comfortable",
+          "just what you needed",
+          "supposedly"
+        ],
+        "lines": [
+          {
+            "text": "— How was it? — Well. The chairs were so _ that I nearly fell asleep.",
+            "gaps": [
+              {
+                "answers": [
+                  "comfortable"
+                ],
+                "rule": "hole"
+              }
+            ]
+          },
+          {
+            "text": "— That bad? But the critics loved it. — Yes, it's _ the comedy of the year. Nobody laughed.",
+            "gaps": [
+              {
+                "answers": [
+                  "supposedly"
+                ],
+                "rule": "doubt"
+              }
+            ]
+          },
+          {
+            "text": "— And your cousin, was he good? — He made some very _ choices. He sang, for example. It isn't a musical.",
+            "gaps": [
+              {
+                "answers": [
+                  "interesting"
+                ],
+                "rule": "under"
+              }
+            ]
+          },
+          {
+            "text": "— And then it rained on the way home. — Oh, _! A perfect evening.",
+            "gaps": [
+              {
+                "answers": [
+                  "just what you needed"
+                ],
+                "rule": "irony"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The same news twice",
+        "options": [
+          "claimed",
+          "admitted",
+          "pointed out",
+          "so-called"
+        ],
+        "lines": [
+          {
+            "text": "Paper A: “The mayor _ that the project had created two hundred jobs, as the official figures confirm.”",
+            "gaps": [
+              {
+                "answers": [
+                  "pointed out"
+                ],
+                "rule": "agree"
+              }
+            ]
+          },
+          {
+            "text": "Paper B: “The mayor _ that the project had created two hundred jobs. We found only twelve.”",
+            "gaps": [
+              {
+                "answers": [
+                  "claimed"
+                ],
+                "rule": "doubt"
+              }
+            ]
+          },
+          {
+            "text": "Paper B again: “This _ success has cost the city millions. Under pressure, the mayor finally _ that the money was gone.”",
+            "gaps": [
+              {
+                "answers": [
+                  "so-called"
+                ],
+                "rule": "doubt"
+              },
+              {
+                "answers": [
+                  "admitted"
+                ],
+                "rule": "agree"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A letter of recommendation",
+        "options": [
+          "punctual",
+          "outstanding",
+          "brief"
+        ],
+        "lines": [
+          {
+            "text": "Dear Ms. Harris, you ask about Mr. Gray. He worked for us for three weeks, and he was always _.",
+            "gaps": [
+              {
+                "answers": [
+                  "punctual"
+                ],
+                "rule": "hole"
+              }
+            ]
+          },
+          {
+            "text": "His desk was tidy. I can also say that his emails were _. I have nothing to add.",
+            "gaps": [
+              {
+                "answers": [
+                  "brief"
+                ],
+                "rule": "hole"
+              }
+            ]
+          },
+          {
+            "text": "His colleague Ms. Lane, on the other hand, was _: I would hire her again tomorrow.",
+            "gaps": [
+              {
+                "answers": [
+                  "outstanding"
+                ],
+                "rule": "plus"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Messages from a family trip",
+        "options": [
+          "like paradise",
+          "notorious",
+          "famous",
+          "claims",
+          "not exactly"
+        ],
+        "lines": [
+          {
+            "text": "— We're at the _ old bridge everybody comes here to admire. Dad _ he knows the way back, but we've passed the same bakery four times.",
+            "gaps": [
+              {
+                "answers": [
+                  "famous"
+                ],
+                "rule": "plus"
+              },
+              {
+                "answers": [
+                  "claims"
+                ],
+                "rule": "doubt"
+              }
+            ]
+          },
+          {
+            "text": "— How's the hotel? — _ quiet. There's a nightclub right below our room.",
+            "gaps": [
+              {
+                "answers": [
+                  "Not exactly"
+                ],
+                "rule": "under"
+              }
+            ]
+          },
+          {
+            "text": "— Oh dear. And the food? — The cook is _: half the town got sick.",
+            "gaps": [
+              {
+                "answers": [
+                  "notorious"
+                ],
+                "rule": "minus"
+              }
+            ]
+          },
+          {
+            "text": "— Sounds _! Send photos.",
+            "gaps": [
+              {
+                "answers": [
+                  "like paradise"
+                ],
+                "rule": "irony"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

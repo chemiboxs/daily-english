@@ -1,0 +1,339 @@
+[
+  {
+    "id": "589",
+    "ukrainian": "успіх",
+    "english": "success",
+    "phrases": [
+      "The party was a big success!",
+      "I tried to fix it, but without success.",
+      "The band had a lot of success in Japan.",
+      "Good luck, and I wish you every success!",
+      "Our cake wasn't a success. We forgot the sugar.",
+      "The show was a success, so they did it again."
+    ]
+  },
+  {
+    "id": "789",
+    "ukrainian": "успішний",
+    "english": "successful",
+    "phrases": [
+      "The first Harry Potter book was hugely successful.",
+      "My first try wasn't very successful!",
+      "She's a successful writer now.",
+      "They run a successful little café.",
+      "What makes a team successful?",
+      "The operation was successful, and our dog is fine."
+    ]
+  },
+  {
+    "id": "758",
+    "ukrainian": "керівник; менеджер",
+    "english": "manager",
+    "alternatives": [
+      "boss"
+    ],
+    "phrases": [
+      "I'd like to speak to the manager.",
+      "The manager gave us a free dessert.",
+      "The team has a new manager.",
+      "Are you the manager here?",
+      "My aunt is the manager of a hotel.",
+      "The manager said sorry for the mistake."
+    ]
+  },
+  {
+    "id": "971",
+    "ukrainian": "компанія; фірма",
+    "english": "company",
+    "alternatives": [
+      "firm"
+    ],
+    "phrases": [
+      "What company does your dad work for?",
+      "The company makes toys.",
+      "My uncle has his own company.",
+      "A film company used our street!",
+      "The company sent us a new one for free.",
+      "My aunt started a small cleaning company."
+    ]
+  },
+  {
+    "id": "6004",
+    "ukrainian": "збори, нарада",
+    "english": "meeting",
+    "phrases": [
+      "The meeting starts at ten.",
+      "I was late for the meeting.",
+      "We have a meeting every Monday.",
+      "The meeting was long and boring.",
+      "Can we talk after the meeting?",
+      "Dad is in a meeting right now."
+    ]
+  },
+  {
+    "id": "6040",
+    "ukrainian": "бізнес",
+    "english": "business",
+    "phrases": [
+      "My aunt has her own business.",
+      "He started a business at eighteen.",
+      "Business is good this year.",
+      "It's a small family business.",
+      "She is in London on business.",
+      "They sell bikes, and business is growing."
+    ]
+  },
+  {
+    "id": "6223",
+    "ukrainian": "завод, фабрика",
+    "english": "factory",
+    "phrases": [
+      "My dad works at a factory.",
+      "The factory makes chocolate.",
+      "The old factory is empty now.",
+      "The factory closed last year.",
+      "Three hundred people work in this factory.",
+      "We visited a toy factory."
+    ]
+  },
+  {
+    "id": "6015",
+    "ukrainian": "навчання (для роботи); тренування",
+    "english": "training",
+    "phrases": [
+      "The job starts with two weeks of training.",
+      "All drivers need special training.",
+      "I have soccer training on Tuesdays.",
+      "The training was hard but useful.",
+      "She missed training because she was sick.",
+      "We get free training at work."
+    ]
+  },
+  {
+    "id": "692",
+    "ukrainian": "заробляти",
+    "english": "earn",
+    "phrases": [
+      "How much does a pilot earn?",
+      "I earned ten euros by washing the car.",
+      "He doesn't earn much, but he likes his job.",
+      "You've earned a rest!",
+      "My sister earns money by babysitting.",
+      "You earn a point for every right answer."
+    ]
+  },
+  {
+    "id": "6036",
+    "ukrainian": "готівка",
+    "english": "cash",
+    "phrases": [
+      "Do you have any cash?",
+      "I paid in cash.",
+      "The café only takes cash.",
+      "I need to get some cash from the machine.",
+      "There is no cash in my wallet.",
+      "Cash or card?"
+    ]
+  },
+  {
+    "id": "729",
+    "ukrainian": "форма (одяг)",
+    "english": "uniform",
+    "phrases": [
+      "Do you have to wear a uniform?",
+      "I hate my school uniform!",
+      "My uniform is still wet.",
+      "He looks so different in uniform.",
+      "I got paint on my new uniform.",
+      "Our uniform is blue and gray."
+    ]
+  },
+  {
+    "id": "6016",
+    "ukrainian": "диплом, вчений ступінь; градус",
+    "english": "degree",
+    "phrases": [
+      "She has a degree in history.",
+      "It takes four years to get a degree.",
+      "You need a degree to be a doctor.",
+      "It's thirty degrees outside!",
+      "He got his degree in Paris.",
+      "The water is only ten degrees."
+    ]
+  },
+  {
+    "id": "926",
+    "ukrainian": "складати іспит; проходити; передавати",
+    "english": "pass",
+    "phrases": [
+      "Can you pass me the salt?",
+      "I passed my swimming test!",
+      "Pass the ball!",
+      "We pass the park on the way to school.",
+      "We passed a beautiful village on the way home.",
+      "Time passes so quickly in the holidays."
+    ]
+  },
+  {
+    "id": "1146",
+    "ukrainian": "не скласти; зазнати невдачі",
+    "english": "fail",
+    "phrases": [
+      "I failed my math test.",
+      "What if I fail?",
+      "He failed twice, but then he passed.",
+      "Don't worry if you fail the first time.",
+      "Our plan failed because of the rain.",
+      "She never fails to make me laugh."
+    ]
+  },
+  {
+    "id": "999",
+    "ukrainian": "писати по буквах; вимовляти по буквах",
+    "english": "spell",
+    "phrases": [
+      "How do you spell that?",
+      "You've spelled my name wrong.",
+      "I can't spell this word!",
+      "It's spelled with two Ts.",
+      "Please spell your last name.",
+      "My name is hard to spell."
+    ]
+  },
+  {
+    "id": "1297",
+    "ukrainian": "історія (минуле; шкільний предмет)",
+    "english": "history",
+    "phrases": [
+      "I love learning about history.",
+      "Our town has a long history.",
+      "History is my favorite subject.",
+      "It was the biggest ship in history.",
+      "We have history on Mondays.",
+      "I can't find that page in my history."
+    ]
+  },
+  {
+    "id": "6217",
+    "ukrainian": "технологія; техніка",
+    "english": "technology",
+    "phrases": [
+      "Technology is changing our lives.",
+      "My grandpa doesn't like new technology.",
+      "The car uses the latest technology.",
+      "She is good with technology.",
+      "We use a lot of technology at school.",
+      "This technology saves energy."
+    ]
+  },
+  {
+    "id": "946",
+    "ukrainian": "змагання; конкурс",
+    "english": "competition",
+    "alternatives": [
+      "contest"
+    ],
+    "phrases": [
+      "I came third in the competition!",
+      "Who won the competition?",
+      "There's a drawing competition at school.",
+      "I'm nervous about the dance competition.",
+      "It isn't a competition!",
+      "We won a trip in a competition."
+    ]
+  },
+  {
+    "id": "1191",
+    "ukrainian": "мета; гол",
+    "english": "goal",
+    "phrases": [
+      "My goal is to read twenty books.",
+      "He scored a goal!",
+      "What's the goal of this game?",
+      "That was the best goal of the day.",
+      "Her goal is to become a pilot.",
+      "We need one more goal to win."
+    ]
+  },
+  {
+    "id": "1177",
+    "ukrainian": "очко, бал (у грі)",
+    "english": "point",
+    "phrases": [
+      "You get one point for every coin.",
+      "We lost by one point.",
+      "I only need one more point!",
+      "That's a point for our team.",
+      "She scored the last point.",
+      "Every right answer gives you a point."
+    ]
+  },
+  {
+    "id": "1222",
+    "ukrainian": "фінальний, заключний",
+    "english": "final",
+    "phrases": [
+      "This is the final level!",
+      "Is that your final answer?",
+      "The final question was the hardest.",
+      "We're in the final round.",
+      "I cried in the final part of the movie.",
+      "The answer is no, and that's final!"
+    ]
+  },
+  {
+    "id": "688",
+    "ukrainian": "копіювати",
+    "english": "copy",
+    "phrases": [
+      "Are you copying my answers?",
+      "My little sister copies everything I do!",
+      "Copy this into your notebook.",
+      "I copied the recipe from Grandma's old book.",
+      "He got caught copying in the test.",
+      "Can I copy your notes?"
+    ]
+  },
+  {
+    "id": "557",
+    "ukrainian": "ділитися",
+    "english": "share",
+    "phrases": [
+      "Let's share this pizza.",
+      "I share a room with my sister.",
+      "We only have one book, so we'll have to share.",
+      "My brother never shares his snacks.",
+      "Can you share the photos with me?",
+      "Thanks for sharing your umbrella with me."
+    ]
+  },
+  {
+    "id": "570",
+    "ukrainian": "отримувати",
+    "english": "receive",
+    "alternatives": [
+      "get"
+    ],
+    "phrases": [
+      "I received a letter from my school.",
+      "Did you receive my message?",
+      "She received first prize for her painting.",
+      "We received a strange package this morning.",
+      "He received a medal for saving the boy.",
+      "You'll receive an email with your ticket."
+    ]
+  },
+  {
+    "id": "7623",
+    "ukrainian": "включати, містити в собі",
+    "english": "include",
+    "phrases": [
+      "Does the price include breakfast?",
+      "The tour includes a boat trip.",
+      "The list doesn't include your name.",
+      "Include a photo with your email.",
+      "The ticket includes a drink.",
+      "My hobbies include cooking and chess."
+    ]
+  }
+]

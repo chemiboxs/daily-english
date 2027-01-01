@@ -1,31 +1,5 @@
 [
   {
-    "id": "191",
-    "ukrainian": "лікар",
-    "english": "doctor",
-    "phrases": [
-      "The doctor said I had to stay in bed for three days.",
-      "You should see a doctor about that cough.",
-      "The doctor looked in my ears and gave me some medicine.",
-      "She's studying to be a doctor.",
-      "I'm not scared of the doctor any more.",
-      "Is there a doctor here? Somebody needs help!"
-    ]
-  },
-  {
-    "id": "552",
-    "ukrainian": "медсестра",
-    "english": "nurse",
-    "phrases": [
-      "The nurse gave me a sticker because I didn't cry.",
-      "My cousin is a nurse, and she often works at night.",
-      "The nurse took my temperature.",
-      "I told the nurse where it hurt.",
-      "The nurse said I could go home.",
-      "The school nurse put some ice on my knee."
-    ]
-  },
-  {
     "id": "395",
     "ukrainian": "наодинці",
     "english": "alone",
@@ -153,58 +127,6 @@
     ]
   },
   {
-    "id": "212",
-    "ukrainian": "робота",
-    "english": "work",
-    "alternatives": [
-      "job"
-    ],
-    "phrases": [
-      "My father goes to work before I wake up.",
-      "Fixing the roof was hard work.",
-      "My mom comes home from work at six.",
-      "I can't come out. I've got too much work to do.",
-      "She loves her work, but she's always tired.",
-      "Good work, everyone! You can go home now."
-    ]
-  },
-  {
-    "id": "401",
-    "ukrainian": "злий (сердитий)",
-    "english": "angry",
-    "alternatives": [
-      "mad"
-    ],
-    "british": [
-      "cross"
-    ],
-    "phrases": [
-      "Mom was angry because I came home late.",
-      "Are you angry with me?",
-      "Don't get angry! It was only a joke.",
-      "I was so angry that I couldn't speak.",
-      "The neighbors got angry about the noise.",
-      "It isn't worth getting angry about."
-    ]
-  },
-  {
-    "id": "1002",
-    "ukrainian": "наляканий (який боїться)",
-    "english": "afraid",
-    "alternatives": [
-      "scared",
-      "frightened"
-    ],
-    "phrases": [
-      "I'm afraid of the dark.",
-      "Don't be afraid! He won't bite.",
-      "I was afraid to look down.",
-      "What are you afraid of?",
-      "I'm afraid we're too late.",
-      "The child was afraid of the loud noise."
-    ]
-  },
-  {
     "id": "409",
     "ukrainian": "здивований",
     "english": "surprised",
@@ -267,19 +189,6 @@
       "My cat is shy with new people.",
       "She's shy at first, but then she never stops talking!",
       "I felt too shy to sing alone."
-    ]
-  },
-  {
-    "id": "106",
-    "ukrainian": "смішний",
-    "english": "funny",
-    "phrases": [
-      "My dad always tells funny jokes.",
-      "We watched a really funny film last night.",
-      "The clown was very funny and everyone laughed.",
-      "She told me a funny story about her cat.",
-      "My little brother looks funny in that big hat.",
-      "I don't think your joke is funny."
     ]
   },
   {
@@ -377,19 +286,6 @@
     ]
   },
   {
-    "id": "345",
-    "ukrainian": "сміятися",
-    "english": "laugh",
-    "phrases": [
-      "We laughed so much that my stomach hurt.",
-      "Don't laugh! It isn't funny.",
-      "He always makes me laugh.",
-      "Everyone laughed except the teacher.",
-      "I couldn't stop laughing.",
-      "What are you laughing about?"
-    ]
-  },
-  {
     "id": "346",
     "ukrainian": "плакати",
     "english": "cry",
@@ -455,23 +351,6 @@
     ]
   },
   {
-    "id": "1053",
-    "ukrainian": "розмовляти",
-    "english": "talk",
-    "alternatives": [
-      "speak",
-      "chat"
-    ],
-    "phrases": [
-      "Can we talk for a minute?",
-      "They talked on the phone for two hours.",
-      "Don't talk during the movie!",
-      "My sister talks in her sleep.",
-      "We need to talk about your room.",
-      "I was talking to the dog, not to you!"
-    ]
-  },
-  {
     "id": "695",
     "ukrainian": "відчувати",
     "english": "feel",
@@ -508,93 +387,6 @@
       "He's always talking about his wife.",
       "The king and his wife had no children.",
       "My wife will be here in a minute."
-    ]
-  },
-  {
-    "id": "701",
-    "ukrainian": "дядько",
-    "english": "uncle",
-    "phrases": [
-      "My uncle taught me how to fish.",
-      "My uncle tells the worst jokes!",
-      "We're staying with my uncle this week.",
-      "My uncle has a motorbike.",
-      "Is that your dad or your uncle?",
-      "My uncle is only ten years older than me."
-    ]
-  },
-  {
-    "id": "732",
-    "ukrainian": "тітка",
-    "english": "aunt",
-    "alternatives": [
-      "auntie"
-    ],
-    "phrases": [
-      "My aunt always brings us chocolate.",
-      "I'm staying with my aunt in Lviv.",
-      "My aunt has just had a baby.",
-      "Say thank you to your aunt!",
-      "My aunt taught me to knit.",
-      "Is she your aunt or your sister?"
-    ]
-  },
-  {
-    "id": "897",
-    "ukrainian": "двоюрідний брат; двоюрідна сестра",
-    "english": "cousin",
-    "phrases": [
-      "I have eleven cousins!",
-      "My cousin is staying with us this week.",
-      "My cousin looks just like me.",
-      "I've never met my cousins in Canada.",
-      "My cousin and I are the same age.",
-      "She isn't my sister. She's my cousin."
-    ]
-  },
-  {
-    "id": "833",
-    "ukrainian": "батьки",
-    "english": "parents",
-    "phrases": [
-      "My parents are really strict.",
-      "I have to ask my parents first.",
-      "Do your parents know you're here?",
-      "His parents let him stay up late.",
-      "My parents met at school.",
-      "Her parents have a small café."
-    ]
-  },
-  {
-    "id": "500",
-    "ukrainian": "хтось",
-    "english": "someone",
-    "alternatives": [
-      "somebody"
-    ],
-    "phrases": [
-      "There's someone at the door.",
-      "Someone has eaten my sandwich!",
-      "Can someone help me?",
-      "I think someone is following us.",
-      "Someone left their phone here.",
-      "I need to talk to someone."
-    ]
-  },
-  {
-    "id": "1125",
-    "ukrainian": "усі (люди)",
-    "english": "everyone",
-    "alternatives": [
-      "everybody"
-    ],
-    "phrases": [
-      "Everyone loves my dog.",
-      "Is everyone ready?",
-      "Hi, everyone!",
-      "There's enough pizza for everyone.",
-      "Everyone was looking at me.",
-      "Not everyone can whistle."
     ]
   },
   {
@@ -676,35 +468,6 @@
       "Feel free to take some fruit.",
       "I play video games in my free time.",
       "Are you free now, or are you busy with your homework?"
-    ]
-  },
-  {
-    "id": "879",
-    "ukrainian": "люди",
-    "english": "people",
-    "phrases": [
-      "There were so many people there!",
-      "Some people hate the cold, but I love it.",
-      "How many people live in your town?",
-      "People were waiting outside all night.",
-      "I don't like it when people shout.",
-      "The people next door have a parrot."
-    ]
-  },
-  {
-    "id": "205",
-    "ukrainian": "дитина",
-    "english": "child",
-    "alternatives": [
-      "kid"
-    ],
-    "phrases": [
-      "Every child got a balloon at the end of the party.",
-      "I was a very shy child, but I'm not shy now.",
-      "The child was crying because he couldn't find his mother.",
-      "The children were playing in the snow.",
-      "Even a child could answer that question!",
-      "My mom hated carrots when she was a child."
     ]
   }
 ]

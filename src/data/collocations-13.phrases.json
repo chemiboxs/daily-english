@@ -1,0 +1,296 @@
+[
+  {
+    "id": "7816",
+    "ukrainian": "на підставі того, що (офіційна причина)",
+    "english": "on the grounds that",
+    "alternatives": [
+      "on the basis that"
+    ],
+    "phrases": [
+      "They refused on the grounds that it was too late.",
+      "She appealed on the grounds that the trial was unfair.",
+      "He was fired on the grounds that he had lied.",
+      "The plan was rejected on the grounds that it cost too much.",
+      "I object on the grounds that nobody asked us.",
+      "They closed the road on the grounds that it was unsafe."
+    ]
+  },
+  {
+    "id": "7817",
+    "ukrainian": "за рахунок, на шкоду (чомусь)",
+    "english": "at the expense of",
+    "alternatives": [
+      "at the cost of"
+    ],
+    "phrases": [
+      "He built his career at the expense of his health.",
+      "Don't make jokes at the expense of others.",
+      "The factory grew at the expense of the river.",
+      "We saved time at the expense of quality.",
+      "She helps everyone at the expense of her own work.",
+      "They cut costs at the expense of safety."
+    ]
+  },
+  {
+    "id": "7818",
+    "ukrainian": "заради (когось, чогось)",
+    "english": "for the sake of",
+    "phrases": [
+      "They stayed together for the sake of the children.",
+      "Let's be quiet for the sake of the neighbors.",
+      "He argues just for the sake of arguing.",
+      "For the sake of clarity, I'll say it again.",
+      "She gave up the job for the sake of her family.",
+      "We moved to the coast for the sake of my son's health."
+    ]
+  },
+  {
+    "id": "7819",
+    "ukrainian": "на користь, на благо; спеціально для (когось)",
+    "english": "for the benefit of",
+    "phrases": [
+      "The park was built for the benefit of everyone.",
+      "She repeated it for the benefit of those who came late.",
+      "The concert was held for the benefit of the hospital.",
+      "He explained the rules for the benefit of the new players.",
+      "The land is used for the benefit of the whole village.",
+      "I'll translate for the benefit of our guests."
+    ]
+  },
+  {
+    "id": "7820",
+    "ukrainian": "за допомогою (способу, засобу; формально)",
+    "english": "by means of",
+    "alternatives": [
+      "with the help of"
+    ],
+    "phrases": [
+      "The door opens by means of a card.",
+      "They communicate by means of signs.",
+      "The water is moved by means of a pump.",
+      "He escaped by means of a rope.",
+      "The data was collected by means of a survey.",
+      "The temperature is controlled by means of a small dial."
+    ]
+  },
+  {
+    "id": "7821",
+    "ukrainian": "за відсутності",
+    "english": "in the absence of",
+    "phrases": [
+      "In the absence of proof, he was released.",
+      "In the absence of a teacher, the students worked alone.",
+      "The plants died in the absence of light.",
+      "In the absence of any other ideas, we voted for mine.",
+      "She ran the company in the absence of her boss.",
+      "In the absence of a map, we asked for directions."
+    ]
+  },
+  {
+    "id": "7822",
+    "ukrainian": "у разі (чогось; офіційно)",
+    "english": "in the event of",
+    "alternatives": [
+      "in case of"
+    ],
+    "phrases": [
+      "In the event of fire, use the stairs.",
+      "In the event of rain, the game will be moved.",
+      "Who should we call in the event of an accident?",
+      "You'll get your money back in the event of a cancellation.",
+      "In the event of a power outage, don't open the fridge.",
+      "In the event of an emergency, put on a life jacket."
+    ]
+  },
+  {
+    "id": "7823",
+    "ukrainian": "перед лицем (труднощів, небезпеки)",
+    "english": "in the face of",
+    "phrases": [
+      "She stayed calm in the face of danger.",
+      "They showed courage in the face of defeat.",
+      "He didn't give up in the face of criticism.",
+      "The plan went ahead in the face of strong opposition.",
+      "We must stand together in the face of this threat.",
+      "She kept smiling in the face of bad news."
+    ]
+  },
+  {
+    "id": "7824",
+    "ukrainian": "одразу після, унаслідок (події)",
+    "english": "in the wake of",
+    "alternatives": [
+      "following",
+      "as a result of"
+    ],
+    "phrases": [
+      "In the wake of the storm, thousands had no power.",
+      "The manager resigned in the wake of the scandal.",
+      "Safety rules changed in the wake of the accident.",
+      "Prices rose in the wake of the crisis.",
+      "In the wake of his speech, many people wrote to him.",
+      "New jobs appeared in the wake of the reform."
+    ]
+  },
+  {
+    "id": "7825",
+    "ukrainian": "у розпал, посеред",
+    "english": "in the midst of",
+    "alternatives": [
+      "in the middle of",
+      "amid"
+    ],
+    "phrases": [
+      "We're in the midst of a move, so everything is in boxes.",
+      "He left in the midst of the argument.",
+      "She stayed calm in the midst of the chaos.",
+      "The country was in the midst of a crisis.",
+      "We're in the midst of planning a wedding.",
+      "They met in the midst of a snowstorm."
+    ]
+  },
+  {
+    "id": "7826",
+    "ukrainian": "з огляду на, у світлі (нових фактів)",
+    "english": "in light of",
+    "alternatives": [
+      "given",
+      "in view of"
+    ],
+    "british": [
+      "in the light of"
+    ],
+    "phrases": [
+      "In light of the new evidence, the case was reopened.",
+      "We changed the plan in light of your comments.",
+      "In light of the weather, we'll meet inside.",
+      "The rules were reviewed in light of the accident.",
+      "In light of what you've told me, I agree.",
+      "The budget must be changed in light of these numbers."
+    ]
+  },
+  {
+    "id": "7827",
+    "ukrainian": "у ході, упродовж (формально, чотири слова)",
+    "english": "in the course of",
+    "alternatives": [
+      "over the course of"
+    ],
+    "phrases": [
+      "In the course of the evening, he told ten jokes.",
+      "She learned a lot in the course of the project.",
+      "In the course of our talk, she mentioned you.",
+      "The plan changed several times in the course of the year.",
+      "He visited six cities in the course of a week.",
+      "They found the letter in the course of the repairs."
+    ]
+  },
+  {
+    "id": "7828",
+    "ukrainian": "у присутності (формально)",
+    "english": "in the presence of",
+    "phrases": [
+      "He signed the contract in the presence of a lawyer.",
+      "Don't discuss it in the presence of the children.",
+      "I feel nervous in the presence of famous people.",
+      "The box was opened in the presence of two witnesses.",
+      "She never complains in the presence of guests.",
+      "Nobody argues in the presence of the director."
+    ]
+  },
+  {
+    "id": "7829",
+    "ukrainian": "у руслі, відповідно до (очікувань, політики)",
+    "english": "in line with",
+    "alternatives": [
+      "in keeping with"
+    ],
+    "phrases": [
+      "Our prices are in line with the market.",
+      "The results are in line with our expectations.",
+      "Her views are in line with mine.",
+      "Pay should rise in line with prices.",
+      "That idea isn't in line with our goals.",
+      "The decision is in line with company policy."
+    ]
+  },
+  {
+    "id": "7830",
+    "ukrainian": "згідно з (законом, договором; офіційно)",
+    "english": "in accordance with",
+    "alternatives": [
+      "according to"
+    ],
+    "phrases": [
+      "The work was done in accordance with the contract.",
+      "He was buried at sea in accordance with his wishes.",
+      "In accordance with the law, all visitors must sign in.",
+      "The money was divided in accordance with the agreement.",
+      "Use the machine in accordance with the instructions.",
+      "In accordance with tradition, the youngest speaks first."
+    ]
+  },
+  {
+    "id": "7831",
+    "ukrainian": "разом із, у поєднанні з (формально)",
+    "english": "in conjunction with",
+    "alternatives": [
+      "together with",
+      "in combination with",
+      "along with"
+    ],
+    "phrases": [
+      "The course is run in conjunction with a local college.",
+      "This cream works best in conjunction with sunscreen.",
+      "The show was organized in conjunction with the museum.",
+      "Use the map in conjunction with the guide.",
+      "The city worked in conjunction with local schools.",
+      "The app is used in conjunction with a smartwatch."
+    ]
+  },
+  {
+    "id": "7832",
+    "ukrainian": "щодо, стосовно (офіційно)",
+    "english": "with regard to",
+    "alternatives": [
+      "regarding",
+      "concerning",
+      "with respect to",
+      "in regard to"
+    ],
+    "phrases": [
+      "I'm writing with regard to your letter of May 5.",
+      "With regard to the price, we can be flexible.",
+      "There are no rules with regard to clothing.",
+      "She asked a question with regard to payment.",
+      "With regard to your second point, I disagree.",
+      "The law is unclear with regard to online sales."
+    ]
+  },
+  {
+    "id": "7833",
+    "ukrainian": "з боку (когось)",
+    "english": "on the part of",
+    "phrases": [
+      "There was no interest on the part of the buyers.",
+      "It was a mistake on the part of the bank.",
+      "This requires patience on the part of the teacher.",
+      "I noticed some doubt on the part of my boss.",
+      "It was a brave decision on the part of the mayor.",
+      "Any delay on the part of the client costs money."
+    ]
+  },
+  {
+    "id": "7834",
+    "ukrainian": "у зв'язку з (справою, запитом; не причина)",
+    "english": "in connection with",
+    "phrases": [
+      "I'm calling in connection with your order.",
+      "A man was questioned in connection with the theft.",
+      "She wrote to us in connection with the job.",
+      "Two people were arrested in connection with the fire.",
+      "I need some details in connection with your trip.",
+      "He was mentioned in connection with a big deal."
+    ]
+  }
+]

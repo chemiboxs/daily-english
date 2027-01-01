@@ -1,18 +1,5 @@
 [
   {
-    "id": "874",
-    "ukrainian": "повідомлення",
-    "english": "message",
-    "phrases": [
-      "I sent you a message this morning.",
-      "I got a strange message from someone.",
-      "Can I leave a message?",
-      "There was a secret message in the letter.",
-      "I read your message, but I forgot to answer.",
-      "Twenty new messages! What happened?"
-    ]
-  },
-  {
     "id": "873",
     "ukrainian": "текст",
     "english": "text",
@@ -23,32 +10,6 @@
       "There's a mistake in the text.",
       "Send me a text when you're outside.",
       "I didn't understand the last part of the text."
-    ]
-  },
-  {
-    "id": "1096",
-    "ukrainian": "електронний лист",
-    "english": "email",
-    "phrases": [
-      "I'll send you an email.",
-      "Did you get my email?",
-      "Dad reads his emails at breakfast.",
-      "There was a funny photo in the email.",
-      "I forgot to answer her email.",
-      "Don't open emails from strangers."
-    ]
-  },
-  {
-    "id": "876",
-    "ukrainian": "адреса",
-    "english": "address",
-    "phrases": [
-      "What's your address?",
-      "I wrote the wrong address on the envelope.",
-      "I don't know the address of the hotel.",
-      "What's your email address?",
-      "I know the street, but not the exact address.",
-      "The dog has our address on his collar."
     ]
   },
   {
@@ -94,32 +55,6 @@
     ]
   },
   {
-    "id": "875",
-    "ukrainian": "радіо",
-    "english": "radio",
-    "phrases": [
-      "Turn up the radio! I love this song.",
-      "There's nothing good on the radio.",
-      "I heard it on the radio this morning.",
-      "The radio in our car doesn't work.",
-      "My grandpa always falls asleep with the radio on.",
-      "Can you turn the radio down?"
-    ]
-  },
-  {
-    "id": "1098",
-    "ukrainian": "відео",
-    "english": "video",
-    "phrases": [
-      "Watch this video! It's so funny.",
-      "We made a video for the school project.",
-      "This video is ten minutes long.",
-      "Can you send me the video?",
-      "My video has a hundred likes!",
-      "I learned this trick from a video."
-    ]
-  },
-  {
     "id": "1097",
     "ukrainian": "пароль",
     "english": "password",
@@ -143,19 +78,6 @@
       "Can you send me the file?",
       "The file is too big to send.",
       "What's this file called?"
-    ]
-  },
-  {
-    "id": "871",
-    "ukrainian": "речення",
-    "english": "sentence",
-    "phrases": [
-      "Can you finish my sentence?",
-      "This sentence is too long.",
-      "Write three sentences about your family.",
-      "She made a mistake in the last sentence.",
-      "Can you translate this sentence into Ukrainian?",
-      "Start every sentence with a capital letter."
     ]
   },
   {
@@ -208,19 +130,6 @@
       "I told him the truth, but he didn't believe me.",
       "Is that the truth, or are you joking?",
       "Sooner or later, she'll find out the truth."
-    ]
-  },
-  {
-    "id": "925",
-    "ukrainian": "додавати",
-    "english": "add",
-    "phrases": [
-      "Add a bit of salt.",
-      "Can you add me to the group?",
-      "If you add five and six, you get eleven.",
-      "Do you want to add anything?",
-      "First add the eggs, then the milk.",
-      "I added your number to my phone."
     ]
   },
   {
@@ -525,19 +434,6 @@
     ]
   },
   {
-    "id": "878",
-    "ukrainian": "людина; особа",
-    "english": "person",
-    "phrases": [
-      "You're a very kind person.",
-      "I'm not a morning person.",
-      "He's the funniest person I know.",
-      "How much is it per person?",
-      "There's room for one more person.",
-      "She's a different person on the football field."
-    ]
-  },
-  {
     "id": "899",
     "ukrainian": "дорослий; доросла людина",
     "english": "adult",
@@ -596,19 +492,6 @@
       "For more information, visit our website.",
       "Don't give your personal information to strangers.",
       "That's a useful piece of information."
-    ]
-  },
-  {
-    "id": "1022",
-    "ukrainian": "приклад",
-    "english": "example",
-    "phrases": [
-      "Can you give me an example?",
-      "I love winter sports, for example, skiing.",
-      "That's a bad example.",
-      "Look at the example first.",
-      "For example, you could take the bus.",
-      "Follow your sister's example!"
     ]
   },
   {
@@ -674,6 +557,32 @@
       "Has the mail come yet?",
       "I don't know him very well yet.",
       "The film hasn't started yet."
+    ]
+  },
+  {
+    "id": "7312",
+    "ukrainian": "контекст",
+    "english": "context",
+    "phrases": [
+      "You can guess the word from the context.",
+      "His words were taken out of context.",
+      "In this context, it means something else.",
+      "It depends on the context.",
+      "Let me give you some context.",
+      "Without the context, it sounds rude."
+    ]
+  },
+  {
+    "id": "7344",
+    "ukrainian": "опитування (анкета)",
+    "english": "survey",
+    "phrases": [
+      "We did a survey at school.",
+      "Could you answer a short survey?",
+      "The survey shows that people want more parks.",
+      "A thousand people took part in the survey.",
+      "I hate phone surveys.",
+      "The results of the survey surprised us."
     ]
   }
 ]

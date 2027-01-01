@@ -120,19 +120,6 @@
     ]
   },
   {
-    "id": "7100",
-    "ukrainian": "залучати; включати в себе",
-    "english": "involve",
-    "phrases": [
-      "The job involves a lot of travel.",
-      "Don't involve me in this!",
-      "What does the project involve?",
-      "She likes to involve the kids in cooking.",
-      "Learning involves making mistakes.",
-      "He was involved in an accident."
-    ]
-  },
-  {
     "id": "7101",
     "ukrainian": "поновити, продовжити (документ, підписку)",
     "english": "renew",
@@ -159,19 +146,6 @@
     ]
   },
   {
-    "id": "7103",
-    "ukrainian": "розширювати(ся)",
-    "english": "expand",
-    "phrases": [
-      "The company wants to expand.",
-      "We're expanding our team.",
-      "I want to expand my vocabulary.",
-      "The business expanded into Europe.",
-      "Metal expands when it gets hot.",
-      "They plan to expand the airport."
-    ]
-  },
-  {
     "id": "7104",
     "ukrainian": "взаємодіяти, спілкуватися",
     "english": "interact",
@@ -182,19 +156,6 @@
       "Students interact with each other online.",
       "She interacts well with children.",
       "Visitors can interact with the robots."
-    ]
-  },
-  {
-    "id": "7105",
-    "ukrainian": "визначати, давати визначення",
-    "english": "define",
-    "phrases": [
-      "Can you define this word?",
-      "How do you define success?",
-      "The dictionary defines it differently.",
-      "One mistake doesn't define you.",
-      "First, define the problem.",
-      "It's hard to define love."
     ]
   },
   {
@@ -214,19 +175,6 @@
     ]
   },
   {
-    "id": "7107",
-    "ukrainian": "відвідувати, бути присутнім",
-    "english": "attend",
-    "phrases": [
-      "I can't attend the meeting.",
-      "She attends yoga classes.",
-      "Over fifty people attended the event.",
-      "Which school do you attend?",
-      "He attended a course in Rome.",
-      "All students must attend."
-    ]
-  },
-  {
     "id": "7108",
     "ukrainian": "виняток",
     "english": "exception",
@@ -237,19 +185,6 @@
       "Everyone was on time, with one exception.",
       "This verb is an exception.",
       "Can you make an exception this time?"
-    ]
-  },
-  {
-    "id": "7109",
-    "ukrainian": "суд; корт, майданчик",
-    "english": "court",
-    "phrases": [
-      "The case went to court.",
-      "She has to appear in court.",
-      "Are the tennis courts free?",
-      "See you in court!",
-      "They took the company to court.",
-      "The court made its decision today."
     ]
   },
   {

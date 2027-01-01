@@ -130,19 +130,6 @@
     ]
   },
   {
-    "id": "6550",
-    "ukrainian": "вкладати (гроші, час)",
-    "english": "invest",
-    "phrases": [
-      "I invested in a good chair.",
-      "They invested a lot of time in this project.",
-      "It's smart to invest in your health.",
-      "The city is investing in new buses.",
-      "She invested all her energy in the show.",
-      "We need to invest in better tools."
-    ]
-  },
-  {
     "id": "6551",
     "ukrainian": "іпотека",
     "english": "mortgage",
@@ -286,19 +273,6 @@
     ]
   },
   {
-    "id": "6562",
-    "ukrainian": "стресовий, напружений",
-    "english": "stressful",
-    "phrases": [
-      "Moving is so stressful.",
-      "I had a stressful day.",
-      "Is your job stressful?",
-      "Weddings are fun, but stressful.",
-      "The last week was pretty stressful for everyone.",
-      "I find crowded stores stressful."
-    ]
-  },
-  {
     "id": "6563",
     "ukrainian": "нудний і одноманітний",
     "english": "tedious",
@@ -322,19 +296,6 @@
       "We need a more flexible plan.",
       "Yoga makes you more flexible.",
       "My boss is pretty flexible about working from home."
-    ]
-  },
-  {
-    "id": "6565",
-    "ukrainian": "конкурентний; який любить змагатися",
-    "english": "competitive",
-    "phrases": [
-      "My brother is so competitive!",
-      "It's a very competitive market.",
-      "They offer a competitive salary.",
-      "I'm too competitive to play for fun.",
-      "Getting into this school is very competitive.",
-      "Board games make my family really competitive."
     ]
   },
   {
@@ -400,19 +361,6 @@
       "We're interviewing candidates all day.",
       "Which candidate are you voting for?",
       "He was the only candidate with experience."
-    ]
-  },
-  {
-    "id": "6571",
-    "ukrainian": "кваліфікований, який має підготовку",
-    "english": "qualified",
-    "phrases": [
-      "She's highly qualified.",
-      "I don't feel qualified to answer that.",
-      "We need a qualified electrician.",
-      "He's qualified for a much better job.",
-      "There aren't enough qualified nurses.",
-      "Am I qualified to give advice? Probably not."
     ]
   },
   {

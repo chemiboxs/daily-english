@@ -65,19 +65,6 @@
     ]
   },
   {
-    "id": "7356",
-    "ukrainian": "есе, твір",
-    "english": "essay",
-    "phrases": [
-      "I have to write an essay on climate change.",
-      "Your essay is well organized.",
-      "The essay should be 200 words long.",
-      "She got an A on her essay.",
-      "My essay needs a better ending.",
-      "He wrote an essay about his grandfather."
-    ]
-  },
-  {
     "id": "7357",
     "ukrainian": "стипендія (на навчання)",
     "english": "scholarship",
@@ -101,19 +88,6 @@
       "She runs seminars for teachers.",
       "The seminar is free but you must sign up.",
       "There were twelve of us in the seminar."
-    ]
-  },
-  {
-    "id": "7359",
-    "ukrainian": "навчальний, академічний",
-    "english": "academic",
-    "phrases": [
-      "The academic year starts in September.",
-      "She has an excellent academic record.",
-      "It's an academic text, so it's hard to read.",
-      "He's practical, not academic.",
-      "My academic adviser helped me.",
-      "They offer academic support."
     ]
   },
   {
@@ -169,22 +143,6 @@
       "They collaborated on the design.",
       "Artists from five countries collaborated.",
       "The app makes it easy to collaborate."
-    ]
-  },
-  {
-    "id": "7364",
-    "ukrainian": "брати участь (офіційніше)",
-    "english": "participate",
-    "alternatives": [
-      "take part"
-    ],
-    "phrases": [
-      "Everyone can participate.",
-      "She participated in the discussion.",
-      "Would you like to participate in our study?",
-      "He never participates in class.",
-      "Ten teams participated.",
-      "Parents are welcome to participate."
     ]
   },
   {
@@ -302,19 +260,6 @@
       "He's not the most punctual person.",
       "A punctual start would be nice for once.",
       "Being punctual shows respect."
-    ]
-  },
-  {
-    "id": "7374",
-    "ukrainian": "обладнання, спорядження",
-    "english": "equipment",
-    "phrases": [
-      "The gym has modern equipment.",
-      "We rented camping equipment.",
-      "Check your equipment before you dive.",
-      "The lab needs new equipment.",
-      "All the equipment is in the van.",
-      "This is an expensive piece of equipment."
     ]
   },
   {

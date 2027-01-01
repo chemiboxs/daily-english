@@ -1,0 +1,1012 @@
+{
+  "id": "inversion",
+  "title": "Inversion – had I known, not only did she",
+  "group": "Making a point",
+  "example": "Had I known, I would have stayed.",
+  "keywords": "inversion had I known should you need were I not only hardly no sooner little did I know under no circumstances інверсія зворотний порядок слів",
+  "badge": [
+    "had I",
+    "not only"
+  ],
+  "explanation": {
+    "gist": "After a strong word like “not only” or “under no circumstances”, or instead of “if”, the helping verb moves before the subject.",
+    "same": {
+      "ukrainian": "Якби я знав, я б залишився.",
+      "english": "{Had I known}, I would have stayed."
+    },
+    "path": [
+      {
+        "when": "Instead of “if I had”",
+        "word": "Had I…",
+        "example": "Had we left earlier, we would have caught the train."
+      },
+      {
+        "when": "Instead of “if you need”",
+        "word": "Should you…",
+        "example": "Should you need help, call this number."
+      },
+      {
+        "when": "Instead of “if I were”",
+        "word": "Were I…",
+        "example": "Were I in your place, I would refuse."
+      },
+      {
+        "when": "After a strong negative word",
+        "word": "Not only did she…",
+        "example": "Not only did she win, she broke the record."
+      }
+    ],
+    "uses": [
+      {
+        "title": "One thing right after the other",
+        "examples": [
+          "No sooner had I sat down than the phone rang.",
+          "Hardly had we arrived when it started to rain."
+        ]
+      },
+      {
+        "title": "Only then, only when",
+        "examples": [
+          "Only then did I understand.",
+          "Only when he left did she relax."
+        ]
+      },
+      {
+        "title": "Warnings and promises",
+        "examples": [
+          "Under no circumstances should you open this door."
+        ]
+      },
+      {
+        "title": "A surprise",
+        "examples": [
+          "Little did I know that he was the owner."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "How formal is it?",
+        "text": "“Should you have any questions” is normal in business emails. “Had I known” works in speech too. “Were I” is rather literary."
+      },
+      {
+        "title": "No short forms",
+        "text": "Say “Had I not seen it”, not “Hadn't I seen it”."
+      },
+      {
+        "title": "“Only when” and “not until”",
+        "text": "The order changes in the main part, not right after “when”: Only when he left did she relax."
+      },
+      {
+        "title": "Than or when",
+        "text": "No sooner … than. Hardly … when."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Not only she won, she broke the record.",
+        "right": "Not only did she win, she broke the record.",
+        "why": "After “not only” at the beginning we need “did”."
+      },
+      {
+        "wrong": "If had I known, I would have called.",
+        "right": "Had I known, I would have called.",
+        "why": "Either “if” or the new order, not both."
+      },
+      {
+        "wrong": "Only when did he leave, she relaxed.",
+        "right": "Only when he left did she relax.",
+        "why": "The order changes in the main part."
+      }
+    ],
+    "links": [
+      {
+        "topic": "what-i-need",
+        "text": "Making a point stronger"
+      },
+      {
+        "topic": "if-had-known",
+        "text": "If I had known"
+      }
+    ]
+  },
+  "rules": {
+    "had": "“Had I known” = “if I had known”. The third form follows.",
+    "should": "“Should you need” = “if you need”. The verb after the person is in its base form.",
+    "were": "“Were I” = “if I were”. We use “were” for every person.",
+    "not": "In this order “not” stands after the person: had I not seen it.",
+    "neg": "A strong negative word at the beginning is followed by a helping verb, and then the person.",
+    "sooner": "“No sooner” goes with “than”, “hardly” goes with “when”.",
+    "only": "After “only then”, “only later”, “only when…” and “only after…” the helping verb comes before the person in the main part.",
+    "base": "The helping verb already shows the tense, so the main verb stays in its base form.",
+    "normal": "Without a strong word at the beginning the order stays normal."
+  },
+  "sort": [
+    {
+      "title": "Which “if” is it?",
+      "baskets": [
+        "It is still possible",
+        "It is too late"
+      ],
+      "hints": [
+        "“Should you”: it may happen.",
+        "“Had I”: another past."
+      ],
+      "items": [
+        {
+          "text": "Should you change your mind, let us know.",
+          "basket": 0
+        },
+        {
+          "text": "Should it rain, we'll meet inside.",
+          "basket": 0
+        },
+        {
+          "text": "Should anyone call, take a message.",
+          "basket": 0
+        },
+        {
+          "text": "Should you get lost, use the map.",
+          "basket": 0
+        },
+        {
+          "text": "Had I seen the sign, I would have stopped.",
+          "basket": 1
+        },
+        {
+          "text": "Had they asked, we would have helped.",
+          "basket": 1
+        },
+        {
+          "text": "Had it rained, we would have met inside.",
+          "basket": 1
+        },
+        {
+          "text": "Had she called, I would have answered.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "How does it sound?",
+      "baskets": [
+        "In a formal text",
+        "Among friends"
+      ],
+      "hints": [
+        "The order is turned around.",
+        "The usual order."
+      ],
+      "items": [
+        {
+          "text": "Should you require assistance, please contact us.",
+          "basket": 0
+        },
+        {
+          "text": "Under no circumstances may visitors feed the animals.",
+          "basket": 0
+        },
+        {
+          "text": "Were the offer to be improved, we would reconsider.",
+          "basket": 0
+        },
+        {
+          "text": "Not only is the plan costly, it is also risky.",
+          "basket": 0
+        },
+        {
+          "text": "If you need a hand, give me a call.",
+          "basket": 1
+        },
+        {
+          "text": "You really mustn't feed the animals, you know.",
+          "basket": 1
+        },
+        {
+          "text": "If they offered more, we'd think about it.",
+          "basket": 1
+        },
+        {
+          "text": "The plan's expensive, and it's risky too.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Than or when?",
+      "baskets": [
+        "than",
+        "when"
+      ],
+      "hints": [
+        "It goes with “no sooner”.",
+        "It goes with “hardly”."
+      ],
+      "items": [
+        {
+          "text": "No sooner had I sat down _ the bell rang.",
+          "basket": 0
+        },
+        {
+          "text": "No sooner had he left _ she called.",
+          "basket": 0
+        },
+        {
+          "text": "No sooner had we eaten _ he was hungry again.",
+          "basket": 0
+        },
+        {
+          "text": "No sooner had it stopped raining _ it snowed.",
+          "basket": 0
+        },
+        {
+          "text": "Hardly had I sat down _ the bell rang.",
+          "basket": 1
+        },
+        {
+          "text": "Hardly had he left _ she called.",
+          "basket": 1
+        },
+        {
+          "text": "Hardly had we gone to bed _ the alarm went off.",
+          "basket": 1
+        },
+        {
+          "text": "Hardly had the film begun _ he fell asleep.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "_, I would have called you.",
+        "answer": "Had I known",
+        "rule": "had",
+        "wrong": [
+          {
+            "text": "If had I known",
+            "rule": "had"
+          },
+          {
+            "text": "I had known",
+            "rule": "had"
+          },
+          {
+            "text": "Have I known",
+            "rule": "had"
+          }
+        ]
+      },
+      {
+        "text": "_ any questions, please email us.",
+        "answer": "Should you have",
+        "rule": "should",
+        "wrong": [
+          {
+            "text": "Should you had",
+            "rule": "should"
+          },
+          {
+            "text": "You should have",
+            "rule": "should"
+          },
+          {
+            "text": "If should you have",
+            "rule": "should"
+          }
+        ]
+      },
+      {
+        "text": "Not only _ my birthday, he blamed me for it!",
+        "answer": "did he forget",
+        "rule": "neg",
+        "wrong": [
+          {
+            "text": "he forgot",
+            "rule": "neg"
+          },
+          {
+            "text": "he did forget",
+            "rule": "neg"
+          },
+          {
+            "text": "forgot he",
+            "rule": "base"
+          }
+        ]
+      },
+      {
+        "text": "Under no circumstances _ your password.",
+        "answer": "should you share",
+        "rule": "neg",
+        "wrong": [
+          {
+            "text": "you should share",
+            "rule": "neg"
+          },
+          {
+            "text": "should share you",
+            "rule": "neg"
+          },
+          {
+            "text": "you share",
+            "rule": "neg"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "No sooner had we left the house _ it started to rain.",
+        "answer": "than",
+        "rule": "sooner",
+        "wrong": [
+          {
+            "text": "when",
+            "rule": "sooner"
+          },
+          {
+            "text": "then",
+            "rule": "sooner"
+          },
+          {
+            "text": "that",
+            "rule": "sooner"
+          }
+        ]
+      },
+      {
+        "text": "_ in your position, I would take the offer.",
+        "answer": "Were I",
+        "rule": "were",
+        "wrong": [
+          {
+            "text": "Was I to",
+            "rule": "were"
+          },
+          {
+            "text": "If were I",
+            "rule": "were"
+          },
+          {
+            "text": "Am I",
+            "rule": "were"
+          }
+        ]
+      },
+      {
+        "text": "Only when I got home _ the mistake.",
+        "answer": "did I notice",
+        "rule": "only",
+        "wrong": [
+          {
+            "text": "I noticed",
+            "rule": "only"
+          },
+          {
+            "text": "I did notice",
+            "rule": "only"
+          },
+          {
+            "text": "noticed I",
+            "rule": "only"
+          }
+        ]
+      },
+      {
+        "text": "Little _ that we were planning a party.",
+        "answer": "did she know",
+        "rule": "neg",
+        "wrong": [
+          {
+            "text": "she knew",
+            "rule": "neg"
+          },
+          {
+            "text": "knew she",
+            "rule": "base"
+          },
+          {
+            "text": "she did know",
+            "rule": "neg"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "_ for your help, I would have given up.",
+        "answer": "Had it not been",
+        "rule": "not",
+        "wrong": [
+          {
+            "text": "Hadn't it been",
+            "rule": "not"
+          },
+          {
+            "text": "If not had it been",
+            "rule": "not"
+          },
+          {
+            "text": "It had not been",
+            "rule": "not"
+          }
+        ]
+      },
+      {
+        "text": "Only after the guests _ did we find the ring.",
+        "answer": "had gone",
+        "rule": "only",
+        "wrong": [
+          {
+            "text": "gone",
+            "rule": "only"
+          },
+          {
+            "text": "had they gone",
+            "rule": "only"
+          },
+          {
+            "text": "did they go",
+            "rule": "only"
+          }
+        ]
+      },
+      {
+        "text": "Never before has the city _ such crowds.",
+        "answer": "seen",
+        "rule": "neg",
+        "wrong": [
+          {
+            "text": "saw",
+            "rule": "neg"
+          },
+          {
+            "text": "see",
+            "rule": "neg"
+          },
+          {
+            "text": "seeing",
+            "rule": "neg"
+          }
+        ]
+      },
+      {
+        "text": "She not only _, she also writes the songs.",
+        "answer": "sings",
+        "rule": "normal",
+        "wrong": [
+          {
+            "text": "does she sing",
+            "rule": "normal"
+          },
+          {
+            "text": "sing",
+            "rule": "normal"
+          },
+          {
+            "text": "did sing she",
+            "rule": "normal"
+          }
+        ]
+      }
+    ]
+  ],
+  "change": [
+    [
+      {
+        "task": "start",
+        "from": "I have never seen such a mess.",
+        "about": "never",
+        "to": [
+          "Never have I seen such a mess."
+        ],
+        "rule": "neg"
+      },
+      {
+        "task": "start",
+        "from": "He not only lied, he blamed me.",
+        "about": "not only",
+        "to": [
+          "Not only did he lie, he blamed me.",
+          "Not only did he lie, but he blamed me.",
+          "Not only did he lie, he also blamed me.",
+          "Not only did he lie, but he also blamed me."
+        ],
+        "rule": "base"
+      },
+      {
+        "task": "start",
+        "from": "I understood it only then.",
+        "about": "only then",
+        "to": [
+          "Only then did I understand it."
+        ],
+        "rule": "only"
+      }
+    ],
+    [
+      {
+        "task": "start",
+        "from": "You should under no circumstances sign it.",
+        "about": "under no circumstances",
+        "to": [
+          "Under no circumstances should you sign it."
+        ],
+        "rule": "neg"
+      },
+      {
+        "task": "start",
+        "from": "She rarely makes mistakes.",
+        "about": "rarely",
+        "to": [
+          "Rarely does she make mistakes."
+        ],
+        "rule": "base"
+      },
+      {
+        "task": "start",
+        "from": "We realized the truth only later.",
+        "about": "only later",
+        "to": [
+          "Only later did we realize the truth.",
+          "Only later did we realise the truth."
+        ],
+        "rule": "only"
+      }
+    ],
+    [
+      {
+        "task": "start",
+        "from": "I noticed the smoke only when I opened the door.",
+        "about": "only when I opened the door",
+        "to": [
+          "Only when I opened the door did I notice the smoke."
+        ],
+        "rule": "only"
+      },
+      {
+        "task": "start",
+        "from": "We have at no time asked for money.",
+        "about": "at no time",
+        "to": [
+          "At no time have we asked for money."
+        ],
+        "rule": "neg"
+      },
+      {
+        "task": "start",
+        "from": "He little knew what was coming.",
+        "about": "little",
+        "to": [
+          "Little did he know what was coming."
+        ],
+        "rule": "base"
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "Not only he was late, he forgot the tickets.",
+        "wrong": "he was",
+        "right": [
+          "was he"
+        ],
+        "rule": "neg"
+      },
+      {
+        "text": "Should you need anything, just ask.",
+        "rule": "should"
+      },
+      {
+        "text": "If had I seen you, I would have said hello.",
+        "wrong": "If had I",
+        "right": [
+          "Had I",
+          "If I had"
+        ],
+        "rule": "had"
+      },
+      {
+        "text": "Never I have heard such a silly excuse.",
+        "wrong": "I have",
+        "right": [
+          "have I"
+        ],
+        "rule": "neg"
+      }
+    ],
+    [
+      {
+        "text": "No sooner had she fallen asleep when the baby cried.",
+        "wrong": "when",
+        "right": [
+          "than"
+        ],
+        "rule": "sooner"
+      },
+      {
+        "text": "Should he calls, tell him I'm out.",
+        "wrong": "calls",
+        "right": [
+          "call"
+        ],
+        "rule": "should"
+      },
+      {
+        "text": "Only then did I realized how late it was.",
+        "wrong": "realized",
+        "right": [
+          "realize",
+          "realise"
+        ],
+        "rule": "base"
+      },
+      {
+        "text": "Were she here, she would laugh.",
+        "rule": "were"
+      }
+    ],
+    [
+      {
+        "text": "Hadn't I checked, we would have missed the flight.",
+        "wrong": "Hadn't I",
+        "right": [
+          "Had I not",
+          "If I hadn't",
+          "If I had not"
+        ],
+        "rule": "not"
+      },
+      {
+        "text": "Hardly had we sat down when the lights went out.",
+        "rule": "sooner"
+      },
+      {
+        "text": "Only when the music stopped we heard the rain.",
+        "wrong": "we heard",
+        "right": [
+          "did we hear"
+        ],
+        "rule": "only"
+      },
+      {
+        "text": "Under no circumstances you should leave the child alone.",
+        "wrong": "you should",
+        "right": [
+          "should you"
+        ],
+        "rule": "neg"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "A letter from the hotel",
+        "options": [
+          "should",
+          "not only",
+          "under no circumstances",
+          "had"
+        ],
+        "lines": [
+          {
+            "text": "Dear guests, _ do we offer breakfast, we also bring it to your room.",
+            "gaps": [
+              {
+                "answers": [
+                  "not only"
+                ],
+                "rule": "neg"
+              }
+            ]
+          },
+          {
+            "text": "_ you need an extra pillow, please call the front desk.",
+            "gaps": [
+              {
+                "answers": [
+                  "Should"
+                ],
+                "rule": "should"
+              }
+            ]
+          },
+          {
+            "text": "_ should the candles in the lobby be moved.",
+            "gaps": [
+              {
+                "answers": [
+                  "Under no circumstances"
+                ],
+                "rule": "neg"
+              }
+            ]
+          },
+          {
+            "text": "_ we known about the noise last night, we would have acted sooner. Please accept our apologies.",
+            "gaps": [
+              {
+                "answers": [
+                  "Had"
+                ],
+                "rule": "had"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "After the match",
+        "options": [
+          "had",
+          "did",
+          "have",
+          "than"
+        ],
+        "lines": [
+          {
+            "text": "— What a game! Never _ I shouted so much. — Me neither!",
+            "gaps": [
+              {
+                "answers": [
+                  "have",
+                  "had"
+                ],
+                "rule": "neg"
+              }
+            ]
+          },
+          {
+            "text": "— No sooner had we scored _ they scored too.",
+            "gaps": [
+              {
+                "answers": [
+                  "than"
+                ],
+                "rule": "sooner"
+              }
+            ]
+          },
+          {
+            "text": "— _ the goalkeeper been awake, we would have won. — Not once _ he move!",
+            "gaps": [
+              {
+                "answers": [
+                  "Had"
+                ],
+                "rule": "had"
+              },
+              {
+                "answers": [
+                  "did"
+                ],
+                "rule": "neg"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "How I met my boss",
+        "lines": [
+          {
+            "text": "I sat next to an old man on the train. Little _ who he was.",
+            "gaps": [
+              {
+                "verb": "I know",
+                "answers": [
+                  "did I know"
+                ],
+                "rule": "neg"
+              }
+            ]
+          },
+          {
+            "text": "Not only _ for two hours, we shared my sandwiches.",
+            "gaps": [
+              {
+                "verb": "we talked",
+                "answers": [
+                  "did we talk"
+                ],
+                "rule": "neg"
+              }
+            ]
+          },
+          {
+            "text": "Only when I walked into the interview _ him. He smiled and said, “Did you bring any sandwiches?”",
+            "gaps": [
+              {
+                "verb": "I recognized",
+                "answers": [
+                  "did I recognize",
+                  "did I recognise"
+                ],
+                "rule": "only"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The lost passport",
+        "options": [
+          "had",
+          "were",
+          "should",
+          "hardly",
+          "did"
+        ],
+        "lines": [
+          {
+            "text": "— _ had we reached the airport when I realized my passport was gone. — No!",
+            "gaps": [
+              {
+                "answers": [
+                  "Hardly"
+                ],
+                "rule": "sooner"
+              }
+            ]
+          },
+          {
+            "text": "— Only then _ I remember: it was in the copy machine at work.",
+            "gaps": [
+              {
+                "answers": [
+                  "did"
+                ],
+                "rule": "only"
+              }
+            ]
+          },
+          {
+            "text": "— _ you checked your bag at home, you would have noticed! — I know, I know.",
+            "gaps": [
+              {
+                "answers": [
+                  "Had"
+                ],
+                "rule": "had"
+              }
+            ]
+          },
+          {
+            "text": "— _ I you, I'd tie it around my neck.",
+            "gaps": [
+              {
+                "answers": [
+                  "Were"
+                ],
+                "rule": "were"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A speech at a farewell party",
+        "options": [
+          "not only",
+          "had",
+          "little",
+          "should",
+          "rarely"
+        ],
+        "lines": [
+          {
+            "text": "_ have I worked with a person like Anna. _ did she know every customer by name, she also knew their dogs.",
+            "gaps": [
+              {
+                "answers": [
+                  "Rarely"
+                ],
+                "rule": "neg"
+              },
+              {
+                "answers": [
+                  "Not only"
+                ],
+                "rule": "neg"
+              }
+            ]
+          },
+          {
+            "text": "_ did we suspect, on her first day, that she would stay for thirty years.",
+            "gaps": [
+              {
+                "answers": [
+                  "Little"
+                ],
+                "rule": "neg"
+              }
+            ]
+          },
+          {
+            "text": "_ she left earlier, this company would be a different place. Anna, _ you ever get bored, your chair is waiting.",
+            "gaps": [
+              {
+                "answers": [
+                  "Had"
+                ],
+                "rule": "had"
+              },
+              {
+                "answers": [
+                  "should"
+                ],
+                "rule": "should"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Two neighbors",
+        "options": [
+          "under no circumstances",
+          "had",
+          "no sooner",
+          "should",
+          "only"
+        ],
+        "lines": [
+          {
+            "text": "— _ had I planted the roses than your dog dug them up! — I'm so sorry. _ I seen him, I would have stopped him.",
+            "gaps": [
+              {
+                "answers": [
+                  "No sooner"
+                ],
+                "rule": "sooner"
+              },
+              {
+                "answers": [
+                  "Had"
+                ],
+                "rule": "had"
+              }
+            ]
+          },
+          {
+            "text": "— _ last week did I finally finish the new fence! — I'll pay for everything. And _ it happen again, tell me at once.",
+            "gaps": [
+              {
+                "answers": [
+                  "Only"
+                ],
+                "rule": "only"
+              },
+              {
+                "answers": [
+                  "should"
+                ],
+                "rule": "should"
+              }
+            ]
+          },
+          {
+            "text": "— _ will it happen again. I've bought a taller fence.",
+            "gaps": [
+              {
+                "answers": [
+                  "Under no circumstances"
+                ],
+                "rule": "neg"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

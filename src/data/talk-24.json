@@ -1,0 +1,240 @@
+[
+  {
+    "id": "6827",
+    "items": [
+      {
+        "english": "As far as I'm concerned",
+        "ukrainian": "щодо мене; як на мене (формальніше)",
+        "tip": "Вводить особисту думку.",
+        "meaning": "This is my personal opinion.",
+        "wrongMeanings": [
+          "I'm worried about the distance.",
+          "I've gone as far as I can."
+        ],
+        "choice": {
+          "situation": "Your friends can't decide on a place for dinner. You don't mind at all.",
+          "line": "Italian or Greek? What do you think?",
+          "reply": "As far as I'm concerned, both are fine.",
+          "wrongReplies": [
+            "In any case, it has to be Greek.",
+            "By and large, I can't stand Italian or Greek food."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Should we invite Jack?",
+            "reply": "As far as I'm concerned, he can come. Ask the others too."
+          },
+          {
+            "line": "Do you want to discuss it again?",
+            "reply": "No. As far as I'm concerned, the matter is closed.",
+            "ukrainian": "Ні. Як на мене, питання закрите."
+          },
+          {
+            "line": "Does it matter what people think?",
+            "reply": "Not as far as I'm concerned."
+          },
+          {
+            "line": "Who won the argument?",
+            "reply": "As far as I'm concerned, nobody did."
+          }
+        ]
+      },
+      {
+        "english": "In any case",
+        "ukrainian": "у будь-якому разі; усе одно",
+        "tip": "Що б там не було, головне не зміниться.",
+        "meaning": "Whatever happens or is true, this stays the same.",
+        "wrongMeanings": [
+          "In this suitcase.",
+          "In the first case only."
+        ],
+        "choice": {
+          "situation": "You don't know if Emma is coming to dinner. But you will cook enough food, whether she comes or not.",
+          "line": "Do you think Emma will come?",
+          "reply": "I don't know. In any case, there'll be enough food.",
+          "wrongReplies": [
+            "By and large, she's a good cook.",
+            "As far as I'm concerned, she can't come."
+          ]
+        },
+        "talks": [
+          {
+            "line": "What if the store is closed?",
+            "reply": "In any case, the walk will do us good."
+          },
+          {
+            "line": "I'm sorry I broke the vase.",
+            "reply": "Don't worry. I never liked it in any case.",
+            "ukrainian": "Не хвилюйся. Вона мені все одно ніколи не подобалася."
+          },
+          {
+            "line": "Should I take a taxi or the bus?",
+            "reply": "It's up to you. In any case, be there by six."
+          },
+          {
+            "line": "Maybe he forgot, maybe he lied.",
+            "reply": "In any case, he isn't here, so let's start."
+          }
+        ]
+      },
+      {
+        "english": "by and large",
+        "ukrainian": "загалом, у цілому",
+        "tip": "Є винятки, але загалом це так.",
+        "meaning": "In general, with a few exceptions.",
+        "wrongMeanings": [
+          "It's very big.",
+          "Little by little."
+        ],
+        "choice": {
+          "situation": "Your manager asks about the new schedule. Most people like it, a few don't.",
+          "line": "How do people feel about the new schedule?",
+          "reply": "By and large, they're happy with it.",
+          "wrongReplies": [
+            "In any case, nobody has seen it yet.",
+            "As far as I'm concerned, everybody hates it."
+          ]
+        },
+        "talks": [
+          {
+            "line": "How was the service?",
+            "reply": "By and large, it was good. One waiter was a bit rude."
+          },
+          {
+            "line": "Do you agree with the article?",
+            "reply": "By and large, yes.",
+            "ukrainian": "Загалом так."
+          },
+          {
+            "line": "Are your neighbors noisy?",
+            "reply": "No, by and large they're very quiet."
+          },
+          {
+            "line": "Did the kids behave?",
+            "reply": "By and large. They only broke one cup."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6828",
+    "items": [
+      {
+        "english": "for that matter",
+        "ukrainian": "якщо вже на те пішло; та й",
+        "tip": "Те саме стосується ще когось або чогось.",
+        "meaning": "This is also true of another person or thing.",
+        "wrongMeanings": [
+          "That's why it is important.",
+          "It doesn't matter."
+        ],
+        "choice": {
+          "situation": "Your friend says that Tom never helps in the kitchen. You have noticed that Jack doesn't help either.",
+          "line": "Tom never washes the dishes!",
+          "reply": "No, he doesn't. Nor does Jack, for that matter.",
+          "wrongReplies": [
+            "First and foremost, Tom is a great help in the kitchen.",
+            "In short, Tom washes them every day."
+          ]
+        },
+        "talks": [
+          {
+            "line": "I don't understand this painting.",
+            "reply": "I don't either. Nor does the guide, for that matter."
+          },
+          {
+            "line": "Did you like the hotel?",
+            "reply": "No. I didn't like the town either, for that matter.",
+            "ukrainian": "Ні. Та й місто мені теж не сподобалося."
+          },
+          {
+            "line": "You shouldn't talk to her like that.",
+            "reply": "You shouldn't either, for that matter."
+          },
+          {
+            "line": "Can he cook?",
+            "reply": "He can't even boil an egg. Or make tea, for that matter."
+          }
+        ]
+      },
+      {
+        "english": "First and foremost",
+        "ukrainian": "передусім, насамперед",
+        "tip": "Називаємо найважливіше.",
+        "meaning": "This is more important than anything else.",
+        "wrongMeanings": [
+          "This happened a long time ago.",
+          "I was the first to arrive."
+        ],
+        "choice": {
+          "situation": "A new teacher asks you what matters most with this class.",
+          "line": "What do I need to work with these kids?",
+          "reply": "First and foremost, patience.",
+          "wrongReplies": [
+            "In short, they're eight years old.",
+            "They don't like math. Or music, for that matter."
+          ]
+        },
+        "talks": [
+          {
+            "line": "What do you look for in an employee?",
+            "reply": "First and foremost, honesty."
+          },
+          {
+            "line": "Who would you like to thank?",
+            "reply": "First and foremost, my parents.",
+            "ukrainian": "Передусім моїх батьків."
+          },
+          {
+            "line": "Is it a detective story?",
+            "reply": "It's first and foremost a love story."
+          },
+          {
+            "line": "What should the city spend the money on?",
+            "reply": "First and foremost, schools."
+          }
+        ]
+      },
+      {
+        "english": "In short",
+        "ukrainian": "одним словом, коротко кажучи",
+        "tip": "Підсумок після пояснення.",
+        "meaning": "I'll say the main thing in a few words.",
+        "wrongMeanings": [
+          "I'm not very tall.",
+          "There isn't enough time."
+        ],
+        "choice": {
+          "situation": "You have described all the problems with the apartment: noise, damp walls, no heating. Now you sum up.",
+          "line": "So it's loud, damp and cold?",
+          "reply": "Exactly. In short, don't rent it.",
+          "wrongReplies": [
+            "First and foremost, it's quiet. You'll sleep well there.",
+            "It isn't loud. Or damp, for that matter."
+          ]
+        },
+        "talks": [
+          {
+            "line": "So the ferry was late, the hotel was full and it rained?",
+            "reply": "Yes. In short, it was a disaster."
+          },
+          {
+            "line": "What did the doctor say?",
+            "reply": "She talked for an hour. In short, I need more sleep.",
+            "ukrainian": "Вона говорила цілу годину. Одним словом, мені треба більше спати."
+          },
+          {
+            "line": "Did the meeting help?",
+            "reply": "We talked, we listened, we changed nothing. In short, no."
+          },
+          {
+            "line": "Tell me about your boss.",
+            "reply": "Smart, fair, never shouts. In short, I'm lucky."
+          }
+        ]
+      }
+    ]
+  }
+]

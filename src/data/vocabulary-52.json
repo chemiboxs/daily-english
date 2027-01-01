@@ -1,0 +1,562 @@
+[
+  {
+    "id": "7717",
+    "ukrainian": "відвертий",
+    "english": "candid",
+    "alternatives": [
+      "frank"
+    ],
+    "phrases": [
+      "Thank you for being so candid.",
+      "She gave a candid interview about her illness.",
+      "Can I be candid with you?",
+      "We had a candid talk about money.",
+      "His candid answer surprised everyone.",
+      "I'd like your candid opinion."
+    ]
+  },
+  {
+    "id": "7718",
+    "ukrainian": "тактовний",
+    "english": "tactful",
+    "alternatives": [
+      "diplomatic"
+    ],
+    "phrases": [
+      "He was too tactful to mention the stain.",
+      "There's no tactful way to say this.",
+      "She's always tactful with nervous students.",
+      "That wasn't a very tactful question.",
+      "Try to be tactful when you give feedback.",
+      "A tactful silence followed."
+    ]
+  },
+  {
+    "id": "7719",
+    "ukrainian": "універсальний, придатний для різного (про річ); різнобічний (про людину)",
+    "english": "versatile",
+    "phrases": [
+      "Eggs are a versatile ingredient.",
+      "She's a versatile actress: comedy, drama, musicals.",
+      "This jacket is really versatile.",
+      "We need a versatile player for this team.",
+      "It's a small but versatile tool.",
+      "He's one of our most versatile designers."
+    ]
+  },
+  {
+    "id": "7720",
+    "ukrainian": "цинічний",
+    "english": "cynical",
+    "phrases": [
+      "I'm a bit cynical about politicians' promises.",
+      "That's a very cynical view of people.",
+      "Years in the job made him cynical.",
+      "It was a cynical attempt to win votes.",
+      "Don't be so cynical. Some people just like to help.",
+      "She's funny, but a little cynical."
+    ]
+  },
+  {
+    "id": "7721",
+    "ukrainian": "стривожений, сповнений побоювань (через те, що попереду)",
+    "english": "apprehensive",
+    "alternatives": [
+      "anxious"
+    ],
+    "phrases": [
+      "I'm apprehensive about the operation.",
+      "She felt apprehensive before her first flight.",
+      "He gave me an apprehensive look.",
+      "Parents are often apprehensive about a new school.",
+      "We were apprehensive but excited.",
+      "There's no need to be apprehensive."
+    ]
+  },
+  {
+    "id": "7722",
+    "ukrainian": "лицемірний",
+    "english": "hypocritical",
+    "phrases": [
+      "It's hypocritical to preach what you don't practice.",
+      "I'd be hypocritical if I told you to sleep more.",
+      "Their hypocritical speeches made me angry.",
+      "Isn't that a bit hypocritical?",
+      "He called the decision hypocritical.",
+      "It felt hypocritical to smile and say nothing."
+    ]
+  },
+  {
+    "id": "7723",
+    "ukrainian": "гідність",
+    "english": "dignity",
+    "phrases": [
+      "Everyone deserves to be treated with dignity.",
+      "She lost the election with dignity.",
+      "He kept his dignity in a difficult situation.",
+      "Patients need privacy and dignity.",
+      "It was beneath her dignity to argue.",
+      "The old lady spoke with quiet dignity."
+    ]
+  },
+  {
+    "id": "7724",
+    "ukrainian": "добрий контакт, порозуміння (з кимось)",
+    "english": "rapport",
+    "phrases": [
+      "She has a great rapport with her students.",
+      "It takes time to build rapport.",
+      "The two actors had instant rapport.",
+      "A good doctor develops a rapport with patients.",
+      "There was no rapport between the host and the guest.",
+      "Small talk helps you build rapport with clients."
+    ]
+  },
+  {
+    "id": "7725",
+    "ukrainian": "порядність, вірність своїм принципам",
+    "english": "integrity",
+    "phrases": [
+      "She's a person of great integrity.",
+      "Nobody doubts his integrity.",
+      "It takes integrity to admit a mistake.",
+      "A journalist without integrity is just a gossip.",
+      "He resigned to protect his integrity.",
+      "We hire for skill, but also for integrity."
+    ]
+  },
+  {
+    "id": "7726",
+    "ukrainian": "який неохоче щось робить",
+    "english": "reluctant",
+    "alternatives": [
+      "unwilling"
+    ],
+    "phrases": [
+      "She was reluctant to talk about her past.",
+      "He's reluctant to ask for help.",
+      "I was reluctant to leave such a warm bed.",
+      "They gave their reluctant agreement.",
+      "Many people are reluctant to change their habits.",
+      "Why are you so reluctant to tell me?"
+    ]
+  },
+  {
+    "id": "7727",
+    "ukrainian": "співчуття до того, хто страждає (з бажанням допомогти)",
+    "english": "compassion",
+    "phrases": [
+      "The nurse treated every patient with compassion.",
+      "He showed no compassion for the losers.",
+      "It takes compassion to forgive.",
+      "Her letter was full of compassion.",
+      "A leader needs compassion as well as strength.",
+      "We help them out of compassion, not duty."
+    ]
+  },
+  {
+    "id": "7728",
+    "ukrainian": "вразливий, незахищений (перед небезпекою)",
+    "english": "vulnerable",
+    "phrases": [
+      "Young birds are vulnerable to attack.",
+      "I felt vulnerable without my phone.",
+      "The program helps the most vulnerable people in the city.",
+      "Old computers are vulnerable to viruses.",
+      "It's hard to be open and vulnerable with strangers.",
+      "The coast is vulnerable to storms."
+    ]
+  },
+  {
+    "id": "7729",
+    "ukrainian": "совість, сумління",
+    "english": "conscience",
+    "phrases": [
+      "My conscience is clear.",
+      "He has a guilty conscience about the lie.",
+      "Let your conscience be your guide.",
+      "It's on my conscience that I never thanked her.",
+      "She couldn't do it with a clear conscience.",
+      "A bad conscience kept him awake."
+    ]
+  },
+  {
+    "id": "7730",
+    "ukrainian": "горе, скорбота",
+    "english": "grief",
+    "alternatives": [
+      "sorrow"
+    ],
+    "phrases": [
+      "She hid her grief from the children.",
+      "Everyone deals with grief in their own way.",
+      "He was overcome with grief when his dog died.",
+      "Time helps, but grief never fully goes away.",
+      "The song is about love and grief.",
+      "They shared their grief with close friends."
+    ]
+  },
+  {
+    "id": "7731",
+    "ukrainian": "лють, шаленство",
+    "english": "rage",
+    "alternatives": [
+      "fury"
+    ],
+    "phrases": [
+      "His face turned red with rage.",
+      "She slammed the door in a rage.",
+      "He was shaking with rage.",
+      "Road rage is a real danger.",
+      "The decision filled me with rage.",
+      "In a fit of rage, he tore up the letter."
+    ]
+  },
+  {
+    "id": "7732",
+    "ukrainian": "страждання, мука; злидні",
+    "english": "misery",
+    "alternatives": [
+      "suffering"
+    ],
+    "phrases": [
+      "The drought brought misery to the farmers.",
+      "This toothache is pure misery.",
+      "She put him out of his misery and told him the result.",
+      "The novel describes the misery of the poor.",
+      "Rush hour is an hour of misery.",
+      "The long winter brought them nothing but misery."
+    ]
+  },
+  {
+    "id": "7733",
+    "ukrainian": "его, самолюбство",
+    "english": "ego",
+    "phrases": [
+      "The criticism hurt his ego.",
+      "He has an enormous ego.",
+      "The award was a boost to her ego.",
+      "There's no room for big egos on this team.",
+      "Leave your ego at the door.",
+      "Losing to his little sister was a blow to his ego."
+    ]
+  },
+  {
+    "id": "7734",
+    "ukrainian": "супутник, компаньйон (людина чи тварина, яка поруч)",
+    "english": "companion",
+    "phrases": [
+      "The dog is her constant companion.",
+      "He was a pleasant traveling companion.",
+      "A good book is the best companion on a long flight.",
+      "She's looking for a companion for the trip.",
+      "The old man needs a companion, not a nurse.",
+      "My walking companion knows every path here."
+    ]
+  },
+  {
+    "id": "7735",
+    "ukrainian": "ворожий, неприязний",
+    "english": "hostile",
+    "alternatives": [
+      "unfriendly"
+    ],
+    "phrases": [
+      "The crowd was hostile to the speaker.",
+      "She gave me a hostile look.",
+      "They had to work in a hostile atmosphere.",
+      "Why are you so hostile to new ideas?",
+      "The interview began in a hostile tone.",
+      "The locals weren't hostile, just shy."
+    ]
+  },
+  {
+    "id": "7736",
+    "ukrainian": "різкий, жорсткий, суворий (про слова, зиму)",
+    "english": "harsh",
+    "alternatives": [
+      "severe"
+    ],
+    "phrases": [
+      "The review was harsh but fair.",
+      "They survived a harsh winter.",
+      "Don't be so harsh on yourself.",
+      "The light in this office is too harsh.",
+      "It's a harsh lesson, but a useful one.",
+      "His words sounded harsh, and he knew it."
+    ]
+  },
+  {
+    "id": "7737",
+    "ukrainian": "обачний, що уникає ризику",
+    "english": "cautious",
+    "alternatives": [
+      "wary"
+    ],
+    "phrases": [
+      "She's a cautious driver.",
+      "The doctors are cautious about the new drug.",
+      "Be cautious about giving out your number.",
+      "He gave a cautious smile.",
+      "Investors have become more cautious.",
+      "It was a cautious first step."
+    ]
+  },
+  {
+    "id": "7738",
+    "ukrainian": "пасивний",
+    "english": "passive",
+    "phrases": [
+      "Don't be passive: ask questions.",
+      "Watching TV is a passive way to spend an evening.",
+      "He played a passive role in the talks.",
+      "The students were too passive to argue.",
+      "Listening should never be passive.",
+      "She's tired of her passive life."
+    ]
+  },
+  {
+    "id": "7739",
+    "ukrainian": "турботливий, чуйний; вдумливий, замислений",
+    "english": "thoughtful",
+    "phrases": [
+      "It was thoughtful of you to call.",
+      "She gave me a thoughtful gift.",
+      "He looked thoughtful and said nothing.",
+      "That's a very thoughtful answer.",
+      "What a thoughtful neighbor you have!",
+      "Thank you for your thoughtful letter."
+    ]
+  },
+  {
+    "id": "7740",
+    "ukrainian": "одержимість, нав'язлива ідея",
+    "english": "obsession",
+    "phrases": [
+      "Cleaning has become an obsession for her.",
+      "His obsession with cars began early.",
+      "Football is a national obsession here.",
+      "It started as a hobby and ended as an obsession.",
+      "I don't understand this obsession with fame.",
+      "She turned her obsession with maps into a job."
+    ]
+  },
+  {
+    "id": "7741",
+    "ukrainian": "чіплятися, міцно триматися (за когось, щось); прилипати",
+    "english": "cling",
+    "phrases": [
+      "The little boy tried to cling to his mother.",
+      "They still cling to the old traditions.",
+      "Wet clothes cling to your body.",
+      "Don't cling to the past.",
+      "Some leaders cling to power for decades.",
+      "We cling to the hope that she'll return."
+    ]
+  },
+  {
+    "id": "7742",
+    "ukrainian": "витримати, витерпіти (важке); жити довго, не зникати (формально)",
+    "english": "endure",
+    "phrases": [
+      "They had to endure a long, cold night.",
+      "I can't endure another meeting like that.",
+      "She endured the pain without a word.",
+      "The team endured ten defeats in a row.",
+      "Great music will endure.",
+      "How did you endure his jokes for a week?"
+    ]
+  },
+  {
+    "id": "7743",
+    "ukrainian": "терпимо ставитися, допускати; витримувати (шум, холод; формально)",
+    "english": "tolerate",
+    "phrases": [
+      "I won't tolerate this kind of behavior.",
+      "She can't tolerate noise when she works.",
+      "Some plants tolerate cold very well.",
+      "He learned to tolerate his roommate's music.",
+      "The school doesn't tolerate bullying.",
+      "How do you tolerate this heat?"
+    ]
+  },
+  {
+    "id": "7744",
+    "ukrainian": "заспокоїти, розвіяти тривогу",
+    "english": "reassure",
+    "phrases": [
+      "The doctor tried to reassure the worried parents.",
+      "Let me reassure you: nobody will lose their job.",
+      "He called to reassure her that he was safe.",
+      "Nothing could reassure the nervous passengers.",
+      "The manager wanted to reassure the customers.",
+      "A smile can reassure a frightened child."
+    ]
+  },
+  {
+    "id": "7745",
+    "ukrainian": "зрадити; видати (почуття, таємницю)",
+    "english": "betray",
+    "phrases": [
+      "I would never betray a friend.",
+      "His voice didn't betray any fear.",
+      "She felt betrayed when she read the message.",
+      "You betrayed my trust.",
+      "Her red eyes betrayed her real feelings.",
+      "He betrayed a secret to the newspapers."
+    ]
+  },
+  {
+    "id": "7746",
+    "ukrainian": "провокувати, спричиняти (реакцію)",
+    "english": "provoke",
+    "phrases": [
+      "Don't provoke the dog.",
+      "The article provoked a heated debate.",
+      "He was trying to provoke me, but I stayed calm.",
+      "The decision will provoke anger.",
+      "Her question provoked laughter.",
+      "The film is meant to provoke discussion."
+    ]
+  },
+  {
+    "id": "7747",
+    "ukrainian": "вихвалятися (словами)",
+    "english": "boast",
+    "alternatives": [
+      "brag"
+    ],
+    "phrases": [
+      "He likes to boast about his salary.",
+      "I don't want to boast, but I won twice.",
+      "She never boasts about her success.",
+      "It's nothing to boast about.",
+      "Stop boasting and show us!",
+      "He boasted that he could run a marathon."
+    ]
+  },
+  {
+    "id": "7748",
+    "ukrainian": "потурати; дозволяти собі (приємність, слабкість)",
+    "english": "indulge",
+    "phrases": [
+      "On Sundays I indulge in a long breakfast.",
+      "Grandparents love to indulge their grandchildren.",
+      "Let's indulge ourselves and order dessert.",
+      "He rarely indulges in gossip.",
+      "She indulged her passion for travel.",
+      "Don't indulge him every time he cries."
+    ]
+  },
+  {
+    "id": "7749",
+    "ukrainian": "нехтувати, занедбувати; занедбаність",
+    "english": "neglect",
+    "phrases": [
+      "Don't neglect your health.",
+      "The garden suffered from years of neglect.",
+      "He neglected his friends when he was writing the book.",
+      "She never neglects her duties.",
+      "The old theater fell apart because of neglect.",
+      "Parents shouldn't neglect their own needs."
+    ]
+  },
+  {
+    "id": "7750",
+    "ukrainian": "надто сильний, приголомшливий; переважний (про більшість)",
+    "english": "overwhelming",
+    "phrases": [
+      "The support from our neighbors was overwhelming.",
+      "I felt an overwhelming desire to laugh.",
+      "An overwhelming majority voted yes.",
+      "The first week at a new job can be overwhelming.",
+      "The evidence against him is overwhelming.",
+      "There was an overwhelming smell of paint."
+    ]
+  },
+  {
+    "id": "7751",
+    "ukrainian": "своєрідний, трохи дивний (формально)",
+    "english": "peculiar",
+    "alternatives": [
+      "odd"
+    ],
+    "phrases": [
+      "This milk has a peculiar taste.",
+      "He has a peculiar way of walking.",
+      "It's peculiar that nobody called.",
+      "She gave me a peculiar look.",
+      "There was something peculiar about the letter.",
+      "The old house has a peculiar smell."
+    ]
+  },
+  {
+    "id": "7752",
+    "ukrainian": "химерний, вкрай дивний",
+    "english": "bizarre",
+    "phrases": [
+      "I had a bizarre dream last night.",
+      "The story gets more and more bizarre.",
+      "What a bizarre coincidence!",
+      "He was wearing a bizarre costume.",
+      "It's bizarre to see snow in May.",
+      "Her behavior was bizarre even for an artist."
+    ]
+  },
+  {
+    "id": "7753",
+    "ukrainian": "уміння мовчати, делікатність; власний розсуд",
+    "english": "discretion",
+    "phrases": [
+      "You can rely on my discretion.",
+      "Tips are at your discretion.",
+      "This job calls for discretion.",
+      "The matter was handled with great discretion.",
+      "The judge has discretion in such cases.",
+      "Her discretion is why people tell her secrets."
+    ]
+  },
+  {
+    "id": "7754",
+    "ukrainian": "зневага, презирство",
+    "english": "contempt",
+    "alternatives": [
+      "scorn",
+      "disdain"
+    ],
+    "phrases": [
+      "He looked at us with contempt.",
+      "She has nothing but contempt for liars.",
+      "His contempt for the rules got him fired.",
+      "There was contempt in her voice.",
+      "They treated the workers with contempt.",
+      "I feel pity for him, not contempt."
+    ]
+  },
+  {
+    "id": "7755",
+    "ukrainian": "спокушати (чимось смачним, вигідним)",
+    "english": "tempt",
+    "phrases": [
+      "Can I tempt you with a piece of cake?",
+      "Low prices tempt people to buy too much.",
+      "Nothing could tempt her back to the city.",
+      "Don't tempt me: I'm on a diet.",
+      "The smell of bread tempted us into the bakery.",
+      "They tried to tempt him with a higher salary."
+    ]
+  },
+  {
+    "id": "7756",
+    "ukrainian": "провина, почуття провини",
+    "english": "guilt",
+    "phrases": [
+      "She felt no guilt about taking a day off.",
+      "There's no proof of his guilt.",
+      "He sent flowers out of guilt.",
+      "Guilt kept me awake all night.",
+      "The jury was sure of his guilt.",
+      "Parents often feel guilt about working too much."
+    ]
+  }
+]

@@ -1,0 +1,952 @@
+{
+  "id": "report-proposal",
+  "title": "Reports and proposals – I recommend that he be",
+  "group": "Writing and speaking",
+  "example": "We recommend that the meeting be moved to Monday.",
+  "keywords": "report proposal recommend suggest that subjunctive essential formal writing findings aim звіт пропозиція рекомендувати умовний спосіб",
+  "badge": [
+    "aim",
+    "findings"
+  ],
+  "explanation": {
+    "gist": "A report says what you found. A proposal says what should be done. Both have short parts with headings, and both end with clear recommendations.",
+    "same": {
+      "ukrainian": "Ми рекомендуємо, щоб він був присутній.",
+      "english": "We recommend that he {be} present."
+    },
+    "path": [
+      {
+        "when": "Why I am writing",
+        "word": "The aim of this report is to…",
+        "example": "The aim of this report is to compare two sites."
+      },
+      {
+        "when": "What I found",
+        "word": "The majority of…, It was found that…",
+        "example": "The majority of visitors were satisfied."
+      },
+      {
+        "when": "What should be done",
+        "word": "I recommend that…",
+        "example": "I recommend that the café open earlier."
+      },
+      {
+        "when": "What it would bring",
+        "word": "This would allow…, As a result…",
+        "example": "This would allow staff to start earlier."
+      }
+    ],
+    "uses": [
+      {
+        "title": "After “recommend that”, “suggest that”, “insist that”: the base form",
+        "examples": [
+          "I suggest that she see a lawyer.",
+          "They insisted that he pay at once."
+        ]
+      },
+      {
+        "title": "After “it is essential that”, “it is important that”",
+        "examples": [
+          "It is essential that everyone be on time."
+        ]
+      },
+      {
+        "title": "“Not” stands before the verb",
+        "examples": [
+          "We recommend that the fee not be raised."
+        ]
+      },
+      {
+        "title": "The softer way: should",
+        "examples": [
+          "We suggest that he should wait."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "Why “he be” and not “he is”?",
+        "text": "The form says what ought to happen, not what happens. It never takes -s and never changes with the tense."
+      },
+      {
+        "title": "American and British",
+        "text": "Americans nearly always use the base form here. The British often say “that he should be”, and also “that he is”. Here we practice the American form."
+      },
+      {
+        "title": "A fact is different",
+        "text": "“The data suggest that the plan works”: here “suggest” means “show”, so the verb is normal."
+      },
+      {
+        "title": "Report or proposal?",
+        "text": "A report looks back or at the present. A proposal looks ahead and wants to persuade."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I recommend that he goes there.",
+        "right": "I recommend that he go there.",
+        "why": "After “recommend that” comes the base form."
+      },
+      {
+        "wrong": "I suggest you to take a taxi.",
+        "right": "I suggest that you take a taxi.",
+        "why": "“Suggest” never takes a person and “to”."
+      },
+      {
+        "wrong": "It is essential that the door is locked at night.",
+        "right": "It is essential that the door be locked at night.",
+        "why": "It must happen, so careful writers use “be”."
+      }
+    ],
+    "links": [
+      {
+        "topic": "reporting-verbs",
+        "text": "Offer, admit, warn"
+      },
+      {
+        "topic": "formal-informal",
+        "text": "Formal or friendly?"
+      },
+      {
+        "topic": "careful-claims",
+        "text": "Careful opinions"
+      }
+    ]
+  },
+  "rules": {
+    "base": "After “recommend that”, “insist that” and “it is essential that” the verb is in the base form, for “he” and “she” too.",
+    "be": "The base form of “am, is, are” is “be”.",
+    "not": "“Not” stands before the base form, without “do”.",
+    "sug": "“Suggest” takes “that” or -ing, never a person and “to”.",
+    "fact": "Here the verb gives a fact, so the normal form is right.",
+    "aim": "The first lines say what the text is for.",
+    "find": "In the middle stand facts and numbers, without “I think”: the majority of guests, most guests.",
+    "rec": "The end says clearly what should be done.",
+    "tone": "A report is neutral: no short forms, no exclamation marks, no emotions."
+  },
+  "sort": [
+    {
+      "title": "Which part of the report?",
+      "baskets": [
+        "The findings",
+        "The recommendations"
+      ],
+      "hints": [
+        "What is true now.",
+        "What should be done."
+      ],
+      "items": [
+        {
+          "text": "Two thirds of the staff arrive by car.",
+          "basket": 0
+        },
+        {
+          "text": "The parking lot is full by eight.",
+          "basket": 0
+        },
+        {
+          "text": "Only a few people were aware of the bus.",
+          "basket": 0
+        },
+        {
+          "text": "Most complaints concerned the noise.",
+          "basket": 0
+        },
+        {
+          "text": "It is suggested that a second bus be added.",
+          "basket": 1
+        },
+        {
+          "text": "We recommend that the lot be extended.",
+          "basket": 1
+        },
+        {
+          "text": "The firm should advertise the service.",
+          "basket": 1
+        },
+        {
+          "text": "A quiet room should be provided.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "A wish or a fact?",
+      "baskets": [
+        "What should happen",
+        "What is true"
+      ],
+      "hints": [
+        "The base form: he be, she go.",
+        "The normal form: he is, she goes."
+      ],
+      "items": [
+        {
+          "text": "I insist that he apologize.",
+          "basket": 0
+        },
+        {
+          "text": "We ask that nobody be late.",
+          "basket": 0
+        },
+        {
+          "text": "It is vital that she know the truth.",
+          "basket": 0
+        },
+        {
+          "text": "He suggested that Tom leave early.",
+          "basket": 0
+        },
+        {
+          "text": "The numbers suggest that sales are growing.",
+          "basket": 1
+        },
+        {
+          "text": "She insists that she has never met him.",
+          "basket": 1
+        },
+        {
+          "text": "It is clear that he knows the truth.",
+          "basket": 1
+        },
+        {
+          "text": "The report shows that Tom leaves early.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Does it belong in a report?",
+      "baskets": [
+        "Yes",
+        "No"
+      ],
+      "hints": [
+        "Neutral, exact, polite.",
+        "Too emotional or too friendly."
+      ],
+      "items": [
+        {
+          "text": "The survey was completed by 140 residents.",
+          "basket": 0
+        },
+        {
+          "text": "Overall, the response was positive.",
+          "basket": 0
+        },
+        {
+          "text": "It is recommended that the trial be extended.",
+          "basket": 0
+        },
+        {
+          "text": "A minority expressed concerns about the cost.",
+          "basket": 0
+        },
+        {
+          "text": "Honestly, the food was a nightmare!",
+          "basket": 1
+        },
+        {
+          "text": "Loads of people filled it in.",
+          "basket": 1
+        },
+        {
+          "text": "You guys really need a new printer.",
+          "basket": 1
+        },
+        {
+          "text": "I was totally shocked at the price.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "I recommend that she _ a specialist.",
+        "answer": "see",
+        "rule": "base",
+        "wrong": [
+          {
+            "text": "seeing",
+            "rule": "base"
+          },
+          {
+            "text": "saw",
+            "rule": "base"
+          },
+          {
+            "text": "to see",
+            "rule": "base"
+          }
+        ]
+      },
+      {
+        "text": "It is essential that every child _ safe.",
+        "answer": "be",
+        "rule": "be",
+        "wrong": [
+          {
+            "text": "will be",
+            "rule": "be"
+          },
+          {
+            "text": "being",
+            "rule": "be"
+          },
+          {
+            "text": "to be",
+            "rule": "be"
+          }
+        ]
+      },
+      {
+        "text": "_ to compare the two offers.",
+        "answer": "The aim of this report is",
+        "rule": "aim",
+        "wrong": [
+          {
+            "text": "The aim of this report are",
+            "rule": "aim"
+          },
+          {
+            "text": "The aim from this report is",
+            "rule": "aim"
+          },
+          {
+            "text": "The aim of this report it is",
+            "rule": "aim"
+          }
+        ]
+      },
+      {
+        "text": "He suggested _ a later train.",
+        "answer": "taking",
+        "rule": "sug",
+        "wrong": [
+          {
+            "text": "to take",
+            "rule": "sug"
+          },
+          {
+            "text": "me to take",
+            "rule": "sug"
+          },
+          {
+            "text": "take",
+            "rule": "sug"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "We recommend that the fee _ raised.",
+        "answer": "not be",
+        "rule": "not",
+        "wrong": [
+          {
+            "text": "don't be",
+            "rule": "not"
+          },
+          {
+            "text": "not is",
+            "rule": "not"
+          },
+          {
+            "text": "isn't be",
+            "rule": "not"
+          }
+        ]
+      },
+      {
+        "text": "The figures suggest that the campaign _.",
+        "answer": "has worked",
+        "rule": "fact",
+        "wrong": [
+          {
+            "text": "have worked",
+            "rule": "fact"
+          },
+          {
+            "text": "to work",
+            "rule": "fact"
+          },
+          {
+            "text": "working",
+            "rule": "fact"
+          }
+        ]
+      },
+      {
+        "text": "_ rated the service as good.",
+        "answer": "The majority of guests",
+        "rule": "find",
+        "wrong": [
+          {
+            "text": "The most of guests",
+            "rule": "find"
+          },
+          {
+            "text": "The majority from guests",
+            "rule": "find"
+          },
+          {
+            "text": "Most of guests",
+            "rule": "find"
+          }
+        ]
+      },
+      {
+        "text": "She insisted that he _ for the damage immediately.",
+        "answer": "pay",
+        "rule": "base",
+        "wrong": [
+          {
+            "text": "to pay",
+            "rule": "base"
+          },
+          {
+            "text": "paying",
+            "rule": "base"
+          },
+          {
+            "text": "pays for",
+            "rule": "base"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "They demanded that the minister _.",
+        "answer": "resign",
+        "rule": "base",
+        "wrong": [
+          {
+            "text": "to resign",
+            "rule": "base"
+          },
+          {
+            "text": "resigning",
+            "rule": "base"
+          },
+          {
+            "text": "would resigned",
+            "rule": "base"
+          }
+        ]
+      },
+      {
+        "text": "Which sentence can close a proposal? _",
+        "answer": "I therefore recommend that the program be continued.",
+        "rule": "rec",
+        "wrong": [
+          {
+            "text": "The aim of this proposal is to describe the program.",
+            "rule": "rec"
+          },
+          {
+            "text": "The program began in 2019.",
+            "rule": "rec"
+          },
+          {
+            "text": "At present 40 people take part in the program.",
+            "rule": "rec"
+          }
+        ]
+      },
+      {
+        "text": "It is important that the results _ published before May.",
+        "answer": "not be",
+        "rule": "not",
+        "wrong": [
+          {
+            "text": "be not",
+            "rule": "not"
+          },
+          {
+            "text": "don't be",
+            "rule": "not"
+          },
+          {
+            "text": "not being",
+            "rule": "not"
+          }
+        ]
+      },
+      {
+        "text": "Which sentence is neutral enough for a report? _",
+        "answer": "Several participants criticized the schedule.",
+        "rule": "tone",
+        "wrong": [
+          {
+            "text": "The schedule was a complete joke!",
+            "rule": "tone"
+          },
+          {
+            "text": "I hated the schedule.",
+            "rule": "tone"
+          },
+          {
+            "text": "Who on earth made this schedule?",
+            "rule": "tone"
+          }
+        ]
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "I suggest you to call the office.",
+        "wrong": "you to call",
+        "right": [
+          "you call",
+          "that you call",
+          "calling",
+          "that you should call",
+          "you should call"
+        ],
+        "rule": "sug"
+      },
+      {
+        "text": "The doctor recommended that he stays in bed.",
+        "wrong": "stays",
+        "right": [
+          "stay",
+          "should stay"
+        ],
+        "rule": "base"
+      },
+      {
+        "text": "It is vital that the patient be kept warm.",
+        "rule": "be"
+      },
+      {
+        "text": "We recommend that the road is closed at night.",
+        "wrong": "is",
+        "right": [
+          "be",
+          "should be"
+        ],
+        "rule": "be"
+      }
+    ],
+    [
+      {
+        "text": "I propose that the fee doesn't rise.",
+        "wrong": "doesn't rise",
+        "right": [
+          "not rise",
+          "should not rise"
+        ],
+        "rule": "not"
+      },
+      {
+        "text": "She insisted that her brother come too.",
+        "rule": "base"
+      },
+      {
+        "text": "The results suggest that the method is safe.",
+        "rule": "fact"
+      },
+      {
+        "text": "The manager suggested to hire two more people.",
+        "wrong": "to hire",
+        "right": [
+          "hiring",
+          "that they hire",
+          "that we hire",
+          "they hire",
+          "we hire"
+        ],
+        "rule": "sug"
+      }
+    ],
+    [
+      {
+        "text": "It is crucial that he doesn't be told yet.",
+        "wrong": "doesn't be",
+        "right": [
+          "not be",
+          "should not be",
+          "shouldn't be"
+        ],
+        "rule": "not"
+      },
+      {
+        "text": "The committee asked that the vote was repeated.",
+        "wrong": "was",
+        "right": [
+          "be",
+          "should be"
+        ],
+        "rule": "be"
+      },
+      {
+        "text": "He insists that he was at home that night.",
+        "rule": "fact"
+      },
+      {
+        "text": "They demanded that she hands over the keys.",
+        "wrong": "hands",
+        "right": [
+          "hand",
+          "should hand"
+        ],
+        "rule": "base"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "A new coffee machine",
+        "options": [
+          "aim",
+          "majority",
+          "in favor of",
+          "recommend",
+          "be"
+        ],
+        "lines": [
+          {
+            "text": "The _ of this report is to look at the coffee corner on the second floor.",
+            "gaps": [
+              {
+                "answers": [
+                  "aim"
+                ],
+                "rule": "aim"
+              }
+            ]
+          },
+          {
+            "text": "The _ of staff use it every day, but the machine breaks down twice a week.",
+            "gaps": [
+              {
+                "answers": [
+                  "majority"
+                ],
+                "rule": "find"
+              }
+            ]
+          },
+          {
+            "text": "Several people were _ buying a better one.",
+            "gaps": [
+              {
+                "answers": [
+                  "in favor of"
+                ],
+                "rule": "find"
+              }
+            ]
+          },
+          {
+            "text": "I _ that the old machine _ replaced before winter.",
+            "gaps": [
+              {
+                "answers": [
+                  "recommend"
+                ],
+                "rule": "rec"
+              },
+              {
+                "answers": [
+                  "be"
+                ],
+                "rule": "be"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Two partners, one proposal",
+        "options": [
+          "open",
+          "opens",
+          "be",
+          "is"
+        ],
+        "lines": [
+          {
+            "text": "— Let's write: “We suggest that the café _ at seven.” — Don't you mean “_”? — No. That's a fact. This is a wish.",
+            "gaps": [
+              {
+                "answers": [
+                  "open"
+                ],
+                "rule": "base"
+              },
+              {
+                "answers": [
+                  "opens"
+                ],
+                "rule": "fact"
+              }
+            ]
+          },
+          {
+            "text": "— OK. “It is essential that the food _ fresh.” — Good. And this: “At present the kitchen _ too small.”",
+            "gaps": [
+              {
+                "answers": [
+                  "be"
+                ],
+                "rule": "be"
+              },
+              {
+                "answers": [
+                  "is"
+                ],
+                "rule": "fact"
+              }
+            ]
+          },
+          {
+            "text": "— Now that one is a fact, sadly.",
+            "gaps": []
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "What the doctor said",
+        "lines": [
+          {
+            "text": "— What did she say? — She recommended that I _ a week off.",
+            "gaps": [
+              {
+                "verb": "take",
+                "answers": [
+                  "take",
+                  "should take"
+                ],
+                "rule": "base"
+              }
+            ]
+          },
+          {
+            "text": "— And? — She insisted that I _ my email.",
+            "gaps": [
+              {
+                "verb": "not check",
+                "answers": [
+                  "not check",
+                  "should not check",
+                  "shouldn't check"
+                ],
+                "rule": "not"
+              }
+            ]
+          },
+          {
+            "text": "— Good! — She also suggested that my phone _ kept in another room at night.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "be",
+                  "should be"
+                ],
+                "rule": "be"
+              }
+            ]
+          },
+          {
+            "text": "— I suggest that you _ to her.",
+            "gaps": [
+              {
+                "verb": "listen",
+                "answers": [
+                  "listen",
+                  "should listen"
+                ],
+                "rule": "base"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The library",
+        "lines": [
+          {
+            "text": "This proposal looks at how the library could attract young readers. At present it _ at five, when many of them are still at school.",
+            "gaps": [
+              {
+                "verb": "close",
+                "answers": [
+                  "closes"
+                ],
+                "rule": "fact"
+              }
+            ]
+          },
+          {
+            "text": "We recommend that it _ open until eight twice a week.",
+            "gaps": [
+              {
+                "verb": "stay",
+                "answers": [
+                  "stay",
+                  "should stay"
+                ],
+                "rule": "base"
+              }
+            ]
+          },
+          {
+            "text": "It is also important that the reading room _ good Wi-Fi, and that students _ charged for it.",
+            "gaps": [
+              {
+                "verb": "have",
+                "answers": [
+                  "have",
+                  "should have"
+                ],
+                "rule": "base"
+              },
+              {
+                "verb": "not be",
+                "answers": [
+                  "not be",
+                  "should not be"
+                ],
+                "rule": "not"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Minutes of a meeting",
+        "lines": [
+          {
+            "text": "The chair asked that everyone _ brief.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "be",
+                  "should be"
+                ],
+                "rule": "be"
+              }
+            ]
+          },
+          {
+            "text": "Mr. Brown reported that the roof still _.",
+            "gaps": [
+              {
+                "verb": "leak",
+                "answers": [
+                  "leaks",
+                  "leaked",
+                  "was leaking",
+                  "is leaking"
+                ],
+                "rule": "fact"
+              }
+            ]
+          },
+          {
+            "text": "Ms. Harris proposed that the work _ before the fall rains.",
+            "gaps": [
+              {
+                "verb": "begin",
+                "answers": [
+                  "begin",
+                  "should begin"
+                ],
+                "rule": "base"
+              }
+            ]
+          },
+          {
+            "text": "It was recommended that the residents _ asked for more money this year.",
+            "gaps": [
+              {
+                "verb": "not be",
+                "answers": [
+                  "not be",
+                  "should not be"
+                ],
+                "rule": "not"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Too emotional",
+        "options": [
+          "found",
+          "be",
+          "recommend",
+          "disappointing",
+          "aim"
+        ],
+        "lines": [
+          {
+            "text": "— “The service was horrible!” You can't write that. — What then? — “Many guests found the service _.”",
+            "gaps": [
+              {
+                "answers": [
+                  "disappointing"
+                ],
+                "rule": "tone"
+              }
+            ]
+          },
+          {
+            "text": "— And “Fire the cook!”? — “We _ that the menu _ revised.”",
+            "gaps": [
+              {
+                "answers": [
+                  "recommend"
+                ],
+                "rule": "rec"
+              },
+              {
+                "answers": [
+                  "be"
+                ],
+                "rule": "be"
+              }
+            ]
+          },
+          {
+            "text": "— The beginning is OK, isn't it? “Hey there!” — No! “The _ of this report is to evaluate the restaurant.”",
+            "gaps": [
+              {
+                "answers": [
+                  "aim"
+                ],
+                "rule": "aim"
+              }
+            ]
+          },
+          {
+            "text": "— And where do I say I got sick? — “It was _ that some dishes were not fresh.”",
+            "gaps": [
+              {
+                "answers": [
+                  "found"
+                ],
+                "rule": "find"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

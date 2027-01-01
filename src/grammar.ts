@@ -15,6 +15,7 @@ const ORDER = [
   ...['ing-or-to', 'passive-more', 'reporting-verbs', 'participle-clauses', 'which-clauses', 'articles-more', 'comparisons-more', 'word-building'],
   ...['about-me', 'short-messages', 'joining', 'unless-so-that', 'tell-a-story'],
   ...['what-i-need', 'although-despite', 'argument', 'careful-claims', 'formal-informal', 'between-the-lines'],
+  ...['inversion', 'unreal-time', 'say-it-once', 'nouns-not-verbs', 'report-proposal', 'hear-the-tone'],
 ];
 
 /** The other topics are A2. */
@@ -26,6 +27,7 @@ const TOPIC_LEVELS: Partial<Record<StudyLevel, string[]>> = {
     ...['ing-or-to', 'passive-more', 'reporting-verbs', 'participle-clauses', 'which-clauses', 'articles-more', 'comparisons-more', 'word-building'],
     ...['what-i-need', 'although-despite', 'argument', 'careful-claims', 'formal-informal', 'between-the-lines'],
   ],
+  C1: ['inversion', 'unreal-time', 'say-it-once', 'nouns-not-verbs', 'report-proposal', 'hear-the-tone'],
 };
 
 const files = import.meta.glob<Topic>('./data/grammar/*.json', { eager: true, import: 'default' });

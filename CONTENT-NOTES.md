@@ -13,7 +13,7 @@ How to change the lists in `src/data`. `npm run build` stops if a file is broken
   "I couldn't agree more"). `alternatives`, `british`, Word Traps and Everyday talk count too.
 - Every new entry of words, phrases and Everyday talk needs a line in `scripts/content/reviewed.json`, or the build stops (`src/utils/contentCheck.ts`):
   - `value`: Practical Value from 1 to 10, an opinion. Think of today's conversations, messages and films, the level and natural examples. Below 7 stays out.
-  - `popularity`: "unverified", or the name of the source. Never invent a number.
+  - `popularity`: the name of the source. "unverified" is only for older entries. Never invent a number.
   - `near`: similar entries, and why both stay. The build finds the same spelling, the same accepted answer and the same Ukrainian meaning. It can't
     find similar English meanings ("piece of cake" = "very easy"): compare those yourself.
   - The same spelling with another meaning ("make up", "makeup") goes into `allowed`.
@@ -130,6 +130,107 @@ like the one for *Peter Pan* is known. When one is used, move it to the table ab
 - **Left out on purpose:** *Sherlock Holmes*, *Peter Rabbit* and *Anne of Green Gables* are old enough, but their names are trademarks. *Huckleberry
   Finn* is full of racist words and dialect. *Doctor Dolittle* is not free in Spain before 2028 (Hugh Lofting died in 1947). *Heidi* and
   *Pinocchio* are translations, and each translator has their own rights.
+
+## Materials for each level
+
+One method for every level, from Start to C1, for new materials and for checking the old ones. Never decide a level by your own judgment: a published source decides.
+
+### Sources
+
+| What | Levels | Source |
+| --- | --- | --- |
+| Words | A1–B2, B2–C1 | [Oxford 3000 and 5000](https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000), PDFs in a [public copy](https://github.com/ittuann/The-Oxford-5000-Word-Lists) |
+| Words | A1–B2, C1–C2 | [CEFR-J and Octanove](https://github.com/openlanguageprofiles/olp-en-cefrj) |
+| Words for beginners and children: animals, food, toys | Start–A2 | [Cambridge Starters, Movers, Flyers](https://www.cambridgeenglish.org/images/149681-yle-flyers-word-list.pdf) |
+| Everyday words | A2, B1 | Cambridge [A2 Key](https://www.cambridgeenglish.org/images/506886-a2-key-2020-vocabulary-list.pdf), [B1 Preliminary](https://www.cambridgeenglish.org/images/506887-b1-preliminary-vocabulary-list.pdf) |
+| Phrases, phrasal verbs, idioms | A1–C1 | [Oxford Phrase List](https://cpianapoliunotitolivio.wordpress.com/wp-content/uploads/2021/01/oxford-phrase-list.pdf) (750, so many good phrases are not in it) |
+| Grammar | all | British Council [A1–A2](https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2), [B1–B2](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2), [C1](https://learnenglish.britishcouncil.org/free-resources/grammar/c1) |
+| Meanings, pairs that people mix up | no levels | [Longman](https://www.ldoceonline.com/) |
+
+- "Start" is below A1: compare it with Starters (Pre A1) and A1.
+- The sites of Oxford and Cambridge Dictionary refuse automatic reading. Use the publisher's PDF from another place, and say that it is a copy.
+- Lists disagree, and one word can have several levels for several meanings. Compare the **meaning that the app teaches**. A level fits if one of the lists gives it for that meaning.
+- Cambridge A2 Key and B1 Preliminary also contain the words of the levels below. A word in A2 Key is "A2 or easier"; only a word that is in B1 Preliminary and not in A2 Key is B1.
+- Look up the basic form: "shoe" for "shoes", "tooth" for "teeth".
+- How common a word is doesn't prove its level.
+
+### Academic sources that open automatically
+
+Tested on 2 January 2027 with plain downloads. Use them for checking only: some forbid commercial use, so don't copy their data into the app.
+
+| What | Source | What it proves |
+| --- | --- | --- |
+| Words, A1–B2 | [CEFR-J Vocabulary Profile](https://github.com/openlanguageprofiles/olp-en-cefrj), Tokyo University of Foreign Studies | A level for each word. Free to use if cited |
+| Words, A1–C1 | [EFLLex](https://cental.uclouvain.be/cefrlex/efllex/download/), UCLouvain, [paper](https://aclanthology.org/L18-1140.pdf). CC BY-NC-SA | How often a word stands in textbooks and readers of each level. Covers 1,966 of our 2,204 words, almost no phrases. Not a level by itself: words often appear there earlier than in the Oxford lists |
+| Grammar | [CEFR-J Grammar Profile](https://raw.githubusercontent.com/openlanguageprofiles/olp-en-cefrj/master/cefrj-grammar-profile-20180315.csv) | Levels for about 500 structures, with those of the English Grammar Profile (Cambridge) and Pearson beside them |
+| Sentences, A1–C2 | [CEFR-SP](https://github.com/yukiar/CEFR-SP), [paper](https://aclanthology.org/2022.emnlp-main.416.pdf). CC BY-SA and CC BY-NC-SA | Sentences with levels from two teachers, to compare ours with. The two often differ by one level, so one level off is no fault |
+| Texts | [OneStopEnglish](https://github.com/nishkalavallabhi/OneStopEnglishCorpus). CC BY-SA | The same articles at three levels, for Shadowing. Not CEFR levels |
+| Phrasal verbs, A1–B2 | [Negishi, Tono, Fujita 2012](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/3D29DC20DAB3F15BFE88819B4731DC2B/S2041536212000037a.pdf/div-class-title-a-validation-study-of-the-cefr-levels-of-phrasal-verbs-in-the-english-vocabulary-profile-div.pdf) | Levels of the English Vocabulary Profile, tested on 1,600 learners. Has about 60 of our 198 |
+| Idioms | Rafatbakhsh and Ahmadi [2019](https://sfleducation.springeropen.com/articles/10.1186/s40862-019-0076-4), [2020](https://are.ui.ac.ir/article_24238_d247a71eb2906e5271d5d9ac5cff5680.pdf) | How common idioms are in American English. No levels |
+| Academic collocations | [Academic Collocation List](https://www.eapfoundation.com/vocab/academic/acl/), Pearson | Useful in academic English. No levels |
+| More studies | [OpenAlex](https://api.openalex.org/works?search=CEFR%20vocabulary), [ERIC](https://api.ies.ed.gov/eric/?search=CEFR&format=json) | Free search; gives links to open papers |
+
+**No open source with levels was found for most idioms and everyday collocations.** The Oxford Phrase List is the best there. British Council opens only with Claude's web-fetch tool.
+Blocked: Council of Europe (CEFR itself), Victoria University of Wellington (Academic Word List), the full PHaVE list of phrasal verbs.
+
+### Adding new materials
+
+1. **Topics and grammar first:** read what the syllabus teaches at this level, compare it with the app, and add only what is missing.
+2. **Choose words and phrases from the lists of this level**, leave out what the app already has (see [Rules](#rules)), and take the most useful and common ones. Keep it balanced. `popularity` names the list. No label for this level, no entry.
+   For everyday English, rank the words with this label by SUBTLEX-US and check them in [wordfreq](https://github.com/rspeer/wordfreq) (also Reddit, Twitter, news). The 102 words of B2 were found this way: leave out words of a family that the app has, crime, war, religion and technical words.
+3. **Write the entries** so that the sentences are not harder than the level. An entry of words or phrases has six different sentences. Words that are entries elsewhere can't be `alternatives`, so the Ukrainian prompt needs a hint instead: "(формально)", "(одним словом)".
+4. **Someone else proofreads every item** and does the exercises like a learner: one reader for words, one for phrases and talks, one for grammar. Found most often: a second answer that also fits; a prompt that leads to a more common word or doesn't suit all sentences; two sentences joined only by a comma; British words in American sentences; wrong replies that are nonsense.
+5. **Build, open the new lists in the app**, and say what the sources prove and what they don't.
+
+### Checking existing materials
+
+A report first. Change nothing before the user agrees.
+
+1. Take each entry with the level of its list (`src/topics.ts`, `TOPIC_LEVELS` in `src/grammar.ts`) and compare it with the lists by script.
+2. Sort the entries:
+   - **fits**: a list gives this level
+   - **one level off**: normal, usually leave it
+   - **two or more levels off**: look at the meaning, then suggest another list
+   - **no label**: not proof of a mistake. Look for the basic form and in the other lists, then in Longman. Suggest removing it only if it is also rare or useless.
+3. Grammar: compare the topics with the syllabus and the CEFR-J Grammar Profile, in both directions: a topic at the wrong level, and a topic that is missing.
+4. Sentences: list those with words far above the level of their list, and compare them with CEFR-SP.
+5. Report for each level: how many fit, every doubtful entry with its sources, and what to do.
+6. After the user agrees: keep every `id`, and use `src/progress/moveSortedMarks.ts` when an entry moves, or learners lose their marks. Write the source into `popularity` of entries that have a review.
+
+### How many words fit their level
+
+Counted on 2 January 2027, by spelling, with Oxford, CEFR-J, Octanove and the Cambridge lists. Count again after words are added or moved, and update the table.
+
+| Level | Words | Fit | Fit % | Real speech % | One level off | Two or more off | In no list |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Start | 250 | 248 | 99% | 37.5% | 2 | 0 | 0 |
+| A1 | 377 | 358 | 95% | 22.3% | 16 | 3 | 0 |
+| A2 | 545 | 459 | 84% | 10.5% | 58 | 8 | 20 |
+| B1 | 594 | 471 | 79% | 6.2% | 78 | 3 | 42 |
+| B2 | 420 | 313 | 75% | 2.6% | 39 | 5 | 63 |
+| C1 | 120 | 119 | 99% | 1.3% | 1 | 0 | 0 |
+| All | 2,306 | 1,968 | 85% | 7.6% | 194 | 19 | 125 |
+
+- **Real speech %:** the share of American films and series in which a typical (median) word of the level is heard, in its most common form. Source: [SUBTLEX-US](https://www.ugent.be/pp/experimentele-psychologie/en/research/documents/subtlexus), Ghent University, 8,388 films and series.
+  It falls with the level, as it should. Words of two parts are not counted, and the films are older than "selfie" and "influencer".
+- **Fit:** a list gives this level, or the lists disagree and this level lies between theirs. Start counts as A1. A word that only A2 Key has fits A1 and A2.
+- **In no list** is no fault: mostly new words, compounds and names of countries ("screenshot", "burnout", "Ukraine").
+- On that day 208 words moved (lists 54-62), which raised the fit of all levels from 76% to 85%. Then B2 got 102 words (lists 63-67). Grammar, phrases and sentences are not checked yet.
+
+**When a word may move:** three sources agree on the other level for the meaning that the app teaches, and it gets the highest level that they give. The sources are Oxford, CEFR-J and a Cambridge list: Starters or Movers for A1, A2 Key for A2, B1 Preliminary for B1. For B2 words, EFLLex counts as the third if one of them is missing.
+
+## Sources of C1
+
+Every C1 word and phrase has the label C1 in a published list, and `popularity` in `reviewed.json` names it. Don't add one without it. Read on 1 January 2027:
+
+- **Words** (112 of 120): [Oxford 5000](https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000), American edition, part C1. Oxford's site refuses automatic reading, so its PDF was read from a [public copy](https://github.com/ittuann/The-Oxford-5000-Word-Lists).
+  The other 8: [Octanove Vocabulary Profile](https://github.com/openlanguageprofiles/olp-en-cefrj) (CC BY-SA 4.0). Nearly all are among the 30,000 most common words of [film subtitles](https://github.com/hermitdave/FrequencyWords).
+- **Phrases** (55 of 67): [Oxford Phrase List](https://www.oxfordlearnersdictionaries.com/wordlists/oxford-phrase-list), part C1, read from its [PDF](https://cpianapoliunotitolivio.wordpress.com/wp-content/uploads/2021/01/oxford-phrase-list.pdf) on a school's site. The other 12: English Vocabulary Profile, named as C1 by its
+  [editor](https://www.cambridge.org/core/product/418955FC7ED2455E98A499BC40C2C816/core-reader) (Capel, 2012).
+- **Word Traps** (list 22): the meanings are checked in [Longman](https://www.ldoceonline.com/). These pairs are common mistakes, but have no C1 label as pairs.
+- **Grammar**: British Council C1 pages for `inversion`, `unreal-time` and `say-it-once` ([list](https://learnenglish.britishcouncil.org/free-resources/grammar/c1)). `report-proposal` and `nouns-not-verbs` prepare for its [C1 writing](https://learnenglish.britishcouncil.org/free-resources/writing/c1)
+  and the [Cambridge C1 exam](https://www.cambridgeenglish.org/exams-and-tests/advanced/exam-format/), `hear-the-tone` for implied meaning in its [C1 level](https://learnenglish.britishcouncil.org/level/understand-your-level/c1-advanced).
+- The sources prove the level and the meaning. The sentences, translations and `value` are our own.
 
 ## Adding or changing
 

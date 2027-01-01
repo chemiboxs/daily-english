@@ -1,0 +1,297 @@
+[
+  {
+    "id": "512",
+    "ukrainian": "початок",
+    "english": "beginning",
+    "alternatives": [
+      "start"
+    ],
+    "phrases": [
+      "I missed the beginning of the film.",
+      "Let's start again from the beginning.",
+      "At the beginning, I didn't like him at all.",
+      "School starts at the beginning of September.",
+      "It's boring at the beginning, but then it gets exciting.",
+      "This is only the beginning!"
+    ]
+  },
+  {
+    "id": "687",
+    "ukrainian": "продовжувати",
+    "english": "continue",
+    "alternatives": [
+      "go on"
+    ],
+    "phrases": [
+      "Sorry, please continue.",
+      "We continued walking until it got dark.",
+      "The game will continue after a short break.",
+      "She continued talking, but nobody was listening.",
+      "To be continued!",
+      "The rain continued all night."
+    ]
+  },
+  {
+    "id": "1275",
+    "ukrainian": "сцена (в театрі); етап",
+    "english": "stage",
+    "phrases": [
+      "She sang on a big stage.",
+      "I get nervous on stage.",
+      "The first stage of the race is easy.",
+      "The band walked onto the stage.",
+      "We're at the last stage of the game!",
+      "A cat ran across the stage during the play."
+    ]
+  },
+  {
+    "id": "853",
+    "ukrainian": "народження",
+    "english": "birth",
+    "phrases": [
+      "What's your date of birth?",
+      "She weighed four kilos at birth.",
+      "We got a card for the birth of the baby.",
+      "My dad was there for my birth.",
+      "A giraffe can stand an hour after its birth.",
+      "Write your name and place of birth here."
+    ]
+  },
+  {
+    "id": "900",
+    "ukrainian": "одружений; заміжня",
+    "english": "married",
+    "phrases": [
+      "Is your sister married?",
+      "He's been married twice.",
+      "They got married on the beach.",
+      "My grandparents have been married for fifty years.",
+      "They aren't married, but they live together.",
+      "She's married to my dad's best friend."
+    ]
+  },
+  {
+    "id": "720",
+    "ukrainian": "музикант",
+    "english": "musician",
+    "phrases": [
+      "A musician was playing in the street.",
+      "My cousin is a musician in a band.",
+      "The musicians were getting ready to play.",
+      "You have to practice a lot to be a musician.",
+      "All the musicians wore black.",
+      "He's a great musician, but he can't sing."
+    ]
+  },
+  {
+    "id": "932",
+    "ukrainian": "музичний інструмент; інструмент",
+    "english": "instrument",
+    "phrases": [
+      "Do you play an instrument?",
+      "The drums are the loudest instrument.",
+      "What's the easiest instrument to learn?",
+      "He can play five different instruments!",
+      "That's a strange instrument. What is it?",
+      "We made our own instruments out of bottles."
+    ]
+  },
+  {
+    "id": "673",
+    "ukrainian": "місцевий",
+    "english": "local",
+    "phrases": [
+      "We get our bread from the local bakery.",
+      "I play for the local team.",
+      "All the local kids swim here.",
+      "Our local cinema is very small.",
+      "It was in the local newspaper.",
+      "A local man showed us the way."
+    ]
+  },
+  {
+    "id": "674",
+    "ukrainian": "іноземний",
+    "english": "foreign",
+    "phrases": [
+      "It's not easy to learn a foreign language.",
+      "I love trying foreign food.",
+      "He speaks with a foreign accent.",
+      "I collect foreign coins.",
+      "Have you ever been to a foreign country?",
+      "There are lots of foreign students here."
+    ]
+  },
+  {
+    "id": "6070",
+    "ukrainian": "рух машин; затори",
+    "english": "traffic",
+    "phrases": [
+      "The traffic is terrible today.",
+      "Sorry I'm late. There was a lot of traffic.",
+      "There is no traffic at night.",
+      "We were stuck in traffic for an hour.",
+      "The traffic on this road is slow.",
+      "Look out for traffic when you cross."
+    ]
+  },
+  {
+    "id": "6086",
+    "ukrainian": "меблі",
+    "english": "furniture",
+    "phrases": [
+      "We bought new furniture.",
+      "The furniture is made of wood.",
+      "There was no furniture in the room.",
+      "He makes furniture.",
+      "The cat ruined our furniture.",
+      "We moved the furniture to dance."
+    ]
+  },
+  {
+    "id": "6097",
+    "ukrainian": "переповнений людьми",
+    "english": "crowded",
+    "phrases": [
+      "The bus was so crowded!",
+      "The beach is crowded in July.",
+      "I don't like crowded places.",
+      "It gets crowded after five.",
+      "The store was crowded because of the sale.",
+      "Let's go somewhere less crowded."
+    ]
+  },
+  {
+    "id": "1277",
+    "ukrainian": "загублений",
+    "english": "lost",
+    "phrases": [
+      "I found your lost glove.",
+      "Look, a lost puppy!",
+      "The lost key was in my pocket.",
+      "They're looking for a lost city.",
+      "Where do they keep lost umbrellas?",
+      "The pirates found the lost treasure."
+    ]
+  },
+  {
+    "id": "756",
+    "ukrainian": "красти",
+    "english": "steal",
+    "phrases": [
+      "Someone stole my bike!",
+      "A bird stole my sandwich.",
+      "Who stole the cookies?",
+      "The thief stole a painting from the museum.",
+      "My sister keeps stealing my socks.",
+      "He was caught stealing candy."
+    ]
+  },
+  {
+    "id": "954",
+    "ukrainian": "належати; бути чиїмось",
+    "english": "belong",
+    "phrases": [
+      "Who does this belong to?",
+      "These books belong to the school, so we must leave them here.",
+      "It doesn't belong to me.",
+      "I found a phone on the desk, but I don't know who it belongs to.",
+      "Put it back where it belongs.",
+      "I really feel that I belong here."
+    ]
+  },
+  {
+    "id": "976",
+    "ukrainian": "статися; трапитися",
+    "english": "happen",
+    "phrases": [
+      "What happened?",
+      "It happens to everyone.",
+      "What happens if I press this?",
+      "What will happen if we're late?",
+      "It all happened so fast!",
+      "What's happening over there?"
+    ]
+  },
+  {
+    "id": "1028",
+    "ukrainian": "нещодавно",
+    "english": "recently",
+    "alternatives": [
+      "lately"
+    ],
+    "phrases": [
+      "Have you seen any good films recently?",
+      "I've been really tired recently.",
+      "We recently got a kitten.",
+      "Until recently, I didn't like fish.",
+      "I haven't seen her recently.",
+      "They've only recently moved here."
+    ]
+  },
+  {
+    "id": "1030",
+    "ukrainian": "однак; проте",
+    "english": "however",
+    "phrases": [
+      "The film was long. However, I wasn't bored.",
+      "We wanted to go swimming. However, the pool was closed.",
+      "I like the blue one. However, it's too expensive.",
+      "The hotel was small. However, it was very clean.",
+      "It was raining. However, we still had fun.",
+      "He's only seven. However, he plays like an adult."
+    ]
+  },
+  {
+    "id": "1027",
+    "ukrainian": "натомість; замість цього",
+    "english": "instead",
+    "phrases": [
+      "There's no juice. Do you want water instead?",
+      "I was going to walk, but I took the bus instead.",
+      "Let's go tomorrow instead.",
+      "He gave me a book instead of a toy.",
+      "Why don't you help instead of laughing?",
+      "We went to the park instead of going to the cinema."
+    ]
+  },
+  {
+    "id": "683",
+    "ukrainian": "крім; за винятком",
+    "english": "except",
+    "phrases": [
+      "Everyone was there except my brother.",
+      "I like everything except the color.",
+      "We're open every day except Monday.",
+      "I've done everything except math.",
+      "Nobody knew except my sister.",
+      "There was nothing in the box except paper."
+    ]
+  },
+  {
+    "id": "1025",
+    "ukrainian": "особливо",
+    "english": "especially",
+    "phrases": [
+      "I love fruit, especially mangoes.",
+      "It's always busy, especially on Saturdays.",
+      "I made this especially for you.",
+      "I don't like getting up, especially in winter.",
+      "I wasn't especially hungry.",
+      "I miss everyone, especially my dog."
+    ]
+  },
+  {
+    "id": "6182",
+    "ukrainian": "саме так; рівно, точно",
+    "english": "exactly",
+    "phrases": [
+      "Exactly! That's what I said.",
+      "It's exactly six o'clock.",
+      "What exactly do you mean?",
+      "That's exactly what I need.",
+      "She looks exactly like her mom.",
+      "I don't know exactly where it is."
+    ]
+  }
+]

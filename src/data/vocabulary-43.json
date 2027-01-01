@@ -26,19 +26,6 @@
     ]
   },
   {
-    "id": "7381",
-    "ukrainian": "вимерлий",
-    "english": "extinct",
-    "phrases": [
-      "Dinosaurs are extinct.",
-      "The bird became extinct in 1900.",
-      "Bees could become extinct.",
-      "It's an extinct volcano.",
-      "Scientists thought the fish was extinct.",
-      "Many animals have gone extinct."
-    ]
-  },
-  {
     "id": "7382",
     "ukrainian": "середовище існування",
     "english": "habitat",
@@ -146,19 +133,6 @@
     ]
   },
   {
-    "id": "7390",
-    "ukrainian": "пальне",
-    "english": "fuel",
-    "phrases": [
-      "The car needs fuel.",
-      "Fuel is getting more expensive.",
-      "We ran out of fuel on the highway.",
-      "This bus uses clean fuel.",
-      "Wood was the only fuel they had.",
-      "We stopped for fuel and coffee."
-    ]
-  },
-  {
     "id": "7391",
     "ukrainian": "ресурс",
     "english": "resource",
@@ -195,19 +169,6 @@
       "Is this a real threat?",
       "Climate change is a global threat.",
       "The storm is no longer a threat."
-    ]
-  },
-  {
-    "id": "7394",
-    "ukrainian": "теорія",
-    "english": "theory",
-    "phrases": [
-      "It's only a theory.",
-      "In theory, it should work.",
-      "I have a theory about that.",
-      "There are many theories about the pyramids.",
-      "She studied music theory.",
-      "The theory was proved wrong."
     ]
   },
   {
@@ -367,6 +328,58 @@
       "Cameras monitor the entrance.",
       "They're monitoring the situation closely.",
       "This watch monitors your heart rate."
+    ]
+  },
+  {
+    "id": "524",
+    "ukrainian": "світанок",
+    "english": "dawn",
+    "phrases": [
+      "We got up at dawn to go fishing.",
+      "The birds outside my window start singing at dawn.",
+      "They walked all night and arrived at dawn.",
+      "It's beautiful by the lake at dawn.",
+      "My uncle is a baker, so he starts work before dawn.",
+      "We left at dawn to miss the traffic."
+    ]
+  },
+  {
+    "id": "1225",
+    "ukrainian": "значок (на екрані)",
+    "english": "icon",
+    "phrases": [
+      "Tap the green icon.",
+      "The icon looks like a little house.",
+      "I can't find the icon for my game.",
+      "What does this icon mean?",
+      "Put the icon on the first screen.",
+      "Each app has its own icon."
+    ]
+  },
+  {
+    "id": "1232",
+    "ukrainian": "покращити, перейти на кращу версію",
+    "english": "upgrade",
+    "phrases": [
+      "I want to upgrade my sword.",
+      "You need fifty coins to upgrade your car.",
+      "Dad wants to upgrade his old computer.",
+      "Upgrade your shield before the fight.",
+      "Let's upgrade our house in the game.",
+      "It's expensive to upgrade everything."
+    ]
+  },
+  {
+    "id": "1260",
+    "ukrainian": "браузер",
+    "english": "browser",
+    "phrases": [
+      "Open your browser.",
+      "Which browser do you use?",
+      "My browser is very slow.",
+      "You can play it in the browser.",
+      "Close the browser and try again.",
+      "Type the address in the browser."
     ]
   }
 ]

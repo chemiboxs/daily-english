@@ -1,18 +1,5 @@
 [
   {
-    "id": "585",
-    "ukrainian": "думка (особистий погляд)",
-    "english": "opinion",
-    "phrases": [
-      "What's your opinion of the new teacher?",
-      "In my opinion, the book is better.",
-      "We asked everyone for their opinion.",
-      "That's just your opinion!",
-      "Nobody asked for my opinion.",
-      "My sister has an opinion about everything."
-    ]
-  },
-  {
     "id": "772",
     "ukrainian": "вирішувати (проблему, задачу); розв'язувати",
     "english": "solve",
@@ -130,19 +117,6 @@
     ]
   },
   {
-    "id": "789",
-    "ukrainian": "успішний",
-    "english": "successful",
-    "phrases": [
-      "The first Harry Potter book was hugely successful.",
-      "My first try wasn't very successful!",
-      "She's a successful writer now.",
-      "They run a successful little café.",
-      "What makes a team successful?",
-      "The operation was successful, and our dog is fine."
-    ]
-  },
-  {
     "id": "790",
     "ukrainian": "підтримувати; підтримка",
     "english": "support",
@@ -195,19 +169,6 @@
     ]
   },
   {
-    "id": "796",
-    "ukrainian": "обговорювати",
-    "english": "discuss",
-    "phrases": [
-      "We need to discuss the plan for tomorrow.",
-      "Can we discuss this later?",
-      "We discussed the book in class.",
-      "There's nothing to discuss!",
-      "I'd like to discuss something with you.",
-      "They discussed it all evening but didn't decide anything."
-    ]
-  },
-  {
     "id": "797",
     "ukrainian": "переконувати",
     "english": "convince",
@@ -221,36 +182,6 @@
       "How can I convince you?",
       "He tried to convince us that he saw a ghost.",
       "I'm not convinced that it's a good idea."
-    ]
-  },
-  {
-    "id": "798",
-    "ukrainian": "звичний; типовий",
-    "english": "usual",
-    "alternatives": [
-      "normal",
-      "common"
-    ],
-    "phrases": [
-      "I'll have my usual, please.",
-      "He was late, as usual.",
-      "The bus was more crowded than usual.",
-      "We met at the usual place.",
-      "I woke up earlier than usual today.",
-      "She wasn't her usual happy self."
-    ]
-  },
-  {
-    "id": "799",
-    "ukrainian": "незвичайний; нетиповий",
-    "english": "unusual",
-    "phrases": [
-      "That's an unusual name!",
-      "It's unusual for him to be so quiet.",
-      "I found an unusual shell on the beach.",
-      "Did you see anything unusual?",
-      "It's unusual to have snow in May.",
-      "My uncle has an unusual job. He tastes ice cream!"
     ]
   },
   {
@@ -306,35 +237,6 @@
     ]
   },
   {
-    "id": "912",
-    "ukrainian": "віддавати перевагу; більше любити",
-    "english": "prefer",
-    "phrases": [
-      "Which one do you prefer?",
-      "I prefer the blue one.",
-      "My brother prefers cats to dogs.",
-      "Would you prefer to sit inside?",
-      "I prefer walking to taking the bus.",
-      "I'd prefer to stay at home tonight."
-    ]
-  },
-  {
-    "id": "946",
-    "ukrainian": "змагання; конкурс",
-    "english": "competition",
-    "alternatives": [
-      "contest"
-    ],
-    "phrases": [
-      "I came third in the competition!",
-      "Who won the competition?",
-      "There's a drawing competition at school.",
-      "I'm nervous about the dance competition.",
-      "It isn't a competition!",
-      "We won a trip in a competition."
-    ]
-  },
-  {
     "id": "950",
     "ukrainian": "заохочувати; підбадьорювати",
     "english": "encourage",
@@ -365,22 +267,6 @@
       "One of my dad's colleagues has a parrot in the office!",
       "My mom's colleague is picking her up today.",
       "He gets on well with his colleagues."
-    ]
-  },
-  {
-    "id": "971",
-    "ukrainian": "компанія; фірма",
-    "english": "company",
-    "alternatives": [
-      "firm"
-    ],
-    "phrases": [
-      "What company does your dad work for?",
-      "The company makes toys.",
-      "My uncle has his own company.",
-      "A film company used our street!",
-      "The company sent us a new one for free.",
-      "My aunt started a small cleaning company."
     ]
   },
   {
@@ -462,22 +348,6 @@
     ]
   },
   {
-    "id": "1005",
-    "ukrainian": "зручний; комфортний",
-    "english": "comfortable",
-    "alternatives": [
-      "comfy"
-    ],
-    "phrases": [
-      "This couch is so comfortable!",
-      "Are you comfortable there?",
-      "I can't get comfortable in this bed.",
-      "The hotel room was clean and comfortable.",
-      "Make yourself comfortable.",
-      "These boots aren't very comfortable."
-    ]
-  },
-  {
     "id": "1004",
     "ukrainian": "впевнений (без сумнівів); певний",
     "english": "certain",
@@ -488,35 +358,6 @@
       "One thing is certain: we're late!",
       "I only like certain kinds of cheese.",
       "The shop is only open on certain days."
-    ]
-  },
-  {
-    "id": "692",
-    "ukrainian": "заробляти",
-    "english": "earn",
-    "phrases": [
-      "How much does a pilot earn?",
-      "I earned ten euros by washing the car.",
-      "He doesn't earn much, but he likes his job.",
-      "You've earned a rest!",
-      "My sister earns money by babysitting.",
-      "You earn a point for every right answer."
-    ]
-  },
-  {
-    "id": "1014",
-    "ukrainian": "порада",
-    "english": "advice",
-    "alternatives": [
-      "tip"
-    ],
-    "phrases": [
-      "I need some advice.",
-      "Thanks for the advice!",
-      "Take my advice and bring a coat.",
-      "His advice helped me make a decision.",
-      "He never listens to my advice.",
-      "Let me give you a piece of advice."
     ]
   },
   {
@@ -604,19 +445,6 @@
     ]
   },
   {
-    "id": "1025",
-    "ukrainian": "особливо",
-    "english": "especially",
-    "phrases": [
-      "I love fruit, especially mangoes.",
-      "It's always busy, especially on Saturdays.",
-      "I made this especially for you.",
-      "I don't like getting up, especially in winter.",
-      "I wasn't especially hungry.",
-      "I miss everyone, especially my dog."
-    ]
-  },
-  {
     "id": "1033",
     "ukrainian": "зразок; пробник",
     "english": "sample",
@@ -668,19 +496,6 @@
       "They went in the opposite direction.",
       "There's a park opposite our school.",
       "She's quiet, and her sister is the opposite."
-    ]
-  },
-  {
-    "id": "1146",
-    "ukrainian": "не скласти; зазнати невдачі",
-    "english": "fail",
-    "phrases": [
-      "I failed my math test.",
-      "What if I fail?",
-      "He failed twice, but then he passed.",
-      "Don't worry if you fail the first time.",
-      "Our plan failed because of the rain.",
-      "She never fails to make me laugh."
     ]
   }
 ]

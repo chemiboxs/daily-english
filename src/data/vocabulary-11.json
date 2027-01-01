@@ -1,18 +1,5 @@
 [
   {
-    "id": "842",
-    "ukrainian": "тварина",
-    "english": "animal",
-    "phrases": [
-      "What animal has the longest neck?",
-      "Which animal is the fastest?",
-      "She's great with animals.",
-      "Don't feed the animals.",
-      "Is that an animal or a plant?",
-      "We heard an animal outside our tent."
-    ]
-  },
-  {
     "id": "868",
     "ukrainian": "домашня тварина",
     "english": "pet",
@@ -156,19 +143,6 @@
       "We had to stop the car because a turtle was crossing the road.",
       "A turtle has a hard shell on its back.",
       "Some turtles live for more than a hundred years."
-    ]
-  },
-  {
-    "id": "159",
-    "ukrainian": "змія",
-    "english": "snake",
-    "phrases": [
-      "I'm not scared of snakes, but my dad is!",
-      "A snake can swallow an animal much bigger than its head.",
-      "Be careful, there's a snake in the grass!",
-      "Is that a snake or just a piece of rope?",
-      "The man at the zoo let me hold a snake.",
-      "My cousin has a pet snake that eats mice."
     ]
   },
   {
@@ -325,22 +299,6 @@
       "I put the spider in a glass and took it outside.",
       "Don't kill that spider! It eats the flies.",
       "The spider ran across my hand."
-    ]
-  },
-  {
-    "id": "86",
-    "ukrainian": "муха (комаха)",
-    "english": "fly",
-    "alternatives": [
-      "housefly"
-    ],
-    "phrases": [
-      "There's a fly in my soup.",
-      "A fly is sitting on the window.",
-      "The spider caught a fly in its web.",
-      "A fly has six legs and two wings.",
-      "The fly kept landing on my nose.",
-      "Close the window, or a fly will get into the kitchen."
     ]
   },
   {
@@ -503,19 +461,6 @@
     ]
   },
   {
-    "id": "343",
-    "ukrainian": "сильний",
-    "english": "strong",
-    "phrases": [
-      "My brother is strong enough to lift me up.",
-      "The coffee is too strong for me.",
-      "You have to be strong to be a firefighter.",
-      "There was a strong smell of paint in the room.",
-      "Ants are very strong for their size.",
-      "The wind was so strong that it broke the tree."
-    ]
-  },
-  {
     "id": "344",
     "ukrainian": "слабкий",
     "english": "weak",
@@ -542,19 +487,6 @@
     ]
   },
   {
-    "id": "964",
-    "ukrainian": "обидва; обоє",
-    "english": "both",
-    "phrases": [
-      "I like both!",
-      "Both of my sisters play the piano.",
-      "They're both wrong.",
-      "Hold it with both hands.",
-      "We both started laughing.",
-      "Can't we do both?"
-    ]
-  },
-  {
     "id": "681",
     "ukrainian": "без",
     "english": "without",
@@ -568,23 +500,6 @@
     ]
   },
   {
-    "id": "392",
-    "ukrainian": "дійсно",
-    "english": "really",
-    "alternatives": [
-      "truly",
-      "indeed"
-    ],
-    "phrases": [
-      "I really want to go home now.",
-      "It's really cold today.",
-      "Did you really see a bear?",
-      "I'm really sorry about your bike.",
-      "You're a cook? Really?",
-      "I don't really like mushrooms."
-    ]
-  },
-  {
     "id": "435",
     "ukrainian": "земля (під ногами)",
     "english": "ground",
@@ -595,45 +510,6 @@
       "He fell to the ground and held his knee.",
       "The ground is too hard to dig.",
       "We sat on the ground because there were no chairs."
-    ]
-  },
-  {
-    "id": "549",
-    "ukrainian": "ферма",
-    "english": "farm",
-    "phrases": [
-      "I helped my uncle on his farm last summer.",
-      "My grandma grew up on a farm.",
-      "There are more than a hundred cows on this farm.",
-      "You have to get up really early on a farm.",
-      "The kids fed the lambs at the farm.",
-      "We buy our milk from a farm near here."
-    ]
-  },
-  {
-    "id": "866",
-    "ukrainian": "фермер",
-    "english": "farmer",
-    "phrases": [
-      "Farmers have to get up really early.",
-      "The farmer let us ride on his tractor.",
-      "My great-grandpa was a farmer.",
-      "The farmer was looking for a lost sheep.",
-      "We buy eggs from a farmer near here.",
-      "The farmer's dog is very friendly."
-    ]
-  },
-  {
-    "id": "869",
-    "ukrainian": "рости; вирощувати",
-    "english": "grow",
-    "phrases": [
-      "You've grown so much!",
-      "My baby cousin is growing so fast!",
-      "My hair grows really fast.",
-      "We grow tomatoes on our balcony.",
-      "Money doesn't grow on trees!",
-      "I've grown out of these shoes already."
     ]
   },
   {

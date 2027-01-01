@@ -156,19 +156,6 @@
     ]
   },
   {
-    "id": "6154",
-    "ukrainian": "пропонувати (ідею)",
-    "english": "suggest",
-    "phrases": [
-      "I suggest a short break.",
-      "She suggested going to the beach.",
-      "What do you suggest?",
-      "He suggested a better plan.",
-      "Can you suggest a good movie?",
-      "I suggest that we leave early."
-    ]
-  },
-  {
     "id": "6155",
     "ukrainian": "пропозиція (ідея)",
     "english": "suggestion",
@@ -425,19 +412,6 @@
     ]
   },
   {
-    "id": "6174",
-    "ukrainian": "привабливий",
-    "english": "attractive",
-    "phrases": [
-      "She is an attractive woman.",
-      "The price is very attractive.",
-      "The city center is old and attractive.",
-      "He looks attractive in that suit.",
-      "They made me an attractive offer.",
-      "Bright flowers are attractive to bees."
-    ]
-  },
-  {
     "id": "6175",
     "ukrainian": "комплімент",
     "english": "compliment",
@@ -526,19 +500,6 @@
       "He's moving to London, apparently.",
       "Apparently, nobody told her.",
       "I was wrong, apparently."
-    ]
-  },
-  {
-    "id": "6182",
-    "ukrainian": "саме так; рівно, точно",
-    "english": "exactly",
-    "phrases": [
-      "Exactly! That's what I said.",
-      "It's exactly six o'clock.",
-      "What exactly do you mean?",
-      "That's exactly what I need.",
-      "She looks exactly like her mom.",
-      "I don't know exactly where it is."
     ]
   },
   {

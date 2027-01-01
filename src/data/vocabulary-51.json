@@ -1,0 +1,570 @@
+[
+  {
+    "id": "7677",
+    "ukrainian": "правдоподібний, схожий на правду",
+    "english": "plausible",
+    "alternatives": [
+      "believable"
+    ],
+    "phrases": [
+      "That's a plausible explanation, but is it the right one?",
+      "Her story sounded plausible at first.",
+      "It's plausible that he simply forgot.",
+      "The plot isn't very plausible, but it's fun.",
+      "Can you think of a more plausible reason?",
+      "None of his excuses were plausible."
+    ]
+  },
+  {
+    "id": "7678",
+    "ukrainian": "дуже переконливий, вагомий; такий, що не відірватися",
+    "english": "compelling",
+    "alternatives": [
+      "persuasive"
+    ],
+    "phrases": [
+      "She made a compelling case for moving the office.",
+      "There's no compelling reason to change the plan.",
+      "The evidence is compelling.",
+      "It's a compelling story. I read it in one night.",
+      "He didn't offer a single compelling argument.",
+      "What makes a speech compelling?"
+    ]
+  },
+  {
+    "id": "7679",
+    "ukrainian": "довільний, без чіткої причини",
+    "english": "arbitrary",
+    "phrases": [
+      "The age limit seems completely arbitrary.",
+      "Their decisions often feel arbitrary.",
+      "Why seven? It's just an arbitrary number.",
+      "We need clear criteria, not arbitrary rules.",
+      "The choice of color wasn't arbitrary.",
+      "The workers complained about arbitrary changes to their hours."
+    ]
+  },
+  {
+    "id": "7680",
+    "ukrainian": "властивий, притаманний",
+    "english": "inherent",
+    "alternatives": [
+      "intrinsic"
+    ],
+    "phrases": [
+      "Every investment has inherent risks.",
+      "There's an inherent conflict between speed and quality.",
+      "Curiosity is inherent in all children.",
+      "The problem is inherent in the system.",
+      "He believes in the inherent goodness of people.",
+      "Uncertainty is an inherent part of science."
+    ]
+  },
+  {
+    "id": "7681",
+    "ukrainian": "який лежить в основі; глибинний, прихований",
+    "english": "underlying",
+    "phrases": [
+      "We treated the pain but not the underlying cause.",
+      "What's the underlying problem here?",
+      "There was an underlying tension in the room.",
+      "The underlying idea is simple.",
+      "The joke has a serious underlying message.",
+      "Doctors checked her for underlying conditions."
+    ]
+  },
+  {
+    "id": "7682",
+    "ukrainian": "доречний, що безпосередньо стосується справи (формально)",
+    "english": "pertinent",
+    "phrases": [
+      "She asked a few pertinent questions.",
+      "Please send us all the pertinent documents.",
+      "Is that detail really pertinent?",
+      "His comments were brief and pertinent.",
+      "He made one pertinent point about the budget.",
+      "Keep only the facts that are pertinent to the case."
+    ]
+  },
+  {
+    "id": "7683",
+    "ukrainian": "пильна увага, ретельна перевірка",
+    "english": "scrutiny",
+    "phrases": [
+      "The deal is under close scrutiny.",
+      "His theory doesn't stand up to scrutiny.",
+      "Politicians live under constant scrutiny.",
+      "The new law deserves more scrutiny.",
+      "The company's finances came under scrutiny.",
+      "She isn't used to public scrutiny."
+    ]
+  },
+  {
+    "id": "7684",
+    "ukrainian": "підривати (довіру, авторитет)",
+    "english": "undermine",
+    "phrases": [
+      "Don't undermine me in front of the kids.",
+      "The scandal undermined trust in the police.",
+      "Constant criticism undermines confidence.",
+      "Are you trying to undermine the project?",
+      "One lie can undermine years of work.",
+      "His jokes undermined her authority."
+    ]
+  },
+  {
+    "id": "7685",
+    "ukrainian": "випустити з уваги, не врахувати (деталь, помилку, внесок)",
+    "english": "overlook",
+    "phrases": [
+      "We overlooked one important detail.",
+      "It's easy to overlook a typo.",
+      "Her contribution is often overlooked.",
+      "How could you overlook such a mistake?",
+      "Don't overlook the costs of repairs.",
+      "The report overlooks the needs of older people."
+    ]
+  },
+  {
+    "id": "7686",
+    "ukrainian": "виступати за; прихильник, захисник (прав, ідеї)",
+    "english": "advocate",
+    "phrases": [
+      "Some experts advocate a shorter working week.",
+      "She's a strong advocate of free education.",
+      "He advocates for the rights of patients.",
+      "I don't advocate violence of any kind.",
+      "Few people advocate going back to the old system.",
+      "They need an advocate who understands the law."
+    ]
+  },
+  {
+    "id": "7687",
+    "ukrainian": "достовірний; такий, якому можна вірити (про свідка, джерело, план)",
+    "english": "credible",
+    "phrases": [
+      "The police have a credible witness.",
+      "Is this a credible source?",
+      "No credible scientist supports this idea.",
+      "She's the only credible candidate.",
+      "His excuse was barely credible.",
+      "We need a credible plan, not a dream."
+    ]
+  },
+  {
+    "id": "7688",
+    "ukrainian": "вада, дефект (у плані, характері)",
+    "english": "flaw",
+    "alternatives": [
+      "defect",
+      "fault"
+    ],
+    "phrases": [
+      "There's one flaw in your plan: we have no car.",
+      "The engineers found a serious flaw in the design.",
+      "His only flaw is that he talks too much.",
+      "The argument has a fatal flaw.",
+      "Almost every diamond has some tiny flaw.",
+      "She can spot a flaw in any contract."
+    ]
+  },
+  {
+    "id": "7689",
+    "ukrainian": "суперечність",
+    "english": "contradiction",
+    "alternatives": [
+      "inconsistency"
+    ],
+    "phrases": [
+      "There's a contradiction between what he says and what he does.",
+      "The report is full of contradictions.",
+      "A “silent alarm” sounds like a contradiction.",
+      "The lawyer noticed a contradiction in her story.",
+      "I see no contradiction between being kind and being firm.",
+      "The two statements are in direct contradiction."
+    ]
+  },
+  {
+    "id": "7690",
+    "ukrainian": "засновок; вихідна ідея (теорії, сюжету)",
+    "english": "premise",
+    "alternatives": [
+      "assumption"
+    ],
+    "phrases": [
+      "The whole theory rests on a false premise.",
+      "I don't accept the premise of your question.",
+      "The premise of the film is simple: a man wakes up as a dog.",
+      "We started from the premise that people want to learn.",
+      "If the premise is wrong, so is the conclusion.",
+      "It's an interesting premise for a novel."
+    ]
+  },
+  {
+    "id": "7691",
+    "ukrainian": "глибокий (про вплив, зміни, думку; формально)",
+    "english": "profound",
+    "phrases": [
+      "The book had a profound effect on me.",
+      "The internet has brought profound changes to our lives.",
+      "She asked a simple but profound question.",
+      "His death left a profound sadness in the family.",
+      "There's a profound difference between hearing and listening.",
+      "It was a profound speech, not just a clever one."
+    ]
+  },
+  {
+    "id": "7692",
+    "ukrainian": "чималий, значний за розміром (про суму, шкоду; формально)",
+    "english": "substantial",
+    "alternatives": [
+      "considerable"
+    ],
+    "phrases": [
+      "They offered her a substantial raise.",
+      "The storm caused substantial damage.",
+      "We've made substantial progress this year.",
+      "A substantial number of voters are still undecided.",
+      "It's a substantial amount of money for a student.",
+      "There are substantial differences between the two drafts."
+    ]
+  },
+  {
+    "id": "7693",
+    "ukrainian": "прямо висловлений, недвозначний",
+    "english": "explicit",
+    "phrases": [
+      "The instructions were explicit: don't open the box.",
+      "She gave explicit permission to use the photos.",
+      "The contract makes no explicit mention of delivery.",
+      "Be explicit about what you expect from the team.",
+      "He never made an explicit promise.",
+      "The rules are quite explicit on this point."
+    ]
+  },
+  {
+    "id": "7694",
+    "ukrainian": "що не стосується справи, неважливий",
+    "english": "irrelevant",
+    "alternatives": [
+      "beside the point",
+      "unimportant"
+    ],
+    "phrases": [
+      "His age is irrelevant.",
+      "Please leave out all irrelevant details.",
+      "That question is irrelevant to our discussion.",
+      "The price is irrelevant if the thing doesn't work.",
+      "Half of the search results were irrelevant.",
+      "What I think is irrelevant: it's your decision."
+    ]
+  },
+  {
+    "id": "7695",
+    "ukrainian": "раціональний, заснований на розумі",
+    "english": "rational",
+    "phrases": [
+      "There must be a rational explanation for the noise.",
+      "It's hard to make a rational decision when you're angry.",
+      "Fear isn't always rational.",
+      "Let's be rational about this.",
+      "She's the most rational person I know.",
+      "He had no rational reason to refuse."
+    ]
+  },
+  {
+    "id": "7696",
+    "ukrainian": "абсурдний",
+    "english": "absurd",
+    "phrases": [
+      "That's an absurd amount of money for a T-shirt.",
+      "The idea sounded absurd at first.",
+      "It's absurd to blame the weather for everything.",
+      "We had an absurd conversation about flying cows.",
+      "What an absurd hat!",
+      "The rules are so absurd that nobody follows them."
+    ]
+  },
+  {
+    "id": "7697",
+    "ukrainian": "іронічний (про тон; про збіг обставин)",
+    "english": "ironic",
+    "phrases": [
+      "It's ironic that the fire station burned down.",
+      "He gave me an ironic smile.",
+      "Isn't it ironic? The swimming teacher can't swim.",
+      "Was that comment serious or ironic?",
+      "It's ironic that I caught a cold in the hospital.",
+      "Her tone was ironic, but nobody noticed."
+    ]
+  },
+  {
+    "id": "7698",
+    "ukrainian": "нечіткий, розпливчастий",
+    "english": "vague",
+    "alternatives": [
+      "unclear"
+    ],
+    "phrases": [
+      "He gave a vague answer and changed the subject.",
+      "I have only a vague memory of that house.",
+      "The plan is too vague to discuss.",
+      "She was vague about her reasons for leaving.",
+      "I had a vague feeling that something was wrong.",
+      "The instructions are so vague that they're useless."
+    ]
+  },
+  {
+    "id": "7699",
+    "ukrainian": "неохоче визнати (чиюсь правоту, поразку), поступитися (формально)",
+    "english": "concede",
+    "phrases": [
+      "I have to concede that you were right.",
+      "He refused to concede defeat.",
+      "Even her critics concede that she works hard.",
+      "The company had to concede that mistakes were made.",
+      "I concede the point, but the problem remains.",
+      "She would rather argue all night than concede."
+    ]
+  },
+  {
+    "id": "7700",
+    "ukrainian": "спір (трудовий, майновий); заперечувати, ставити під сумнів",
+    "english": "dispute",
+    "phrases": [
+      "The dispute over the fence lasted for years.",
+      "Nobody can dispute the facts.",
+      "The two companies settled the dispute out of court.",
+      "I don't dispute that he's talented.",
+      "The pay dispute ended after a week of talks.",
+      "It's a dispute about money, not about principles."
+    ]
+  },
+  {
+    "id": "7701",
+    "ukrainian": "обґрунтування; вагома підстава, що виправдовує щось",
+    "english": "justification",
+    "phrases": [
+      "There's no justification for such rudeness.",
+      "What's the justification for raising the price?",
+      "He tried to find a justification for his behavior.",
+      "The report gives no justification for the cuts.",
+      "She left early without any justification.",
+      "Saving time is not a good enough justification."
+    ]
+  },
+  {
+    "id": "7702",
+    "ukrainian": "розмежування, чітка межа (між поняттями)",
+    "english": "distinction",
+    "phrases": [
+      "We should draw a clear distinction between facts and opinions.",
+      "The law makes a distinction between adults and children.",
+      "There's an important distinction between being alone and being lonely.",
+      "The distinction isn't always obvious.",
+      "Young children can't make a distinction between ads and programs.",
+      "That's a useful distinction to keep in mind."
+    ]
+  },
+  {
+    "id": "7703",
+    "ukrainian": "аналогія",
+    "english": "analogy",
+    "phrases": [
+      "She used the analogy of a river to explain time.",
+      "Let me give you an analogy.",
+      "The analogy between the brain and a computer isn't perfect.",
+      "It's a good analogy, but it only goes so far.",
+      "He drew an analogy between business and sports.",
+      "A simple analogy can explain a difficult idea."
+    ]
+  },
+  {
+    "id": "7704",
+    "ukrainian": "мабуть (роблю логічний висновок; формально)",
+    "english": "presumably",
+    "phrases": [
+      "Her coat is gone, so presumably she has left.",
+      "You've presumably heard the news.",
+      "Presumably, the store will open at nine, as usual.",
+      "The letter was lost, presumably in the mail.",
+      "He's presumably stuck in traffic again.",
+      "They presumably know what they're doing."
+    ]
+  },
+  {
+    "id": "7705",
+    "ukrainian": "на перший погляд, здавалося б (прислівник)",
+    "english": "seemingly",
+    "phrases": [
+      "It was a seemingly simple question.",
+      "The line of cars was seemingly endless.",
+      "She stayed seemingly calm during the whole argument.",
+      "Two seemingly unrelated events led to the crisis.",
+      "The seemingly impossible task took him only an hour.",
+      "He answered every question, seemingly without effort."
+    ]
+  },
+  {
+    "id": "7706",
+    "ukrainian": "як стверджують, нібито (не доведено)",
+    "english": "allegedly",
+    "alternatives": [
+      "supposedly"
+    ],
+    "phrases": [
+      "He allegedly stole two million dollars.",
+      "The painting was allegedly sold in secret.",
+      "The company allegedly knew about the danger.",
+      "She was fired, allegedly for being late.",
+      "The letter was allegedly written by the mayor.",
+      "They allegedly met in a hotel in Rome."
+    ]
+  },
+  {
+    "id": "7707",
+    "ukrainian": "безсумнівно",
+    "english": "undoubtedly",
+    "alternatives": [
+      "without a doubt",
+      "without doubt",
+      "certainly",
+      "no doubt",
+      "doubtless"
+    ],
+    "phrases": [
+      "She's undoubtedly the best player on the team.",
+      "This is undoubtedly a difficult time for the company.",
+      "The new law will undoubtedly cause problems.",
+      "Undoubtedly, mistakes were made.",
+      "He's undoubtedly talented, but he's also lazy.",
+      "The view is undoubtedly worth the climb."
+    ]
+  },
+  {
+    "id": "7708",
+    "ukrainian": "лише, всього-на-всього (формально)",
+    "english": "merely",
+    "alternatives": [
+      "simply"
+    ],
+    "phrases": [
+      "I was merely asking a question.",
+      "It's merely a suggestion, not an order.",
+      "He's not angry, merely tired.",
+      "Money is merely a tool.",
+      "This is merely the beginning.",
+      "She didn't argue; she merely smiled."
+    ]
+  },
+  {
+    "id": "7709",
+    "ukrainian": "винятково, тільки (формально)",
+    "english": "solely",
+    "alternatives": [
+      "exclusively"
+    ],
+    "phrases": [
+      "The decision was based solely on price.",
+      "I'm not solely responsible for what happened.",
+      "The fund exists solely to help children.",
+      "Don't judge a person solely by their clothes.",
+      "She did it solely for her family.",
+      "This entrance is solely for staff."
+    ]
+  },
+  {
+    "id": "7710",
+    "ukrainian": "консенсус, спільна думка",
+    "english": "consensus",
+    "phrases": [
+      "The group finally reached a consensus.",
+      "There's a broad consensus that the climate is changing.",
+      "We need a consensus before we act.",
+      "There's still no consensus on the best method.",
+      "The consensus was that the party should go on.",
+      "She's good at building a consensus."
+    ]
+  },
+  {
+    "id": "7711",
+    "ukrainian": "збігатися (в часі; про думки)",
+    "english": "coincide",
+    "phrases": [
+      "My vacation will coincide with the festival.",
+      "Our views on this coincide.",
+      "The show was timed to coincide with her birthday.",
+      "If our trips coincide, let's have dinner in Paris.",
+      "Their interests don't always coincide.",
+      "The strike will coincide with the holidays."
+    ]
+  },
+  {
+    "id": "7712",
+    "ukrainian": "обсяг, межі (теми, проєкту)",
+    "english": "scope",
+    "phrases": [
+      "That question is beyond the scope of this report.",
+      "The scope of the problem is still unclear.",
+      "We need to limit the scope of the project.",
+      "The scope of the investigation has grown.",
+      "They agreed to widen the scope of the study.",
+      "The new law is wide in scope."
+    ]
+  },
+  {
+    "id": "7713",
+    "ukrainian": "вартий витраченого часу й зусиль (одним словом)",
+    "english": "worthwhile",
+    "phrases": [
+      "All the hard work was worthwhile in the end.",
+      "Is it worthwhile to repair such an old phone?",
+      "She wants to do something worthwhile with her life.",
+      "It's a worthwhile project, and it needs volunteers.",
+      "The view made the long climb worthwhile.",
+      "I didn't find the course very worthwhile."
+    ]
+  },
+  {
+    "id": "7714",
+    "ukrainian": "проблемний, який викликає сумніви",
+    "english": "problematic",
+    "phrases": [
+      "The plan is good, but the schedule is problematic.",
+      "His silence is problematic.",
+      "Parking here can be problematic.",
+      "The most problematic part is the cost.",
+      "It becomes problematic when two people share one password.",
+      "I find this argument problematic."
+    ]
+  },
+  {
+    "id": "7715",
+    "ukrainian": "приховувати (формально)",
+    "english": "conceal",
+    "phrases": [
+      "She couldn't conceal her disappointment.",
+      "The report tries to conceal the real cost.",
+      "He wore a hat to conceal his new haircut.",
+      "They had nothing to conceal.",
+      "The trees conceal the house from the road.",
+      "It's hard to conceal the truth forever."
+    ]
+  },
+  {
+    "id": "7716",
+    "ukrainian": "розголошувати, розкривати (інформацію; формально)",
+    "english": "disclose",
+    "alternatives": [
+      "reveal"
+    ],
+    "phrases": [
+      "The bank can't disclose your personal data.",
+      "She refused to disclose her salary.",
+      "You must disclose any conflict of interest.",
+      "The company didn't disclose the price of the deal.",
+      "I'm not free to disclose the details.",
+      "Politicians have to disclose who pays them."
+    ]
+  }
+]

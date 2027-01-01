@@ -39,19 +39,6 @@
     ]
   },
   {
-    "id": "6004",
-    "ukrainian": "збори, нарада",
-    "english": "meeting",
-    "phrases": [
-      "The meeting starts at ten.",
-      "I was late for the meeting.",
-      "We have a meeting every Monday.",
-      "The meeting was long and boring.",
-      "Can we talk after the meeting?",
-      "Dad is in a meeting right now."
-    ]
-  },
-  {
     "id": "6005",
     "ukrainian": "крайній термін",
     "english": "deadline",
@@ -179,45 +166,6 @@
       "A promotion means more money and more work.",
       "I asked my boss for a promotion.",
       "After her promotion she got her own office."
-    ]
-  },
-  {
-    "id": "6015",
-    "ukrainian": "навчання (для роботи); тренування",
-    "english": "training",
-    "phrases": [
-      "The job starts with two weeks of training.",
-      "All drivers need special training.",
-      "I have soccer training on Tuesdays.",
-      "The training was hard but useful.",
-      "She missed training because she was sick.",
-      "We get free training at work."
-    ]
-  },
-  {
-    "id": "6016",
-    "ukrainian": "диплом, вчений ступінь; градус",
-    "english": "degree",
-    "phrases": [
-      "She has a degree in history.",
-      "It takes four years to get a degree.",
-      "You need a degree to be a doctor.",
-      "It's thirty degrees outside!",
-      "He got his degree in Paris.",
-      "The water is only ten degrees."
-    ]
-  },
-  {
-    "id": "6017",
-    "ukrainian": "курс (навчання)",
-    "english": "course",
-    "phrases": [
-      "I am taking an English course.",
-      "The course lasts six weeks.",
-      "She did a cooking course last summer.",
-      "How much is the course?",
-      "There are ten people on my course.",
-      "This course is for beginners."
     ]
   },
   {
@@ -455,19 +403,6 @@
     ]
   },
   {
-    "id": "6036",
-    "ukrainian": "готівка",
-    "english": "cash",
-    "phrases": [
-      "Do you have any cash?",
-      "I paid in cash.",
-      "The café only takes cash.",
-      "I need to get some cash from the machine.",
-      "There is no cash in my wallet.",
-      "Cash or card?"
-    ]
-  },
-  {
     "id": "6037",
     "ukrainian": "оцінка (у школі); клас (рік навчання)",
     "english": "grade",
@@ -504,19 +439,6 @@
       "The volunteers cleaned the beach.",
       "He volunteered to cook dinner.",
       "Many volunteers helped after the storm."
-    ]
-  },
-  {
-    "id": "6040",
-    "ukrainian": "бізнес",
-    "english": "business",
-    "phrases": [
-      "My aunt has her own business.",
-      "He started a business at eighteen.",
-      "Business is good this year.",
-      "It's a small family business.",
-      "She is in London on business.",
-      "They sell bikes, and business is growing."
     ]
   },
   {

@@ -1,0 +1,220 @@
+[
+  {
+    "id": "5438",
+    "tip": "Imply — натякати (той, хто говорить). Infer — робити висновок (той, хто слухає або читає).",
+    "words": [
+      {
+        "english": "imply",
+        "ukrainian": "натякати, мати на увазі",
+        "phrases": [
+          "Are you trying to imply that I lied?",
+          "I didn't mean to imply that it was your fault.",
+          "What exactly does this sentence imply?",
+          "His words seem to imply that he's leaving."
+        ]
+      },
+      {
+        "english": "infer",
+        "ukrainian": "робити висновок (з почутого, побаченого)",
+        "phrases": [
+          "What can we infer from these numbers?",
+          "From her tone I could infer that she was upset.",
+          "Readers have to infer the rest from a few hints.",
+          "You can infer a lot from a person's shoes."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5439",
+    "tip": "Uninterested — байдужий, не цікаво. Disinterested — неупереджений, без власної вигоди.",
+    "words": [
+      {
+        "english": "uninterested",
+        "ukrainian": "незацікавлений, байдужий",
+        "phrases": [
+          "He yawned and looked completely uninterested.",
+          "My son is uninterested in sports.",
+          "She seemed bored and uninterested.",
+          "I tried to tell them about it, but they were uninterested."
+        ]
+      },
+      {
+        "english": "disinterested",
+        "ukrainian": "неупереджений, безсторонній",
+        "phrases": [
+          "We need a disinterested person to judge the contest.",
+          "A good judge must be disinterested.",
+          "Ask a disinterested expert who gains nothing from the sale.",
+          "Her advice was disinterested: she had nothing to win or lose."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5440",
+    "tip": "Continual — знову й знову, з перервами. Continuous — без перерви.",
+    "words": [
+      {
+        "english": "continual",
+        "ukrainian": "що раз у раз повторюється",
+        "phrases": [
+          "I can't work with these continual interruptions.",
+          "Their continual arguments, two or three a day, worried the kids.",
+          "We've had continual problems with this printer: it breaks every week.",
+          "His continual questions, one every few minutes, annoyed the guide."
+        ]
+      },
+      {
+        "english": "continuous",
+        "ukrainian": "безперервний",
+        "phrases": [
+          "The machine makes a continuous hum that never stops.",
+          "The wall is one continuous line of stone.",
+          "The patient needs continuous care, day and night.",
+          "We drove through ten hours of continuous rain, without a single break."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5441",
+    "tip": "Principle — принцип (лише іменник). Principal — головний; директор школи (у США).",
+    "words": [
+      {
+        "english": "principle",
+        "ukrainian": "принцип",
+        "phrases": [
+          "It's a matter of principle.",
+          "I agree with the idea in principle.",
+          "She refused on principle.",
+          "He would never go against a principle he believes in."
+        ]
+      },
+      {
+        "english": "principal",
+        "ukrainian": "головний; директор (школи)",
+        "phrases": [
+          "The principal called my parents.",
+          "Tourism is the principal source of income here.",
+          "Our school has a new principal.",
+          "What was your principal reason for leaving?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5442",
+    "tip": "Compliment — комплімент; робити комплімент. Complement — доповнювати, пасувати до чогось.",
+    "words": [
+      {
+        "english": "compliment",
+        "ukrainian": "комплімент; робити комплімент",
+        "phrases": [
+          "She paid me a lovely compliment.",
+          "I'll take that as a compliment!",
+          "Guests always compliment him on his cooking.",
+          "It was meant as a compliment, not a criticism."
+        ]
+      },
+      {
+        "english": "complement",
+        "ukrainian": "доповнювати; доповнення",
+        "phrases": [
+          "The sauce is a perfect complement to the fish.",
+          "Their skills complement each other well.",
+          "The green scarf will complement your eyes.",
+          "Online lessons complement the classes but don't replace them."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5443",
+    "tip": "Assure — запевняти людину. Ensure — подбати, щоб сталося. Insure — страхувати (у США так іноді пишуть і ensure).",
+    "words": [
+      {
+        "english": "assure",
+        "ukrainian": "запевняти (когось)",
+        "phrases": [
+          "I can assure you that nothing will change.",
+          "Let me assure you, it's perfectly safe.",
+          "The doctor tried to assure us that he'd be fine.",
+          "They assure their customers that the food is fresh."
+        ]
+      },
+      {
+        "english": "ensure",
+        "ukrainian": "забезпечити, подбати, щоб",
+        "phrases": [
+          "Please ensure that all the doors are locked.",
+          "These steps ensure a fair result.",
+          "We must ensure that everyone gets a seat.",
+          "Good planning will ensure success."
+        ]
+      },
+      {
+        "english": "insure",
+        "ukrainian": "страхувати",
+        "phrases": [
+          "Did you insure the house against fire?",
+          "It costs a lot to insure a sports car.",
+          "You should insure your camera before the trip.",
+          "The museum had to insure the painting for a million dollars."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5444",
+    "tip": "Childish — по-дитячому вередливий (про дорослого — критика). Childlike — безпосередній, щирий, як дитина (похвала).",
+    "words": [
+      {
+        "english": "childish",
+        "ukrainian": "по-дитячому вередливий (з осудом)",
+        "phrases": [
+          "Slamming the door was so childish.",
+          "Stop this childish fight and apologize.",
+          "It's childish to refuse to talk to her.",
+          "His childish behavior embarrassed his wife."
+        ]
+      },
+      {
+        "english": "childlike",
+        "ukrainian": "по-дитячому щирий, безпосередній",
+        "phrases": [
+          "She has a childlike joy in simple things.",
+          "He looked at the snow with childlike wonder.",
+          "Her paintings have a childlike charm that critics love.",
+          "I admire his childlike trust in people."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5445",
+    "tip": "Moral — моральний; мораль (історії). Morale — бойовий дух, настрій у команді.",
+    "words": [
+      {
+        "english": "moral",
+        "ukrainian": "моральний; мораль (історії)",
+        "phrases": [
+          "The moral of the story is simple: don't lie.",
+          "We have a moral duty to help.",
+          "It's a moral question, not a legal one.",
+          "She gave me moral support before the exam."
+        ]
+      },
+      {
+        "english": "morale",
+        "ukrainian": "бойовий дух, настрій (у колективі)",
+        "phrases": [
+          "Team morale is low after three defeats.",
+          "The bonus boosted morale in the office.",
+          "Free lunches are good for morale.",
+          "After the layoffs, staff morale collapsed."
+        ]
+      }
+    ]
+  }
+]

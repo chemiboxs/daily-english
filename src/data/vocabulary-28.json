@@ -273,19 +273,6 @@
     ]
   },
   {
-    "id": "6070",
-    "ukrainian": "рух машин; затори",
-    "english": "traffic",
-    "phrases": [
-      "The traffic is terrible today.",
-      "Sorry I'm late. There was a lot of traffic.",
-      "There is no traffic at night.",
-      "We were stuck in traffic for an hour.",
-      "The traffic on this road is slow.",
-      "Look out for traffic when you cross."
-    ]
-  },
-  {
     "id": "6071",
     "ukrainian": "шосе, автомагістраль",
     "english": "highway",
@@ -490,19 +477,6 @@
     ]
   },
   {
-    "id": "6086",
-    "ukrainian": "меблі",
-    "english": "furniture",
-    "phrases": [
-      "We bought new furniture.",
-      "The furniture is made of wood.",
-      "There was no furniture in the room.",
-      "He makes furniture.",
-      "The cat ruined our furniture.",
-      "We moved the furniture to dance."
-    ]
-  },
-  {
     "id": "6087",
     "ukrainian": "знижка",
     "english": "discount",
@@ -636,19 +610,6 @@
       "That game is sold out everywhere.",
       "The bread was already sold out.",
       "The show is sold out until May."
-    ]
-  },
-  {
-    "id": "6097",
-    "ukrainian": "переповнений людьми",
-    "english": "crowded",
-    "phrases": [
-      "The bus was so crowded!",
-      "The beach is crowded in July.",
-      "I don't like crowded places.",
-      "It gets crowded after five.",
-      "The store was crowded because of the sale.",
-      "Let's go somewhere less crowded."
     ]
   },
   {

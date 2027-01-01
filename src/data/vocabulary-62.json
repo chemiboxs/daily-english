@@ -1,0 +1,281 @@
+[
+  {
+    "id": "212",
+    "ukrainian": "робота",
+    "english": "work",
+    "alternatives": [
+      "job"
+    ],
+    "phrases": [
+      "My father goes to work before I wake up.",
+      "Fixing the roof was hard work.",
+      "My mom comes home from work at six.",
+      "I can't come out. I've got too much work to do.",
+      "She loves her work, but she's always tired.",
+      "Good work, everyone! You can go home now."
+    ]
+  },
+  {
+    "id": "1164",
+    "ukrainian": "поїздка; подорож",
+    "english": "trip",
+    "alternatives": [
+      "journey"
+    ],
+    "phrases": [
+      "Have a good trip!",
+      "How was your trip?",
+      "We're planning a trip to the mountains.",
+      "I took a hundred photos on our trip.",
+      "The class trip is next Friday.",
+      "It was a long trip, but it was worth it."
+    ]
+  },
+  {
+    "id": "376",
+    "ukrainian": "подорожувати",
+    "english": "travel",
+    "phrases": [
+      "I'd love to travel around the world.",
+      "We traveled all night to get here.",
+      "My uncle travels a lot for work.",
+      "Is it cheaper to travel by bus?",
+      "We're traveling with my grandparents this year.",
+      "Light travels faster than sound."
+    ]
+  },
+  {
+    "id": "1091",
+    "ukrainian": "супермаркет",
+    "english": "supermarket",
+    "alternatives": [
+      "grocery store"
+    ],
+    "phrases": [
+      "We need to stop at the supermarket.",
+      "The supermarket closes at nine.",
+      "I got lost in the supermarket when I was three.",
+      "Can you get some milk from the supermarket?",
+      "There's a big supermarket across the street.",
+      "I met my teacher at the supermarket!"
+    ]
+  },
+  {
+    "id": "763",
+    "ukrainian": "будівля",
+    "english": "building",
+    "phrases": [
+      "What's the tallest building in the world?",
+      "There's a swimming pool in our building.",
+      "Everyone had to leave the building.",
+      "That old building used to be a school.",
+      "My friend lives in the building opposite.",
+      "This building is over 500 years old."
+    ]
+  },
+  {
+    "id": "521",
+    "ukrainian": "день (після обіду)",
+    "english": "afternoon",
+    "phrases": [
+      "Are you free this afternoon?",
+      "I fell asleep in the afternoon, and now I can't sleep.",
+      "We spent the afternoon at the pool.",
+      "Good afternoon! How can I help you?",
+      "It's too hot to play football in the afternoon.",
+      "I've got a dentist appointment tomorrow afternoon."
+    ]
+  },
+  {
+    "id": "513",
+    "ukrainian": "кінець",
+    "english": "end",
+    "phrases": [
+      "What happens at the end of the film?",
+      "Don't tell me the end!",
+      "Their house is at the end of this street.",
+      "We were tired, but in the end we had fun.",
+      "I read the book to the end in one night.",
+      "The holidays are coming to an end."
+    ]
+  },
+  {
+    "id": "320",
+    "ukrainian": "будувати",
+    "english": "build",
+    "phrases": [
+      "They're building a new bridge over the river.",
+      "We built a treehouse with my grandpa.",
+      "It took a hundred years to build this castle.",
+      "Birds are building a nest on our balcony.",
+      "Let's build a fort out of pillows!",
+      "My brother builds robots in his room."
+    ]
+  },
+  {
+    "id": "558",
+    "ukrainian": "нести",
+    "english": "carry",
+    "phrases": [
+      "Can you carry this for me?",
+      "He carried the shopping up five floors.",
+      "I can't carry all these books.",
+      "Dad was carrying my sister because she was asleep.",
+      "That ant is carrying a leaf!",
+      "I'll carry the bags, and you open the door."
+    ]
+  },
+  {
+    "id": "621",
+    "ukrainian": "ламати",
+    "english": "break",
+    "phrases": [
+      "I broke my arm last summer.",
+      "Who broke this?",
+      "Be careful! You'll break it!",
+      "The chair broke when he sat on it.",
+      "My phone is broken again.",
+      "We broke the window with a snowball."
+    ]
+  },
+  {
+    "id": "618",
+    "ukrainian": "змінювати",
+    "english": "change",
+    "phrases": [
+      "I need to change my shoes.",
+      "You haven't changed at all!",
+      "I've changed my mind. I'll have the soup.",
+      "We changed trains twice.",
+      "Can we change seats? I can't see.",
+      "He changed his password and then forgot it."
+    ]
+  },
+  {
+    "id": "1133",
+    "ukrainian": "мусити; повинен",
+    "english": "must",
+    "alternatives": [
+      "have to"
+    ],
+    "phrases": [
+      "You must be quiet in the library.",
+      "I must remember to call Grandma.",
+      "You must be tired after your trip.",
+      "We mustn't be late.",
+      "You must see this movie!",
+      "Dogs must stay outside."
+    ]
+  },
+  {
+    "id": "501",
+    "ukrainian": "щось",
+    "english": "something",
+    "phrases": [
+      "There's something in my eye!",
+      "Can I tell you something?",
+      "I'm bored. Let's do something fun!",
+      "Something is moving behind the curtain.",
+      "Something strange happened on the way home.",
+      "I saw something move under the bed."
+    ]
+  },
+  {
+    "id": "1126",
+    "ukrainian": "усе",
+    "english": "everything",
+    "phrases": [
+      "Everything is ready for the party.",
+      "You can't have everything!",
+      "Tell me everything!",
+      "I forgot everything I learned.",
+      "Everything in this store is so expensive.",
+      "Is everything all right?"
+    ]
+  },
+  {
+    "id": "503",
+    "ukrainian": "нічого",
+    "english": "nothing",
+    "phrases": [
+      "There's nothing good on TV.",
+      "What are you doing? Nothing!",
+      "I have nothing to wear!",
+      "It's nothing. It doesn't hurt.",
+      "There was nothing left to eat.",
+      "I know nothing about cars."
+    ]
+  },
+  {
+    "id": "1128",
+    "ukrainian": "ще один",
+    "english": "another",
+    "phrases": [
+      "Can I have another cookie?",
+      "Let's try another way.",
+      "We need another chair.",
+      "I'll do it another day.",
+      "This one's broken. Do you have another?",
+      "It'll take another ten minutes."
+    ]
+  },
+  {
+    "id": "964",
+    "ukrainian": "обидва; обоє",
+    "english": "both",
+    "phrases": [
+      "I like both!",
+      "Both of my sisters play the piano.",
+      "They're both wrong.",
+      "Hold it with both hands.",
+      "We both started laughing.",
+      "Can't we do both?"
+    ]
+  },
+  {
+    "id": "818",
+    "ukrainian": "тільки; лише",
+    "english": "only",
+    "alternatives": [
+      "just"
+    ],
+    "phrases": [
+      "There was only one cookie in the box.",
+      "I was only joking.",
+      "It's only five minutes from here.",
+      "She's the only girl on the team.",
+      "Only two people knew the answer.",
+      "It's only a game!"
+    ]
+  },
+  {
+    "id": "392",
+    "ukrainian": "дійсно",
+    "english": "really",
+    "alternatives": [
+      "truly",
+      "indeed"
+    ],
+    "phrases": [
+      "I really want to go home now.",
+      "It's really cold today.",
+      "Did you really see a bear?",
+      "I'm really sorry about your bike.",
+      "You're a cook? Really?",
+      "I don't really like mushrooms."
+    ]
+  },
+  {
+    "id": "1109",
+    "ukrainian": "вище; над (на вищому рівні)",
+    "english": "above",
+    "phrases": [
+      "There's a clock above the door.",
+      "We flew above the clouds.",
+      "My neighbors above me are so noisy.",
+      "The picture above my bed is crooked.",
+      "It's two degrees above zero.",
+      "Hold it above your head."
+    ]
+  }
+]

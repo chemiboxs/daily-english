@@ -1,0 +1,291 @@
+[
+  {
+    "id": "7797",
+    "ukrainian": "а не, на противагу (три слова)",
+    "english": "as opposed to",
+    "alternatives": [
+      "rather than"
+    ],
+    "phrases": [
+      "I prefer paper books, as opposed to digital ones.",
+      "We need facts as opposed to opinions.",
+      "She works from home, as opposed to going to the office.",
+      "It's a question of time as opposed to money.",
+      "He's shy, as opposed to unfriendly.",
+      "These are real flowers, as opposed to plastic ones."
+    ]
+  },
+  {
+    "id": "7798",
+    "ukrainian": "не більше ніж, усього лише",
+    "english": "little more than",
+    "alternatives": [
+      "nothing more than",
+      "no more than"
+    ],
+    "phrases": [
+      "The village is little more than a few houses.",
+      "His speech was little more than a list of names.",
+      "She was little more than a child when she left home.",
+      "His apology was little more than a nod.",
+      "It's little more than a rumor.",
+      "The museum is little more than one big room."
+    ]
+  },
+  {
+    "id": "7799",
+    "ukrainian": "повністю (заплатити, процитувати; два слова)",
+    "english": "in full",
+    "phrases": [
+      "The bill must be paid in full.",
+      "She read the letter in full.",
+      "Please write your name in full.",
+      "He got his money back in full.",
+      "The speech was printed in full.",
+      "The course fee is paid in full before the first lesson."
+    ]
+  },
+  {
+    "id": "7800",
+    "ukrainian": "мало не, практично (два слова)",
+    "english": "all but",
+    "alternatives": [
+      "nearly",
+      "practically",
+      "virtually"
+    ],
+    "phrases": [
+      "The town was all but empty by nine.",
+      "Without rain, the river has all but disappeared.",
+      "The project is all but finished.",
+      "I had all but given up when she called.",
+      "It's all but impossible to park here.",
+      "His name is all but forgotten today."
+    ]
+  },
+  {
+    "id": "7801",
+    "ukrainian": "тим більше, ще більше",
+    "english": "all the more",
+    "alternatives": [
+      "even more"
+    ],
+    "phrases": [
+      "The bad weather made us all the more grateful for a warm room.",
+      "That's all the more reason to go now.",
+      "Her calm voice made the news all the more frightening.",
+      "He's only ten, which makes it all the more impressive.",
+      "The silence made it all the more awkward.",
+      "I respect her all the more for her honesty."
+    ]
+  },
+  {
+    "id": "7802",
+    "ukrainian": "здебільшого",
+    "english": "for the most part",
+    "alternatives": [
+      "mostly",
+      "mainly",
+      "largely"
+    ],
+    "phrases": [
+      "The guests were, for the most part, old friends.",
+      "For the most part, the plan worked.",
+      "The road is flat for the most part.",
+      "The reviews have been positive for the most part.",
+      "For the most part, I agree with you.",
+      "The kids behaved well for the most part."
+    ]
+  },
+  {
+    "id": "7803",
+    "ukrainian": "за винятком (формально, три слова й of)",
+    "english": "with the exception of",
+    "alternatives": [
+      "except for",
+      "apart from",
+      "aside from"
+    ],
+    "phrases": [
+      "Everyone came, with the exception of Tom.",
+      "The store is open daily with the exception of Sunday.",
+      "I like all vegetables with the exception of cabbage.",
+      "With the exception of one small mistake, it was perfect.",
+      "The whole team is new, with the exception of the coach.",
+      "The house is ready with the exception of the kitchen."
+    ]
+  },
+  {
+    "id": "7804",
+    "ukrainian": "незалежно від",
+    "english": "regardless of",
+    "alternatives": [
+      "no matter",
+      "irrespective of"
+    ],
+    "phrases": [
+      "The race will go on regardless of the weather.",
+      "Everyone is welcome, regardless of age.",
+      "She says what she thinks regardless of the consequences.",
+      "The price is the same regardless of size.",
+      "I'll support you regardless of what you decide.",
+      "The rules apply to all, regardless of position."
+    ]
+  },
+  {
+    "id": "7805",
+    "ukrainian": "про протилежне (докази, чутки)",
+    "english": "to the contrary",
+    "phrases": [
+      "Unless you hear to the contrary, come at six.",
+      "There's no evidence to the contrary.",
+      "He's fine, despite reports to the contrary.",
+      "I'll believe her until I see proof to the contrary.",
+      "She said nothing to the contrary.",
+      "In spite of rumors to the contrary, the café is not closing."
+    ]
+  },
+  {
+    "id": "7806",
+    "ukrainian": "цілком може (бути, статися)",
+    "english": "may well",
+    "alternatives": [
+      "might well",
+      "could well"
+    ],
+    "phrases": [
+      "It may well rain this afternoon.",
+      "You may well be right.",
+      "This may well be our last chance.",
+      "She may well have forgotten about it.",
+      "The price may well go up next year.",
+      "They may well change their minds."
+    ]
+  },
+  {
+    "id": "7807",
+    "ukrainian": "як такий; у власному розумінні слова",
+    "english": "as such",
+    "phrases": [
+      "There's no kitchen as such, just a small stove.",
+      "It isn't a rule as such, more of a habit.",
+      "He's not a doctor as such, but he knows a lot.",
+      "I have no plan as such.",
+      "It wasn't an apology as such.",
+      "We don't have an office as such: we meet in cafés."
+    ]
+  },
+  {
+    "id": "7808",
+    "ukrainian": "по суті, за своїм результатом",
+    "english": "in effect",
+    "alternatives": [
+      "effectively",
+      "essentially",
+      "in essence"
+    ],
+    "phrases": [
+      "In effect, they said no.",
+      "The new rule is, in effect, a tax.",
+      "He was in effect the leader of the group.",
+      "The two plans are in effect the same.",
+      "In effect, we're paying twice.",
+      "This means, in effect, that the project is over."
+    ]
+  },
+  {
+    "id": "7809",
+    "ukrainian": "на практиці",
+    "english": "in practice",
+    "phrases": [
+      "It sounds simple, but in practice it's difficult.",
+      "In practice, nobody follows this rule.",
+      "The idea works well in practice.",
+      "In practice, the trip takes two hours, not one.",
+      "How does this work in practice?",
+      "The law is strict, but in practice little has changed."
+    ]
+  },
+  {
+    "id": "7810",
+    "ukrainian": "на цей момент (про те, що не сталося; формально)",
+    "english": "as yet",
+    "alternatives": [
+      "so far"
+    ],
+    "phrases": [
+      "There are no results as yet.",
+      "The cause is as yet unknown.",
+      "We have had no reply as yet.",
+      "No date has been set as yet.",
+      "It's an as yet unfinished novel.",
+      "As yet, nobody has complained."
+    ]
+  },
+  {
+    "id": "7811",
+    "ukrainian": "те, якою мірою; те, наскільки (чотири слова)",
+    "english": "the extent to which",
+    "alternatives": [
+      "the degree to which"
+    ],
+    "phrases": [
+      "We don't know the extent to which the plan will help.",
+      "The study shows the extent to which sleep affects memory.",
+      "I was surprised by the extent to which things had changed.",
+      "She described the extent to which they depend on tourists.",
+      "The extent to which he was involved isn't clear.",
+      "It's hard to measure the extent to which people trust the news."
+    ]
+  },
+  {
+    "id": "7812",
+    "ukrainian": "станом на; починаючи з (дати; офіційно, два слова)",
+    "english": "as of",
+    "alternatives": [
+      "starting"
+    ],
+    "phrases": [
+      "The new prices apply as of March 1.",
+      "As of today, I'm on vacation.",
+      "As of Monday, the office will be closed.",
+      "We had forty members as of last week.",
+      "As of now, nothing has been decided.",
+      "The rule will be in force as of next month."
+    ]
+  },
+  {
+    "id": "7813",
+    "ukrainian": "туди-сюди, туди й назад",
+    "english": "back and forth",
+    "alternatives": [
+      "to and fro"
+    ],
+    "phrases": [
+      "He walked back and forth in the hall.",
+      "We sent emails back and forth all day.",
+      "The boat rocked back and forth.",
+      "She travels back and forth between London and Paris.",
+      "The argument went back and forth for an hour.",
+      "The dog ran back and forth along the fence."
+    ]
+  },
+  {
+    "id": "7814",
+    "ukrainian": "зважаючи на те, що; беручи до уваги, що",
+    "english": "given that",
+    "alternatives": [
+      "considering that",
+      "seeing that",
+      "taking into account that"
+    ],
+    "phrases": [
+      "Given that it's raining, let's stay in.",
+      "It's a great result, given that we had no time.",
+      "Given that she's only six, she reads very well.",
+      "He did well, given that he was sick.",
+      "Given that nobody came, we canceled the talk.",
+      "I'm surprised, given that you hate flying."
+    ]
+  }
+]

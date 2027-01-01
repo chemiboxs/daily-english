@@ -39,22 +39,6 @@
     ]
   },
   {
-    "id": "7439",
-    "ukrainian": "виставка",
-    "english": "exhibition",
-    "alternatives": [
-      "exhibit"
-    ],
-    "phrases": [
-      "There's a new exhibition at the museum.",
-      "The exhibition opens on Friday.",
-      "We went to a photo exhibition.",
-      "It's the biggest exhibition of the year.",
-      "Her first exhibition was a success.",
-      "The exhibition is free for students."
-    ]
-  },
-  {
     "id": "7440",
     "ukrainian": "репетирувати",
     "english": "rehearse",
@@ -195,32 +179,6 @@
       "The town has a rich cultural heritage.",
       "Food is an important part of our heritage.",
       "The old songs are our heritage."
-    ]
-  },
-  {
-    "id": "7451",
-    "ukrainian": "ідентичність, хто ти є",
-    "english": "identity",
-    "phrases": [
-      "Language is part of our identity.",
-      "The police don't know his identity.",
-      "She kept her identity secret.",
-      "You need something to prove your identity.",
-      "The club has its own identity.",
-      "Work is not your whole identity."
-    ]
-  },
-  {
-    "id": "7452",
-    "ukrainian": "покоління",
-    "english": "generation",
-    "phrases": [
-      "My generation grew up without phones.",
-      "The recipe was passed down for generations.",
-      "The younger generation thinks differently.",
-      "Three generations live in this house.",
-      "It's a problem for the next generation.",
-      "Every generation has its own music."
     ]
   },
   {

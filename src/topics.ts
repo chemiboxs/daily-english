@@ -37,7 +37,11 @@ export const STAGES: Stage[] = [
       8: 'Food and cooking',
       9: 'School and computers',
       10: 'City and transport',
-      46: 'First conversations, numbers, home',
+      46: 'First conversations, numbers, everyday words',
+      59: 'Animals, nature, farm',
+      60: 'People, body, feelings',
+      61: 'Free time and messages',
+      62: 'Work, trips, little words',
     },
   },
   {
@@ -65,6 +69,9 @@ export const STAGES: Stage[] = [
       19: 'Messages and study',
       47: 'Jobs, family, looks',
       48: 'In town, at home, sizes',
+      54: 'Thoughts and feelings',
+      55: 'Work, study, money',
+      56: 'In town, events, linking words',
     },
   },
   {
@@ -94,6 +101,8 @@ export const STAGES: Stage[] = [
       36: 'Body, nature, movement',
       49: 'Useful verbs',
       50: 'Ideas and descriptions',
+      57: 'Work, people, society',
+      58: 'Study, facts, science',
     },
   },
   {
@@ -114,6 +123,22 @@ export const STAGES: Stage[] = [
       43: 'Nature, science, technology',
       44: 'Exact words',
       45: 'Books, culture, mind',
+      63: 'People and reactions',
+      64: 'Actions and daily life',
+      65: 'Solving problems',
+      66: 'Money, work, agreements',
+      67: 'How much, when, how sure',
+    },
+  },
+  {
+    name: 'Fine differences',
+    mode: 'words',
+    label: 'vocabulary',
+    level: 'C1',
+    topics: {
+      51: 'Arguments and evidence',
+      52: 'People and feelings',
+      53: 'Work and society',
     },
   },
   {
@@ -131,7 +156,7 @@ export const STAGES: Stage[] = [
     name: 'Words that go together (collocations)',
     mode: 'phrases',
     label: 'collocations',
-    level: { 1: 'A1', 2: 'A2', 3: 'A2', 4: 'A2', 5: 'A2', 6: 'B1', 7: 'B1', 8: 'B2', 9: 'B2', 10: 'B2', 11: 'B2' },
+    level: { 1: 'A1', 2: 'A2', 3: 'A2', 4: 'A2', 5: 'A2', 6: 'B1', 7: 'B1', 8: 'B2', 9: 'B2', 10: 'B2', 11: 'B2', 12: 'C1', 13: 'C1', 14: 'C1' },
     topics: {
       1: 'Every day',
       2: 'School and learning',
@@ -144,13 +169,16 @@ export const STAGES: Stage[] = [
       9: 'People and conversations',
       10: 'Opinions and arguments',
       11: 'Goals, work, people',
+      12: 'Comparing and limiting',
+      13: 'Reasons and circumstances',
+      14: 'Rights, plans, attitudes',
     },
   },
   {
     name: 'Everyday talk',
     mode: 'talk',
     label: 'talk',
-    level: { 1: 'B1', 2: 'B1', 3: 'B1', 4: 'B1', 5: 'B1', 6: 'A2', 7: 'A2', 8: 'A2', 9: 'A2', 10: 'B1', 11: 'B2', 12: 'B2', 13: 'B2', 14: 'B2', 15: 'B2', 16: 'B2', 17: 'B2', 18: 'B2', 19: 'A1', 20: 'A1', 21: 'A2', 22: 'B1' },
+    level: { 1: 'B1', 2: 'B1', 3: 'B1', 4: 'B1', 5: 'B1', 6: 'A2', 7: 'A2', 8: 'A2', 9: 'A2', 10: 'B1', 11: 'B2', 12: 'B2', 13: 'B2', 14: 'B2', 15: 'B2', 16: 'B2', 17: 'B2', 18: 'B2', 19: 'A1', 20: 'A1', 21: 'A2', 22: 'B1', 23: 'C1', 24: 'C1' },
     topics: {
       1: 'Quick replies',
       2: 'At the doctor’s',
@@ -174,6 +202,8 @@ export const STAGES: Stage[] = [
       20: 'In a shop, time to go',
       21: 'Invitations and phone calls',
       22: 'Telling a story, travel trouble',
+      23: 'Making it clear',
+      24: 'Opinions and summaries',
     },
   },
   {
@@ -456,7 +486,7 @@ export const STAGES: Stage[] = [
     name: 'Which one do I say?',
     mode: 'mixups',
     label: 'mix-ups',
-    level: { 9: 'A2', 10: 'A2', 16: 'A2', 17: 'B1', 18: 'B1', 19: 'B2', 20: 'B2', 21: 'B2' },
+    level: { 9: 'A2', 10: 'A2', 16: 'A2', 17: 'B1', 18: 'B1', 19: 'B2', 20: 'B2', 21: 'B2', 22: 'C1' },
     topics: {
       9: 'Say or tell?',
       10: 'Borrow or lend?',
@@ -466,6 +496,7 @@ export const STAGES: Stage[] = [
       19: 'Affect or effect?',
       20: 'False friends',
       21: 'Refuse or deny?',
+      22: 'Imply or infer?',
     },
   },
   // Not published yet, see scripts/withheld.mjs

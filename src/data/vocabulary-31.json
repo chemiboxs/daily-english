@@ -208,19 +208,6 @@
     ]
   },
   {
-    "id": "6207",
-    "ukrainian": "стаття (у газеті, журналі)",
-    "english": "article",
-    "phrases": [
-      "I read an interesting article about whales.",
-      "She writes articles for a magazine.",
-      "The article is two pages long.",
-      "Did you see the article about our school?",
-      "He sent me a link to the article.",
-      "The article says that coffee is good for you."
-    ]
-  },
-  {
     "id": "6208",
     "ukrainian": "глядачі, публіка",
     "english": "audience",
@@ -338,19 +325,6 @@
     ]
   },
   {
-    "id": "6217",
-    "ukrainian": "технологія; техніка",
-    "english": "technology",
-    "phrases": [
-      "Technology is changing our lives.",
-      "My grandpa doesn't like new technology.",
-      "The car uses the latest technology.",
-      "She is good with technology.",
-      "We use a lot of technology at school.",
-      "This technology saves energy."
-    ]
-  },
-  {
     "id": "6218",
     "ukrainian": "програмне забезпечення",
     "english": "software",
@@ -413,19 +387,6 @@
       "The earthquake lasted ten seconds.",
       "Japan has a lot of earthquakes.",
       "The old tower fell in the earthquake."
-    ]
-  },
-  {
-    "id": "6223",
-    "ukrainian": "завод, фабрика",
-    "english": "factory",
-    "phrases": [
-      "My dad works at a factory.",
-      "The factory makes chocolate.",
-      "The old factory is empty now.",
-      "The factory closed last year.",
-      "Three hundred people work in this factory.",
-      "We visited a toy factory."
     ]
   },
   {

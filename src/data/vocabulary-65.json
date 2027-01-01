@@ -1,0 +1,218 @@
+[
+  {
+    "id": "7899",
+    "ukrainian": "давати раду, справлятися (з труднощами)",
+    "english": "cope",
+    "alternatives": [
+      "manage"
+    ],
+    "phrases": [
+      "How are you coping with the new job?",
+      "I can't cope with three kids and a full-time job.",
+      "She's coping well after the divorce.",
+      "Don't worry, I'll cope.",
+      "Plants cope with dry weather in different ways.",
+      "He found it hard to cope on his own."
+    ]
+  },
+  {
+    "id": "7900",
+    "ukrainian": "відволікати",
+    "english": "distract",
+    "phrases": [
+      "Don't distract the driver.",
+      "My phone distracts me all the time.",
+      "The noise distracted her from her work.",
+      "Try to distract him while I hide the gift.",
+      "I was distracted for a second and missed the turn.",
+      "Music doesn't distract me when I study."
+    ]
+  },
+  {
+    "id": "7901",
+    "ukrainian": "підозрювати; підозрюваний",
+    "english": "suspect",
+    "phrases": [
+      "I suspect he's not telling us everything.",
+      "The police have a suspect.",
+      "Who do you suspect?",
+      "I suspect it's going to be a long day.",
+      "The main suspect was out of town that night.",
+      "She began to suspect that something was wrong."
+    ]
+  },
+  {
+    "id": "7902",
+    "ukrainian": "бар'єр, перепона",
+    "english": "barrier",
+    "phrases": [
+      "The language barrier was a real problem.",
+      "The police put up barriers along the street.",
+      "Lack of money is often a barrier to education.",
+      "The car crashed into the barrier.",
+      "We need to break down the barriers between us.",
+      "The trees act as a barrier against the wind."
+    ]
+  },
+  {
+    "id": "7903",
+    "ukrainian": "ризикований",
+    "english": "risky",
+    "phrases": [
+      "It's too risky.",
+      "Isn't it risky to travel alone at night?",
+      "That was a risky investment.",
+      "Climbing in this weather is risky.",
+      "It's a risky plan, but I like it.",
+      "Buying a used car online can be risky."
+    ]
+  },
+  {
+    "id": "7904",
+    "ukrainian": "владнати, залагодити; оселитися",
+    "english": "settle",
+    "alternatives": [
+      "resolve"
+    ],
+    "phrases": [
+      "Let's settle this once and for all.",
+      "They settled in a small town near the sea.",
+      "We settled the argument with a joke.",
+      "Nothing is settled yet.",
+      "My grandparents settled here in the fifties.",
+      "They settled their differences and became friends."
+    ]
+  },
+  {
+    "id": "7905",
+    "ukrainian": "подолати",
+    "english": "overcome",
+    "phrases": [
+      "She managed to overcome her fear of flying.",
+      "We can overcome this problem together.",
+      "He has overcome many difficulties in his life.",
+      "It took me years to overcome my shyness.",
+      "How did you overcome the language barrier?",
+      "They had to overcome a serious financial crisis."
+    ]
+  },
+  {
+    "id": "7906",
+    "ukrainian": "утриматися (від спокуси); чинити опір",
+    "english": "resist",
+    "phrases": [
+      "I can't resist chocolate.",
+      "It was hard to resist the temptation to laugh.",
+      "Who could resist those eyes?",
+      "People often resist change.",
+      "I couldn't resist buying these shoes.",
+      "He tried to resist, but the pizza smelled too good."
+    ]
+  },
+  {
+    "id": "7907",
+    "ukrainian": "спровокувати, запустити (реакцію)",
+    "english": "trigger",
+    "alternatives": [
+      "set off"
+    ],
+    "phrases": [
+      "Certain foods can trigger headaches.",
+      "The smoke triggered the alarm.",
+      "That song triggers old memories.",
+      "Stress can trigger health problems.",
+      "His comment triggered a long debate.",
+      "What triggered your allergic reaction?"
+    ]
+  },
+  {
+    "id": "7908",
+    "ukrainian": "знеохочувати; відраджувати",
+    "english": "discourage",
+    "phrases": [
+      "Don't let one mistake discourage you.",
+      "My parents discouraged me from quitting school.",
+      "The high price discourages most buyers.",
+      "Bad weather didn't discourage the fans.",
+      "She never lets anything discourage her.",
+      "Signs discourage people from feeding the birds."
+    ]
+  },
+  {
+    "id": "7909",
+    "ukrainian": "пристосовуватися; пристосовувати",
+    "english": "adapt",
+    "alternatives": [
+      "adjust"
+    ],
+    "phrases": [
+      "Kids adapt quickly to a new school.",
+      "It took me a month to adapt to the climate.",
+      "You'll adapt, just give it time.",
+      "The book was adapted for children.",
+      "Animals adapt to their environment.",
+      "We had to adapt our plans to the weather."
+    ]
+  },
+  {
+    "id": "7910",
+    "ukrainian": "перешкода (на шляху, зокрема до мети)",
+    "english": "obstacle",
+    "alternatives": [
+      "hurdle"
+    ],
+    "phrases": [
+      "Lack of time is the main obstacle.",
+      "She faced many obstacles in her career.",
+      "The robot can move around obstacles.",
+      "Fear is often the biggest obstacle to success.",
+      "The horse jumped over every obstacle.",
+      "Try to see it as a challenge, not an obstacle."
+    ]
+  },
+  {
+    "id": "7911",
+    "ukrainian": "прикрий; нещасливий, якому не пощастило",
+    "english": "unfortunate",
+    "alternatives": [
+      "unlucky"
+    ],
+    "phrases": [
+      "It was an unfortunate accident.",
+      "What an unfortunate coincidence!",
+      "It's unfortunate that you can't come.",
+      "The unfortunate man lost his passport twice.",
+      "That was an unfortunate choice of words.",
+      "He has an unfortunate habit of interrupting people."
+    ]
+  },
+  {
+    "id": "7912",
+    "ukrainian": "переглянути (рішення), ще раз обдумати",
+    "english": "reconsider",
+    "alternatives": [
+      "rethink"
+    ],
+    "phrases": [
+      "Please reconsider your decision.",
+      "Would you reconsider if we offered you more money?",
+      "I asked her to reconsider, but she said no.",
+      "Maybe we should reconsider our plans.",
+      "The bank agreed to reconsider my application.",
+      "There's still time to reconsider."
+    ]
+  },
+  {
+    "id": "7913",
+    "ukrainian": "каверзний; непростий (з підступом)",
+    "english": "tricky",
+    "phrases": [
+      "That's a tricky question.",
+      "The lock is a bit tricky. Let me help.",
+      "English spelling can be tricky.",
+      "This is the tricky part.",
+      "Parking here is always tricky.",
+      "It's tricky to explain over the phone."
+    ]
+  }
+]

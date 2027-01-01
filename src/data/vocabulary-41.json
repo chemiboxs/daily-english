@@ -91,19 +91,6 @@
     ]
   },
   {
-    "id": "7330",
-    "ukrainian": "середній (показник)",
-    "english": "average",
-    "phrases": [
-      "The average temperature is twenty degrees.",
-      "He's of average height.",
-      "What's the average price of an apartment here?",
-      "It was just an average film.",
-      "My grades are above average.",
-      "The average family has two children."
-    ]
-  },
-  {
     "id": "7331",
     "ukrainian": "більшість",
     "english": "majority",
@@ -140,19 +127,6 @@
       "Mix oil and vinegar in equal proportions.",
       "The head is out of proportion to the body.",
       "What proportion of your income goes to rent?"
-    ]
-  },
-  {
-    "id": "7334",
-    "ukrainian": "приблизно (офіційніше)",
-    "english": "approximately",
-    "phrases": [
-      "The flight takes approximately three hours.",
-      "It costs approximately fifty dollars.",
-      "Approximately half of them agreed.",
-      "The bridge is approximately a mile long.",
-      "We need approximately ten chairs.",
-      "The repair will take approximately two weeks."
     ]
   },
   {
@@ -247,19 +221,6 @@
     ]
   },
   {
-    "id": "7342",
-    "ukrainian": "кількість, обсяг",
-    "english": "amount",
-    "phrases": [
-      "That's a huge amount of work.",
-      "You need a small amount of salt.",
-      "We spent the same amount.",
-      "No amount of money can buy time.",
-      "Check the total amount first.",
-      "The right amount of light is important."
-    ]
-  },
-  {
     "id": "7343",
     "ukrainian": "чинник, фактор",
     "english": "factor",
@@ -270,19 +231,6 @@
       "The weather was the main factor.",
       "Age isn't the only factor.",
       "Sleep is a key factor in health."
-    ]
-  },
-  {
-    "id": "7344",
-    "ukrainian": "опитування (анкета)",
-    "english": "survey",
-    "phrases": [
-      "We did a survey at school.",
-      "Could you answer a short survey?",
-      "The survey shows that people want more parks.",
-      "A thousand people took part in the survey.",
-      "I hate phone surveys.",
-      "The results of the survey surprised us."
     ]
   },
   {

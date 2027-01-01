@@ -1,34 +1,5 @@
 [
   {
-    "id": "570",
-    "ukrainian": "отримувати",
-    "english": "receive",
-    "alternatives": [
-      "get"
-    ],
-    "phrases": [
-      "I received a letter from my school.",
-      "Did you receive my message?",
-      "She received first prize for her painting.",
-      "We received a strange package this morning.",
-      "He received a medal for saving the boy.",
-      "You'll receive an email with your ticket."
-    ]
-  },
-  {
-    "id": "557",
-    "ukrainian": "ділитися",
-    "english": "share",
-    "phrases": [
-      "Let's share this pizza.",
-      "I share a room with my sister.",
-      "We only have one book, so we'll have to share.",
-      "My brother never shares his snacks.",
-      "Can you share the photos with me?",
-      "Thanks for sharing your umbrella with me."
-    ]
-  },
-  {
     "id": "824",
     "ukrainian": "плоский; квартира (у британській англійській)",
     "english": "flat",
@@ -39,32 +10,6 @@
       "You need a flat place for the tent.",
       "They've bought a new flat.",
       "There's no lift in our block of flats."
-    ]
-  },
-  {
-    "id": "1054",
-    "ukrainian": "ставати (кимось, якимось)",
-    "english": "become",
-    "phrases": [
-      "They became best friends at camp.",
-      "She wants to become a vet.",
-      "It's becoming a problem.",
-      "The caterpillar became a butterfly.",
-      "He became famous when he was only ten.",
-      "How do you become an astronaut?"
-    ]
-  },
-  {
-    "id": "976",
-    "ukrainian": "статися; трапитися",
-    "english": "happen",
-    "phrases": [
-      "What happened?",
-      "It happens to everyone.",
-      "What happens if I press this?",
-      "What will happen if we're late?",
-      "It all happened so fast!",
-      "What's happening over there?"
     ]
   },
   {
@@ -146,19 +91,6 @@
     ]
   },
   {
-    "id": "954",
-    "ukrainian": "належати; бути чиїмось",
-    "english": "belong",
-    "phrases": [
-      "Who does this belong to?",
-      "These books belong to the school, so we must leave them here.",
-      "It doesn't belong to me.",
-      "I found a phone on the desk, but I don't know who it belongs to.",
-      "Put it back where it belongs.",
-      "I really feel that I belong here."
-    ]
-  },
-  {
     "id": "955",
     "ukrainian": "лежати; бути розташованим",
     "english": "lie",
@@ -169,19 +101,6 @@
       "We lay on the grass and talked.",
       "Don't lie in the sun too long.",
       "I could lie here all day."
-    ]
-  },
-  {
-    "id": "756",
-    "ukrainian": "красти",
-    "english": "steal",
-    "phrases": [
-      "Someone stole my bike!",
-      "A bird stole my sandwich.",
-      "Who stole the cookies?",
-      "The thief stole a painting from the museum.",
-      "My sister keeps stealing my socks.",
-      "He was caught stealing candy."
     ]
   },
   {
@@ -302,19 +221,6 @@
     ]
   },
   {
-    "id": "840",
-    "ukrainian": "навчати; викладати",
-    "english": "teach",
-    "phrases": [
-      "Can you teach me how to do that?",
-      "My dad taught me to swim.",
-      "Who teaches you math?",
-      "You can't teach an old dog new tricks!",
-      "She teaches at my school.",
-      "I'm teaching my dog to sit."
-    ]
-  },
-  {
     "id": "321",
     "ukrainian": "шукати",
     "english": "search",
@@ -358,19 +264,6 @@
     ]
   },
   {
-    "id": "980",
-    "ukrainian": "справжній; реальний",
-    "english": "real",
-    "phrases": [
-      "Is that a real snake?",
-      "What's his real name?",
-      "Unicorns aren't real.",
-      "These flowers look real, but they're plastic.",
-      "It's a real problem.",
-      "She's a real friend."
-    ]
-  },
-  {
     "id": "906",
     "ukrainian": "божевільний; шалений",
     "english": "crazy",
@@ -394,45 +287,6 @@
       "She married a rich old man.",
       "They're rich, but they live in a small house.",
       "You don't have to be rich to travel."
-    ]
-  },
-  {
-    "id": "671",
-    "ukrainian": "бідний",
-    "english": "poor",
-    "phrases": [
-      "His family was very poor.",
-      "Poor you! Does it hurt?",
-      "The poor dog was out in the rain all night.",
-      "In the story, a poor boy finds some magic beans.",
-      "They were poor, but they always had enough to eat.",
-      "They give food to poor families."
-    ]
-  },
-  {
-    "id": "909",
-    "ukrainian": "щасливий (якому щастить); удачливий",
-    "english": "lucky",
-    "phrases": [
-      "You're so lucky!",
-      "That was a lucky guess.",
-      "Seven is my lucky number.",
-      "You were lucky that nobody saw you.",
-      "He was lucky enough to find his lost phone.",
-      "I was lucky to get a ticket."
-    ]
-  },
-  {
-    "id": "908",
-    "ukrainian": "удача; везіння",
-    "english": "luck",
-    "phrases": [
-      "Good luck with your test!",
-      "Bad luck! Try again.",
-      "Wish me luck!",
-      "These are my lucky socks. They bring me luck.",
-      "With a bit of luck, we'll catch the last bus.",
-      "I never have any luck in games."
     ]
   },
   {
@@ -530,19 +384,6 @@
     ]
   },
   {
-    "id": "408",
-    "ukrainian": "небезпека",
-    "english": "danger",
-    "phrases": [
-      "The sign says \"Danger! Keep out!\"",
-      "The dog knew that we were in danger.",
-      "You're out of danger now.",
-      "He put his own life in danger to save her.",
-      "The children didn't see the danger.",
-      "There's no danger if you stay on the path."
-    ]
-  },
-  {
     "id": "354",
     "ukrainian": "перемога",
     "english": "victory",
@@ -595,22 +436,6 @@
     ]
   },
   {
-    "id": "856",
-    "ukrainian": "колір",
-    "english": "color",
-    "british": [
-      "colour"
-    ],
-    "phrases": [
-      "What's your favorite color?",
-      "What color are your eyes?",
-      "I like the color, but it's too big.",
-      "The leaves are changing color.",
-      "Do you have it in a different color?",
-      "My hair is the same color as my mom's."
-    ]
-  },
-  {
     "id": "996",
     "ukrainian": "форма (обрис); фігура; формувати",
     "english": "shape",
@@ -651,19 +476,6 @@
       "I like fruit: apples, pears, grapes, etc.",
       "Write your name, age, address, etc.",
       "We saw lions, tigers, bears, etc. at the zoo."
-    ]
-  },
-  {
-    "id": "1134",
-    "ukrainian": "би",
-    "english": "would",
-    "phrases": [
-      "I would love a dog.",
-      "Would you like to come with us?",
-      "What would you do?",
-      "I would help you, but I'm busy.",
-      "I would never lie to you.",
-      "She said she would call me."
     ]
   }
 ]

@@ -1,0 +1,305 @@
+[
+  {
+    "id": "7933",
+    "ukrainian": "увесь, цілий (підсилено, офіційніше)",
+    "english": "entire",
+    "phrases": [
+      "I ate the entire cake by myself.",
+      "She spent the entire day in bed.",
+      "The entire team was late.",
+      "I've never been so scared in my entire life.",
+      "He read the entire book in one evening.",
+      "Our entire street lost power."
+    ]
+  },
+  {
+    "id": "7934",
+    "ukrainian": "величезний, масштабний (підсилено)",
+    "english": "massive",
+    "phrases": [
+      "They live in a massive house.",
+      "I made a massive mistake.",
+      "The concert was a massive success.",
+      "There was a massive traffic jam.",
+      "We got a massive discount.",
+      "A massive tree fell across the road."
+    ]
+  },
+  {
+    "id": "7935",
+    "ukrainian": "численний, більш ніж один",
+    "english": "multiple",
+    "alternatives": [
+      "several",
+      "numerous"
+    ],
+    "phrases": [
+      "I've told you multiple times!",
+      "She speaks multiple languages.",
+      "The phone comes in multiple colors.",
+      "There are multiple ways to solve this.",
+      "He has multiple jobs.",
+      "We have multiple copies of this book."
+    ]
+  },
+  {
+    "id": "7936",
+    "ukrainian": "постійний, безперервний",
+    "english": "constant",
+    "phrases": [
+      "The constant noise drives me crazy.",
+      "She's in constant pain.",
+      "Keep the room at a constant temperature.",
+      "He needs constant attention.",
+      "We're in constant contact.",
+      "I'm tired of his constant complaints."
+    ]
+  },
+  {
+    "id": "7937",
+    "ukrainian": "фактичний, справжній (як є насправді)",
+    "english": "actual",
+    "phrases": [
+      "What were his actual words?",
+      "The actual cost was much higher.",
+      "I've never met an actual astronaut.",
+      "The movie is based on actual events.",
+      "She looks younger than her actual age.",
+      "This is the actual dress from the movie."
+    ]
+  },
+  {
+    "id": "7938",
+    "ukrainian": "потенціал; потенційний",
+    "english": "potential",
+    "phrases": [
+      "You have so much potential!",
+      "We met a potential buyer yesterday.",
+      "This old house has great potential.",
+      "What are the potential risks?",
+      "She never reached her full potential.",
+      "We discussed potential problems."
+    ]
+  },
+  {
+    "id": "7939",
+    "ukrainian": "випадковий (навмання); якийсь, перший-ліпший",
+    "english": "random",
+    "phrases": [
+      "I picked a random number.",
+      "He asks such random questions.",
+      "Winners are chosen at random.",
+      "A random guy started talking to me.",
+      "Play some random songs.",
+      "The colors look completely random."
+    ]
+  },
+  {
+    "id": "7940",
+    "ukrainian": "загалом (з урахуванням усього); загальний, підсумковий",
+    "english": "overall",
+    "alternatives": [
+      "on the whole"
+    ],
+    "phrases": [
+      "Overall, it was a good trip.",
+      "What's your overall impression?",
+      "The overall cost was lower than last year.",
+      "Overall, I'm happy with the result.",
+      "She finished third overall.",
+      "The food was salty, but overall I liked it."
+    ]
+  },
+  {
+    "id": "7941",
+    "ukrainian": "дещо, певною мірою",
+    "english": "somewhat",
+    "phrases": [
+      "I was somewhat surprised.",
+      "The situation has improved somewhat.",
+      "It's somewhat colder today.",
+      "His answer was somewhat confusing.",
+      "She seemed somewhat disappointed.",
+      "The rules are somewhat different here."
+    ]
+  },
+  {
+    "id": "7942",
+    "ukrainian": "ледве, насилу (ще трохи, і не вийшло б)",
+    "english": "barely",
+    "alternatives": [
+      "scarcely"
+    ],
+    "phrases": [
+      "I can barely hear you.",
+      "We barely caught the train.",
+      "He barely slept last night.",
+      "She was so tired she could barely walk.",
+      "I barely recognized you!",
+      "There was barely enough food for everyone."
+    ]
+  },
+  {
+    "id": "7943",
+    "ukrainian": "коротко; ненадовго",
+    "english": "briefly",
+    "phrases": [
+      "Can you briefly explain the plan?",
+      "We spoke briefly after class.",
+      "She lived briefly in London.",
+      "Let me briefly introduce myself.",
+      "The sun came out briefly.",
+      "He briefly considered leaving."
+    ]
+  },
+  {
+    "id": "7944",
+    "ukrainian": "ніжно, обережно (без різких рухів)",
+    "english": "gently",
+    "alternatives": [
+      "softly",
+      "carefully"
+    ],
+    "phrases": [
+      "Close the door gently.",
+      "She gently woke the baby.",
+      "Hold the kitten gently.",
+      "He gently touched her hand.",
+      "Stir gently until the sugar melts.",
+      "The boat rocked gently on the water."
+    ]
+  },
+  {
+    "id": "7945",
+    "ukrainian": "миттєво",
+    "english": "instantly",
+    "phrases": [
+      "I recognized her instantly.",
+      "The medicine worked almost instantly.",
+      "He fell asleep instantly.",
+      "We became friends instantly.",
+      "The page should load instantly.",
+      "She instantly regretted her words."
+    ]
+  },
+  {
+    "id": "7946",
+    "ukrainian": "навмисно (офіційніше)",
+    "english": "deliberately",
+    "alternatives": [
+      "intentionally"
+    ],
+    "phrases": [
+      "He deliberately ignored my message.",
+      "I didn't do it deliberately.",
+      "She deliberately chose the smallest piece.",
+      "Someone deliberately broke the window.",
+      "They deliberately kept it secret.",
+      "The question was deliberately vague."
+    ]
+  },
+  {
+    "id": "7947",
+    "ukrainian": "точно, саме (офіційніше)",
+    "english": "precisely",
+    "phrases": [
+      "That's precisely what I mean.",
+      "The train leaves at precisely nine o'clock.",
+      "Can you describe it more precisely?",
+      "Measure the flour precisely.",
+      "I don't know precisely how many people came.",
+      "That is precisely why I called you."
+    ]
+  },
+  {
+    "id": "7948",
+    "ukrainian": "формально (кажучи); технічно",
+    "english": "technically",
+    "phrases": [
+      "Technically, a tomato is a fruit.",
+      "It's technically possible, but expensive.",
+      "Technically, we're open for five more minutes.",
+      "You're technically right.",
+      "Technically, he's my boss.",
+      "The dance is technically difficult."
+    ]
+  },
+  {
+    "id": "7949",
+    "ukrainian": "зрештою, у підсумку (офіційніше, одним словом)",
+    "english": "ultimately",
+    "phrases": [
+      "Ultimately, it's your decision.",
+      "The plan ultimately failed.",
+      "Ultimately, we all want the same thing.",
+      "Ultimately, the customer pays for it.",
+      "They ultimately agreed on a price.",
+      "Who is ultimately responsible?"
+    ]
+  },
+  {
+    "id": "7950",
+    "ukrainian": "бажано",
+    "english": "preferably",
+    "phrases": [
+      "Call me tomorrow, preferably in the morning.",
+      "I need a room, preferably with a view.",
+      "Wear something warm, preferably wool.",
+      "We want someone with experience, preferably a local.",
+      "Let's meet soon, preferably this week.",
+      "Bring a friend, preferably one who can cook."
+    ]
+  },
+  {
+    "id": "7951",
+    "ukrainian": "хто б не; той, хто",
+    "english": "whoever",
+    "phrases": [
+      "Whoever told you that was wrong.",
+      "Invite whoever you want.",
+      "Whoever finishes first gets a prize.",
+      "Come out, whoever you are!",
+      "I'll talk to whoever is in charge.",
+      "Whoever broke it should say so."
+    ]
+  },
+  {
+    "id": "7952",
+    "ukrainian": "усе життя (тривалість); довічний",
+    "english": "lifetime",
+    "phrases": [
+      "It was the trip of a lifetime.",
+      "This only happens once in a lifetime.",
+      "He wrote thirty books in his lifetime.",
+      "The watch comes with a lifetime warranty.",
+      "It can take a lifetime to master the piano.",
+      "I've seen many changes in my lifetime."
+    ]
+  },
+  {
+    "id": "7953",
+    "ukrainian": "вибір моменту",
+    "english": "timing",
+    "phrases": [
+      "Perfect timing! Dinner is ready.",
+      "The timing of the announcement was strange.",
+      "Good timing is everything in comedy.",
+      "Sorry, bad timing. I'll call back.",
+      "It's all about timing.",
+      "The timing couldn't be worse."
+    ]
+  },
+  {
+    "id": "7954",
+    "ukrainian": "обставина",
+    "english": "circumstance",
+    "phrases": [
+      "It depends on the circumstances.",
+      "Under no circumstances should you open this door.",
+      "Under the circumstances, we did well.",
+      "They met under strange circumstances.",
+      "Her financial circumstances have changed.",
+      "He was a victim of circumstance."
+    ]
+  }
+]

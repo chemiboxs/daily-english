@@ -29,19 +29,6 @@
     ]
   },
   {
-    "id": "1225",
-    "ukrainian": "значок (на екрані)",
-    "english": "icon",
-    "phrases": [
-      "Tap the green icon.",
-      "The icon looks like a little house.",
-      "I can't find the icon for my game.",
-      "What does this icon mean?",
-      "Put the icon on the first screen.",
-      "Each app has its own icon."
-    ]
-  },
-  {
     "id": "1226",
     "ukrainian": "торкнутися, натиснути (на екран)",
     "english": "tap",
@@ -117,19 +104,6 @@
       "Don't update it now, we're playing!",
       "I forgot to update my computer.",
       "They update the news every hour."
-    ]
-  },
-  {
-    "id": "1232",
-    "ukrainian": "покращити, перейти на кращу версію",
-    "english": "upgrade",
-    "phrases": [
-      "I want to upgrade my sword.",
-      "You need fifty coins to upgrade your car.",
-      "Dad wants to upgrade his old computer.",
-      "Upgrade your shield before the fight.",
-      "Let's upgrade our house in the game.",
-      "It's expensive to upgrade everything."
     ]
   },
   {
@@ -298,19 +272,6 @@
       "My grandma sent me a selfie.",
       "Is that a selfie or did someone help you?",
       "The monkey took a selfie with his phone."
-    ]
-  },
-  {
-    "id": "291",
-    "ukrainian": "камера",
-    "english": "camera",
-    "phrases": [
-      "Smile for the camera!",
-      "This phone has a really good camera.",
-      "I dropped my camera in the water.",
-      "Is your camera on? I can't see you.",
-      "I got my first camera when I was eight.",
-      "He never goes anywhere without his camera."
     ]
   },
   {
@@ -541,19 +502,6 @@
       "Don't trust every website.",
       "I made a website about snakes.",
       "The website is down today."
-    ]
-  },
-  {
-    "id": "1260",
-    "ukrainian": "браузер",
-    "english": "browser",
-    "phrases": [
-      "Open your browser.",
-      "Which browser do you use?",
-      "My browser is very slow.",
-      "You can play it in the browser.",
-      "Close the browser and try again.",
-      "Type the address in the browser."
     ]
   },
   {

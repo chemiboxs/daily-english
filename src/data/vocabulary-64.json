@@ -1,0 +1,339 @@
+[
+  {
+    "id": "7874",
+    "ukrainian": "дряпати, чухати; подряпина",
+    "english": "scratch",
+    "phrases": [
+      "Don't scratch! It'll get worse.",
+      "The cat scratched my arm.",
+      "There's a scratch on my new phone.",
+      "Can you scratch my back?",
+      "Someone scratched our car in the parking lot.",
+      "It's only a scratch. I'm fine."
+    ]
+  },
+  {
+    "id": "7875",
+    "ukrainian": "терти, розтирати",
+    "english": "rub",
+    "phrases": [
+      "Don't rub your eyes!",
+      "He rubbed his hands to keep warm.",
+      "My new shoes rub my heels.",
+      "Rub the cream gently into your skin.",
+      "The cat rubbed against my leg.",
+      "She rubbed her neck, tired after the long drive."
+    ]
+  },
+  {
+    "id": "7876",
+    "ukrainian": "рубати, нарізати (шматочками)",
+    "english": "chop",
+    "phrases": [
+      "Chop the onions finely.",
+      "Can you chop some parsley for me?",
+      "He was chopping wood behind the house.",
+      "Add the chopped tomatoes to the pan.",
+      "I'll chop the vegetables, and you boil the water.",
+      "They chopped down the old tree."
+    ]
+  },
+  {
+    "id": "7877",
+    "ukrainian": "спиратися, притулятися; нахилятися",
+    "english": "lean",
+    "phrases": [
+      "Don't lean on the glass.",
+      "She leaned over to whisper something.",
+      "You can lean on my shoulder.",
+      "He was leaning against the wall.",
+      "Lean your bike against the fence.",
+      "Lean forward a little, please."
+    ]
+  },
+  {
+    "id": "7878",
+    "ukrainian": "голодувати; помирати з голоду",
+    "english": "starve",
+    "phrases": [
+      "I'm starving! What's for dinner?",
+      "Many animals starve in winter.",
+      "You'll starve if you only eat salad.",
+      "They would rather starve than ask for help.",
+      "The cat acts like she's starving.",
+      "Without rain, the cattle will starve."
+    ]
+  },
+  {
+    "id": "7879",
+    "ukrainian": "розтягувати(ся); потягуватися; простягатися",
+    "english": "stretch",
+    "phrases": [
+      "Always stretch before you run.",
+      "This sweater stretched in the wash.",
+      "She yawned and stretched.",
+      "The beach stretches for miles.",
+      "Stop pulling! You'll stretch my sleeve.",
+      "I got up to stretch my legs."
+    ]
+  },
+  {
+    "id": "7880",
+    "ukrainian": "викидати (де попало); звалювати; звалище",
+    "english": "dump",
+    "phrases": [
+      "Don't dump your bags in the hall.",
+      "Someone dumped an old couch by the road.",
+      "We took the broken fridge to the dump.",
+      "She dumped everything out of her purse.",
+      "It's illegal to dump trash here.",
+      "He always dumps his work on me."
+    ]
+  },
+  {
+    "id": "7881",
+    "ukrainian": "закладатися, бути певним (що так і є)",
+    "english": "bet",
+    "phrases": [
+      "I bet you can't guess my age!",
+      "I bet he forgot again.",
+      "I bet you're tired after that trip.",
+      "I bet it'll rain tomorrow.",
+      "She bet me that I couldn't stay silent for an hour.",
+      "I bet they're already home."
+    ]
+  },
+  {
+    "id": "7882",
+    "ukrainian": "клястися; лаятися",
+    "english": "swear",
+    "phrases": [
+      "I swear I didn't touch it!",
+      "Don't swear in front of the kids.",
+      "Do you swear to tell the truth?",
+      "He swears he'll never be late again.",
+      "I could swear I locked the door.",
+      "My grandma never swears."
+    ]
+  },
+  {
+    "id": "7883",
+    "ukrainian": "жувати",
+    "english": "chew",
+    "phrases": [
+      "Chew your food properly.",
+      "The puppy chewed my slippers.",
+      "I can't chew on this side.",
+      "He was chewing gum in class.",
+      "The meat was hard to chew.",
+      "She chews her pencil when she's thinking."
+    ]
+  },
+  {
+    "id": "7884",
+    "ukrainian": "свербіти; сверблячка",
+    "english": "itch",
+    "phrases": [
+      "My nose itches.",
+      "Mosquito bites itch for days.",
+      "This sweater makes my neck itch.",
+      "I have an itch I can't reach.",
+      "Does it itch or does it hurt?",
+      "My eyes itch every spring."
+    ]
+  },
+  {
+    "id": "7885",
+    "ukrainian": "дражнити, піддражнювати",
+    "english": "tease",
+    "phrases": [
+      "I'm only teasing you!",
+      "My brother always teases me about my hair.",
+      "Stop teasing the cat.",
+      "They teased him because of his accent.",
+      "Don't get upset. She's just teasing.",
+      "He used to tease me at school."
+    ]
+  },
+  {
+    "id": "7886",
+    "ukrainian": "перевернути(ся); підкинути (монету); гортати (журнал); клацнути (вимикачем)",
+    "english": "flip",
+    "phrases": [
+      "Flip the pancake when it's golden.",
+      "Let's flip a coin.",
+      "She flipped through the magazine.",
+      "He flipped the switch, but nothing happened.",
+      "The boat flipped over in the storm.",
+      "Flip the card to see the answer."
+    ]
+  },
+  {
+    "id": "7887",
+    "ukrainian": "вбрання, комплект одягу",
+    "english": "outfit",
+    "phrases": [
+      "I love your outfit!",
+      "What outfit are you wearing to the party?",
+      "She changed her outfit three times.",
+      "That hat goes well with your outfit.",
+      "I need a new outfit for the interview.",
+      "He bought the whole outfit online."
+    ]
+  },
+  {
+    "id": "7888",
+    "ukrainian": "негнучкий, жорсткий; тугий; задерев'янілий (про м'язи)",
+    "english": "stiff",
+    "phrases": [
+      "I woke up with a stiff neck.",
+      "My legs are stiff after the gym.",
+      "The new boots are still a bit stiff.",
+      "Beat the egg whites until they are stiff.",
+      "The door handle is stiff.",
+      "I feel stiff after sitting all day."
+    ]
+  },
+  {
+    "id": "7889",
+    "ukrainian": "ліки, медикаменти (офіційніше)",
+    "english": "medication",
+    "phrases": [
+      "Are you taking any medication?",
+      "This medication may make you sleepy.",
+      "The doctor changed my medication.",
+      "Don't stop your medication without asking.",
+      "She's on medication for her heart.",
+      "Keep all medication away from children."
+    ]
+  },
+  {
+    "id": "7890",
+    "ukrainian": "рана",
+    "english": "wound",
+    "phrases": [
+      "Keep the wound clean and dry.",
+      "The nurse covered the wound with a bandage.",
+      "It's a small wound. It'll heal quickly.",
+      "How is the wound today?",
+      "Wash the wound with warm water.",
+      "The wound left a tiny scar."
+    ]
+  },
+  {
+    "id": "7891",
+    "ukrainian": "непритомний; несвідомий",
+    "english": "unconscious",
+    "phrases": [
+      "He was unconscious for a few minutes.",
+      "They found her unconscious on the floor.",
+      "It's an unconscious habit.",
+      "The blow knocked him unconscious.",
+      "If someone is unconscious, call an ambulance.",
+      "She was still unconscious when help arrived."
+    ]
+  },
+  {
+    "id": "7892",
+    "ukrainian": "брат або сестра (одним словом)",
+    "english": "sibling",
+    "phrases": [
+      "Do you have any siblings?",
+      "She's the youngest of five siblings.",
+      "Being the oldest sibling isn't always easy.",
+      "My siblings and I share a room.",
+      "He gets along well with his siblings.",
+      "Most siblings fight sometimes."
+    ]
+  },
+  {
+    "id": "7893",
+    "ukrainian": "пляма (від кави, жиру, ягід)",
+    "english": "stain",
+    "phrases": [
+      "There's a coffee stain on your shirt.",
+      "How do I get this stain out?",
+      "Red berries leave terrible stains.",
+      "The stain won't come off.",
+      "I covered the stain with a rug.",
+      "Cold water works best on this stain."
+    ]
+  },
+  {
+    "id": "7894",
+    "ukrainian": "кришка (каструлі, банки, коробки)",
+    "english": "lid",
+    "phrases": [
+      "Put the lid on the pot.",
+      "I can't get the lid off this jar.",
+      "Where's the lid for this box?",
+      "Close the lid, please.",
+      "Be careful! The lid is hot.",
+      "The coffee spilled because the lid was loose."
+    ]
+  },
+  {
+    "id": "7895",
+    "ukrainian": "особисті речі",
+    "english": "belongings",
+    "alternatives": [
+      "possessions"
+    ],
+    "phrases": [
+      "Don't leave your belongings on the bus.",
+      "She packed her belongings into two boxes.",
+      "Please take all your belongings with you.",
+      "He lost all his belongings in the fire.",
+      "Keep your belongings where you can see them.",
+      "These are my personal belongings."
+    ]
+  },
+  {
+    "id": "7896",
+    "ukrainian": "задній двір",
+    "english": "backyard",
+    "british": [
+      "back garden"
+    ],
+    "phrases": [
+      "The kids are playing in the backyard.",
+      "We had a barbecue in our backyard.",
+      "There's an apple tree in the backyard.",
+      "They built a small pool in their backyard.",
+      "A fox ran through our backyard.",
+      "Our backyard gets a lot of sun."
+    ]
+  },
+  {
+    "id": "7897",
+    "ukrainian": "затишний",
+    "english": "cozy",
+    "british": [
+      "cosy"
+    ],
+    "phrases": [
+      "Your apartment is so cozy!",
+      "We found a cozy little café.",
+      "I love cozy evenings at home.",
+      "It's warm and cozy by the fireplace.",
+      "She made the room look cozy with a few candles.",
+      "Put on something cozy and relax."
+    ]
+  },
+  {
+    "id": "7898",
+    "ukrainian": "промоклий наскрізь, до нитки",
+    "english": "soaked",
+    "alternatives": [
+      "drenched"
+    ],
+    "phrases": [
+      "I got soaked on the way home.",
+      "Take off those shoes. They're soaked.",
+      "We were completely soaked by the rain.",
+      "My backpack is soaked!",
+      "He came in soaked and shivering.",
+      "Don't sit there. The bench is soaked."
+    ]
+  }
+]

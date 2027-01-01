@@ -259,19 +259,6 @@
     ]
   },
   {
-    "id": "501",
-    "ukrainian": "щось",
-    "english": "something",
-    "phrases": [
-      "There's something in my eye!",
-      "Can I tell you something?",
-      "I'm bored. Let's do something fun!",
-      "Something is moving behind the curtain.",
-      "Something strange happened on the way home.",
-      "I saw something move under the bed."
-    ]
-  },
-  {
     "id": "905",
     "ukrainian": "кросівки",
     "english": "sneakers",
@@ -421,22 +408,6 @@
     ]
   },
   {
-    "id": "121",
-    "ukrainian": "годинник (наручний)",
-    "english": "watch",
-    "alternatives": [
-      "wristwatch"
-    ],
-    "phrases": [
-      "I got a new watch for my birthday.",
-      "My watch says it's half past three.",
-      "He looked at his watch because he was in a hurry.",
-      "My grandfather has an old gold watch.",
-      "I take off my watch before I swim.",
-      "My watch is five minutes slow, so I nearly missed the bus."
-    ]
-  },
-  {
     "id": "661",
     "ukrainian": "ґудзик",
     "english": "button",
@@ -573,19 +544,6 @@
     ]
   },
   {
-    "id": "1126",
-    "ukrainian": "усе",
-    "english": "everything",
-    "phrases": [
-      "Everything is ready for the party.",
-      "You can't have everything!",
-      "Tell me everything!",
-      "I forgot everything I learned.",
-      "Everything in this store is so expensive.",
-      "Is everything all right?"
-    ]
-  },
-  {
     "id": "1127",
     "ukrainian": "що-небудь; будь-що",
     "english": "anything",
@@ -596,19 +554,6 @@
       "There isn't anything in the box.",
       "Our dog eats anything.",
       "Is there anything good on TV?"
-    ]
-  },
-  {
-    "id": "503",
-    "ukrainian": "нічого",
-    "english": "nothing",
-    "phrases": [
-      "There's nothing good on TV.",
-      "What are you doing? Nothing!",
-      "I have nothing to wear!",
-      "It's nothing. It doesn't hurt.",
-      "There was nothing left to eat.",
-      "I know nothing about cars."
     ]
   },
   {

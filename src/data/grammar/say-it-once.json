@@ -1,0 +1,925 @@
+{
+  "id": "say-it-once",
+  "title": "Say it once – so do I, those who, I hope not",
+  "group": "Precise words",
+  "example": "She said she would call, but she hasn't.",
+  "keywords": "ellipsis substitution avoid repetition so do I neither do so those one the former the latter hope so not еліпсис повторення",
+  "badge": [
+    "so do I",
+    "do so"
+  ],
+  "explanation": {
+    "gist": "Good English doesn't repeat what is already clear. We leave words out or put a short word in their place.",
+    "same": {
+      "ukrainian": "Цьогорічні ціни вищі за торішні.",
+      "english": "This year's prices are higher than {those} of last year."
+    },
+    "path": [
+      {
+        "when": "The same is true for me",
+        "word": "so do I, neither do I",
+        "example": "I love it. – So do I."
+      },
+      {
+        "when": "Not the whole verb again",
+        "word": "has, did, will",
+        "example": "I said I would help, and I will."
+      },
+      {
+        "when": "Not the noun again",
+        "word": "one, that, those",
+        "example": "The cost of renting is now higher than that of buying."
+      },
+      {
+        "when": "Not the whole idea again",
+        "word": "so, not",
+        "example": "Is he coming? – I hope so. I hope not."
+      }
+    ],
+    "uses": [
+      {
+        "title": "Do so: in formal texts",
+        "examples": [
+          "Anyone who wishes to leave may do so now."
+        ]
+      },
+      {
+        "title": "“To” stands alone",
+        "examples": [
+          "You can come if you want to.",
+          "I didn't mean to."
+        ]
+      },
+      {
+        "title": "The former, the latter: two things",
+        "examples": [
+          "We have tea and coffee. I prefer the latter."
+        ]
+      },
+      {
+        "title": "Leave out the subject and “be”",
+        "examples": [
+          "She came in and sat down.",
+          "Tired but happy, we went home."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "That of, those of",
+        "text": "They are typical of reports and studies: The climate here is like that of Spain. In conversation say: like in Spain."
+      },
+      {
+        "title": "I think so, I don't think so",
+        "text": "But: I hope not, I'm afraid not, I guess not."
+      },
+      {
+        "title": "“So do I” needs the same helping verb",
+        "text": "I can swim. – So can I. She was late. – So was he."
+      },
+      {
+        "title": "Don't cut too much",
+        "text": "If the reader has to guess what “it” or “this” means, repeat the word."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "– I'm tired. – So do I.",
+        "right": "– I'm tired. – So am I.",
+        "why": "The answer takes the verb of the first sentence: am."
+      },
+      {
+        "wrong": "I don't hope so.",
+        "right": "I hope not.",
+        "why": "With “hope” the “no” comes after."
+      },
+      {
+        "wrong": "The roads are better than that of 1990.",
+        "right": "The roads are better than those of 1990.",
+        "why": "“Roads” are many, so “those”."
+      }
+    ],
+    "links": [
+      {
+        "topic": "both-neither",
+        "text": "Both, neither, so do I"
+      },
+      {
+        "topic": "comparisons-more",
+        "text": "Comparing exactly"
+      }
+    ]
+  },
+  "rules": {
+    "so": "“So” agrees with a positive sentence and takes its helping verb.",
+    "neither": "“Neither” agrees with a negative sentence. There is no second “not”.",
+    "aux": "The helping verb stands for the whole part that we don't repeat.",
+    "that": "“That” stands for one thing, or for something we can't count. “Those” stands for many.",
+    "one": "“One” and “ones” stand for a thing that we can count.",
+    "hope": "We say “I hope so / I hope not” and “I'm afraid so / I'm afraid not”. “Think” is different: “I think so”, but “I don't think so”.",
+    "doso": "“Do so” stands for an action that was already named. It is formal.",
+    "to": "“To” alone stands for the whole verb part.",
+    "latter": "“The former” is the first of two, “the latter” is the second.",
+    "clear": "The second time the word is not needed, because it is clear."
+  },
+  "sort": [
+    {
+      "title": "What does the short word stand for?",
+      "baskets": [
+        "A thing",
+        "An action or an idea"
+      ],
+      "hints": [
+        "It replaces a noun.",
+        "It replaces a verb part or a whole sentence."
+      ],
+      "items": [
+        {
+          "text": "I prefer the blue one.",
+          "basket": 0
+        },
+        {
+          "text": "Her methods are like those of her teacher.",
+          "basket": 0
+        },
+        {
+          "text": "The climate is like that of Spain.",
+          "basket": 0
+        },
+        {
+          "text": "Of tea and coffee, I prefer the latter.",
+          "basket": 0
+        },
+        {
+          "text": "I'm afraid so.",
+          "basket": 1
+        },
+        {
+          "text": "Anyone who wishes to leave may do so.",
+          "basket": 1
+        },
+        {
+          "text": "I didn't mean to.",
+          "basket": 1
+        },
+        {
+          "text": "I hope not.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "That or those?",
+      "baskets": [
+        "that of",
+        "those of"
+      ],
+      "hints": [
+        "One thing, or something we can't count.",
+        "Many things."
+      ],
+      "items": [
+        {
+          "text": "The climate is milder than _ Canada.",
+          "basket": 0
+        },
+        {
+          "text": "Her style is like _ her teacher.",
+          "basket": 0
+        },
+        {
+          "text": "His income is twice _ his brother.",
+          "basket": 0
+        },
+        {
+          "text": "The quality is higher than _ the old model.",
+          "basket": 0
+        },
+        {
+          "text": "The streets are narrower than _ the capital.",
+          "basket": 1
+        },
+        {
+          "text": "Her results were better than _ the other students.",
+          "basket": 1
+        },
+        {
+          "text": "The walls are thicker than _ a castle.",
+          "basket": 1
+        },
+        {
+          "text": "Its leaves are like _ a rose.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Can the last words go?",
+      "baskets": [
+        "Leave them out",
+        "Keep them"
+      ],
+      "hints": [
+        "They only repeat.",
+        "Without them something is missing."
+      ],
+      "items": [
+        {
+          "text": "She can't drive, but he can drive.",
+          "basket": 0
+        },
+        {
+          "text": "I'll come if I can come.",
+          "basket": 0
+        },
+        {
+          "text": "He said he'd pay, but he hasn't paid.",
+          "basket": 0
+        },
+        {
+          "text": "You don't have to stay if you don't want to stay.",
+          "basket": 0
+        },
+        {
+          "text": "She can't drive, but he can cook.",
+          "basket": 1
+        },
+        {
+          "text": "I'll come if you need me.",
+          "basket": 1
+        },
+        {
+          "text": "He said he'd pay, but he forgot his card.",
+          "basket": 1
+        },
+        {
+          "text": "You don't have to stay until the end.",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "— I'm exhausted. — So _ I.",
+        "answer": "am",
+        "rule": "so",
+        "wrong": [
+          {
+            "text": "do",
+            "rule": "so"
+          },
+          {
+            "text": "have",
+            "rule": "so"
+          },
+          {
+            "text": "was",
+            "rule": "so"
+          }
+        ]
+      },
+      {
+        "text": "— I can't stand noise. — _",
+        "answer": "Neither can I.",
+        "rule": "neither",
+        "wrong": [
+          {
+            "text": "So can I.",
+            "rule": "neither"
+          },
+          {
+            "text": "Neither can't I.",
+            "rule": "neither"
+          },
+          {
+            "text": "Neither do I.",
+            "rule": "neither"
+          }
+        ]
+      },
+      {
+        "text": "He promised to call, but he _.",
+        "answer": "hasn't",
+        "rule": "aux",
+        "wrong": [
+          {
+            "text": "hasn't it",
+            "rule": "aux"
+          },
+          {
+            "text": "isn't",
+            "rule": "aux"
+          },
+          {
+            "text": "didn't called",
+            "rule": "aux"
+          }
+        ]
+      },
+      {
+        "text": "— Will it hurt? — I _.",
+        "answer": "hope not",
+        "rule": "hope",
+        "wrong": [
+          {
+            "text": "don't hope so",
+            "rule": "hope"
+          },
+          {
+            "text": "hope no",
+            "rule": "hope"
+          },
+          {
+            "text": "not hope",
+            "rule": "hope"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "The air here is cleaner than _ of the city.",
+        "answer": "that",
+        "rule": "that",
+        "wrong": [
+          {
+            "text": "those",
+            "rule": "that"
+          },
+          {
+            "text": "one",
+            "rule": "that"
+          },
+          {
+            "text": "this",
+            "rule": "that"
+          }
+        ]
+      },
+      {
+        "text": "Employees who wish to work from home may _ on Fridays.",
+        "answer": "do so",
+        "rule": "doso",
+        "wrong": [
+          {
+            "text": "do it so",
+            "rule": "doso"
+          },
+          {
+            "text": "so do",
+            "rule": "doso"
+          },
+          {
+            "text": "make so",
+            "rule": "doso"
+          }
+        ]
+      },
+      {
+        "text": "I didn't break it on purpose. I really didn't mean _.",
+        "answer": "to",
+        "rule": "to",
+        "wrong": [
+          {
+            "text": "to do",
+            "rule": "to"
+          },
+          {
+            "text": "to it",
+            "rule": "to"
+          },
+          {
+            "text": "so",
+            "rule": "to"
+          }
+        ]
+      },
+      {
+        "text": "Of the red dress and the blue one, I prefer _: blue suits me.",
+        "answer": "the latter",
+        "rule": "latter",
+        "wrong": [
+          {
+            "text": "the former",
+            "rule": "latter"
+          },
+          {
+            "text": "the last",
+            "rule": "latter"
+          },
+          {
+            "text": "the later",
+            "rule": "latter"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "The rights of tenants differ from _ of owners.",
+        "answer": "those",
+        "rule": "that",
+        "wrong": [
+          {
+            "text": "that",
+            "rule": "that"
+          },
+          {
+            "text": "ones",
+            "rule": "that"
+          },
+          {
+            "text": "them",
+            "rule": "that"
+          }
+        ]
+      },
+      {
+        "text": "— Has the meeting been moved? — I'm _.",
+        "answer": "afraid so",
+        "rule": "hope",
+        "wrong": [
+          {
+            "text": "afraid it",
+            "rule": "hope"
+          },
+          {
+            "text": "afraid to",
+            "rule": "hope"
+          },
+          {
+            "text": "afraid yes",
+            "rule": "hope"
+          }
+        ]
+      },
+      {
+        "text": "She asked him to leave, and he _.",
+        "answer": "did",
+        "rule": "aux",
+        "wrong": [
+          {
+            "text": "left it",
+            "rule": "aux"
+          },
+          {
+            "text": "was",
+            "rule": "aux"
+          },
+          {
+            "text": "does",
+            "rule": "aux"
+          }
+        ]
+      },
+      {
+        "text": "I need a new laptop, a light _ that fits in my bag.",
+        "answer": "one",
+        "rule": "one",
+        "wrong": [
+          {
+            "text": "ones",
+            "rule": "one"
+          },
+          {
+            "text": "that",
+            "rule": "one"
+          },
+          {
+            "text": "it",
+            "rule": "one"
+          }
+        ]
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "— I love autumn. — So am I.",
+        "wrong": "am",
+        "right": [
+          "do"
+        ],
+        "rule": "so"
+      },
+      {
+        "text": "You can stay if you want to.",
+        "rule": "to"
+      },
+      {
+        "text": "— Is it going to rain? — I don't hope so.",
+        "wrong": "don't hope so",
+        "right": [
+          "hope not"
+        ],
+        "rule": "hope"
+      },
+      {
+        "text": "I don't eat meat, and neither doesn't my wife.",
+        "wrong": "doesn't",
+        "right": [
+          "does"
+        ],
+        "rule": "neither"
+      }
+    ],
+    [
+      {
+        "text": "Her methods are stricter than that of her colleagues.",
+        "wrong": "that",
+        "right": [
+          "those"
+        ],
+        "rule": "that"
+      },
+      {
+        "text": "I told him to apologize, and he did.",
+        "rule": "aux"
+      },
+      {
+        "text": "If you would like to speak, please do it so now.",
+        "wrong": "do it so",
+        "right": [
+          "do so",
+          "do it"
+        ],
+        "rule": "doso"
+      },
+      {
+        "text": "I'd love to help, but I'm not able to it.",
+        "wrong": "to it",
+        "right": [
+          "to",
+          "to do it",
+          "to help"
+        ],
+        "rule": "to"
+      }
+    ],
+    [
+      {
+        "text": "The population of Spain is larger than those of Portugal.",
+        "wrong": "those",
+        "right": [
+          "that"
+        ],
+        "rule": "that"
+      },
+      {
+        "text": "They offered us a choice: a room or a whole apartment. We chose the later.",
+        "wrong": "the later",
+        "right": [
+          "the latter"
+        ],
+        "rule": "latter"
+      },
+      {
+        "text": "She has already voted, and so did her husband.",
+        "wrong": "did",
+        "right": [
+          "has"
+        ],
+        "rule": "so"
+      },
+      {
+        "text": "Some people plan every step of a trip. Others don't.",
+        "rule": "clear"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "Two colleagues",
+        "options": [
+          "so",
+          "neither",
+          "do",
+          "not",
+          "to"
+        ],
+        "lines": [
+          {
+            "text": "— I can't work in this noise. — _ can I. Is the meeting still on?",
+            "gaps": [
+              {
+                "answers": [
+                  "Neither"
+                ],
+                "rule": "neither"
+              }
+            ]
+          },
+          {
+            "text": "— I'm afraid _. Will it take long? — I hope _!",
+            "gaps": [
+              {
+                "answers": [
+                  "so"
+                ],
+                "rule": "hope"
+              },
+              {
+                "answers": [
+                  "not"
+                ],
+                "rule": "hope"
+              }
+            ]
+          },
+          {
+            "text": "— We could leave early. — I'd love _, but the boss wouldn't like it. She notices when people _.",
+            "gaps": [
+              {
+                "answers": [
+                  "to"
+                ],
+                "rule": "to"
+              },
+              {
+                "answers": [
+                  "do"
+                ],
+                "rule": "aux"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Sisters",
+        "options": [
+          "so",
+          "that",
+          "those",
+          "ones",
+          "one"
+        ],
+        "lines": [
+          {
+            "text": "My sister loves old cameras, and _ do I.",
+            "gaps": [
+              {
+                "answers": [
+                  "so"
+                ],
+                "rule": "so"
+              }
+            ]
+          },
+          {
+            "text": "She has thirty, but the best _ belongs to me.",
+            "gaps": [
+              {
+                "answers": [
+                  "one"
+                ],
+                "rule": "one"
+              }
+            ]
+          },
+          {
+            "text": "The photos it takes are softer than _ of a phone. Even the sound is nicer than _ of a modern camera.",
+            "gaps": [
+              {
+                "answers": [
+                  "those"
+                ],
+                "rule": "that"
+              },
+              {
+                "answers": [
+                  "that"
+                ],
+                "rule": "that"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A note to all staff",
+        "options": [
+          "do so",
+          "those",
+          "that",
+          "the latter",
+          "one"
+        ],
+        "lines": [
+          {
+            "text": "Anyone who has not yet signed the form should _ by Friday.",
+            "gaps": [
+              {
+                "answers": [
+                  "do so"
+                ],
+                "rule": "doso"
+              }
+            ]
+          },
+          {
+            "text": "There are two versions, a paper form and an online form. Please use _ rather than the former, as we are trying to save paper.",
+            "gaps": [
+              {
+                "answers": [
+                  "the latter"
+                ],
+                "rule": "latter"
+              }
+            ]
+          },
+          {
+            "text": "This year's rules are simpler than _ of last year, and the deadline is the same. If your computer is an old _, ask for help.",
+            "gaps": [
+              {
+                "answers": [
+                  "those"
+                ],
+                "rule": "that"
+              },
+              {
+                "answers": [
+                  "one"
+                ],
+                "rule": "one"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Did you do it?",
+        "options": [
+          "did",
+          "haven't",
+          "will",
+          "was",
+          "to"
+        ],
+        "lines": [
+          {
+            "text": "— You said you'd water the plants! — And I _. Yesterday.",
+            "gaps": [
+              {
+                "answers": [
+                  "did"
+                ],
+                "rule": "aux"
+              }
+            ]
+          },
+          {
+            "text": "— And the cat? You promised to feed her. — I was going _, but she wasn't hungry.",
+            "gaps": [
+              {
+                "answers": [
+                  "to"
+                ],
+                "rule": "to"
+              }
+            ]
+          },
+          {
+            "text": "— Have you at least called Mom? — I _, but I _. Right after this episode.",
+            "gaps": [
+              {
+                "answers": [
+                  "haven't"
+                ],
+                "rule": "aux"
+              },
+              {
+                "answers": [
+                  "will"
+                ],
+                "rule": "aux"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Two cities",
+        "options": [
+          "that",
+          "those",
+          "the former",
+          "the latter",
+          "so"
+        ],
+        "lines": [
+          {
+            "text": "I have lived in London and in Rome. In _ I learned to carry an umbrella, and in _ I learned to leave it at home.",
+            "gaps": [
+              {
+                "answers": [
+                  "the former"
+                ],
+                "rule": "latter"
+              },
+              {
+                "answers": [
+                  "the latter"
+                ],
+                "rule": "latter"
+              }
+            ]
+          },
+          {
+            "text": "The food of Rome is simpler than _ of London, and its streets are narrower than _ of any city I know.",
+            "gaps": [
+              {
+                "answers": [
+                  "that"
+                ],
+                "rule": "that"
+              },
+              {
+                "answers": [
+                  "those"
+                ],
+                "rule": "that"
+              }
+            ]
+          },
+          {
+            "text": "Would I move again? I think _.",
+            "gaps": [
+              {
+                "answers": [
+                  "so"
+                ],
+                "rule": "hope"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "After the exam",
+        "options": [
+          "did",
+          "neither",
+          "so",
+          "would",
+          "hope"
+        ],
+        "lines": [
+          {
+            "text": "— Did you finish the last question? — No. — _ did I. Anna _, ten minutes before the end.",
+            "gaps": [
+              {
+                "answers": [
+                  "Neither"
+                ],
+                "rule": "neither"
+              },
+              {
+                "answers": [
+                  "did"
+                ],
+                "rule": "aux"
+              }
+            ]
+          },
+          {
+            "text": "— Will she help us before the next one? — She said she _. Do you think we passed? — I _ so!",
+            "gaps": [
+              {
+                "answers": [
+                  "would"
+                ],
+                "rule": "aux"
+              },
+              {
+                "answers": [
+                  "hope"
+                ],
+                "rule": "hope"
+              }
+            ]
+          },
+          {
+            "text": "— I studied all night. — _ did I, and I remember nothing.",
+            "gaps": [
+              {
+                "answers": [
+                  "So"
+                ],
+                "rule": "so"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

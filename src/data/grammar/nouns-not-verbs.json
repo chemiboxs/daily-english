@@ -1,0 +1,924 @@
+{
+  "id": "nouns-not-verbs",
+  "title": "Formal style – the decision to close",
+  "group": "Writing and speaking",
+  "example": "The decision to close the library surprised many residents.",
+  "keywords": "formal style nominalization nouns academic writing this trend decision rise in formal register іменники офіційний стиль науковий",
+  "badge": [
+    "decide",
+    "decision"
+  ],
+  "explanation": {
+    "gist": "Reports, studies and news turn an action into a noun. Then the next sentence can pick it up and say more about it.",
+    "same": {
+      "ukrainian": "Рішення закрити бібліотеку здивувало людей.",
+      "english": "{The decision to close} the library surprised people."
+    },
+    "path": [
+      {
+        "when": "In conversation: a verb",
+        "word": "They decided to close it, and people were surprised.",
+        "example": "Prices rose, so people were angry."
+      },
+      {
+        "when": "In a formal text: a noun",
+        "word": "The decision to close it surprised people.",
+        "example": "The rise in prices made people angry."
+      },
+      {
+        "when": "To go on: this and a noun",
+        "word": "this decision, this trend",
+        "example": "Sales fell by half. This decline worried investors."
+      }
+    ],
+    "uses": [
+      {
+        "title": "Noun and “to”",
+        "examples": [
+          "an attempt to save money",
+          "her refusal to answer"
+        ]
+      },
+      {
+        "title": "Noun and “in” for changes",
+        "examples": [
+          "a rise in prices, a fall in demand, an improvement in quality"
+        ]
+      },
+      {
+        "title": "Noun and “of” for the thing",
+        "examples": [
+          "the closure of the factory",
+          "the discovery of a new planet"
+        ]
+      },
+      {
+        "title": "Words that sum up",
+        "examples": [
+          "this approach, this issue, this claim, this shift"
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "The preposition changes",
+        "text": "They discussed the plan, but: a discussion of the plan. Demand fell, but: a fall in demand."
+      },
+      {
+        "title": "Don't overdo it",
+        "text": "“We made an examination of the data” is heavy. “We examined the data” is better. One or two such nouns in a sentence are enough."
+      },
+      {
+        "title": "“This” alone is often unclear",
+        "text": "“This is a problem” makes the reader ask: what is? “This delay is a problem” does not."
+      },
+      {
+        "title": "Not in a chat",
+        "text": "“My failure to call you” sounds like a letter from a bank. Tell a friend: Sorry I didn't call."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "The rise of prices made people angry.",
+        "right": "The rise in prices made people angry.",
+        "why": "For changes in number we say “a rise in”, “a fall in”."
+      },
+      {
+        "wrong": "Their decision closing the school was wrong.",
+        "right": "Their decision to close the school was wrong.",
+        "why": "After “decision” comes “to”."
+      },
+      {
+        "wrong": "We discussed about the budget.",
+        "right": "We discussed the budget.",
+        "why": "The verb has no preposition, only the noun: a discussion of the budget."
+      }
+    ],
+    "links": [
+      {
+        "topic": "word-building",
+        "text": "Build new words"
+      },
+      {
+        "topic": "formal-informal",
+        "text": "Formal or friendly?"
+      },
+      {
+        "topic": "passive-more",
+        "text": "Harder passives"
+      }
+    ]
+  },
+  "rules": {
+    "noun": "After “the”, “a”, “her” or “this” we need a noun.",
+    "to": "“Decision”, “attempt”, “refusal” and “failure” go with “to” and a verb.",
+    "in": "For changes we say “in”: a rise in, a fall in, an improvement in.",
+    "of": "“Of” stands before the thing that the action is done to: the closure of the factory.",
+    "sum": "“This” and a noun sums up the sentence before. The noun must fit what was said.",
+    "verb": "Here a verb is clearer and shorter than a noun.",
+    "style": "Formal texts prefer exact, neutral words. Short forms and friendly words belong in conversation."
+  },
+  "sort": [
+    {
+      "title": "Where would you read it?",
+      "baskets": [
+        "In a report",
+        "In a message"
+      ],
+      "hints": [
+        "Nouns, neutral words, full forms.",
+        "Verbs, short forms, friendly words."
+      ],
+      "items": [
+        {
+          "text": "The closure of the road led to long delays.",
+          "basket": 0
+        },
+        {
+          "text": "There has been a sharp fall in demand.",
+          "basket": 0
+        },
+        {
+          "text": "Her refusal to comment caused speculation.",
+          "basket": 0
+        },
+        {
+          "text": "The introduction of the new system was delayed.",
+          "basket": 0
+        },
+        {
+          "text": "They shut the road, so we were stuck for ages.",
+          "basket": 1
+        },
+        {
+          "text": "Hardly anyone's buying it these days.",
+          "basket": 1
+        },
+        {
+          "text": "She wouldn't say a word, so everybody's guessing.",
+          "basket": 1
+        },
+        {
+          "text": "The new system's late, as usual.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "In or of?",
+      "baskets": [
+        "in",
+        "of"
+      ],
+      "hints": [
+        "A change in number or quality.",
+        "The thing that the action is done to."
+      ],
+      "items": [
+        {
+          "text": "a sharp rise _ unemployment",
+          "basket": 0
+        },
+        {
+          "text": "a fall _ sales",
+          "basket": 0
+        },
+        {
+          "text": "an improvement _ air quality",
+          "basket": 0
+        },
+        {
+          "text": "a drop _ temperature",
+          "basket": 0
+        },
+        {
+          "text": "the closure _ the mine",
+          "basket": 1
+        },
+        {
+          "text": "the discovery _ a cure",
+          "basket": 1
+        },
+        {
+          "text": "the destruction _ the forest",
+          "basket": 1
+        },
+        {
+          "text": "the translation _ the novel",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "More or less?",
+      "baskets": [
+        "It grows",
+        "It gets smaller"
+      ],
+      "hints": [
+        "There is more of it.",
+        "There is less of it."
+      ],
+      "items": [
+        {
+          "text": "this boom",
+          "basket": 0
+        },
+        {
+          "text": "this growth",
+          "basket": 0
+        },
+        {
+          "text": "this expansion",
+          "basket": 0
+        },
+        {
+          "text": "this surge",
+          "basket": 0
+        },
+        {
+          "text": "this decline",
+          "basket": 1
+        },
+        {
+          "text": "this slump",
+          "basket": 1
+        },
+        {
+          "text": "this reduction",
+          "basket": 1
+        },
+        {
+          "text": "this downturn",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "The _ to move the office was not popular.",
+        "answer": "decision",
+        "rule": "noun",
+        "wrong": [
+          {
+            "text": "decide",
+            "rule": "noun"
+          },
+          {
+            "text": "decisive",
+            "rule": "noun"
+          },
+          {
+            "text": "deciding",
+            "rule": "noun"
+          }
+        ]
+      },
+      {
+        "text": "There was a sharp rise _ the cost of living.",
+        "answer": "in",
+        "rule": "in",
+        "wrong": [
+          {
+            "text": "on",
+            "rule": "in"
+          },
+          {
+            "text": "to",
+            "rule": "in"
+          },
+          {
+            "text": "at",
+            "rule": "in"
+          }
+        ]
+      },
+      {
+        "text": "Her refusal _ surprised the reporters.",
+        "answer": "to answer",
+        "rule": "to",
+        "wrong": [
+          {
+            "text": "answering",
+            "rule": "to"
+          },
+          {
+            "text": "of answer",
+            "rule": "to"
+          },
+          {
+            "text": "that answer",
+            "rule": "to"
+          }
+        ]
+      },
+      {
+        "text": "The factory closed in May. This _ left 300 people without work.",
+        "answer": "closure",
+        "rule": "sum",
+        "wrong": [
+          {
+            "text": "growth",
+            "rule": "sum"
+          },
+          {
+            "text": "opening",
+            "rule": "sum"
+          },
+          {
+            "text": "attempt",
+            "rule": "sum"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "The article describes the _ a new species.",
+        "answer": "discovery of",
+        "rule": "of",
+        "wrong": [
+          {
+            "text": "discovery in",
+            "rule": "of"
+          },
+          {
+            "text": "discover of",
+            "rule": "noun"
+          },
+          {
+            "text": "discovery to",
+            "rule": "of"
+          }
+        ]
+      },
+      {
+        "text": "House prices doubled in ten years. This _ hit young families hardest.",
+        "answer": "increase",
+        "rule": "sum",
+        "wrong": [
+          {
+            "text": "decline",
+            "rule": "sum"
+          },
+          {
+            "text": "request",
+            "rule": "sum"
+          },
+          {
+            "text": "closure",
+            "rule": "sum"
+          }
+        ]
+      },
+      {
+        "text": "Their _ to the letter cost them the contract.",
+        "answer": "failure to respond",
+        "rule": "to",
+        "wrong": [
+          {
+            "text": "fail to respond",
+            "rule": "noun"
+          },
+          {
+            "text": "failure responding",
+            "rule": "to"
+          },
+          {
+            "text": "failure of respond",
+            "rule": "to"
+          }
+        ]
+      },
+      {
+        "text": "The study reports an improvement _ sleep quality.",
+        "answer": "in",
+        "rule": "in",
+        "wrong": [
+          {
+            "text": "by",
+            "rule": "in"
+          },
+          {
+            "text": "at",
+            "rule": "in"
+          },
+          {
+            "text": "with",
+            "rule": "in"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "Which sentence suits a formal report? _",
+        "answer": "The project was delayed by a lack of funds.",
+        "rule": "style",
+        "wrong": [
+          {
+            "text": "We ran out of cash, so it's late.",
+            "rule": "style"
+          },
+          {
+            "text": "Guess what? No money, no project!",
+            "rule": "style"
+          },
+          {
+            "text": "The project's late 'cause there's no money.",
+            "rule": "style"
+          }
+        ]
+      },
+      {
+        "text": "Some say that animals can predict earthquakes. This _ has never been proved.",
+        "answer": "claim",
+        "rule": "sum",
+        "wrong": [
+          {
+            "text": "decrease",
+            "rule": "sum"
+          },
+          {
+            "text": "solution",
+            "rule": "sum"
+          },
+          {
+            "text": "permission",
+            "rule": "sum"
+          }
+        ]
+      },
+      {
+        "text": "Which is clearer? _",
+        "answer": "We analyzed the data.",
+        "rule": "verb",
+        "wrong": [
+          {
+            "text": "We performed the carrying out of an analysis of the data.",
+            "rule": "verb"
+          },
+          {
+            "text": "An analysis of the data was the thing that was made by us.",
+            "rule": "verb"
+          }
+        ]
+      },
+      {
+        "text": "The mayor promised to cut bus fares but then changed her mind. This _ angered voters.",
+        "answer": "reversal",
+        "rule": "sum",
+        "wrong": [
+          {
+            "text": "rise",
+            "rule": "sum"
+          },
+          {
+            "text": "agreement",
+            "rule": "sum"
+          },
+          {
+            "text": "improvement",
+            "rule": "sum"
+          }
+        ]
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "There has been a fall of visitor numbers.",
+        "wrong": "of",
+        "right": [
+          "in"
+        ],
+        "rule": "in"
+      },
+      {
+        "text": "His refuse to apologize made things worse.",
+        "wrong": "refuse",
+        "right": [
+          "refusal"
+        ],
+        "rule": "noun"
+      },
+      {
+        "text": "The attempt to save the ship failed.",
+        "rule": "to"
+      },
+      {
+        "text": "They announced the close of two schools.",
+        "wrong": "close",
+        "right": [
+          "closure",
+          "closing"
+        ],
+        "rule": "noun"
+      }
+    ],
+    [
+      {
+        "text": "We made a discussion of it for an hour and went home.",
+        "wrong": "made a discussion of",
+        "right": [
+          "discussed",
+          "talked about",
+          "had a discussion about"
+        ],
+        "rule": "verb"
+      },
+      {
+        "text": "Her decision leaving shocked the team.",
+        "wrong": "leaving",
+        "right": [
+          "to leave"
+        ],
+        "rule": "to"
+      },
+      {
+        "text": "The translation of the poem took a year.",
+        "rule": "of"
+      },
+      {
+        "text": "Emissions fell by a third. This growth is good news.",
+        "wrong": "growth",
+        "right": [
+          "fall",
+          "decline",
+          "drop",
+          "decrease",
+          "reduction"
+        ],
+        "rule": "sum"
+      }
+    ],
+    [
+      {
+        "text": "The report predicts a sharp drop of demand.",
+        "wrong": "of",
+        "right": [
+          "in"
+        ],
+        "rule": "in"
+      },
+      {
+        "text": "The arrive of the railroad changed the town.",
+        "wrong": "arrive",
+        "right": [
+          "arrival"
+        ],
+        "rule": "noun"
+      },
+      {
+        "text": "Critics say the tax is unfair. This view is shared by many economists.",
+        "rule": "sum"
+      },
+      {
+        "text": "The results kind of show that the drug is safe.",
+        "wrong": "kind of show",
+        "right": [
+          "show",
+          "suggest",
+          "indicate",
+          "seem to show",
+          "appear to show"
+        ],
+        "rule": "style"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "From verbs to nouns",
+        "lines": [
+          {
+            "text": "The _ to build a bridge was made in 1990.",
+            "gaps": [
+              {
+                "verb": "decide",
+                "answers": [
+                  "decision"
+                ],
+                "rule": "noun"
+              }
+            ]
+          },
+          {
+            "text": "The _ of an old cemetery stopped the work for three years.",
+            "gaps": [
+              {
+                "verb": "discover",
+                "answers": [
+                  "discovery"
+                ],
+                "rule": "noun"
+              }
+            ]
+          },
+          {
+            "text": "The _ of the bridge was celebrated by the whole town.",
+            "gaps": [
+              {
+                "verb": "complete",
+                "answers": [
+                  "completion"
+                ],
+                "rule": "noun"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Editing a report",
+        "options": [
+          "increase",
+          "this trend",
+          "in",
+          "to",
+          "stuff"
+        ],
+        "lines": [
+          {
+            "text": "— You wrote “more and more stuff gets sold online”. — What's wrong with it? — Write “There has been an _ _ online sales”.",
+            "gaps": [
+              {
+                "answers": [
+                  "increase"
+                ],
+                "rule": "noun"
+              },
+              {
+                "answers": [
+                  "in"
+                ],
+                "rule": "in"
+              }
+            ]
+          },
+          {
+            "text": "— And then? “It goes on and on”? — “_ is likely to continue.”",
+            "gaps": [
+              {
+                "answers": [
+                  "This trend"
+                ],
+                "rule": "sum"
+              }
+            ]
+          },
+          {
+            "text": "— And “they tried to stop it but couldn't”? — “Attempts _ stop it have failed.” See? You sound like a professor.",
+            "gaps": [
+              {
+                "answers": [
+                  "to"
+                ],
+                "rule": "to"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "The night trains",
+        "options": [
+          "closure",
+          "this decision",
+          "in",
+          "to",
+          "revival"
+        ],
+        "lines": [
+          {
+            "text": "Ten years ago most night trains disappeared. The _ of the last line to Rome made the front pages.",
+            "gaps": [
+              {
+                "answers": [
+                  "closure"
+                ],
+                "rule": "noun"
+              }
+            ]
+          },
+          {
+            "text": "The company blamed _ on a fall _ passenger numbers.",
+            "gaps": [
+              {
+                "answers": [
+                  "this decision"
+                ],
+                "rule": "sum"
+              },
+              {
+                "answers": [
+                  "in"
+                ],
+                "rule": "in"
+              }
+            ]
+          },
+          {
+            "text": "Today there is a _. An attempt _ run one train a week was so successful that there are now five.",
+            "gaps": [
+              {
+                "answers": [
+                  "revival"
+                ],
+                "rule": "sum"
+              },
+              {
+                "answers": [
+                  "to"
+                ],
+                "rule": "to"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Two versions",
+        "options": [
+          "refusal",
+          "refused",
+          "this",
+          "growth",
+          "grew"
+        ],
+        "lines": [
+          {
+            "text": "— Listen: “Her _ to sign delayed the project.” — To me you'd just say “She _ to sign, so we're late.”",
+            "gaps": [
+              {
+                "answers": [
+                  "refusal"
+                ],
+                "rule": "noun"
+              },
+              {
+                "answers": [
+                  "refused"
+                ],
+                "rule": "verb"
+              }
+            ]
+          },
+          {
+            "text": "— Right. And this: “The rapid _ of the city put pressure on schools.” — You mean the city _ too fast.",
+            "gaps": [
+              {
+                "answers": [
+                  "growth"
+                ],
+                "rule": "noun"
+              },
+              {
+                "answers": [
+                  "grew"
+                ],
+                "rule": "verb"
+              }
+            ]
+          },
+          {
+            "text": "— Exactly. And then the article goes on: “_ pressure is now easing.”",
+            "gaps": [
+              {
+                "answers": [
+                  "This"
+                ],
+                "rule": "sum"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "A summary for the board",
+        "lines": [
+          {
+            "text": "The _ of flexible hours has had two effects.",
+            "gaps": [
+              {
+                "verb": "introduce",
+                "answers": [
+                  "introduction"
+                ],
+                "rule": "noun"
+              }
+            ]
+          },
+          {
+            "text": "First, there has been a clear _ in staff morale. Second, our _ to attract young specialists has grown.",
+            "gaps": [
+              {
+                "verb": "improve",
+                "answers": [
+                  "improvement"
+                ],
+                "rule": "noun"
+              },
+              {
+                "verb": "able",
+                "answers": [
+                  "ability"
+                ],
+                "rule": "noun"
+              }
+            ]
+          },
+          {
+            "text": "The _ of two hours of shared time each day is the only drawback. The _ is to keep the new system.",
+            "gaps": [
+              {
+                "verb": "lose",
+                "answers": [
+                  "loss"
+                ],
+                "rule": "noun"
+              },
+              {
+                "verb": "recommend",
+                "answers": [
+                  "recommendation"
+                ],
+                "rule": "noun"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The professor's comments",
+        "options": [
+          "this assumption",
+          "this method",
+          "this delay",
+          "an analysis",
+          "analyze"
+        ],
+        "lines": [
+          {
+            "text": "— You write: “Everybody likes music.” _ needs a source.",
+            "gaps": [
+              {
+                "answers": [
+                  "This assumption"
+                ],
+                "rule": "sum"
+              }
+            ]
+          },
+          {
+            "text": "— You asked forty people by email. _ is fine, but say how you chose them.",
+            "gaps": [
+              {
+                "answers": [
+                  "This method"
+                ],
+                "rule": "sum"
+              }
+            ]
+          },
+          {
+            "text": "— Then three weeks were lost because of the holidays. Explain _ in one line.",
+            "gaps": [
+              {
+                "answers": [
+                  "this delay"
+                ],
+                "rule": "sum"
+              }
+            ]
+          },
+          {
+            "text": "— And please don't “make _ of” the answers. Just _ them!",
+            "gaps": [
+              {
+                "answers": [
+                  "an analysis"
+                ],
+                "rule": "noun"
+              },
+              {
+                "answers": [
+                  "analyze"
+                ],
+                "rule": "verb"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

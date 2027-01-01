@@ -1,0 +1,896 @@
+{
+  "id": "unreal-time",
+  "title": "It's time we left, I'd rather you didn't",
+  "group": "More",
+  "example": "It's late. It's time we went home.",
+  "keywords": "unreal past it's time I'd rather you didn't as if as though suppose what if would prefer нереальний минулий час пора якби ніби",
+  "badge": [
+    "it's time",
+    "as if"
+  ],
+  "explanation": {
+    "gist": "The verb is in the past, but we are not talking about the past. It shows distance: this is only a wish, an idea or a polite way to say it.",
+    "same": {
+      "ukrainian": "Пора нам іти.",
+      "english": "It's time we {left}."
+    },
+    "path": [
+      {
+        "when": "It should already have happened",
+        "word": "it's time we left",
+        "example": "It's time you went to bed."
+      },
+      {
+        "when": "I want another person to do it",
+        "word": "I'd rather you…",
+        "example": "I'd rather you didn't tell anyone."
+      },
+      {
+        "when": "It looks so, but it isn't",
+        "word": "as if, as though",
+        "example": "He talks as if he owned the place."
+      },
+      {
+        "when": "Let's imagine",
+        "word": "suppose, what if",
+        "example": "Suppose you lost your job. What would you do?"
+      }
+    ],
+    "uses": [
+      {
+        "title": "Stronger: high time",
+        "examples": [
+          "It's high time they fixed this road."
+        ]
+      },
+      {
+        "title": "About the past: “had” and the third form",
+        "examples": [
+          "I'd rather you had told me earlier.",
+          "She looked as if she had seen a ghost."
+        ]
+      },
+      {
+        "title": "The same person: the base form",
+        "examples": [
+          "I'd rather stay home.",
+          "It's time to go."
+        ]
+      },
+      {
+        "title": "With “prefer” it is different",
+        "examples": [
+          "I'd prefer you to stay.",
+          "I'd prefer it if you stayed."
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "title": "Were for everybody",
+        "text": "After “as if” careful writers say “were”: as if he were a king. In conversation “was” is common too."
+      },
+      {
+        "title": "When it may be true",
+        "text": "“It looks as if it's going to rain”: we believe it, so we use the present."
+      },
+      {
+        "title": "What you may hear",
+        "text": "In American conversation you will also hear “It's time we go”, “I'd rather you don't” and “I'd rather you not”. In careful English use the past."
+      },
+      {
+        "title": "A polite no",
+        "text": "“I'd rather you didn't” is a soft way to say “please don't”."
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "It's time we go home.",
+        "right": "It's time we went home.",
+        "why": "After “it's time” and a person the verb is in the past."
+      },
+      {
+        "wrong": "I'd rather you don't park here.",
+        "right": "I'd rather you didn't park here.",
+        "why": "After “I'd rather you” the verb is in the past."
+      },
+      {
+        "wrong": "He spends money as if he is a millionaire.",
+        "right": "He spends money as if he were a millionaire.",
+        "why": "He isn't one, so the past shows it."
+      }
+    ],
+    "links": [
+      {
+        "topic": "i-wish",
+        "text": "I wish I knew"
+      },
+      {
+        "topic": "if-had",
+        "text": "If I had"
+      }
+    ]
+  },
+  "rules": {
+    "time": "After “it's time” and a person the verb is in the past, but we mean now.",
+    "rather": "“I'd rather” and another person: the verb is in the past.",
+    "same": "If the person is the same, a base form follows: I'd rather stay. It's time to go.",
+    "asif": "“As if” with the past: it only looks like that, and it isn't true.",
+    "real": "If we think that it is true, we use the normal tense.",
+    "had": "We mean the past, so “had” and the third form.",
+    "imagine": "“Suppose” and “what if” with the past: we only imagine it.",
+    "prefer": "After “I'd prefer” comes “you to do it” or “it if you did it”."
+  },
+  "sort": [
+    {
+      "title": "True or only like that?",
+      "baskets": [
+        "It may be true",
+        "It isn't true"
+      ],
+      "hints": [
+        "The normal tense: we believe it.",
+        "The past: it only looks like that."
+      ],
+      "items": [
+        {
+          "text": "It looks as if it's going to snow.",
+          "basket": 0
+        },
+        {
+          "text": "You sound as if you have a cold.",
+          "basket": 0
+        },
+        {
+          "text": "It looks as if nobody is home.",
+          "basket": 0
+        },
+        {
+          "text": "She looks as if she needs a break.",
+          "basket": 0
+        },
+        {
+          "text": "He acts as if he were my father.",
+          "basket": 1
+        },
+        {
+          "text": "They live as if money grew on trees.",
+          "basket": 1
+        },
+        {
+          "text": "You talk as if I were five years old.",
+          "basket": 1
+        },
+        {
+          "text": "She treats the dog as if it were a baby.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Who will do it?",
+      "baskets": [
+        "I",
+        "You"
+      ],
+      "hints": [
+        "The same person: a base form.",
+        "Another person: the past."
+      ],
+      "items": [
+        {
+          "text": "I'd rather walk.",
+          "basket": 0
+        },
+        {
+          "text": "I'd rather not say.",
+          "basket": 0
+        },
+        {
+          "text": "I'd rather pay now.",
+          "basket": 0
+        },
+        {
+          "text": "I'd rather sit by the window.",
+          "basket": 0
+        },
+        {
+          "text": "I'd rather you walked.",
+          "basket": 1
+        },
+        {
+          "text": "I'd rather you didn't say it.",
+          "basket": 1
+        },
+        {
+          "text": "I'd rather you paid now.",
+          "basket": 1
+        },
+        {
+          "text": "I'd rather you sat here.",
+          "basket": 1
+        }
+      ]
+    },
+    {
+      "title": "Now or earlier?",
+      "baskets": [
+        "Now or later",
+        "In the past"
+      ],
+      "hints": [
+        "One step back: knew, were, left.",
+        "Two steps back: had known, had left."
+      ],
+      "items": [
+        {
+          "text": "I'd rather you came on Monday.",
+          "basket": 0
+        },
+        {
+          "text": "It's time he found a job.",
+          "basket": 0
+        },
+        {
+          "text": "Suppose we sold the car.",
+          "basket": 0
+        },
+        {
+          "text": "He talks as if he knew her.",
+          "basket": 0
+        },
+        {
+          "text": "I'd rather you had come on Monday.",
+          "basket": 1
+        },
+        {
+          "text": "She looked as if she had run all the way.",
+          "basket": 1
+        },
+        {
+          "text": "I'd rather he had asked me first.",
+          "basket": 1
+        },
+        {
+          "text": "Suppose we had missed the boat!",
+          "basket": 1
+        }
+      ]
+    }
+  ],
+  "choose": [
+    [
+      {
+        "text": "It's late. It's time the kids _ in bed.",
+        "answer": "were",
+        "rule": "time",
+        "wrong": [
+          {
+            "text": "are",
+            "rule": "time"
+          },
+          {
+            "text": "being",
+            "rule": "time"
+          },
+          {
+            "text": "will be",
+            "rule": "time"
+          }
+        ]
+      },
+      {
+        "text": "I'd rather you _ touch that.",
+        "answer": "didn't",
+        "rule": "rather",
+        "wrong": [
+          {
+            "text": "don't",
+            "rule": "rather"
+          },
+          {
+            "text": "aren't",
+            "rule": "rather"
+          },
+          {
+            "text": "won't",
+            "rule": "rather"
+          }
+        ]
+      },
+      {
+        "text": "I'm tired. I'd rather _ in tonight.",
+        "answer": "stay",
+        "rule": "same",
+        "wrong": [
+          {
+            "text": "stayed",
+            "rule": "same"
+          },
+          {
+            "text": "to stay",
+            "rule": "same"
+          },
+          {
+            "text": "staying",
+            "rule": "same"
+          }
+        ]
+      },
+      {
+        "text": "He isn't my boss, but he talks as if he _.",
+        "answer": "were",
+        "rule": "asif",
+        "wrong": [
+          {
+            "text": "will be",
+            "rule": "asif"
+          },
+          {
+            "text": "has been",
+            "rule": "asif"
+          },
+          {
+            "text": "be",
+            "rule": "asif"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "It's high time somebody _ him the truth.",
+        "answer": "told",
+        "rule": "time",
+        "wrong": [
+          {
+            "text": "tells",
+            "rule": "time"
+          },
+          {
+            "text": "will tell",
+            "rule": "time"
+          },
+          {
+            "text": "telling",
+            "rule": "time"
+          }
+        ]
+      },
+      {
+        "text": "Suppose you _ a million dollars. Where would you live?",
+        "answer": "won",
+        "rule": "imagine",
+        "wrong": [
+          {
+            "text": "winning",
+            "rule": "imagine"
+          },
+          {
+            "text": "will win",
+            "rule": "imagine"
+          },
+          {
+            "text": "to win",
+            "rule": "imagine"
+          }
+        ]
+      },
+      {
+        "text": "I'd prefer you _ before you come.",
+        "answer": "to call",
+        "rule": "prefer",
+        "wrong": [
+          {
+            "text": "will call",
+            "rule": "prefer"
+          },
+          {
+            "text": "calling",
+            "rule": "prefer"
+          },
+          {
+            "text": "that call",
+            "rule": "prefer"
+          }
+        ]
+      },
+      {
+        "text": "I'd rather you _ me before you took my car yesterday.",
+        "answer": "had asked",
+        "rule": "had",
+        "wrong": [
+          {
+            "text": "ask",
+            "rule": "had"
+          },
+          {
+            "text": "would ask",
+            "rule": "had"
+          },
+          {
+            "text": "have asked",
+            "rule": "had"
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "text": "She looked pale, as if she _ a ghost.",
+        "answer": "had seen",
+        "rule": "had",
+        "wrong": [
+          {
+            "text": "has seen",
+            "rule": "had"
+          },
+          {
+            "text": "sees",
+            "rule": "had"
+          },
+          {
+            "text": "would see",
+            "rule": "had"
+          }
+        ]
+      },
+      {
+        "text": "Look at those clouds! It looks as if it _ rain.",
+        "answer": "is going to",
+        "rule": "real",
+        "wrong": [
+          {
+            "text": "be going to",
+            "rule": "real"
+          },
+          {
+            "text": "had been going to",
+            "rule": "real"
+          },
+          {
+            "text": "went to",
+            "rule": "real"
+          }
+        ]
+      },
+      {
+        "text": "I'd prefer it if we _ somewhere quieter.",
+        "answer": "met",
+        "rule": "prefer",
+        "wrong": [
+          {
+            "text": "meet",
+            "rule": "prefer"
+          },
+          {
+            "text": "to meet",
+            "rule": "prefer"
+          },
+          {
+            "text": "will meet",
+            "rule": "prefer"
+          }
+        ]
+      },
+      {
+        "text": "We'd rather _ it on the phone.",
+        "answer": "not discuss",
+        "rule": "same",
+        "wrong": [
+          {
+            "text": "don't discuss",
+            "rule": "same"
+          },
+          {
+            "text": "didn't discuss",
+            "rule": "same"
+          },
+          {
+            "text": "not to discuss",
+            "rule": "same"
+          }
+        ]
+      }
+    ]
+  ],
+  "fix": [
+    [
+      {
+        "text": "It's time we leave. The last bus is in ten minutes.",
+        "wrong": "leave",
+        "right": [
+          "left",
+          "were leaving"
+        ],
+        "rule": "time"
+      },
+      {
+        "text": "I'd rather you don't open the window.",
+        "wrong": "don't",
+        "right": [
+          "didn't",
+          "not"
+        ],
+        "rule": "rather"
+      },
+      {
+        "text": "I'd rather to wait outside.",
+        "wrong": "to wait",
+        "right": [
+          "wait"
+        ],
+        "rule": "same"
+      },
+      {
+        "text": "What if we painted the door red?",
+        "rule": "imagine"
+      }
+    ],
+    [
+      {
+        "text": "It's high time you learn to cook.",
+        "wrong": "learn",
+        "right": [
+          "learned",
+          "learnt"
+        ],
+        "rule": "time"
+      },
+      {
+        "text": "He spends money as if he were rich.",
+        "rule": "asif"
+      },
+      {
+        "text": "I'd rather she tells him herself.",
+        "wrong": "tells",
+        "right": [
+          "told"
+        ],
+        "rule": "rather"
+      },
+      {
+        "text": "I'd prefer it if you will call first.",
+        "wrong": "will call",
+        "right": [
+          "called",
+          "would call"
+        ],
+        "rule": "prefer"
+      }
+    ],
+    [
+      {
+        "text": "I'd rather you told me last week, when I could still have helped.",
+        "wrong": "told",
+        "right": [
+          "had told"
+        ],
+        "rule": "had"
+      },
+      {
+        "text": "It sounds as if they're having fun upstairs.",
+        "rule": "real"
+      },
+      {
+        "text": "She greeted me as if we have never met before.",
+        "wrong": "have",
+        "right": [
+          "had"
+        ],
+        "rule": "had"
+      },
+      {
+        "text": "Suppose nobody will come. What would we do with all this food?",
+        "wrong": "will come",
+        "right": [
+          "came",
+          "comes"
+        ],
+        "rule": "imagine"
+      }
+    ]
+  ],
+  "story": [
+    [
+      {
+        "title": "A difficult guest",
+        "lines": [
+          {
+            "text": "— Your cousin has been here for three weeks. It's time he _ home.",
+            "gaps": [
+              {
+                "verb": "go",
+                "answers": [
+                  "went",
+                  "was going",
+                  "were going"
+                ],
+                "rule": "time"
+              }
+            ]
+          },
+          {
+            "text": "— I know. He behaves as if he _ the place!",
+            "gaps": [
+              {
+                "verb": "own",
+                "answers": [
+                  "owned"
+                ],
+                "rule": "asif"
+              }
+            ]
+          },
+          {
+            "text": "— Will you tell him? — I'd rather you _ it.",
+            "gaps": [
+              {
+                "verb": "do",
+                "answers": [
+                  "did"
+                ],
+                "rule": "rather"
+              }
+            ]
+          },
+          {
+            "text": "— Me? I'd rather _ in the garden!",
+            "gaps": [
+              {
+                "verb": "sleep",
+                "answers": [
+                  "sleep"
+                ],
+                "rule": "same"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "What would you do?",
+        "lines": [
+          {
+            "text": "Suppose you _ a wallet with a thousand dollars in it. Would you keep it?",
+            "gaps": [
+              {
+                "verb": "find",
+                "answers": [
+                  "found",
+                  "find"
+                ],
+                "rule": "imagine"
+              }
+            ]
+          },
+          {
+            "text": "My friend says yes. He talks as if it _ a game.",
+            "gaps": [
+              {
+                "verb": "be",
+                "answers": [
+                  "were",
+                  "was"
+                ],
+                "rule": "asif"
+              }
+            ]
+          },
+          {
+            "text": "I think it's time he _ the old lady who lost hers.",
+            "gaps": [
+              {
+                "verb": "meet",
+                "answers": [
+                  "met"
+                ],
+                "rule": "time"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Not at the table",
+        "lines": [
+          {
+            "text": "— I'd rather you _ your phone at dinner, Leo.",
+            "gaps": [
+              {
+                "verb": "not use",
+                "answers": [
+                  "didn't use",
+                  "did not use",
+                  "not use"
+                ],
+                "rule": "rather"
+              }
+            ]
+          },
+          {
+            "text": "— But Dad does it! — True. Jack, it's high time you _ a good example.",
+            "gaps": [
+              {
+                "verb": "set",
+                "answers": [
+                  "set"
+                ],
+                "rule": "time"
+              }
+            ]
+          },
+          {
+            "text": "— Me? It was work! You looked at me as if I _ a crime.",
+            "gaps": [
+              {
+                "verb": "commit",
+                "answers": [
+                  "had committed",
+                  "'d committed"
+                ],
+                "rule": "had"
+              }
+            ]
+          },
+          {
+            "text": "— I'd prefer it if we all _ to each other for twenty minutes.",
+            "gaps": [
+              {
+                "verb": "talk",
+                "answers": [
+                  "talked"
+                ],
+                "rule": "prefer"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "A note under the door",
+        "lines": [
+          {
+            "text": "Dear neighbor, last night it sounded as if an elephant _ upstairs.",
+            "gaps": [
+              {
+                "verb": "dance",
+                "answers": [
+                  "were dancing",
+                  "was dancing"
+                ],
+                "rule": "asif"
+              }
+            ]
+          },
+          {
+            "text": "I'd rather _ the landlord, so I'm writing to you instead.",
+            "gaps": [
+              {
+                "verb": "not call",
+                "answers": [
+                  "not call"
+                ],
+                "rule": "same"
+              }
+            ]
+          },
+          {
+            "text": "It's time we _. Come down for a cup of tea. And please leave the elephant at home.",
+            "gaps": [
+              {
+                "verb": "meet",
+                "answers": [
+                  "met"
+                ],
+                "rule": "time"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Selling the house",
+        "lines": [
+          {
+            "text": "— It's too big for us now. It's time we _ it.",
+            "gaps": [
+              {
+                "verb": "sell",
+                "answers": [
+                  "sold"
+                ],
+                "rule": "time"
+              }
+            ]
+          },
+          {
+            "text": "— Suppose we _. Where would the grandchildren play?",
+            "gaps": [
+              {
+                "verb": "do",
+                "answers": [
+                  "did",
+                  "do"
+                ],
+                "rule": "imagine"
+              }
+            ]
+          },
+          {
+            "text": "— You talk as if they _ every day! They were last here in May.",
+            "gaps": [
+              {
+                "verb": "visit",
+                "answers": [
+                  "visited"
+                ],
+                "rule": "asif"
+              }
+            ]
+          },
+          {
+            "text": "— I'd rather you _ all this before we painted the whole house last month.",
+            "gaps": [
+              {
+                "verb": "say",
+                "answers": [
+                  "had said"
+                ],
+                "rule": "had"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "The first day back",
+        "lines": [
+          {
+            "text": "After a year away I walked into the office as if I _.",
+            "gaps": [
+              {
+                "verb": "never leave",
+                "answers": [
+                  "had never left",
+                  "'d never left"
+                ],
+                "rule": "had"
+              }
+            ]
+          },
+          {
+            "text": "My boss looked at my desk. “I'd rather you _ there,” she said. “It's Emma's now.”",
+            "gaps": [
+              {
+                "verb": "not sit",
+                "answers": [
+                  "didn't sit",
+                  "did not sit",
+                  "not sit"
+                ],
+                "rule": "rather"
+              }
+            ]
+          },
+          {
+            "text": "That evening I said to my wife, “I think it's time I _ my own business.”",
+            "gaps": [
+              {
+                "verb": "start",
+                "answers": [
+                  "started"
+                ],
+                "rule": "time"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

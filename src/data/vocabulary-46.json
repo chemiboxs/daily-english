@@ -409,5 +409,222 @@
       "What sport do you play?",
       "This sport isn't easy."
     ]
+  },
+  {
+    "id": "586",
+    "ukrainian": "причина",
+    "english": "reason",
+    "phrases": [
+      "What's the reason for all this noise?",
+      "I don't know the reason, but he's angry.",
+      "She left early for some reason.",
+      "That's the reason I didn't call you.",
+      "There's no reason to be scared.",
+      "Give me one reason why I should help you!"
+    ]
+  },
+  {
+    "id": "997",
+    "ukrainian": "вік",
+    "english": "age",
+    "phrases": [
+      "We're the same age.",
+      "You look young for your age!",
+      "I learned to read at the age of four.",
+      "This game is for all ages.",
+      "I don't know her exact age.",
+      "At your age, I was afraid of the dark!"
+    ]
+  },
+  {
+    "id": "518",
+    "ukrainian": "пара (дві речі разом)",
+    "english": "pair",
+    "phrases": [
+      "I need a new pair of sneakers.",
+      "Work in pairs and ask each other the questions.",
+      "I only packed one pair of socks!",
+      "She has about twenty pairs of shoes.",
+      "The teacher put us into pairs.",
+      "Do you have a pair of scissors?"
+    ]
+  },
+  {
+    "id": "1054",
+    "ukrainian": "ставати (кимось, якимось)",
+    "english": "become",
+    "phrases": [
+      "They became best friends at camp.",
+      "She wants to become a vet.",
+      "It's becoming a problem.",
+      "The caterpillar became a butterfly.",
+      "He became famous when he was only ten.",
+      "How do you become an astronaut?"
+    ]
+  },
+  {
+    "id": "840",
+    "ukrainian": "навчати; викладати",
+    "english": "teach",
+    "phrases": [
+      "Can you teach me how to do that?",
+      "My dad taught me to swim.",
+      "Who teaches you math?",
+      "You can't teach an old dog new tricks!",
+      "She teaches at my school.",
+      "I'm teaching my dog to sit."
+    ]
+  },
+  {
+    "id": "980",
+    "ukrainian": "справжній; реальний",
+    "english": "real",
+    "phrases": [
+      "Is that a real snake?",
+      "What's his real name?",
+      "Unicorns aren't real.",
+      "These flowers look real, but they're plastic.",
+      "It's a real problem.",
+      "She's a real friend."
+    ]
+  },
+  {
+    "id": "856",
+    "ukrainian": "колір",
+    "english": "color",
+    "british": [
+      "colour"
+    ],
+    "phrases": [
+      "What's your favorite color?",
+      "What color are your eyes?",
+      "I like the color, but it's too big.",
+      "The leaves are changing color.",
+      "Do you have it in a different color?",
+      "My hair is the same color as my mom's."
+    ]
+  },
+  {
+    "id": "1134",
+    "ukrainian": "би",
+    "english": "would",
+    "phrases": [
+      "I would love a dog.",
+      "Would you like to come with us?",
+      "What would you do?",
+      "I would help you, but I'm busy.",
+      "I would never lie to you.",
+      "She said she would call me."
+    ]
+  },
+  {
+    "id": "1088",
+    "ukrainian": "вчений",
+    "english": "scientist",
+    "phrases": [
+      "The scientist discovered a new planet.",
+      "I want to be a scientist and study sharks.",
+      "Scientists still don't know why.",
+      "She's a famous scientist.",
+      "The scientist was working in her lab all night.",
+      "Ask a scientist, not me!"
+    ]
+  },
+  {
+    "id": "737",
+    "ukrainian": "кольоровий олівець",
+    "english": "crayon",
+    "alternatives": [
+      "colored pencil"
+    ],
+    "british": [
+      "coloured pencil"
+    ],
+    "phrases": [
+      "My sister drew on the wall with a crayon!",
+      "Pass me the red crayon, please.",
+      "The baby was eating a crayon.",
+      "The crayons melted in the hot car.",
+      "Who broke my green crayon?",
+      "We drew a big picture with crayons."
+    ]
+  },
+  {
+    "id": "796",
+    "ukrainian": "обговорювати",
+    "english": "discuss",
+    "phrases": [
+      "We need to discuss the plan for tomorrow.",
+      "Can we discuss this later?",
+      "We discussed the book in class.",
+      "There's nothing to discuss!",
+      "I'd like to discuss something with you.",
+      "They discussed it all evening but didn't decide anything."
+    ]
+  },
+  {
+    "id": "1178",
+    "ukrainian": "життя",
+    "english": "life",
+    "phrases": [
+      "I have only one life left!",
+      "Life is good when it's summer.",
+      "My grandpa had an interesting life.",
+      "A cat has nine lives, but I have one life.",
+      "That helmet saved his life.",
+      "I've never been so scared in my life!"
+    ]
+  },
+  {
+    "id": "1170",
+    "ukrainian": "гравець",
+    "english": "player",
+    "phrases": [
+      "Each player gets five cards.",
+      "She's the best player on our team.",
+      "This is a game for two to six players.",
+      "One of the players hurt his knee.",
+      "Who's your favorite basketball player?",
+      "We need one more player."
+    ]
+  },
+  {
+    "id": "1312",
+    "ukrainian": "добре (як? робити щось добре)",
+    "english": "well",
+    "phrases": [
+      "She sings really well.",
+      "I didn't sleep well last night.",
+      "You played well today!",
+      "My dad cooks very well.",
+      "Can you swim well?",
+      "I can't see well without my glasses."
+    ]
+  },
+  {
+    "id": "6017",
+    "ukrainian": "курс (навчання)",
+    "english": "course",
+    "phrases": [
+      "I am taking an English course.",
+      "The course lasts six weeks.",
+      "She did a cooking course last summer.",
+      "How much is the course?",
+      "There are ten people on my course.",
+      "This course is for beginners."
+    ]
+  },
+  {
+    "id": "6207",
+    "ukrainian": "стаття (у газеті, журналі)",
+    "english": "article",
+    "phrases": [
+      "I read an interesting article about whales.",
+      "She writes articles for a magazine.",
+      "The article is two pages long.",
+      "Did you see the article about our school?",
+      "He sent me a link to the article.",
+      "The article says that coffee is good for you."
+    ]
   }
 ]

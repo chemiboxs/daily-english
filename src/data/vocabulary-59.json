@@ -1,0 +1,252 @@
+[
+  {
+    "id": "842",
+    "ukrainian": "тварина",
+    "english": "animal",
+    "phrases": [
+      "What animal has the longest neck?",
+      "Which animal is the fastest?",
+      "She's great with animals.",
+      "Don't feed the animals.",
+      "Is that an animal or a plant?",
+      "We heard an animal outside our tent."
+    ]
+  },
+  {
+    "id": "159",
+    "ukrainian": "змія",
+    "english": "snake",
+    "phrases": [
+      "I'm not scared of snakes, but my dad is!",
+      "A snake can swallow an animal much bigger than its head.",
+      "Be careful, there's a snake in the grass!",
+      "Is that a snake or just a piece of rope?",
+      "The man at the zoo let me hold a snake.",
+      "My cousin has a pet snake that eats mice."
+    ]
+  },
+  {
+    "id": "86",
+    "ukrainian": "муха (комаха)",
+    "english": "fly",
+    "alternatives": [
+      "housefly"
+    ],
+    "phrases": [
+      "There's a fly in my soup.",
+      "A fly is sitting on the window.",
+      "The spider caught a fly in its web.",
+      "A fly has six legs and two wings.",
+      "The fly kept landing on my nose.",
+      "Close the window, or a fly will get into the kitchen."
+    ]
+  },
+  {
+    "id": "549",
+    "ukrainian": "ферма",
+    "english": "farm",
+    "phrases": [
+      "I helped my uncle on his farm last summer.",
+      "My grandma grew up on a farm.",
+      "There are more than a hundred cows on this farm.",
+      "You have to get up really early on a farm.",
+      "The kids fed the lambs at the farm.",
+      "We buy our milk from a farm near here."
+    ]
+  },
+  {
+    "id": "866",
+    "ukrainian": "фермер",
+    "english": "farmer",
+    "phrases": [
+      "Farmers have to get up really early.",
+      "The farmer let us ride on his tractor.",
+      "My great-grandpa was a farmer.",
+      "The farmer was looking for a lost sheep.",
+      "We buy eggs from a farmer near here.",
+      "The farmer's dog is very friendly."
+    ]
+  },
+  {
+    "id": "869",
+    "ukrainian": "рости; вирощувати",
+    "english": "grow",
+    "phrases": [
+      "You've grown so much!",
+      "My baby cousin is growing so fast!",
+      "My hair grows really fast.",
+      "We grow tomatoes on our balcony.",
+      "Money doesn't grow on trees!",
+      "I've grown out of these shoes already."
+    ]
+  },
+  {
+    "id": "18",
+    "ukrainian": "дерево (рослина)",
+    "english": "tree",
+    "phrases": [
+      "Our cat climbed the tree and couldn't get down.",
+      "There's a bird's nest in the tree near our house.",
+      "We sat under the big tree because it was very hot.",
+      "My dad and I planted this tree when I was five.",
+      "The tree behind our school is more than a hundred years old.",
+      "The ball got stuck in a tree, so we shook it."
+    ]
+  },
+  {
+    "id": "98",
+    "ukrainian": "квітка",
+    "english": "flower",
+    "phrases": [
+      "This flower smells very nice.",
+      "She put a yellow flower in her hair.",
+      "A bee is sitting on the flower.",
+      "We gave our teacher a flower on the last day of school.",
+      "Don't pick that flower! It's my grandma's favorite.",
+      "There was only one flower left on the plant."
+    ]
+  },
+  {
+    "id": "234",
+    "ukrainian": "річка",
+    "english": "river",
+    "phrases": [
+      "Is it safe to swim in this river?",
+      "My shoe fell into the river and floated away.",
+      "The river freezes in winter, and people walk across it.",
+      "We sat by the river and ate our sandwiches.",
+      "What's the longest river in the world?",
+      "The bridge goes across the river near the town."
+    ]
+  },
+  {
+    "id": "199",
+    "ukrainian": "море",
+    "english": "sea",
+    "phrases": [
+      "The sea was too cold for swimming.",
+      "The sea is really calm today, so let's take the boat out.",
+      "We could hear the sea from our hotel room.",
+      "I'd love to live near the sea.",
+      "There's a lot of plastic in the sea, and it hurts the animals.",
+      "I ran straight into the sea with my T-shirt on!"
+    ]
+  },
+  {
+    "id": "200",
+    "ukrainian": "гора",
+    "english": "mountain",
+    "phrases": [
+      "It took us five hours to climb the mountain.",
+      "There's snow on top of that mountain, even in summer.",
+      "Everest is the highest mountain in the world.",
+      "We could see the whole town from the top of the mountain.",
+      "They got lost on the mountain in the fog.",
+      "We're going to the mountains to ski."
+    ]
+  },
+  {
+    "id": "236",
+    "ukrainian": "острів",
+    "english": "island",
+    "phrases": [
+      "You can only get to the island by boat.",
+      "Only about a hundred people live on the island.",
+      "In the story, a boy is left alone on an island.",
+      "What would you take to a desert island?",
+      "We walked around the whole island in one day.",
+      "I'd like to have my own island one day!"
+    ]
+  },
+  {
+    "id": "703",
+    "ukrainian": "пляж",
+    "english": "beach",
+    "phrases": [
+      "Let's go to the beach!",
+      "We had the whole beach to ourselves.",
+      "I found a message in a bottle on the beach!",
+      "The beach is only five minutes away.",
+      "Dogs aren't allowed on this beach.",
+      "We played on the beach until dark."
+    ]
+  },
+  {
+    "id": "917",
+    "ukrainian": "лід",
+    "english": "ice",
+    "phrases": [
+      "Can I have some ice in my drink?",
+      "I slipped on the ice.",
+      "Be careful! There's ice on the road.",
+      "The ice is too thin to walk on.",
+      "My hands are like ice!",
+      "There was ice on the inside of the window!"
+    ]
+  },
+  {
+    "id": "95",
+    "ukrainian": "зірка",
+    "english": "star",
+    "phrases": [
+      "I saw a shooting star last night and made a wish.",
+      "That star is very bright tonight.",
+      "The sun is a star.",
+      "My teacher put a gold star next to my name.",
+      "She drew a yellow star at the top of the page.",
+      "He wants to be a football star, so he trains every day."
+    ]
+  },
+  {
+    "id": "865",
+    "ukrainian": "човен",
+    "english": "boat",
+    "phrases": [
+      "The boat was going up and down, and I felt sick.",
+      "There's water in the boat!",
+      "My uncle taught me how to drive a boat.",
+      "The boat leaves at nine, so don't be late.",
+      "The boat turned over, but everyone was fine.",
+      "My grandpa has a small fishing boat."
+    ]
+  },
+  {
+    "id": "843",
+    "ukrainian": "світ",
+    "english": "world",
+    "phrases": [
+      "My dream is to travel around the world.",
+      "I want to see the world.",
+      "You're the best dad in the world!",
+      "English is spoken in many parts of the world.",
+      "What's the smallest country in the world?",
+      "It's a small world!"
+    ]
+  },
+  {
+    "id": "1151",
+    "ukrainian": "прохолодний; крутий",
+    "english": "cool",
+    "phrases": [
+      "That's so cool!",
+      "It's nice and cool in here.",
+      "I love your jacket. It's really cool.",
+      "The evenings are cool in September.",
+      "My aunt has a cool job.",
+      "Keep the milk in a cool place."
+    ]
+  },
+  {
+    "id": "343",
+    "ukrainian": "сильний",
+    "english": "strong",
+    "phrases": [
+      "My brother is strong enough to lift me up.",
+      "The coffee is too strong for me.",
+      "You have to be strong to be a firefighter.",
+      "There was a strong smell of paint in the room.",
+      "Ants are very strong for their size.",
+      "The wind was so strong that it broke the tree."
+    ]
+  }
+]

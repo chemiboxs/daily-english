@@ -1,0 +1,240 @@
+[
+  {
+    "id": "6825",
+    "items": [
+      {
+        "english": "When it comes to",
+        "ukrainian": "коли йдеться про; що стосується",
+        "tip": "Далі іменник або дієслово з -ing.",
+        "meaning": "If we talk about this subject.",
+        "wrongMeanings": [
+          "At the time when somebody arrives.",
+          "After everything is finished."
+        ],
+        "choice": {
+          "situation": "A friend asks who should plan the trip. Anna is the best at it.",
+          "line": "Who should book the hotels?",
+          "reply": "Ask Anna. When it comes to planning, nobody is better.",
+          "wrongReplies": [
+            "By no means. Anna can't plan anything.",
+            "It's safe to say Anna shouldn't do it."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Are you good at sports?",
+            "reply": "When it comes to swimming, yes. Otherwise, no."
+          },
+          {
+            "line": "Is your son a picky eater?",
+            "reply": "Only when it comes to vegetables.",
+            "ukrainian": "Лише коли йдеться про овочі."
+          },
+          {
+            "line": "Do you two ever argue?",
+            "reply": "We do when it comes to money."
+          },
+          {
+            "line": "Should I ask Tom to fix the laptop?",
+            "reply": "Please don't! When it comes to computers, he's hopeless."
+          }
+        ]
+      },
+      {
+        "english": "It's safe to say",
+        "ukrainian": "можна сміливо сказати",
+        "tip": "Упевнений висновок, з яким навряд чи хтось сперечатиметься.",
+        "meaning": "I'm almost sure that this is true.",
+        "wrongMeanings": [
+          "You can speak here without danger.",
+          "It's a secret, so don't tell anyone."
+        ],
+        "choice": {
+          "situation": "The concert is over. People are standing and shouting for more.",
+          "line": "Do you think they liked it?",
+          "reply": "It's safe to say they loved it!",
+          "wrongReplies": [
+            "By no means. They're asking for more.",
+            "When it comes to concerts, I prefer to sit at home."
+          ]
+        },
+        "talks": [
+          {
+            "line": "How was the first day of the sale?",
+            "reply": "It's safe to say we've never been so busy."
+          },
+          {
+            "line": "Has the team recovered from that defeat?",
+            "reply": "I think it's safe to say they have. They've won six games in a row.",
+            "ukrainian": "Гадаю, можна сміливо сказати, що так. Вони виграли шість матчів поспіль."
+          },
+          {
+            "line": "So nobody read the instructions?",
+            "reply": "It's safe to say nobody did. Look at this table!"
+          },
+          {
+            "line": "Will he come back?",
+            "reply": "After that argument, it's safe to say he won't."
+          }
+        ]
+      },
+      {
+        "english": "by no means",
+        "ukrainian": "аж ніяк, зовсім не",
+        "tip": "Сильне, трохи формальне «ні».",
+        "meaning": "Not at all.",
+        "wrongMeanings": [
+          "In some way.",
+          "Without any money."
+        ],
+        "choice": {
+          "situation": "Your colleague thinks that the work is almost done. In fact you have only begun.",
+          "line": "So, are we nearly finished?",
+          "reply": "By no means. We've only done the first page.",
+          "wrongReplies": [
+            "It's safe to say we finished yesterday.",
+            "When it comes to speed, nobody beats us. We're done."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Is this your final offer?",
+            "reply": "By no means. We're ready to talk."
+          },
+          {
+            "line": "Was the exam easy?",
+            "reply": "It was by no means easy, but I think I passed.",
+            "ukrainian": "Він був аж ніяк не легкий, але, здається, я склав."
+          },
+          {
+            "line": "So he's the best candidate?",
+            "reply": "He's good, but by no means the best."
+          },
+          {
+            "line": "Are you angry with me?",
+            "reply": "By no means! I'm just tired."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6826",
+    "items": [
+      {
+        "english": "nothing like",
+        "ukrainian": "зовсім не такий, як; анітрохи не схожий на",
+        "tip": "У розмові: сильне «не схожий».",
+        "meaning": "Completely different from this.",
+        "wrongMeanings": [
+          "There is nothing that I like.",
+          "Nearly the same as this."
+        ],
+        "choice": {
+          "situation": "You have just moved from a small village to London. A friend from home asks about your new life.",
+          "line": "Is London very different from home?",
+          "reply": "It's nothing like home. Nobody even says good morning!",
+          "wrongReplies": [
+            "It's safe to say they're the same place.",
+            "By no means. Everything is different."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Is the film as good as the book?",
+            "reply": "It's nothing like the book. Even the ending is different."
+          },
+          {
+            "line": "Are you and your sister similar?",
+            "reply": "No, she's nothing like me.",
+            "ukrainian": "Ні, вона анітрохи на мене не схожа."
+          },
+          {
+            "line": "How was the hotel?",
+            "reply": "Nothing like the photos, I'm afraid."
+          },
+          {
+            "line": "Does this taste like your grandmother's soup?",
+            "reply": "It's nothing like hers, but it's good."
+          }
+        ]
+      },
+      {
+        "english": "not to mention",
+        "ukrainian": "не кажучи вже про",
+        "tip": "Додаємо ще один, часто найсильніший приклад.",
+        "meaning": "And there's also this, which is important too.",
+        "wrongMeanings": [
+          "Please don't talk about this.",
+          "I forgot to say this."
+        ],
+        "choice": {
+          "situation": "You explain why you don't want to move to the big house. The price is one more strong reason.",
+          "line": "Why don't you want to buy it?",
+          "reply": "It's far from work and it needs repairs, not to mention the price.",
+          "wrongReplies": [
+            "I wouldn't change the door, let alone the walls. It's perfect.",
+            "It's nothing like our old place. I want to buy it today."
+          ]
+        },
+        "talks": [
+          {
+            "line": "Is it hard to have twins?",
+            "reply": "You need two of everything, not to mention the sleepless nights."
+          },
+          {
+            "line": "Why do you love this café?",
+            "reply": "Great coffee, friendly staff, not to mention the cakes.",
+            "ukrainian": "Чудова кава, привітний персонал, не кажучи вже про тістечка."
+          },
+          {
+            "line": "Is he busy these days?",
+            "reply": "He has two jobs and three kids, not to mention the dog."
+          },
+          {
+            "line": "So the trip went badly?",
+            "reply": "We lost our bags and our tickets, not to mention our tempers."
+          }
+        ]
+      },
+      {
+        "english": "let alone",
+        "ukrainian": "не те що; а тим паче",
+        "tip": "Після заперечення: перше неможливе, а друге й поготів.",
+        "meaning": "And this is even less possible.",
+        "wrongMeanings": [
+          "Leave me alone.",
+          "Only this one and no other."
+        ],
+        "choice": {
+          "situation": "Somebody asks if you will run the marathon. You get tired even on the stairs.",
+          "line": "Are you going to run the marathon?",
+          "reply": "I can't run to the bus stop, let alone a marathon!",
+          "wrongReplies": [
+            "Of course. I run every day, not to mention my swimming.",
+            "Yes, and it'll be nothing like last year. I'll win!"
+          ]
+        },
+        "talks": [
+          {
+            "line": "Can your son swim?",
+            "reply": "He won't even get into the bath, let alone the sea."
+          },
+          {
+            "line": "Did you finish the report?",
+            "reply": "I haven't even opened it, let alone finished it.",
+            "ukrainian": "Я його навіть не відкривав, а тим паче не закінчив."
+          },
+          {
+            "line": "Do you speak Chinese?",
+            "reply": "I can't say hello, let alone have a conversation."
+          },
+          {
+            "line": "Will they lend us the money?",
+            "reply": "They wouldn't lend us a pen, let alone ten thousand dollars."
+          }
+        ]
+      }
+    ]
+  }
+]

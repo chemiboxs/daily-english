@@ -1,31 +1,5 @@
 [
   {
-    "id": "1081",
-    "ukrainian": "тіло",
-    "english": "body",
-    "phrases": [
-      "Your body needs water.",
-      "My whole body hurts after training.",
-      "A snake has a long body and no legs.",
-      "The human body has more than 200 bones.",
-      "Her body was covered in red spots.",
-      "It's a costume with a lion's body."
-    ]
-  },
-  {
-    "id": "1080",
-    "ukrainian": "рука (від плеча до кисті)",
-    "english": "arm",
-    "phrases": [
-      "I broke my arm on the playground.",
-      "My arm hurts from carrying the bags.",
-      "The baby fell asleep in my arms.",
-      "He has a tattoo on his arm.",
-      "Lift both arms above your head.",
-      "A mosquito bit me on the arm."
-    ]
-  },
-  {
     "id": "543",
     "ukrainian": "шия",
     "english": "neck",
@@ -238,26 +212,6 @@
     ]
   },
   {
-    "id": "487",
-    "ukrainian": "хворий (нездоровий, хворобливий, недужий)",
-    "english": "sick",
-    "alternatives": [
-      "unwell"
-    ],
-    "british": [
-      "ill",
-      "poorly"
-    ],
-    "phrases": [
-      "I was sick, so I missed the school trip.",
-      "I feel sick. I think it was the ice cream.",
-      "Our dog is sick, so we're taking him to the vet.",
-      "Half the class is sick this week.",
-      "She called in sick this morning.",
-      "You can't go swimming if you're sick."
-    ]
-  },
-  {
     "id": "488",
     "ukrainian": "здоровий (корисний для здоров'я, міцний, у хорошому стані)",
     "english": "healthy",
@@ -414,19 +368,6 @@
     ]
   },
   {
-    "id": "618",
-    "ukrainian": "змінювати",
-    "english": "change",
-    "phrases": [
-      "I need to change my shoes.",
-      "You haven't changed at all!",
-      "I've changed my mind. I'll have the soup.",
-      "We changed trains twice.",
-      "Can we change seats? I can't see.",
-      "He changed his password and then forgot it."
-    ]
-  },
-  {
     "id": "375",
     "ukrainian": "відпочивати",
     "english": "rest",
@@ -479,19 +420,6 @@
     ]
   },
   {
-    "id": "1046",
-    "ukrainian": "високий (про зріст)",
-    "english": "tall",
-    "phrases": [
-      "How tall are you?",
-      "My brother is taller than my dad now.",
-      "Giraffes are the tallest animals in the world.",
-      "She's tall for her age.",
-      "You have to be this tall to go on the ride.",
-      "A tall man sat down right in front of me."
-    ]
-  },
-  {
     "id": "1152",
     "ukrainian": "тонкий; худий",
     "english": "thin",
@@ -532,22 +460,6 @@
       "They found the man alive after three days.",
       "My great-grandma is still alive. She's ninety!",
       "Drinking water kept them alive."
-    ]
-  },
-  {
-    "id": "1133",
-    "ukrainian": "мусити; повинен",
-    "english": "must",
-    "alternatives": [
-      "have to"
-    ],
-    "phrases": [
-      "You must be quiet in the library.",
-      "I must remember to call Grandma.",
-      "You must be tired after your trip.",
-      "We mustn't be late.",
-      "You must see this movie!",
-      "Dogs must stay outside."
     ]
   },
   {

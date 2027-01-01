@@ -26,32 +26,6 @@
     ]
   },
   {
-    "id": "1177",
-    "ukrainian": "очко, бал (у грі)",
-    "english": "point",
-    "phrases": [
-      "You get one point for every coin.",
-      "We lost by one point.",
-      "I only need one more point!",
-      "That's a point for our team.",
-      "She scored the last point.",
-      "Every right answer gives you a point."
-    ]
-  },
-  {
-    "id": "1178",
-    "ukrainian": "життя",
-    "english": "life",
-    "phrases": [
-      "I have only one life left!",
-      "Life is good when it's summer.",
-      "My grandpa had an interesting life.",
-      "A cat has nine lives, but I have one life.",
-      "That helmet saved his life.",
-      "I've never been so scared in my life!"
-    ]
-  },
-  {
     "id": "1179",
     "ukrainian": "ворог",
     "english": "enemy",
@@ -62,32 +36,6 @@
       "You need a sword to fight this enemy.",
       "He was my enemy, but now we're friends.",
       "Every enemy has a weak spot."
-    ]
-  },
-  {
-    "id": "1180",
-    "ukrainian": "персонаж; характер",
-    "english": "character",
-    "phrases": [
-      "Who's your favorite character?",
-      "You can choose your character here.",
-      "My character can fly!",
-      "The main character is a brave girl.",
-      "I gave my character green hair.",
-      "Our dog has a funny character."
-    ]
-  },
-  {
-    "id": "1170",
-    "ukrainian": "гравець",
-    "english": "player",
-    "phrases": [
-      "Each player gets five cards.",
-      "She's the best player on our team.",
-      "This is a game for two to six players.",
-      "One of the players hurt his knee.",
-      "Who's your favorite basketball player?",
-      "We need one more player."
     ]
   },
   {
@@ -224,19 +172,6 @@
       "Each team got a different task.",
       "It's not a simple task.",
       "My task was to feed the fish."
-    ]
-  },
-  {
-    "id": "1191",
-    "ukrainian": "мета; гол",
-    "english": "goal",
-    "phrases": [
-      "My goal is to read twenty books.",
-      "He scored a goal!",
-      "What's the goal of this game?",
-      "That was the best goal of the day.",
-      "Her goal is to become a pilot.",
-      "We need one more goal to win."
     ]
   },
   {
@@ -655,19 +590,6 @@
       "Is that wizard good or evil?",
       "My cat isn't evil, she's just hungry.",
       "The evil king locked the gates."
-    ]
-  },
-  {
-    "id": "1222",
-    "ukrainian": "фінальний, заключний",
-    "english": "final",
-    "phrases": [
-      "This is the final level!",
-      "Is that your final answer?",
-      "The final question was the hardest.",
-      "We're in the final round.",
-      "I cried in the final part of the movie.",
-      "The answer is no, and that's final!"
     ]
   }
 ]
