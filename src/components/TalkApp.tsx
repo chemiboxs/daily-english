@@ -1,6 +1,7 @@
 import React, { useContext } from 'react';
 import { EntryContext } from '../context/EntryContext';
 import { useSound } from '../hooks/useSound';
+import { explainTyped } from '../mistakes';
 import { markHelped } from '../progress/difficult';
 import { recordAnswered, recordWrong } from '../progress/history';
 import { usePending } from '../progress/pending';
@@ -8,7 +9,7 @@ import { stepsKey, useSteps } from '../progress/savedRound';
 import { PracticeActions } from '../progress/usePractice';
 import { TalkQuestion, createAgain, createForLearning, createForReview, getReplyParts, getTalkAnswers } from '../talks';
 import { TalkSet } from '../types/vocabulary';
-import { describeWrong, matchesAnswer } from '../utils/answer';
+import { matchesAnswer } from '../utils/answer';
 import { RESULT_SOUNDS } from '../utils/sounds';
 import { AnswerOptions } from './AnswerOptions';
 import { Button } from './Button';
@@ -68,7 +69,7 @@ const TalkRound: React.FC<TalkAppProps> = ({ set, practice, isReview }) => {
   const finish = () => {
     if (isReview && isMissed) return practice.postponeCurrent(isShown);
     // A new set is learned even with mistakes, because missed expressions come up again until they are right
-    if (!isReview && isShown) markHelped('talk', set.id);
+    if (!isReview && isShown) markHelped('talk', set.id, true, true);
     practice.learnCurrent();
   };
   // The last answer counts even without "Next"
@@ -92,7 +93,7 @@ const TalkRound: React.FC<TalkAppProps> = ({ set, practice, isReview }) => {
     if (matchesAnswer(value.replace(/[.!?]+\s*$/, ''), getTalkAnswers(question.talk.english)))
       return settle({ result: 'correct' });
     if (value.trim() === '') return setAnswer({ ...answer, hint: 'Type the expression in English first.' });
-    reject(describeWrong(value, 'Not quite. Check the spelling and try again.'));
+    reject(explainTyped(value.replace(/[.!?]+\s*$/, ''), question.talk, 'Not quite. Check the spelling and try again.'));
   };
 
   const listButtons = (

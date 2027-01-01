@@ -7,7 +7,7 @@ import { SpeakButton } from './SpeakButton';
 /** All letters of a list with their names. There are few of them, so they stand together to be compared. */
 export const LettersMeet: React.FC<{ letters: Letter[]; onPractice: () => void }> = ({ letters, onPractice }) => (
   <>
-    <ul className="mt-1 grid auto-rows-fr gap-2 md:grid-cols-2">
+    <ul className="mt-1 grid gap-2 md:grid-cols-2">
       {letters.map(({ id, english, ukrainian, tip, speech }) => (
         <li key={id} className="read-card px-4 py-2">
           <div className="flex items-center gap-3">

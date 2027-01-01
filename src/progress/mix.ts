@@ -105,7 +105,7 @@ export const createChoice = (dictionary: Dictionary, id: string): ChooseQuestion
     const { talk, kind, options, line, reply } = question;
     return kind === 'meaning'
       ? { ...base, title: 'What does it mean?', parts: [{ text: talk.english, isGap: false }], options, answer: talk.meaning, speech: talk.english, tip: talk.ukrainian }
-      : { ...base, title: 'Which answer fits?', situation: talk.choice.situation, parts: [{ text: line, isGap: false }], options, answer: reply, speech: reply };
+      : { ...base, title: 'Which answer fits?', situation: talk.choice.situation, parts: [{ text: line, isGap: false }], options, answer: reply, speech: reply, tip: talk.tip ?? `“${talk.english}”: ${talk.ukrainian}` };
   }
   if (dictionary.mode === 'irregular') {
     const verb = dictionary.items.find(item => item.id === id);

@@ -16,7 +16,7 @@ import { TopicLink } from './GrammarScreen';
 const ROWS = 100;
 
 /** There are thousands of entries: more of them appear shortly before the end is reached. */
-const Rows: React.FC<{ entries: FoundEntry[]; onOpenList: (dictionary: Dictionary) => void }> = ({ entries, onOpenList }) => {
+const Rows: React.FC<{ entries: FoundEntry[]; onOpenList: (dictionary: Dictionary, word?: string) => void; onChange: () => void }> = ({ entries, onOpenList, onChange }) => {
   const [count, setCount] = useState(ROWS);
   const endRef = useRef<HTMLDivElement>(null);
   const hasMore = count < entries.length;
@@ -35,7 +35,7 @@ const Rows: React.FC<{ entries: FoundEntry[]; onOpenList: (dictionary: Dictionar
       <ul>
         {entries.slice(0, count).map(({ key, entry, via }) => (
           <EntryContext.Provider key={key ?? entry.id} value={key}>
-            <ListRow entry={entry} via={via} onOpenList={onOpenList} />
+            <ListRow entry={entry} via={via} onOpenList={onOpenList} onChange={onChange} />
           </EntryContext.Provider>
         ))}
       </ul>
@@ -48,18 +48,20 @@ interface AllWordsProps {
   /** The text of the last search, if the learner followed one of its results. */
   lastSearch: string;
   onSearch: (search: string) => void;
-
-  onOpenList: (dictionary: Dictionary) => void;
+  /** A word was chosen to learn, so the exercise under the search has to look again. */
+  onChange: () => void;
+  /** With the found word, if it was one. */
+  onOpenList: (dictionary: Dictionary, word?: string) => void;
   onOpenTopic: (id: string) => void;
   onClose: () => void;
 }
 
 /** One search for the lists, for all words, phrases, verbs, mix-ups and prepositions, and for the sentences of every section. */
-export const AllWords: React.FC<AllWordsProps> = ({ lastSearch, onSearch, onOpenList: openList, onOpenTopic: openTopic, onClose }) => {
+export const AllWords: React.FC<AllWordsProps> = ({ lastSearch, onSearch, onChange, onOpenList: openList, onOpenTopic: openTopic, onClose }) => {
   const [search, setSearch] = useState(lastSearch);
-  const onOpenList = (dictionary: Dictionary) => {
+  const onOpenList = (dictionary: Dictionary, word?: string) => {
     onSearch(search);
-    openList(dictionary);
+    openList(dictionary, word);
   };
   const onOpenTopic = (id: string) => {
     onSearch(search);
@@ -94,7 +96,7 @@ export const AllWords: React.FC<AllWordsProps> = ({ lastSearch, onSearch, onOpen
     sentences.length > 0 && `Sentences: ${sentences.length.toLocaleString('en')}`,
   ].filter(Boolean);
 
-  const renderEntries = (entries: FoundEntry[]) => entries.length > 0 && <Rows entries={entries} onOpenList={onOpenList} />;
+  const renderEntries = (entries: FoundEntry[]) => entries.length > 0 && <Rows entries={entries} onOpenList={onOpenList} onChange={onChange} />;
   // Only parts of other words were found, "sandwich" for "wich", so the closest words come first
   const hasOnlyInside = counts.length > 0 && closest.length > 0;
 

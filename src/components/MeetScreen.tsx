@@ -16,6 +16,8 @@ interface MeetScreenProps {
   dictionary: Dictionary;
   /** One entry: "idiom" */
   noun: string;
+  /** The word that the search found. If it is new, its card comes first. */
+  firstId?: string;
   metIds: string[];
   knownIds: string[];
   onMeet: (id: string) => void;
@@ -36,12 +38,12 @@ interface MeetRound {
 const START: MeetRound = { choices: [], again: null };
 
 /** New entries with what they mean. The learner chooses five to learn; those that are known are never asked. */
-export const MeetScreen: React.FC<MeetScreenProps> = ({ dictionary, noun, metIds, knownIds, onMeet, onKnow, onUndo, nextStep }) => {
+export const MeetScreen: React.FC<MeetScreenProps> = ({ dictionary, noun, firstId, metIds, knownIds, onMeet, onKnow, onUndo, nextStep }) => {
   // The name at the beginning keeps rounds of older versions out
   const [round, setRound] = useSavedRound<MeetRound>(gameKey('meet', dictionary.name), ['choices', dictionary.ids], () => START);
   const play = useSound();
   const seen = new Set([...metIds, ...knownIds]);
-  const fresh = dictionary.ids.filter(id => !seen.has(id));
+  const fresh = dictionary.ids.filter(id => !seen.has(id)).sort((a, b) => Number(b === firstId) - Number(a === firstId));
   const { again } = round;
   // An entry can be marked in the word list too, so a choice counts only while it is true
   const choices = round.choices.filter(({ id, isKnown }) => (isKnown ? knownIds : metIds).includes(id));

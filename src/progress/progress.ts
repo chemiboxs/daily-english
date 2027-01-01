@@ -78,6 +78,12 @@ export const markLearned = (progress: Progress, id: string): Progress => {
   return progress.learned.includes(id) ? progress : schedule({ ...progress, learned: [...progress.learned, id], known }, id, 0);
 };
 
+/** It was marked by mistake. */
+export const unmarkLearned = (progress: Progress, id: string): Progress => {
+  const { [id]: _review, ...reviews } = progress.reviews;
+  return { ...progress, learned: progress.learned.filter(other => other !== id), reviews };
+};
+
 export const isDue = (progress: Progress, id: string, today: number): boolean =>
   (progress.reviews[id]?.due ?? today) <= today;
 

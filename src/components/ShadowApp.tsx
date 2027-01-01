@@ -3,6 +3,7 @@ import { Dictionary } from '../dictionaries';
 import useSpeech from '../hooks/useSpeech';
 import { recordHeard } from '../progress/history';
 import { useTextPlayer } from '../hooks/useTextPlayer';
+import { canRecord, useVoiceRecorder } from '../hooks/useVoiceRecorder';
 import { Exercise } from '../settings';
 import { LEVELS, Level } from '../shadowing';
 import { ShadowText } from '../types/vocabulary';
@@ -15,9 +16,11 @@ import { Icon } from './Icon';
 import { LookupHint, LookupWords } from './LookupWords';
 import { ProgressLine } from './ProgressLine';
 import { Segmented } from './Segmented';
+import { ShadowCompare } from './ShadowCompare';
 
 const LEVEL_KEY = 'shadowingLevel';
 const VOICE_KEY = 'shadowingVoice';
+const RECORD_KEY = 'shadowingRecord';
 
 const ROUNDS: Partial<Record<Exercise, { task: string; done: string; next?: { round: Exercise; label: string } }>> = {
   listen: {
@@ -53,8 +56,13 @@ const ShadowRound: React.FC<ShadowRoundProps> = ({ text, level, voice, isSlow, r
   // After the last round comes one that was left out
   const missing = unfinished && unfinished !== round ? { round: unfinished, label: `Next: ${unfinished === 'listen' ? 'Listen' : 'Follow'}` } : undefined;
   const nextRound = following ?? missing;
+  const recorder = useVoiceRecorder();
+  const canRecordRound = round === 'read' && canRecord();
+  const [wantsRecord, setWantsRecord] = useState(() => readStorage(RECORD_KEY) === '1');
+  const [isStarting, setIsStarting] = useState(false);
   const finish = () => {
     if (round !== 'read') recordHeard(`shadowing:${text.id}`);
+    recorder.finish();
     onDone();
   };
   const player = useTextPlayer({ pieces, voice, isSilent: round === 'read', isSlow, onEnd: finish });
@@ -62,6 +70,29 @@ const ShadowRound: React.FC<ShadowRoundProps> = ({ text, level, voice, isSlow, r
   const isPlaying = status === 'playing';
   const isEnded = status === 'ended';
   const isStarted = status !== 'ready';
+  const isBeforeWord = word < 0;
+
+  // The recording waits while the text waits, and knows where each sentence begins
+  useEffect(() => {
+    if (status === 'playing') recorder.resume();
+    if (status === 'paused' || status === 'failed') recorder.pause();
+    // The functions are new ones each time
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [status]);
+  useEffect(() => {
+    if (isPlaying && !isBeforeWord) recorder.mark(piece);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [isPlaying, piece, isBeforeWord]);
+
+  const start = async () => {
+    const isNew = !isStarted || isEnded;
+    if (!isNew || !canRecordRound || !wantsRecord) return player.play();
+    // The browser may ask for the microphone first
+    setIsStarting(true);
+    const isReady = await recorder.start();
+    setIsStarting(false);
+    if (isReady) player.play();
+  };
 
   const currentWord = useRef<HTMLSpanElement>(null);
   const lastWord = useRef<HTMLSpanElement | null>(null);
@@ -88,6 +119,8 @@ const ShadowRound: React.FC<ShadowRoundProps> = ({ text, level, voice, isSlow, r
             The text comes in the next round
           </span>
         </div>
+      ) : isEnded && recorder.hasRecording ? (
+        <ShadowCompare pieces={pieces} recorder={recorder} />
       ) : (
         // A tap on a word shows its meaning, and the voice waits
         <p className="mt-4 text-[21px] leading-[1.75] md:text-[23px]" onClick={player.pause}>
@@ -105,7 +138,7 @@ const ShadowRound: React.FC<ShadowRoundProps> = ({ text, level, voice, isSlow, r
                       ref={isCurrent ? currentWord : undefined}
                       className={`-mx-0.5 scroll-mb-44 scroll-mt-10 rounded px-0.5 ${getColor(index, wordIndex)}`}
                     >
-                      <LookupWords text={part.text} sentence={sentence} offset={part.start} />
+                      <LookupWords text={part.text} sentence={sentence} offset={part.start} hasStop={index === 0 && wordIndex === 0} />
                     </span>
                   );
                 })}{' '}
@@ -126,6 +159,11 @@ const ShadowRound: React.FC<ShadowRoundProps> = ({ text, level, voice, isSlow, r
             {done}
           </p>
         )}
+        {recorder.error && (
+          <p role="alert" className="mt-3 text-[17px] text-warn-ink">
+            {recorder.error}
+          </p>
+        )}
         {status === 'failed' && (
           <p role="alert" className="mt-3 text-[17px] text-warn-ink">
             The voice cannot be loaded. Check the internet and try again.
@@ -136,7 +174,8 @@ const ShadowRound: React.FC<ShadowRoundProps> = ({ text, level, voice, isSlow, r
           {isEnded && !nextRound && next && <Button autoFocus onClick={onOpenNext}>Next: “{next.title}”</Button>}
           <Button
             variant={isEnded ? 'outline' : 'primary'}
-            onClick={isPlaying ? player.pause : player.play}
+            disabled={isStarting}
+            onClick={isPlaying ? player.pause : start}
             className="flex items-center justify-center gap-2"
           >
             <Icon name={isEnded ? 'review' : isPlaying ? 'pause' : 'play'} />
@@ -148,7 +187,26 @@ const ShadowRound: React.FC<ShadowRoundProps> = ({ text, level, voice, isSlow, r
               Sentence
             </Button>
           )}
+          {canRecordRound && (!isStarted || isEnded) && (
+            <button
+              type="button"
+              aria-pressed={wantsRecord}
+              onClick={() => {
+                setWantsRecord(!wantsRecord);
+                writeStorage(RECORD_KEY, wantsRecord ? '' : '1');
+              }}
+              className={`min-h-12 rounded-xl border-2 px-4 text-[15px] font-bold ${
+                wantsRecord ? 'border-accent bg-accent text-on-accent' : 'border-edge hover:bg-accent/10'
+              }`}
+            >
+              {wantsRecord ? 'Recording is on' : 'Record yourself'}
+            </button>
+          )}
+          {recorder.isOn && isStarted && !isEnded && <span className="text-[15px] font-semibold text-muted">{isPlaying ? 'Recording' : 'Recording waits'}</span>}
         </div>
+        {canRecordRound && wantsRecord && (!isStarted || isEnded) && (
+          <p className="mt-2 text-[15px] text-muted">Only you can hear it. It is never saved or sent.</p>
+        )}
       </div>
     </>
   );

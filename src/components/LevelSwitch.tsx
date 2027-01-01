@@ -11,7 +11,7 @@ interface LevelSwitchProps {
   chosen?: LevelChoice;
   onChange: (level: LevelChoice) => void;
   /** The bar under a level, on the home screen. */
-  getProgress?: (level: StudyLevel) => { done: number; total: number };
+  getProgress?: (level: StudyLevel) => { done: number; total: number; share?: number };
 }
 
 const getHint = (value: LevelChoice, chosen: LevelChoice): string => {

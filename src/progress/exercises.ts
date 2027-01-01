@@ -6,10 +6,10 @@ import { getDictionaryMode } from '../utils/dictionarySchema';
 import { playSound } from '../utils/sounds';
 import { readStorage, removeStorage, writeStorage } from '../utils/storage';
 import { markHelped } from './difficult';
-import { forgetExercise, recordExercise } from './history';
+import { forgetExercise, forgetLearned, recordExercise } from './history';
 import { setKnown } from './known';
-import { loadProgress, pickInTurn } from './progress';
-import { clearRound, hasSteps } from './savedRound';
+import { loadProgress, pickInTurn, saveProgress, unmarkLearned } from './progress';
+import { clearRound, clearSteps, hasSteps } from './savedRound';
 import { Practice } from './usePractice';
 
 /**
@@ -82,6 +82,14 @@ export const countStates = (dictionary: Dictionary) => {
   const known = dictionary.ids.filter(id => knownMarks.includes(id)).length;
   const learning = getStartedIds(dictionary).filter(id => !marks.includes(id)).length;
   return { learned, known, learning, fresh: dictionary.ids.length - learned - known - learning };
+};
+
+export type EntryState = 'new' | 'learning' | 'learned' | 'known';
+
+/** The state of one entry, see countStates. */
+export const getEntryState = (dictionary: Dictionary, id: string): EntryState => {
+  const { learned, known } = loadProgress(dictionary.name);
+  return learned.includes(id) ? 'learned' : known.includes(id) ? 'known' : getStartedIds(dictionary).includes(id) ? 'learning' : 'new';
 };
 
 /** What can be done in an exercise, without the known entries. */
@@ -162,12 +170,22 @@ export const countRounds = (dictionary: Dictionary) => {
   return { done: rounds.length - left.length, total: rounds.length, next: left[0] ?? rounds[0] };
 };
 
-/** "Learn it after all": it goes to the chosen ones, so that the exercises ask it. */
+/** "Learn it" in the search, and "Learn it after all": it goes to the chosen ones, so that the exercises ask it. */
 export const learnAfterAll = (dictionary: Dictionary, id: string): void => {
   setKnown(dictionary.name, id, false);
   if (!asksOnlyMet(dictionary.mode) || getStartedIds(dictionary).includes(id)) return;
   mergeExercises(dictionary.name, { meet: [id] });
   recordExercise(dictionary.name, 'meet', id);
+  startAfresh(dictionary.name);
+};
+
+/** "Not learned yet": it was marked by mistake. It goes back to the chosen ones, and its group begins from the start. */
+export const learnAgain = (dictionary: Dictionary, id: string): void => {
+  saveProgress(dictionary.name, unmarkLearned(loadProgress(dictionary.name), id));
+  forgetLearned(`${dictionary.mode}:${id}`);
+  clearSteps(dictionary.mode, id);
+  if (!asksOnlyMet(dictionary.mode)) return;
+  mergeExercises(dictionary.name, { meet: [id] });
   startAfresh(dictionary.name);
 };
 

@@ -1,7 +1,8 @@
-import React, { useState } from 'react';
+import React, { useLayoutEffect, useRef, useState } from 'react';
 import { Dictionary } from '../dictionaries';
 import { ListEntry } from '../types/vocabulary';
 import { describeOtherAnswers } from '../utils/answer';
+import { FoundState } from './FoundState';
 import { Icon } from './Icon';
 import { LookupWords } from './LookupWords';
 import { SourcePath } from './SourcePath';
@@ -13,7 +14,12 @@ interface ListRowProps {
   via?: string;
   state?: string;
   action?: { label: string; onClick: () => void };
-  onOpenList?: (list: Dictionary) => void;
+  /** The search led to it: it is open, and the list begins with it. */
+  isFound?: boolean;
+  /** Only in the search: the way to its list. */
+  onOpenList?: (list: Dictionary, word?: string) => void;
+  /** Only in the search: it was chosen to learn. */
+  onChange?: () => void;
 }
 
 /** An entry of a word list. Its sentences are shown after a tap, and a button to change its state. */
@@ -22,13 +28,22 @@ export const ListRow: React.FC<ListRowProps> = ({
   via,
   state,
   action,
+  isFound = false,
   onOpenList,
+  onChange,
 }) => {
-  const [isOpen, setIsOpen] = useState(false);
+  const [isOpen, setIsOpen] = useState(isFound);
+  const rowRef = useRef<HTMLLIElement>(null);
+  useLayoutEffect(() => {
+    const list = rowRef.current?.parentElement;
+    if (isFound && rowRef.current && list) list.scrollTop = rowRef.current.offsetTop - list.offsetTop;
+    // Only when the list is opened
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
   const otherAnswers = describeOtherAnswers(entry, entry.english);
 
   return (
-    <li className="list-row border-b border-line px-5 md:px-7">
+    <li ref={rowRef} className={`list-row border-b border-line px-5 md:px-7 ${isFound ? 'bg-accent/10' : ''}`}>
       <div className="flex items-center">
         <button
           type="button"
@@ -81,7 +96,8 @@ export const ListRow: React.FC<ListRowProps> = ({
               {action.label}
             </button>
           )}
-          {entry.list && onOpenList && <SourcePath list={entry.list} onOpen={onOpenList} />}
+          {entry.list && onOpenList && onChange && <FoundState list={entry.list} id={entry.id} onChange={onChange} />}
+          {entry.list && onOpenList && <SourcePath list={entry.list} target={entry.english} onOpen={onOpenList} />}
         </div>
       )}
     </li>

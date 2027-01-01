@@ -32,7 +32,7 @@ export const switchKeyboard = (text: string): string => {
 };
 
 /** How many letters are wrong, missing, too many or in the wrong order. Infinity if there are more than `limit`. */
-const countSlips = (a: string, b: string, limit: number): number => {
+export const countSlips = (a: string, b: string, limit: number): number => {
   if (Math.abs(a.length - b.length) > limit) return Infinity;
   let before: number[] = [];
   let last = Array.from({ length: b.length + 1 }, (_, i) => i);

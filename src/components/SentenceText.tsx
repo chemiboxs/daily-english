@@ -21,6 +21,9 @@ export const SentenceText: React.FC<SentenceTextProps> = ({ parts, mode, answer 
   const canShow = (start: number, end: number) =>
     !places.some(place => place.isSecret && place.start < end && start < place.end);
 
+  // A gap at the beginning has no word to open
+  const firstShown = parts.findIndex(({ text }, index) => !places[index].isSecret && /\p{L}/u.test(text));
+
   return (
     <>
       {parts.map((part, index) =>
@@ -36,7 +39,7 @@ export const SentenceText: React.FC<SentenceTextProps> = ({ parts, mode, answer 
                 &nbsp;<span className="sr-only">blank</span>
               </>
             ) : (
-              <LookupWords text={part.text} sentence={sentence} offset={places[index].start} canShow={canShow} />
+              <LookupWords text={part.text} sentence={sentence} offset={places[index].start} canShow={canShow} hasStop={index === firstShown} />
             )}
           </span>
         ) : (
@@ -46,6 +49,7 @@ export const SentenceText: React.FC<SentenceTextProps> = ({ parts, mode, answer 
             sentence={sentence}
             offset={places[index].start}
             canShow={canShow}
+            hasStop={index === firstShown}
           />
         )
       )}

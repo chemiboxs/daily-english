@@ -26,7 +26,7 @@ interface VerbChoiceAppProps {
 export const VerbChoiceApp: React.FC<VerbChoiceAppProps> = ({ verb, practice, taskKey, onRight }) => {
   const { task, change, restart } = useSavedTask(taskKey, verb, () => ({ questions: createFormQuestions(verb), position: 0, picked: '', isMissed: false }));
   const { questions, position, picked, isMissed } = task;
-  const { label, sentence, options, answer } = questions[position];
+  const { label, sentence, options, answer, reason } = questions[position];
   const isRight = picked === answer;
   const isLast = position === questions.length - 1;
   const isDone = isLast && isRight && !isMissed;
@@ -84,7 +84,7 @@ export const VerbChoiceApp: React.FC<VerbChoiceAppProps> = ({ verb, practice, ta
         picked={picked}
         onPick={option => {
           play(option === answer ? 'right' : 'wrong');
-          if (option !== answer && entry) recordWrong(entry);
+          if (option !== answer && entry) recordWrong(entry, true);
           change({ picked: option, isMissed: isMissed || option !== answer });
         }}
       />
@@ -92,6 +92,7 @@ export const VerbChoiceApp: React.FC<VerbChoiceAppProps> = ({ verb, practice, ta
         {picked && (isRight ? <span className="text-ok-ink">Correct.</span> : <span className="text-warn-ink">Not quite. This verb will come up again.</span>)}
         {picked && (
           <span className="block font-medium">
+            {!isRight && reason && `${reason} `}
             {verb.base}, {verb.past}, {verb.participle}
           </span>
         )}

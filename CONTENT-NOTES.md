@@ -25,22 +25,23 @@ How to change the lists in `src/data`. `npm run build` stops if a file is broken
 - No smoking, alcohol, gambling or drugs in the examples.
 - In Word Traps (`mix-ups`), a sentence contains its word exactly once, and no other word of the group fits there.
 - In "Everyday talk" (`talk-*.json`), every reply contains its expression exactly once. Only one reply fits the situation
-  in `choice`. The first conversation is for Meet, the second for Build (with a translation), the others for Write.
+  in `choice`. The first conversation is for "Look", the second for "Sentence" (with a translation), the others for "Write".
 - In prepositions (`prepositions-1.json`), a sentence contains its preposition exactly once, and no other one of the group
-  fits there. The first sentence is for Meet; at least three more are needed. `facts` are true or false statements in correct
+  fits there. The first sentence is for "Look"; at least three more are needed. `facts` are true or false statements in correct
   English, never wrong grammar; a false one has `right`. `short` is for the baskets, with "_" for the preposition: "_ Friday".
   Leave it out if several prepositions fit ("_ the door").
 - In the alphabet (`alphabet-1.json`), `ukrainian` is the name of the letter in Ukrainian letters and `tip` says what it is mixed
   up with. What the voice says is `getLetterSpeech` in `src/utils/dictionarySchema.ts`.
 - In Shadowing (`shadowing-1.json`, one text per file), `original` is word for word as in the book and `easy` tells the same in A2–B1
-  English, each about 100 words. Each piece is one sentence, or half of a very long one. The book must be out of
+  English, each about 100 words. Each piece is one sentence, or half of a very long one. Read the pieces of `original` one after another before recording:
+  a cut can match the book word for word and still not read on ("Bristol. we'll have"). Ten texts had to be completed, which cost 62 more recordings. The book must be out of
   copyright, see [Books and copyright](#books-and-copyright). An `id` is used only once in all texts.
 - In grammar (`grammar/`, one file for each topic, format in `src/types/grammar.ts`), every task names its `rule`: one short sentence that is shown after the answer.
-  Only one answer may fit, so add a word like "now" or "every day" if two tenses would. With articles, check that neither "a" nor "the" fits too. If no word is needed, the answer is "nothing". Every right answer stands in `to`, `right` or `answers`, the best one first.
+  Only one answer may fit, so add a word like "now" or "every day" if two tenses would. With articles, check that neither "a" nor "the" fits too. If no word is needed, the answer is "nothing". An answer never begins with a part of a word: "am having", not "'m having", which was shown as "I 'm having". Every right answer stands in `to`, `right` or `answers`, the best one first.
   Change also has `start` ("Begin with the underlined words", for the passive), `imagine` ("if I had"), `report` (reported speech) and `join` (one sentence from two).
   In Fix it, `wrong` covers all the words of the mistake if it can be corrected in two ways: "didn't listening" becomes "weren't listening" or "didn't listen".
   Wrong sentences stand only in `fix`, `find` and `mistakes`, are marked as wrong and never recorded. The build checks the files (`src/utils/grammarSchema.ts`).
-- `meaning` is shown when a phrase is met. Every idiom (lists 3–6 and 9) and every form of "Relaxed speech" (list 8) has one. It is not read aloud, so it needs no recording.
+- `meaning` is shown when a phrase is met. Every idiom (lists 3–6 and 9–12) and every form of "Relaxed speech" (list 8) has one. It is not read aloud, so it needs no recording.
 - `meaning` together with `wrongMeanings` adds the question "What does it mean?" to the review of a phrase after 3 days. Use easy
   words. Wrong meanings are what the phrase could mean word for word, and none of them may be partly right.
 
@@ -77,7 +78,8 @@ December 2026; this is not legal advice.
   covers 1,200 words in a free app is not clear, so get its answer (Neverland@theblairpartnership.com) before publishing the book.
   Outside the UK this right does not exist. Until then its texts are only in
   `src/withheld` on one computer: Git ignores the folder and its recordings, builds leave them out, and `npm run deploy` stops if any are in
-  `dist` (`scripts/withheld.mjs`). To publish it: move the files to `src/data`, their contents to the files with the same names, and the
+  `dist` (`scripts/withheld.mjs`). A build deletes them from its output folder, so never make `dist/voices` a link to
+  `public/voices`: the originals would be deleted. To publish it: move the files to `src/data`, their contents to the files with the same names, and the
   `/public/voices/` lines out of `.git/info/exclude`.
 
 ### Free books to add next
@@ -126,7 +128,7 @@ like the one for *Peter Pan* is known. When one is used, move it to the table ab
 3. An entry that moves to another list loses its learned mark, unless the move is added to
    `src/progress/moveSortedMarks.ts`.
 4. Tap the words of the new sentences in the app. If a card says "No translation in the app yet", add the word to
-   `src/glossary.json`:
+   `src/glossary.json`, with a straight apostrophe (`mightn't`). Twenty Shadowing texts needed about 150 words:
    - `words`: the meaning
    - `forms`: forms that no rule finds ("struck" → "strike")
    - `ownSentencesOnly`: phrases that often stand together by chance ("get in")

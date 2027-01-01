@@ -17,8 +17,11 @@ export const ChoiceQuestion: React.FC<{ question: ChooseQuestion; onNext: (isRig
   question,
   onNext,
 }) => {
-  const { title, situation, ukrainian, parts, options, answer, speech, tip } = question;
+  const { title, situation, ukrainian, parts, options, answer, speech, dictionary } = question;
   const [picked, setPicked] = useState('');
+  const pickedWord = dictionary.mode === 'words' || dictionary.mode === 'phrases' ? dictionary.items.find(({ english }) => english === picked) : undefined;
+  // For a word: what the wrong one means
+  const tip = question.tip ?? (pickedWord && `“${pickedWord.english}” — ${pickedWord.ukrainian}.`);
   const entry = useContext(EntryContext);
   const play = useSound();
   const isRight = picked === answer;
@@ -53,7 +56,7 @@ export const ChoiceQuestion: React.FC<{ question: ChooseQuestion; onNext: (isRig
         onPick={option => {
           setPicked(option);
           play(option === answer ? 'right' : 'wrong');
-          if (option !== answer && entry) recordWrong(entry);
+          if (option !== answer && entry) recordWrong(entry, true);
         }}
       />
       <div role="status" className="min-h-[72px] px-0.5 pt-2.5 font-semibold leading-snug">

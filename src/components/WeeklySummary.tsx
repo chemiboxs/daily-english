@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 import { Dictionary, dictionaries, getAllListEntries } from '../dictionaries';
-import { EntryKey, HardEntry, getSeconds, getTodaySummary, getWeek } from '../progress/history';
+import { EntryKey, HardEntry, Period, getSeconds, getTodaySummary, getWeek, getWeekBefore } from '../progress/history';
 import { loadProgress } from '../progress/progress';
-import { AGAIN_LIMIT, ReviewItem } from '../progress/review';
+import { AGAIN_LIMIT, ReviewItem, countDueTomorrow } from '../progress/review';
 import { SECTIONS, countOf, getNoun, getPath, getSection, joinPath } from '../sections';
 import { LevelChoice } from '../levels';
 import { ListEntry, Mode } from '../types/vocabulary';
@@ -19,9 +19,14 @@ const PERIODS = [
   { value: 'last', label: 'Last week' },
 ] as const;
 const WEEKDAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+const FULL_DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
 
 const formatDay = (day: number): string =>
   new Date(day * 86_400_000).toLocaleDateString('en-US', { month: 'long', day: 'numeric', timeZone: 'UTC' });
+
+/** The sum of what the days show. */
+const sumMinutes = (days: Period['days']): number =>
+  days.reduce((sum, day) => sum + (day ? Math.round(getSeconds(day) / 60) * 60 : 0), 0);
 
 /** Entries of all lists. One that was removed from the app has none. */
 const findEntries = (keys: EntryKey[]): Map<EntryKey, ListEntry> => {
@@ -72,13 +77,14 @@ const Entry: React.FC<{ entry: ListEntry; note?: string }> = ({ entry, note }) =
 );
 
 /** A number with what it is made of, and its entries after a tap. */
-const Count: React.FC<{ title: string; keys: EntryKey[]; entries?: Map<EntryKey, ListEntry> }> = ({ title, keys, entries }) => (
+const Count: React.FC<{ title: string; keys: EntryKey[]; entries?: Map<EntryKey, ListEntry>; /** "By Friday last week: 12" */ before?: string }> = ({ title, keys, entries, before }) => (
   <div className="border-t border-line py-2.5 first:border-t-0">
     <p className="flex items-baseline justify-between gap-3">
       <b className="text-[17px]">{title}</b>
       <b className="text-[21px]">{keys.length}</b>
     </p>
     {keys.length > 0 && <p className="text-[15px] text-muted">{describeKinds(keys)}</p>}
+    {before && <p className="text-[15px] text-muted">{before}</p>}
     {entries && keys.length > 0 && (
       <details>
         <summary className="cursor-pointer rounded-lg py-2 text-[15px] font-bold text-accent">Show them</summary>
@@ -106,6 +112,11 @@ export const WeeklySummary: React.FC<WeeklySummaryProps> = ({ level, onOpenList,
   const period = chosen === 'today' ? getTodaySummary() : getWeek(chosen === 'this' ? 0 : 1);
   const { firstDay, since, days, seconds, practiced, chosen: chosenKeys, learned, known, listened, reviewed, remembered, mixes, apart, lists } = period;
   const practicedDays = days.filter(Boolean).length;
+  const before = chosen === 'today' ? undefined : getWeekBefore(chosen === 'this' ? 0 : 1);
+  const weekday = FULL_DAYS[(before?.days.length ?? 1) - 1];
+  const beforeName = chosen === 'last' ? 'The week before' : `Last week by ${weekday}`;
+  const compare = (getKeys: (period: Period) => EntryKey[]) => before && `${beforeName}: ${getKeys(before).length}`;
+  const tomorrow = chosen === 'last' ? 0 : countDueTomorrow();
   const entries = findEntries([...learned, ...known, ...period.hard.map(({ key }) => key)]);
   // Texts have exercises of their own. What the learner knows needs no practice
   const hard = period.hard
@@ -137,7 +148,7 @@ export const WeeklySummary: React.FC<WeeklySummaryProps> = ({ level, onOpenList,
           <>
             <section>
               <h3 className="text-[17px] font-bold">
-                Time: {formatTime(chosen === 'today' ? seconds : days.reduce((sum, day) => sum + (day ? Math.round(getSeconds(day) / 60) * 60 : 0), 0))}
+                Time: {formatTime(chosen === 'today' ? seconds : sumMinutes(days))}
                 {chosen !== 'today' && ` on ${countOf(practicedDays, 'day')}`}
               </h3>
               {chosen !== 'today' && (
@@ -160,19 +171,25 @@ export const WeeklySummary: React.FC<WeeklySummaryProps> = ({ level, onOpenList,
                   })}
                 </ol>
               )}
+              {before && (
+                <p className="mt-2 text-[15px] text-muted">
+                  {beforeName}: {formatTime(sumMinutes(before.days))} on {countOf(before.days.filter(Boolean).length, 'day')}
+                </p>
+              )}
               <p className="mt-1 text-[15px] text-muted">Pauses longer than a minute are not counted.</p>
             </section>
 
             <section className="read-card px-4">
-              {chosenKeys.length > 0 && <Count title="Chosen to learn" keys={chosenKeys} />}
-              <Count title="Practiced" keys={practiced} />
-              <Count title="New learned" keys={learned} entries={entries} />
+              {chosenKeys.length > 0 && <Count title="Chosen to learn" keys={chosenKeys} before={compare(({ chosen: keys }) => keys)} />}
+              <Count title="Practiced" keys={practiced} before={compare(({ practiced: keys }) => keys)} />
+              <Count title="New learned" keys={learned} entries={entries} before={compare(({ learned: keys }) => keys)} />
               {known.length > 0 && <Count title="Already knew" keys={known} entries={entries} />}
             </section>
 
             <ul className="flex flex-col gap-1.5">
               <li>
                 <b>Review:</b> {reviewed > 0 ? `remembered ${remembered} of ${reviewed}` : 'nothing was reviewed'}
+                {tomorrow > 0 && `. Tomorrow: ${tomorrow} to review`}
               </li>
               {listened > 0 && (
                 <li>

@@ -99,6 +99,12 @@ export const getGroups = (mode: Mode): { name: string; dictionaries: Dictionary[
   );
 };
 
+/** The entry of a list with this word, or the group with it. */
+export const findEntryId = (dictionary: Dictionary, word: string): string | undefined => {
+  const entries = getListEntries(dictionary);
+  return (entries.find(({ english }) => english === word) ?? entries.find(({ english }) => english.split(' / ').includes(word)))?.id;
+};
+
 /** Every entry of a mode with the name of its list. An id that occurs in several dictionaries is listed once. */
 export const getAllListEntries = (mode: Mode): ListEntry[] => {
   const entries = new Map<string, ListEntry>();

@@ -57,6 +57,25 @@ export const removeStorage = (key: string): void => {
   }
 };
 
+const ASKED_KEY = 'askedToKeep';
+const ASK_AGAIN_MS = 7 * 86_400_000;
+let isAsked = false;
+
+/**
+ * Asks the browser not to delete the progress when it needs room. Chrome decides by itself and can agree later, so it is
+ * asked again after a week. Firefox asks the learner, so this waits for the first answer.
+ */
+export const protectStorage = (): void => {
+  if (isAsked) return;
+  isAsked = true;
+  if (!navigator.storage?.persist || Date.now() - Number(readStorage(ASKED_KEY)) < ASK_AGAIN_MS) return;
+  writeStorage(ASKED_KEY, String(Date.now()));
+  navigator.storage
+    .persisted()
+    .then(isSafe => isSafe || navigator.storage.persist())
+    .catch(() => undefined);
+};
+
 /** Calls `listener` when another tab changes `key`. Returns the unsubscribe function. */
 export const onStorageChange = (key: string, listener: () => void): (() => void) => {
   const handle = (event: StorageEvent) => {

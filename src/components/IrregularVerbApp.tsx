@@ -2,6 +2,7 @@ import React, { useContext, useEffect, useMemo, useRef } from 'react';
 import { EntryContext } from '../context/EntryContext';
 import { useFitText } from '../hooks/useFitText';
 import { useSound } from '../hooks/useSound';
+import { explainForm } from '../mistakes';
 import { recordWrong } from '../progress/history';
 import { usePending } from '../progress/pending';
 import { useSavedTask } from '../progress/savedRound';
@@ -10,7 +11,7 @@ import { useJustRight } from '../hooks/useJustRight';
 import { VERB_FORMS, getAllForms, pickVerbSentence } from '../sentences';
 import { SentenceMode } from '../settings';
 import { IrregularVerb, VerbForm } from '../types/vocabulary';
-import { describeWrong, fitsSubject, matchesVerbForm } from '../utils/answer';
+import { fitsSubject, matchesVerbForm } from '../utils/answer';
 import { Button } from './Button';
 import { VerbFormField } from './IrregularVerbCard';
 import { LookupHint } from './LookupWords';
@@ -108,7 +109,7 @@ export const IrregularVerbApp: React.FC<IrregularVerbAppProps> = ({ verb, practi
         : 'Now type the other forms.'
       : wrong.every(isForm)
         ? 'I, he, she, it: was. You, we, they: were.'
-        : describeWrong(wrong.map(form => inputs[form]).join(' '), 'Not quite. Check the marked forms.');
+        : explainForm(inputs[wrong[0]], verb, wrong[0], 'Not quite. Check the marked forms.');
 
   return (
     <form

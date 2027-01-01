@@ -1,7 +1,7 @@
 # Daily Lingo
 
 Helps Ukrainian speakers (levels A1–B2) learn the English alphabet, words, phrases, prepositions, irregular verbs, grammar and
-easily confused words. It runs in the browser, works offline and has no server:
+easily confused words, read aloud after a voice and type. It runs in the browser, works offline and has no server:
 <https://daily-lingo.github.io/>
 
 ## Commands
@@ -71,8 +71,9 @@ Node 22.12 or newer.
   when two topics have a finished step of Choose. A rule that was missed comes first in the next round. It counts as no step (`src/progress/mixedGrammar.ts`).
 - Shadowing has parts of a book, each in two versions (easier and original), and three rounds: Listen without the text, Follow with
   every word highlighted, Read without the voice at the same speed. A text is learned after all three, in either version, and does not
-  come back for review. The player is `src/hooks/useTextPlayer.ts`.
-- Typing uses the texts of Shadowing and is shown only on a computer (`hasKeyboard` in `src/typing.ts`). The text goes on only after the right
+  come back for review. The player is `src/hooks/useTextPlayer.ts`. In Read the learner can record themselves and compare each sentence with the voice:
+  the recording stays in the memory of the page and is never saved or sent (`src/hooks/useVoiceRecorder.ts`).
+- Typing uses the texts of Shadowing and is shown at every level, but only on a computer (`hasKeyboard` in `src/typing.ts`). The text goes on only after the right
   key, and the colors show the finger for each key. The clock stops after five seconds without a key. The best speed of each text and version is kept,
   if at least 90% was right at once, and an unfinished text goes on after its last whole sentence (`src/progress/typing.ts`).
   Letters that were often wrong in the last five texts are practiced for a minute with words of the texts (`src/trickyKeys.ts`). It marks nothing as learned.
@@ -81,10 +82,15 @@ Node 22.12 or newer.
 - Daily mix has up to ten questions from everything that was begun, five entries at least (`src/progress/mix.ts`). Typed answers count as a review if the word is due;
   tapped ones change neither the learned words nor their review dates.
 - Unfinished games, steps and the task on the screen are kept too, so another tab and back changes nothing (`src/progress/savedRound.ts`), and an unfinished Daily mix until the end of the day.
-- Progress is kept only in the browser (`localStorage`). To keep it safe or move it: Settings → Progress file.
+- Progress is kept only in the browser (`localStorage`). To keep it safe or move it: Settings → Progress file. The home screen reminds of it
+  when 20 or more learned words are in no file and the last file is two weeks old. After the first answer the browser is asked not to delete the data.
 - A learned word comes back for review after 1, 3, 7, 16, 35, 75 and 150 days, 20 at once: first those that were wrong the last time, then the longest waiting. After them the learner can take 20 more on the same day. A word that was wrong stays in today's
   review until it is right, even if the learner leaves.
-- "Tricky words" collects entries whose answer had to be shown, or that were wrong in a review. One leaves after right answers on two other days.
+- "Tricky words" collects entries whose answer had to be shown, or that were wrong in a review. One leaves after right answers on two other days. When all
+  were right today, one more round can be taken, which brings no word closer to leaving.
+- A wrong answer gets a short reason where there is one (`src/mistakes.ts`). It never says the answer.
+- "Practice these again" in the summary drops an entry after a right answer at once; a corrected mistake is not enough.
+- A search result opens its list at the found word: a new word is the first card of "New", any other is shown in the word list. Back returns to the list before.
 - Every exercise has its own progress (`src/progress/exercises.ts`), shown as a bar under its name. Words that are known are left out.
 - Below the levels, the summary shows the same numbers for today, this week and last week (`src/progress/history.ts`). Every exercise counts, but not
   Alphabet, Grammar and Typing: they are extras, only their time is mentioned, and they are not in "Continue", Daily mix or reviews. The summary is not part of the progress file, and "Reset progress" does not

@@ -11,6 +11,8 @@ export interface LookupTarget {
   place: DOMRect;
   /** False for the pieces of the sentence that are still a secret. */
   canShow: (start: number, end: number) => boolean;
+  /** The word, if it was opened with the keyboard: the card takes the focus and gives it back. */
+  opener?: HTMLElement;
 }
 
 interface LookupContextValue {
@@ -53,6 +55,8 @@ export const LookupProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     const closeOnKey = (event: KeyboardEvent) => {
       if (event.key === 'Escape') event.stopPropagation(); // a window under the card stays open
       else if (isIn(event, '[data-lookup-card]')) return;
+      // The word itself closes its card
+      else if (isIn(event, '[data-lookup-word]') && (event.key === 'Enter' || event.key === ' ')) return;
       close();
     };
     window.addEventListener('pointerdown', closeOutside, true);

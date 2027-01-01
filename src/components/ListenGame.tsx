@@ -128,7 +128,7 @@ export const ListenGame: React.FC<ListenGameProps> = ({ dictionary, words, nouns
           onPick={text => {
             const option = options.find(item => getText(item) === text)!;
             play(option.id === id ? 'right' : 'wrong');
-            if (option.id !== id) recordWrong(`${mode}:${id}`);
+            if (option.id !== id) recordWrong(`${mode}:${id}`, true);
             setRound({ ...round, picked: option.id });
           }}
         />

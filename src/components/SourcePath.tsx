@@ -25,13 +25,15 @@ interface SourcePathProps {
   word?: string;
   /** The sentence is a false statement, for "True or false". */
   isFalse?: boolean;
-  onOpen: (list: Dictionary) => void;
+  onOpen: (list: Dictionary, word?: string) => void;
+  /** The word to show in the list, if it is not `word`. */
+  target?: string;
 }
 
 /** The way to a list, which opens it. */
-export const SourcePath: React.FC<SourcePathProps> = ({ list: name, word, isFalse = false, onOpen }) => {
+export const SourcePath: React.FC<SourcePathProps> = ({ list: name, word, isFalse = false, onOpen, target = word }) => {
   const list = dictionaries.find(dictionary => dictionary.name === name);
   if (!list) return null;
   const before = isFalse ? 'Not true! From:' : word ? `Example of “${word}”, from:` : 'From:';
-  return <Path before={before} path={getPath(list)} onOpen={() => onOpen(list)} />;
+  return <Path before={before} path={getPath(list)} onOpen={() => onOpen(list, target)} />;
 };

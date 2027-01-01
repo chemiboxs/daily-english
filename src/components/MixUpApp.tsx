@@ -3,6 +3,7 @@ import { EntryContext } from '../context/EntryContext';
 import { useFitText } from '../hooks/useFitText';
 import { useListenHint } from '../hooks/useShakeHint';
 import { useSound } from '../hooks/useSound';
+import { explainTyped } from '../mistakes';
 import useSpeech from '../hooks/useSpeech';
 import { Question, QuestionStep, createQuestions } from '../mixUps';
 import { markHelped } from '../progress/difficult';
@@ -11,7 +12,7 @@ import { usePending } from '../progress/pending';
 import { stepsKey, useSteps } from '../progress/savedRound';
 import { PracticeActions } from '../progress/usePractice';
 import { MixUp } from '../types/vocabulary';
-import { describeWrong, matchesAnswer } from '../utils/answer';
+import { matchesAnswer } from '../utils/answer';
 import { RESULT_SOUNDS } from '../utils/sounds';
 import { AnswerOptions } from './AnswerOptions';
 import { Button } from './Button';
@@ -59,7 +60,7 @@ const MixUpRound: React.FC<MixUpAppProps> = ({ group, practice, isReview }) => {
   const finish = () => {
     if (isReview && isMissed) return practice.postponeCurrent(isShown);
     // A new group is learned even with mistakes, because missed words come up again until they are right
-    if (!isReview && isShown) markHelped('mixups', group.id);
+    if (!isReview && isShown) markHelped('mixups', group.id, true, true);
     practice.learnCurrent();
   };
 
@@ -102,7 +103,7 @@ const MixUpRound: React.FC<MixUpAppProps> = ({ group, practice, isReview }) => {
         ? `“${other.english}” is “${other.ukrainian}”. Try again.`
         : value.trim() === ''
           ? 'Type the word in English first.'
-          : describeWrong(value, 'Not quite. Check the spelling and try again.'),
+          : explainTyped(value, question.word, 'Not quite. Check the spelling and try again.'),
     });
   };
 

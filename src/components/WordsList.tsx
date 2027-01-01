@@ -1,7 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { Dictionary, getListEntries } from '../dictionaries';
 import { EntryContext } from '../context/EntryContext';
-import { getStartedIds, learnAfterAll } from '../progress/exercises';
+import { getStartedIds, learnAfterAll, learnAgain } from '../progress/exercises';
 import { setKnown } from '../progress/known';
 import { loadProgress } from '../progress/progress';
 import { getNoun } from '../sections';
@@ -22,12 +22,14 @@ interface WordsListProps {
   dictionary: Dictionary;
   /** "Idioms in this list" */
   title: string;
+  /** The entry that the search led to. */
+  foundId?: string;
   /** Something was marked, so the exercise has to look again. */
   onChange: () => void;
   onClose: () => void;
 }
 
-export const WordsList: React.FC<WordsListProps> = ({ dictionary, title, onChange, onClose }) => {
+export const WordsList: React.FC<WordsListProps> = ({ dictionary, title, foundId, onChange, onClose }) => {
   const [tab, setTab] = useState<Tab>('all');
   const all = useMemo(() => getListEntries(dictionary), [dictionary]);
   const nouns = `${getNoun(dictionary)}s`;
@@ -80,10 +82,19 @@ export const WordsList: React.FC<WordsListProps> = ({ dictionary, title, onChang
             <EntryContext.Provider key={entry.id} value={`${dictionary.mode}:${entry.id}`}>
               <ListRow
                 entry={entry}
+                isFound={tab === 'all' && entry.id === foundId}
                 state={STATES[getState(entry.id)]}
                 action={
-                  !hasKnown(dictionary) || learned.has(entry.id)
+                  !hasKnown(dictionary)
                     ? undefined
+                    : learned.has(entry.id)
+                    ? {
+                        label: 'Not learned yet',
+                        onClick: () => {
+                          learnAgain(dictionary, entry.id);
+                          onChange();
+                        },
+                      }
                     : known.has(entry.id)
                       ? { label: 'Learn it after all', onClick: () => mark(entry.id, false) }
                       : { label: 'I know it', onClick: () => mark(entry.id, true) }

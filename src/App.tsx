@@ -39,7 +39,7 @@ import { VocabularyApp } from './components/VocabularyApp';
 import { WeeklySummary } from './components/WeeklySummary';
 import { WordsList } from './components/WordsList';
 import { EntryContext } from './context/EntryContext';
-import { Dictionary, dictionaries } from './dictionaries';
+import { Dictionary, dictionaries, findEntryId } from './dictionaries';
 import { useDictionaries } from './hooks/useDictionaries';
 import { Page, usePage } from './hooks/usePage';
 import { useToday } from './hooks/useToday';
@@ -51,7 +51,7 @@ import { loadLevel, saveLevel } from './progress/level';
 import { clearLastList, keepLastList, loadLastList, setShownList } from './progress/lastList';
 import { savePending } from './progress/pending';
 import { PracticeActions, usePractice } from './progress/usePractice';
-import { countDone, countRounds, getNextExercise, getStartedIds, isDoneWithMet, useExerciseProgress, useMetIds } from './progress/exercises';
+import { countDone, countRounds, getEntryState, getNextExercise, getStartedIds, isDoneWithMet, useExerciseProgress, useMetIds } from './progress/exercises';
 import { GameProgress, clearRound, gameKey } from './progress/savedRound';
 import { clearMixDay } from './progress/mix';
 import { useMix } from './progress/useMix';
@@ -165,7 +165,18 @@ function App() {
   const practice = usePractice(dictionary?.name ?? '', dictionary?.ids ?? NO_IDS, metIds);
   const review = useReview();
   const settings = useSettings();
-  const { page: address, open: openPage, goUp } = usePage();
+  const { page: address, open: openPage, goUp, keepShown } = usePage((returned, shown, from) => {
+    if (returned === 'practice' && shown !== dictionary?.name) {
+      const list = dictionaries.find(({ name }) => name === shown);
+      if (!list) return;
+      selectList(list);
+      setOpenedLevel(list.level);
+    }
+    if (returned === 'topic' && shown !== topicId) {
+      showTopic(shown);
+      setIsFromMixed(from === 'grammar-mixed');
+    }
+  });
   const mix = useMix(address === 'mix');
   useToday();
   const { exercise, setExercise: setModeExercise } = useExercise(mode);
@@ -181,6 +192,8 @@ function App() {
   const [open, setOpen] = useState<'all' | 'list' | 'settings' | 'reset' | null>(null);
   /** Kept after a result was followed, so that the learner can go on with the others. */
   const [lastSearch, setLastSearch] = useState('');
+  /** What the search opened last. */
+  const [found, setFound] = useState<{ list: string; id?: string; turn: number }>({ list: '', turn: 0 });
   /** Changes with a reset, so that no old round stays on the screen. */
   const [resets, setResets] = useState(0);
   const exerciseProgress = useExerciseProgress(dictionary, exercise, practice, resets, metIds);
@@ -291,7 +304,18 @@ function App() {
     review.close();
     mix.close();
     close();
-    openPage('practice');
+    openPage('practice', target.name);
+  };
+  /** From the search: a new word is the first card of "New", and any other is shown among the words of its list. */
+  const openFound = (target: Dictionary, word?: string) => {
+    openList(target);
+    const id = word === undefined ? undefined : findEntryId(target, word);
+    setFound(latest => ({ list: target.name, id, turn: latest.turn + 1 }));
+    if (id === undefined) return;
+    if (hasMeet(target.mode) && getEntryState(target, id) === 'new') {
+      clearRound('meet', target.name);
+      setExercise('meet', target);
+    } else setOpen('list');
   };
 
   const openTypingText = (id: string) => {
@@ -305,16 +329,19 @@ function App() {
     openPage('typing-keys');
   };
 
-  const openTopic = (id: string) => {
+  const showTopic = (id: string) => {
     const opened = GRAMMAR.find(topic => topic.id === id);
     setOpenedLevel(opened && getTopicLevel(opened));
     setTopicId(id);
     writeStorage(TOPIC_KEY, id);
+  };
+  const openTopic = (id: string) => {
+    showTopic(id);
     setIsFromMixed(page === 'grammar-mixed' || (page === 'topic' && isFromMixed));
     review.close();
     mix.close();
     close();
-    openPage('topic');
+    openPage('topic', id);
   };
 
   // Time counts while something is practiced or its word list is open, not in the settings
@@ -382,7 +409,8 @@ function App() {
       />
     ) : isMeeting && dictionary && hasMeet(mode) ? (
       <MeetScreen
-        key={dictionary.name}
+        key={`${dictionary.name} ${found.turn}`}
+        firstId={found.list === dictionary.name ? found.id : undefined}
         dictionary={dictionary}
         noun={noun}
         metIds={metIds}
@@ -447,6 +475,12 @@ function App() {
             : dictionary?.name;
   const shownList = page === 'practice' ? dictionary?.name : undefined;
   useEffect(() => setShownList(shownList), [shownList]);
+  const shownItem = shownList ?? (page === 'topic' ? topic?.id : undefined);
+  useEffect(() => {
+    if (shownItem !== undefined) keepShown(shownItem);
+    // The function is a new one each time
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [shownItem, page]);
   const timedList = isPracticing ? practicedList : undefined;
   useEffect(() => setTimedList(timedList), [timedList]);
 
@@ -511,7 +545,17 @@ function App() {
             section={getPlace(dictionary)}
             back={{ label: getSection(dictionary).title, onClick: () => goUp(getSection(dictionary).id) }}
             // The words of a text are not a list, and the first round is without the text
-            words={mode === 'shadowing' ? undefined : { label: wordsTitle, onOpen: () => setOpen('list') }}
+            words={
+              mode === 'shadowing'
+                ? undefined
+                : {
+                    label: wordsTitle,
+                    onOpen: () => {
+                      setFound({ ...found, id: undefined });
+                      setOpen('list');
+                    },
+                  }
+            }
             onSearch={() => setOpen('all')}
             onOpenSettings={() => setOpen('settings')}
           />
@@ -677,12 +721,13 @@ function App() {
         <WordsList
           dictionary={dictionary}
           title={wordsTitle}
+          foundId={found.list === dictionary.name ? found.id : undefined}
           onChange={practice.refresh}
           onClose={close}
         />
       )}
 
-      {open === 'all' && <AllWords lastSearch={lastSearch} onSearch={setLastSearch} onOpenList={openList} onOpenTopic={openTopic} onClose={close} />}
+      {open === 'all' && <AllWords lastSearch={lastSearch} onSearch={setLastSearch} onChange={practice.refresh} onOpenList={openFound} onOpenTopic={openTopic} onClose={close} />}
 
       {open === 'settings' && (
         <SettingsPanel

@@ -14,13 +14,14 @@ import { SECTIONS, SectionId, countLearned, countOf, getLevelLists, getPlace, is
 import { getTopics } from '../grammar';
 import { TYPING_TEXTS, hasKeyboard } from '../typing';
 import { pickVisibleTile } from '../utils/visibleTile';
+import { BackupReminder } from './BackupReminder';
 import { Icon } from './Icon';
 import { LevelSwitch } from './LevelSwitch';
 import { Peeker } from './Peeker';
 import { ProgressLine } from './ProgressLine';
 
 interface HomeScreenProps {
-  /** Only its lists are counted in the tiles. The mix, reviews and "Continue" are the same at every level. */
+  /** Only its lists are counted in the tiles. Typing, the mix, reviews and "Continue" are the same at every level. */
   level: LevelChoice;
   onLevel: (level: LevelChoice) => void;
   /** The list practiced last. */
@@ -106,6 +107,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
   const due = collectDue().length;
   const allDue = countDue();
   const difficult = collectDifficult().length;
+  const allDifficult = countDifficult();
   const shown = current && isFinished(current) && next ? next : current;
   const states = shown && countStates(shown);
   const rounds = shown?.mode === 'shadowing' ? countRounds(shown) : undefined;
@@ -164,7 +166,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
       {/* A new learner begins with a list */}
       {!canMix && mix}
 
-      {(allDue > 0 || difficult > 0) && (
+      {(allDue > 0 || allDifficult > 0) && (
         <div className="mt-3 grid auto-rows-fr grid-cols-[repeat(auto-fit,minmax(150px,1fr))] gap-3">
           {allDue > 0 && (
             <button type="button" onClick={onReview} className={CARD}>
@@ -172,14 +174,16 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
               <span className="text-[15px] text-muted">{due === 0 ? `Done today. Take ${Math.min(DAILY_LIMIT, allDue)} more?` : allDue > due ? `${due} today · ${allDue} in all` : `${due} to repeat`}</span>
             </button>
           )}
-          {difficult > 0 && (
+          {allDifficult > 0 && (
             <button type="button" onClick={onDifficult} className={CARD}>
               <span className="text-[17px] font-bold text-accent">Tricky words</span>
-              <span className="text-[15px] text-muted">{difficult} today · {countDifficult()} in all</span>
+              <span className="text-[15px] text-muted">{difficult > 0 ? `${difficult} today · ${allDifficult} in all` : 'Done today. One more round?'}</span>
             </button>
           )}
         </div>
       )}
+
+      <BackupReminder />
 
       <h2 className="mb-2 mt-7 text-[17px] font-bold">What to practice</h2>
       <div className="mb-3">
@@ -188,8 +192,9 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
           value={level}
           onChange={onLevel}
           getProgress={value => {
-            const { finished, total } = sumParts(countParts(value));
-            return { done: finished, total };
+            const { finished, done, total } = sumParts(countParts(value));
+            // The same bar as in the summary
+            return { done: finished, total, share: done / Math.max(1, total) };
           }}
         />
       </div>
@@ -207,8 +212,8 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
             ),
           ];
         })}
-        {/* It has the texts of Shadowing */}
-        {hasKeyboard() && getLevelLists('shadowing', level).length > 0 && (
+        {/* An extra without a level: it is there at every level */}
+        {hasKeyboard() && (
           <Tile
             icon="typing"
             title="Typing"

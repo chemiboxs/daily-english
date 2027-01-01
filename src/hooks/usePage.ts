@@ -15,44 +15,68 @@ const readPage = (): Page => {
 const toUrl = (page: Page) =>
   page === 'home' ? window.location.pathname + window.location.search : `#${page}`;
 
-/** The page is kept in the address, so the Back button of the browser and of the phone works too. */
-export const usePage = () => {
-  const [page, setPage] = useState(readPage);
+/** A list or topic that the search opened over another one is the same page a second time. */
+const readCopy = (): number => window.history.state?.copy ?? 0;
+
+/**
+ * The page is kept in the address, so the Back button of the browser and of the phone works too. The step in the history
+ * also has the list or topic (`shown`): `onReturn` gets it when the learner comes back to it.
+ */
+export const usePage = (onReturn: (page: Page, shown: string, from?: Page) => void) => {
+  const [{ page, copy }, setPlace] = useState(() => ({ page: readPage(), copy: readCopy() }));
+  const latest = useRef(onReturn);
+  useEffect(() => {
+    latest.current = onReturn;
+  });
 
   useEffect(() => {
-    const handle = () => setPage(readPage());
+    const handle = () => {
+      const { shown, from } = window.history.state ?? {};
+      setPlace({ page: readPage(), copy: readCopy() });
+      if (typeof shown === 'string') latest.current(readPage(), shown, from);
+    };
     window.addEventListener('popstate', handle);
     return () => window.removeEventListener('popstate', handle);
   }, []);
 
   // A page that is opened begins at its top. "Back" leads to the place where the learner was
-  const places = useRef<Partial<Record<Page, number>>>({});
+  const places = useRef<Record<string, number>>({});
+  const place = `${page} ${copy}`;
   useLayoutEffect(() => {
     const root = document.getElementById('root');
     if (!root) return;
-    root.scrollTo(0, places.current[page] ?? 0);
+    root.scrollTo(0, places.current[place] ?? 0);
     const remember = () => {
-      places.current[page] = root.scrollTop;
+      places.current[place] = root.scrollTop;
     };
     root.addEventListener('scroll', remember);
     return () => root.removeEventListener('scroll', remember);
-  }, [page]);
+  }, [place]);
 
   return {
     page,
-    open: (next: Page) => {
-      if (next === page) return;
-      delete places.current[next];
-      setPage(next);
+    /** `shown` is the list or topic, if the page has one. */
+    open: (next: Page, shown?: string) => {
+      // Only the search leads from a list to another one that is no next step: "Back" returns to the first
+      const isSame = next === page;
+      if (isSame && !window.history.state?.isWindow) return;
+      const nextCopy = isSame ? copy + 1 : 0;
+      delete places.current[`${next} ${nextCopy}`];
+      setPlace({ page: next, copy: nextCopy });
       whenHistoryIsReady(() => {
         // An open window has a step of its own, and the new page takes its place
         const change = window.history.state?.isWindow ? 'replaceState' : 'pushState';
-        window.history[change]({ from: page }, '', toUrl(next));
+        window.history[change]({ from: page, copy: nextCopy, shown }, '', toUrl(next));
       });
     },
+    /** Keeps the list or topic on the screen in the step of the history. */
+    keepShown: (shown: string) =>
+      whenHistoryIsReady(() => {
+        if (window.history.state?.shown !== shown) window.history.replaceState({ ...window.history.state, shown }, '');
+      }),
     /** One level up. It steps back if the learner came from there, so the history does not grow in circles. */
     goUp: (target: Page) => {
-      setPage(target);
+      setPlace({ page: target, copy: 0 });
       whenHistoryIsReady(() => {
         if (window.history.state?.from === target) window.history.back();
         else window.history.replaceState(null, '', toUrl(target));

@@ -2,7 +2,7 @@ import { Dictionary, dictionaries } from '../dictionaries';
 import { Mode } from '../types/vocabulary';
 import { shuffle } from '../utils/shuffle';
 import { readStorage, removeStorage, writeStorage } from '../utils/storage';
-import { collectDifficult, loadDifficult, markHelped, markKnown } from './difficult';
+import { collectTricky, loadDifficult, markHelped, markKnown } from './difficult';
 import { EntryKey, recordAnswered, recordReviewed } from './history';
 import { getToday, isDue, loadProgress, markReviewed, saveProgress } from './progress';
 
@@ -103,6 +103,17 @@ export const countDue = (): number => {
   return due.length + missed.length;
 };
 
+/** How many more come for review tomorrow. What waits today is not counted. */
+export const countDueTomorrow = (): number => {
+  const tomorrow = getToday() + 1;
+  return dictionaries
+    .filter(({ mode }) => mode !== 'letters' && mode !== 'shadowing')
+    .reduce((sum, { name, ids }) => {
+      const { learned, reviews } = loadProgress(name);
+      return sum + learned.filter(id => reviews[id]?.due === tomorrow && ids.includes(id)).length;
+    }, 0);
+};
+
 /** Today's review: words that were wrong the last time and the longest waiting ones, in random order. */
 export const collectDue = (): ReviewItem[] => {
   const { due, missed } = findDue();
@@ -120,7 +131,7 @@ export const allowMore = (): void => {
 };
 
 /** Words that needed help, a short round at a time. */
-export const collectAgain = (items: ReviewItem[] = collectDifficult()): ReviewItem[] => arrange(items.slice(0, AGAIN_LIMIT));
+export const collectAgain = (items: ReviewItem[] = collectTricky()): ReviewItem[] => arrange(items.slice(0, AGAIN_LIMIT));
 
 /** Saves the result of one review and counts it towards the daily limit. */
 export const recordReview = (item: ReviewItem, isRemembered: boolean, isShown = true): void => {

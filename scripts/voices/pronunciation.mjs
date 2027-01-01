@@ -93,6 +93,8 @@ export const SOUNDS = [
   { when: /^giraffe$/i, voice: 'a', from: /dʒᵻɹ/g, to: 'dʒəɹ' },
   // Sounds like "thanks"
   { when: /^banks$/i, voice: 'a', from: /bˈæ/g, to: 'bbˈæ' },
+  // Was read as "akets", and with the right sounds as "axe"
+  { when: /^acts$/i, voice: 'a', from: /ˈækˈts/g, to: 'ˈækt ts' },
   // Also in SLOWER: no usual version was good
   { when: /^Fish swim over the water\.$/, voice: 'a', from: /ˌoʊvɚ ðə wˈɔːɾɚ\.?/g, to: 'ˈoʊvɚ ðə wˈɔːɾɚ,' },
   { when: /^Good friends share with each other\.$/, voice: 'a', from: /ˈiːtʃ ˈʌðɚ\.?/g, to: 'ˌiːtʃ ˈʌðɚ,' },
@@ -117,6 +119,7 @@ export const SOUNDS = [
   { word: 'thirteen out of fifteen', voice: 'a', from: /^aɪ /g, to: 'ˈaɪ ' },
   { word: 'I hate it when that happens', voice: 'b', from: /^aɪ (.*) wɛn ðat (.*)!$/g, to: 'ˈaɪ $1 wˌɛn ðˌat $2.' },
   { word: 'has lost her tooth', voice: 'b', from: / hɐz /g, to: ' hˌaz ' },
+  { word: "I'd think twice about buying a used phone", voice: 'a', from: /^aɪd /g, to: 'ˈaɪdd ' },
   { word: "I would help you, but I'm busy", voice: 'a', from: /^aɪ wʊd /g, to: 'ˈaɪ wˌʊd ' },
   { word: 'I knew you would come', voice: 'b', from: /^aɪ (.*)!$/g, to: 'ˈaɪ $1.' },
   { word: 'We walked home by the light of the moon', voice: 'b', from: /^wiː (.*) ɒvðə /g, to: 'wˈiː $1 ɒv ðə ' },
@@ -151,6 +154,7 @@ export const SOUNDS = [
 /** Texts that are too short or unclear. The voice itself speaks slower: a stretched recording sounds hoarse. */
 export const SLOWER = [
   { when: /^M$/, voice: 'a', speed: 0.55 },
+  { when: /^M$/, voice: 'b', speed: 0.7 },
   { when: /^N$/, voice: 'b', speed: 0.75 },
   { when: /^age$/i, voice: 'a', speed: 0.75 },
   { when: /^(end|makes|booked|giraffe|cows)$/i, voice: 'a', speed: 0.85 },

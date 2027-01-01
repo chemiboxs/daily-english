@@ -10,7 +10,7 @@ const MORE = 50;
 
 interface FoundSentencesProps {
   sentences: FoundSentence[];
-  onOpenList: (list: Dictionary) => void;
+  onOpenList: (list: Dictionary, word?: string) => void;
   onOpenTopic: (id: string) => void;
 }
 

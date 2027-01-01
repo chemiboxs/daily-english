@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { playSound } from '../utils/sounds';
 import { onStorageChange } from '../utils/storage';
 import { markKnown } from './difficult';
-import { recordAnswered, recordMix } from './history';
+import { recordAnswered, recordMix, recordRight } from './history';
 import { MIX_KEY, Mix, MixQuestion, createChoice, createMix, dropFromMix, isKnownNow, loadMix, markMixed, saveMix } from './mix';
 import { getToday, isDue, loadProgress } from './progress';
 import { recordAgain, recordReview } from './review';
@@ -36,13 +36,14 @@ export const useMix = (isOnScreen: boolean) => {
     if (!mix || !current) return;
     const { dictionary, id } = current;
     const isFirst = !isMissed(current);
-    if (current.kind === 'choose') recordAnswered(dictionary.mode, id);
-    else if (isFirst) {
+    if (current.kind === 'choose') {
+      recordAnswered(dictionary.mode, id);
+      if (isRight) recordRight(`${dictionary.mode}:${id}`);
+    } else if (isFirst) {
       // The daily review may have asked it since the mix was started
       const counts = current.isDue && isDue(loadProgress(dictionary.name), id, getToday());
       (counts ? recordReview : recordAgain)(current, isRight, isShown);
-    }
-    else if (isRight) markKnown(dictionary.mode, id);
+    } else if (isRight) markKnown(dictionary.mode, id);
 
     // The same entry again, if possible with another sentence
     const again = current.kind === 'choose' ? (createChoice(dictionary, id) ?? current) : { ...current, asksMeaning: false };

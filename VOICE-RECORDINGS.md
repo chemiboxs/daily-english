@@ -1,7 +1,7 @@
 # Voice recordings
 
 The app has two recorded voices: **Heart** (American, the default) and **Emma** (British). Each has one file per text in
-`public/voices/<name>/`, about 145 MB. They are made on your computer with the free model Kokoro-82M. All other voices come from the device.
+`public/voices/<name>/`, about 250 MB. They are made on your computer with the free model Kokoro-82M. All other voices come from the device.
 
 The file name is calculated from the text. So a changed text needs a new recording, and until then a device voice reads it.
 
@@ -45,8 +45,9 @@ Every rule here was once a mistake that cost hours. The rest of this file says h
 6. **Check the complete recording after a fix.** A better start often had a worse end.
 7. **Change a pronunciation only where it was heard.** A rule for "I want to win" also changes "I want to win the game."
    Limit it with `when`, see [Fix a pronunciation](#fix-a-pronunciation).
-8. **One recording job at a time,** with at most three terminals on 8 cores and 16 GB. More makes everything slower until it stops.
-   Don't rebase, switch branches or change texts while it runs: the files disappear under it.
+8. **At most four recording jobs on the whole computer,** all sessions together, each with `THREADS=2` and its own texts (8 cores, 16 GB). Look first what
+   runs already: `pgrep -fl voices/index`. On battery at most two, and none at 15% or less.
+   Don't rebase, switch branches or change texts while they run: the files disappear under them.
 9. **Finish with `--check`,** for both voices, and commit the texts, `public/voices`, `src/wordTimes.json`, `approved.json` and `pronunciation.mjs` together.
 
 ## Once on each computer
@@ -104,8 +105,12 @@ Do this after every change of English text in `src/data/`. Changes of Ukrainian 
    Only one list: `npm run voices -- --list shadowing-2` or `--list idioms-9`. All of Grammar: `--list grammar`. For Shadowing it also saves in `src/wordTimes.json` when each word begins.
    Commit it together with the recordings.
 
-   Many texts: three terminals, `THREADS=2 npm run voices -- --part 1/3`, then `2/3` and `3/3`, started at the same time. Four are slower:
-   they need more than 16 GB of memory. The shell of an AI assistant may stop a long command, so run it in the background. Afterwards `--check`.
+   Many texts: four terminals, `THREADS=2 npm run voices -- --part 1/4`, then `2/4`, `3/4` and `4/4`, started at the same time, or a different `--list` in each.
+   Four jobs were the fastest on 1 January 2027: about 20 recordings a minute, two jobs about 17. Six filled the memory. The shell of an AI
+   assistant may stop a long command, so run it in the background. Afterwards `--check`.
+
+   For a long run keep the computer plugged in and a laptop open: with the lid closed on battery it sleeps, and most of a night was lost.
+   To pause a job use `kill -STOP <id>`, to go on `kill -CONT <id>`.
 
    If you stop it, start it again: it goes on where it was. Record the text shown last after `now:` again with `--again`.
    `--again` also records everything that is missing; add `--list` to stay in one list.
@@ -118,7 +123,8 @@ Do this after every change of English text in `src/data/`. Changes of Ukrainian 
      heart: My cat likes milk. | breath
    ```
 
-   Not everything listed is wrong. To play a recording, start `npm run dev` and use Search on the home screen: a flag chooses the voice. If
+   Most of what is listed is right: of 45 such doubts that the user judged on 1 January 2027, 35 were good. For 8 of the 10 bad ones version 1 of a normal
+   `--repair` was chosen. To play a recording, start `npm run dev` and use Search on the home screen: a flag chooses the voice. If
    something is wrong, see [A recording sounds wrong](#a-recording-sounds-wrong).
 
 4. **Delete the old recordings.** This command only deletes, it does not record:
@@ -162,6 +168,8 @@ and marks pasted by hand were too confusing (December 2026).
 
    It puts chosen versions into the app and prints what was rejected: `emma: text | End cut | too short`.
 
+   "None is good" means that, even if the comment calls the recording in the app the best one: repair it again, don't approve it.
+
 4. **Repair the rejected ones** and go back to 2. Read the comments first: each one says what to change. Earlier versions stay on
    the page under the new ones, with their reasons, so tell the person only what is new.
 
@@ -194,6 +202,7 @@ there, nothing after it) and **in between** (no extra or missing syllable, not m
 
 1. **Is the word read wrongly,** like "close" in "close the door"? Then go to [Fix a pronunciation](#fix-a-pronunciation).
    Otherwise recording it again does not help: the same text always gives the same result.
+   If the person writes "wrong pronunciation", look at the sounds with `--say` first: they can be wrong before the voice speaks.
 
 2. **Make other versions.** It takes about 20 seconds per word and changes nothing in the app. Write the text exactly as in
    the app:
@@ -253,7 +262,7 @@ Kokoro speaks single words and short phrases badly, because it learned from long
 | a strange, not human sound | dropped | **not found** | The tempo was changed too much. Never by more than about 15% |
 | another vowel | toy → "tie" | **not found** | A rule in `pronunciation.mjs` (`ɔɪ` → `Y`) |
 | the letter D like T | D → "tee" | not found | The first burst is as loud as in T. `softenStart` (Heart), a doubled d (Emma) |
-| the letters M and N alike | M → "en" | **not found**: Whisper tells them apart, people don't | M ends with a very short opening of the mouth (`cutRelease`; longer is "Emma"). A longer hum did not help. Slower speech with `SLOWER`, not a changed tempo: that was hoarse |
+| the letters M and N alike | M → "en" | **not found**: Whisper tells them apart, people don't | M ends with a very short opening of the mouth (`cutRelease`; longer is "Emma"). A longer hum did not help. Slower speech with `SLOWER`, not a changed tempo: that was hoarse. Emma's M stayed loud and stopped at once, "like a robot": the user chose `after=4`, `speed=0.7`, `sounds=ˈɛmᵊ.` |
 | louder or quieter than others | "no", "moon" | not found | `--even`, see [below](#some-recordings-are-louder-than-others) |
 | words of a set don't match | keep, kept, kept | not found | Repair the [whole set](#a-set-sounds-like-different-people) |
 | a long stop between two words | "I went … and" | `long pause` | Kokoro gives the last sound too much time. Another attempt, or a comma |
@@ -389,14 +398,16 @@ These mistakes have cost hours. Check them before recording a whole voice or rep
    and end in t, k, s, l and v. If less than 70% are good, change the method. More attempts with the same one don't help.
 2. **Let a person listen to these before the rest is made.** Differences that only the computer finds are often not heard:
    80 of Emma's words were repaired, and the user hardly heard a difference. Repair what a person hears.
-3. **Use several terminals** with different words: `THREADS=2 npm run voices -- --repair …`, at most three on 8 cores.
+3. **Use several terminals** with different words: `THREADS=2 npm run voices -- --repair …`, at most three. Then look if every word is on the
+   review page: all write the same `review.json`, and one result was lost, probably because of that. Repeat what is missing.
 4. **Compare the length with the usual one,** 0.8 to 1.25 of it is good. One other recording is not enough: it can be wrong too.
 5. **A recording without a fault is never replaced,** and the earlier one is kept until a person has chosen.
 6. **Publish a voice only when a person has listened to it.** A complete voice is not yet a good one.
 
 ## The automatic check
 
-New recordings go through it by themselves. This is for finished ones: after a change of the voice, the method or the limits, or when somebody
+New recordings go through it by themselves, so nothing has to be run after them: in 12 new lists `--audit` doubted 17 of about 11,000 recordings, and `--fix`
+found nothing better (1 January 2027). This is for finished ones: after a change of the voice, the method or the limits, or when somebody
 has heard a new kind of fault. It needs no person and asks nothing.
 
 ```bash
@@ -513,6 +524,7 @@ What to try for a comment, from the review in December 2026:
 | too slow | `speed=1.15` | yes: "You need good eyes to be a pilot." |
 | too fast, no expression | `speed=0.88`, commas between the parts, "!" at the end | yes: "Not a tree nor a house …", "What do you want to eat for lunch?" (only slower) |
 | too short | `speed=0.75` to `0.8` | yes: cents, end up, if. For "text" it was too slow, `0.93` was right |
+| "I'd think" is heard as "I think" | a doubled d: `ˈaɪd` → `ˈaɪdd` | yes: "I'd think twice about buying a used phone." |
 | words run together: "I shall" → "I swallowed" | a stress on the swallowed word: `ɪf aɪʃˌal` → `ˌɪf ˌaɪ ʃˌal`, `speed=0.9` | yes: "I wonder if I shall fall …" |
 | a weak word is heard as another one: "had he" → "did he" | a stress on it, a lighter last word: `hˈæd hiː bˌɔːt` | chosen by the checks only |
 | the r is missing (Emma: nor) | British English has no r there. If the person wants one: `nˈɔːɹ.` | not yet |
@@ -569,7 +581,7 @@ Tried and dropped: Piper (misheard too often, robotic), Amazon Polly (needs a ba
 
 ## Limits
 
-GitHub Pages allows 1 GB per site; the two voices take about 290 MB, 100 new recordings less than 1 MB. Git keeps every old
+GitHub Pages allows 1 GB per site; the two voices take about 500 MB, 100 new recordings about 1 MB. A third voice would leave little room. Git keeps every old
 version, so record a whole voice again only if it is really needed.
 
 `npm run deploy` adds and replaces recordings, but does not delete old ones from the site: with two voices there are too many

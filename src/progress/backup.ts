@@ -14,6 +14,13 @@ const APP = 'english-learner-app';
 /** Raise it only if older versions of the app could not read the new files. */
 const FORMAT = 1;
 const LAST_SAVED_KEY = 'lastBackup';
+/** How many learned words are in the last file. */
+const SAVED_COUNT_KEY = 'lastBackupLearned';
+const LATER_KEY = 'backupLater';
+/** The reminder comes when so many learned words are in no file, and the last file is so many days old. */
+const MIN_UNSAVED = 20;
+const REMIND_DAYS = 14;
+const LATER_DAYS = 7;
 const MAX_SIZE = 5_000_000;
 
 export interface Backup {
@@ -88,6 +95,7 @@ export const saveBackup = async (): Promise<boolean> => {
     download(file);
   }
   writeStorage(LAST_SAVED_KEY, new Date().toISOString());
+  writeStorage(SAVED_COUNT_KEY, String(countAllLearned()));
   return true;
 };
 
@@ -97,6 +105,22 @@ const toDate = (value: unknown): Date | undefined => {
 };
 
 export const getLastSaved = (): Date | undefined => toDate(readStorage(LAST_SAVED_KEY));
+
+const countAllLearned = (): number =>
+  new Set(dictionaries.flatMap(({ name, mode }) => loadProgress(name).learned.map(id => `${mode}:${id}`))).size;
+
+/** The number of learned words that a file would save, if it is time to remind the learner of it. */
+export const countUnsaved = (): number | undefined => {
+  const passed = (date: Date | undefined) => (date ? (Date.now() - date.getTime()) / 86_400_000 : Infinity);
+  if (passed(getLastSaved()) < REMIND_DAYS || passed(toDate(readStorage(LATER_KEY))) < LATER_DAYS) return undefined;
+  const learned = countAllLearned();
+  const saved = Number(readStorage(SAVED_COUNT_KEY)) || 0;
+  // After a reset the old file says nothing about the new progress
+  const unsaved = learned < saved ? learned : learned - saved;
+  return unsaved >= MIN_UNSAVED ? unsaved : undefined;
+};
+
+export const remindLater = (): void => writeStorage(LATER_KEY, new Date().toISOString());
 
 /** A word may have moved to another list since the file was saved. Ids are unique only among lists of one kind. */
 const findList = (name: string, id: string): Dictionary | undefined => {
@@ -173,4 +197,6 @@ export const restoreBackup = ({ progress, exercises, difficult, typing, grammar,
     saveProgress(name, isNew ? parseProgress(saved) : mergeProgress(loadProgress(name), saved));
   }
   dropKnownDifficult();
+  // These are in a file already
+  writeStorage(SAVED_COUNT_KEY, String(Math.max(Number(readStorage(SAVED_COUNT_KEY)) || 0, new Set([...progress].flatMap(([name, { learned }]) => learned.map(id => `${getDictionaryMode(name)}:${id}`))).size)));
 };

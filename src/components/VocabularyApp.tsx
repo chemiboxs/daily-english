@@ -1,6 +1,7 @@
 import React, { useContext, useEffect, useMemo } from 'react';
 import { EntryContext } from '../context/EntryContext';
 import { useSound } from '../hooks/useSound';
+import { explainTyped } from '../mistakes';
 import { recordWrong } from '../progress/history';
 import { usePending } from '../progress/pending';
 import { useSavedTask } from '../progress/savedRound';
@@ -8,7 +9,7 @@ import { PracticeActions } from '../progress/usePractice';
 import { pickSentences } from '../sentences';
 import { SentenceMode } from '../settings';
 import { Word } from '../types/vocabulary';
-import { acceptedAnswers, describeOtherAnswers, describeWrong, matchesAnswer } from '../utils/answer';
+import { acceptedAnswers, describeOtherAnswers, matchesAnswer } from '../utils/answer';
 import { InputField } from './InputField';
 import { LookupHint } from './LookupWords';
 import { PracticeControls } from './PracticeControls';
@@ -114,7 +115,7 @@ export const VocabularyApp: React.FC<VocabularyAppProps> = ({ word, practice, se
         />
       </div>
       {/* The height is reserved, so that the buttons do not move when a message appears */}
-      <div role="status" className="h-[52px] px-0.5 pt-2.5 font-semibold leading-snug">
+      <div role="status" className="min-h-[52px] px-0.5 pt-2.5 font-semibold leading-snug">
         {isCorrect && <span className="text-ok-ink">Correct.</span>}
         {isCorrect && copy && <span className="font-medium"> Not marked as learned.</span>}
         {isCorrect && !isKnownAnswer && ` The ${itemName} is “${word.english}”.`}
@@ -122,7 +123,7 @@ export const VocabularyApp: React.FC<VocabularyAppProps> = ({ word, practice, se
         {otherAnswers && <span className="font-medium"> Also: {otherAnswers}</span>}
         {!isAnswered && checked === 'wrong' && (
           <span className="text-warn-ink">
-            {describeWrong(value, 'Not quite. Check the spelling and try again.')}
+            {explainTyped(value, word, 'Not quite. Check the spelling and try again.')}
           </span>
         )}
         {!isAnswered && checked === 'empty' && (

@@ -77,7 +77,7 @@ const PrepositionRound: React.FC<PrepositionAppProps> = ({ group, practice, isRe
   const finish = () => {
     if (isReview && isMissed) return practice.postponeCurrent(isShown);
     // A new group is learned even with mistakes, because missed words come up again until they are right
-    if (!isReview && isShown) markHelped('prepositions', group.id);
+    if (!isReview && isShown) markHelped('prepositions', group.id, true, true);
     practice.learnCurrent();
   };
   // The last answer counts even without "Next"
@@ -217,12 +217,18 @@ const PrepositionRound: React.FC<PrepositionAppProps> = ({ group, practice, isRe
             <LookupWords text={question.fact.right} />
           </span>
         )}
-        {(result === 'wrong' || result === 'shown') && question.step !== 'fact' && step !== 'build' && (
+        {(result === 'wrong' || result === 'shown') && (question.step !== 'fact' || question.fact.isTrue) && step !== 'build' && (
           <span lang="uk" className="font-medium">
             {group.tip}
           </span>
         )}
-        {!isAnswered && hint && <span className="text-warn-ink">{hint}</span>}
+        {!isAnswered && hint && <span className="text-warn-ink">{hint} </span>}
+        {/* The rule helps to try again */}
+        {!isAnswered && hint && step === 'write' && /[a-z]/i.test(value) && (
+          <span lang="uk" className="font-medium">
+            {group.tip}
+          </span>
+        )}
       </div>
 
       <div className="flex h-12 items-center gap-2">

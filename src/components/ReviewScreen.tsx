@@ -1,5 +1,6 @@
 import React from 'react';
-import { DAILY_LIMIT, countDue } from '../progress/review';
+import { collectDifficult, countDifficult } from '../progress/difficult';
+import { AGAIN_LIMIT, DAILY_LIMIT, countDue, countDueTomorrow } from '../progress/review';
 import { Review } from '../progress/useReview';
 import { Button } from './Button';
 import { PracticeFrame } from './PracticeFrame';
@@ -19,7 +20,10 @@ export const ReviewScreen: React.FC<ReviewScreenProps> = ({ review, onClose, chi
   const isAgain = kind !== 'review';
 
   if (!current) {
-    const waiting = isAgain ? 0 : countDue();
+    const waiting = kind === 'review' ? countDue() : kind === 'difficult' ? collectDifficult().length : 0;
+    const size = kind === 'review' ? DAILY_LIMIT : AGAIN_LIMIT;
+    const isMoreTricky = kind === 'difficult' && waiting === 0 && countDifficult() > 0;
+    const tomorrow = kind === 'review' ? countDueTomorrow() : 0;
     return (
       <PracticeFrame>
         <h1 className="text-[34px] font-bold leading-[1.15] md:text-[44px]">{isAgain ? 'Round finished' : 'Review finished'}</h1>
@@ -29,14 +33,20 @@ export const ReviewScreen: React.FC<ReviewScreenProps> = ({ review, onClose, chi
             ? ' A word leaves “Tricky words” when you know it on two different days.'
             : kind === 'review' && missedCount > 0 && ` The other${missedCount > 1 ? 's' : ''} will come back tomorrow.`}
           {waiting > 0 && ` ${waiting} more ${waiting === 1 ? 'is' : 'are'} waiting.`}
+          {tomorrow > 0 && ` Tomorrow: ${tomorrow} to review.`}
         </p>
         <div className="flex flex-wrap gap-2.5">
           <Button autoFocus onClick={onClose}>
             Done
           </Button>
           {waiting > 0 && (
-            <Button variant="outline" onClick={review.openReview}>
-              {Math.min(DAILY_LIMIT, waiting)} more
+            <Button variant="outline" onClick={kind === 'review' ? review.openReview : review.openDifficult}>
+              {Math.min(size, waiting)} more
+            </Button>
+          )}
+          {isMoreTricky && (
+            <Button variant="outline" onClick={review.openDifficult}>
+              One more round
             </Button>
           )}
         </div>

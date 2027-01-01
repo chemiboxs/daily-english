@@ -1,7 +1,8 @@
 import { Dictionary, dictionaries } from '../dictionaries';
 import { getBasketItems } from '../games';
 import { Mode } from '../types/vocabulary';
-import { readStorage, removeStorage, writeStorage } from '../utils/storage';
+import { getDictionaryMode } from '../utils/dictionarySchema';
+import { protectStorage, readStorage, removeStorage, writeStorage } from '../utils/storage';
 import { getToday } from './progress';
 import { markPracticed } from './lastList';
 
@@ -23,6 +24,8 @@ export interface Day {
   missed: Record<EntryKey, number>;
   /** How many wrong answers were checked. */
   wrong: Record<EntryKey, number>;
+  /** Right at once after the last mistake, so they need no more practice. Older days have none. */
+  solved: EntryKey[];
   /** Marked with "I know it". */
   known: EntryKey[];
   /** Finished daily mixes. */
@@ -41,7 +44,7 @@ interface History {
   days: Record<number, Day>;
 }
 
-const EMPTY_DAY: Day = { answered: [], learned: [], reviewed: 0, remembered: 0, missed: {}, wrong: {}, known: [], mixes: 0, heard: {}, exercises: {}, time: {} };
+const EMPTY_DAY: Day = { answered: [], learned: [], reviewed: 0, remembered: 0, missed: {}, wrong: {}, solved: [], known: [], mixes: 0, heard: {}, exercises: {}, time: {} };
 
 /** Monday of the week of this day. Day 0, 1 January 1970, was a Thursday. */
 const getMonday = (day: number): number => day - ((day + 3) % 7);
@@ -63,6 +66,7 @@ const parseDay = (value: unknown): Day => {
     remembered: toNumber(day.remembered),
     missed: toCounts(day.missed),
     wrong: toCounts(day.wrong),
+    solved: toKeys(day.solved),
     known: toKeys(day.known),
     mixes: toNumber(day.mixes),
     heard: toCounts(day.heard),
@@ -103,9 +107,11 @@ export const clearHistory = (): void => {
 const updatePracticed: typeof update = change => {
   update(change);
   markPracticed();
+  protectStorage();
 };
 
 const addKey = (keys: EntryKey[], key: EntryKey): EntryKey[] => (keys.includes(key) ? keys : [...keys, key]);
+const without = (keys: EntryKey[], key: EntryKey): EntryKey[] => keys.filter(other => other !== key);
 const addOne = (counts: Record<EntryKey, number>, key: EntryKey) => ({ ...counts, [key]: (counts[key] ?? 0) + 1 });
 
 export const recordAnswered = (mode: Mode, id: string): void =>
@@ -116,7 +122,30 @@ export const recordLearned = (mode: Mode, id: string): void => {
   update(day => ({ ...day, learned: addKey(day.learned, `${mode}:${id}`) }));
 };
 
-export const recordWrong = (key: EntryKey): void => updatePracticed(day => ({ ...day, wrong: addOne(day.wrong, key) }));
+/** It was marked as learned by mistake. */
+export const forgetLearned = (key: EntryKey): void => {
+  const { since, days } = load();
+  const next = Object.fromEntries(Object.entries(days).map(([day, data]) => [day, { ...data, learned: without(data.learned, key) }]));
+  writeStorage(KEY, JSON.stringify({ since, days: next }));
+};
+
+/** Entries with a mistake in the task on the screen. To correct it there is not yet a right answer. */
+const inTask = new Set<EntryKey>();
+
+/** `isOver` is for tasks with one try: the next answer is a new one. */
+export const recordWrong = (key: EntryKey, isOver = false): void => {
+  if (!isOver) inTask.add(key);
+  updatePracticed(day => ({ ...day, wrong: addOne(day.wrong, key), solved: without(day.solved, key) }));
+};
+
+/** A task that was given up is over, and the next answer is a new one. A new group is learned in spite of a shown answer. */
+export const setInTask = (key: EntryKey, isOpen: boolean): void => void (isOpen ? inTask.add(key) : inTask.delete(key));
+
+/** A right answer. It leaves "Practice these again", unless a mistake was only corrected. */
+export const recordRight = (key: EntryKey): void => {
+  if (inTask.delete(key)) return;
+  update(day => (day.solved.includes(key) ? day : { ...day, solved: [...day.solved, key] }));
+};
 
 export const recordKnown = (key: EntryKey, isKnown: boolean): void =>
   updatePracticed(day => ({ ...day, known: isKnown ? addKey(day.known, key) : day.known.filter(other => other !== key) }));
@@ -125,12 +154,16 @@ export const recordMix = (): void => update(day => ({ ...day, mixes: day.mixes +
 
 export const recordHeard = (key: EntryKey): void => update(day => ({ ...day, heard: addOne(day.heard, key) }));
 
-export const recordExercise = (list: string, exercise: string, id: string): void =>
+export const recordExercise = (list: string, exercise: string, id: string): void => {
+  const mode = getDictionaryMode(list);
+  // To choose a word is no answer, and a basket holds only one phrase of its group
+  if (mode && mode !== 'prepositions' && exercise !== 'meet') recordRight(`${mode}:${id}`);
   updatePracticed(day => {
     const own = day.exercises[list] ?? {};
     const ids = [...new Set([...(own[exercise] ?? []), id])];
     return { ...day, exercises: { ...day.exercises, [list]: { ...own, [exercise]: ids } } };
   });
+};
 
 /** The choice was undone. */
 export const forgetExercise = (list: string, exercise: string, id: string): void =>
@@ -145,7 +178,7 @@ export const addTime = (list: string, seconds: number): void =>
 /** The answer had to be shown. */
 export const recordMissed = (mode: Mode, id: string): void => {
   recordAnswered(mode, id);
-  update(day => ({ ...day, missed: addOne(day.missed, `${mode}:${id}`) }));
+  update(day => ({ ...day, missed: addOne(day.missed, `${mode}:${id}`), solved: without(day.solved, `${mode}:${id}`) }));
 };
 
 export const recordReviewed = (mode: Mode, id: string, isRemembered: boolean): void => {
@@ -186,7 +219,7 @@ export interface Period {
   mixes: number;
   /** Seconds in the sections that are not part of the summary. */
   apart: { title: string; seconds: number }[];
-  /** Those with wrong or shown answers, the most difficult first. */
+  /** Those with wrong or shown answers that were not right since, the most difficult first. */
   hard: HardEntry[];
   lists: Dictionary[];
 }
@@ -243,6 +276,13 @@ const leaveOutExtras = (day: Day): Day => {
   };
 };
 
+/** Was it right after its last mistake? Also if that was in a later week. */
+const isSolved = (key: EntryKey, days: Record<number, Day>): boolean => {
+  const last = (isThere: (day: Day) => boolean) => Math.max(-1, ...Object.keys(days).map(Number).filter(day => isThere(days[day])));
+  const solved = last(day => day.solved.includes(key));
+  return solved >= 0 && solved >= last(day => key in day.wrong || key in day.missed);
+};
+
 const getPeriod = (firstDay: number, length: number): Period => {
   const { since, days: saved } = load();
   const savedDays = Array.from({ length }, (_, i): Day | undefined => saved[firstDay + i]).filter(day => day !== undefined);
@@ -262,7 +302,7 @@ const getPeriod = (firstDay: number, length: number): Period => {
   const heard = new Set(active.flatMap(day => Object.keys(day.heard)));
   const hard = practiced
     .map(key => ({ key, wrong: sum(day => day.wrong[key] ?? 0), shown: sum(day => day.missed[key] ?? 0) }))
-    .filter(({ wrong, shown }) => wrong + shown > 0)
+    .filter(({ key, wrong, shown }) => wrong + shown > 0 && !isSolved(key, saved))
     .sort((a, b) => b.wrong + b.shown - a.wrong - a.shown);
   return {
     firstDay,
@@ -289,6 +329,14 @@ const getPeriod = (firstDay: number, length: number): Period => {
 };
 
 export const getTodaySummary = (): Period => getPeriod(getToday(), 1);
+
+/** The week before, to compare with. This week is not over, so only the same days of the last one count. Undefined if it was not counted as a whole or nothing was practiced. */
+export const getWeekBefore = (weeksAgo: number): Period | undefined => {
+  const today = getToday();
+  const monday = getMonday(today);
+  const period = getPeriod(monday - 7 * (weeksAgo + 1), weeksAgo === 0 ? today - monday + 1 : 7);
+  return period.since === undefined && period.days.some(Boolean) ? period : undefined;
+};
 
 /** 0 is this week, 1 is the last one. */
 export const getWeek = (weeksAgo: number): Period => getPeriod(getMonday(getToday()) - 7 * weeksAgo, 7);

@@ -2,7 +2,7 @@ interface SegmentedProps<T extends string> {
   label: string;
   value: T;
   onChange: (value: T) => void;
-  options: readonly { value: T; label: string; count?: number; progress?: { done: number; total: number } }[];
+  options: readonly { value: T; label: string; count?: number; progress?: { done: number; total: number; /** Of the bar, if it also counts what is done in part. */ share?: number } }[];
   /** On the page itself, which has the same color as the row on a phone. */
   isRaised?: boolean;
 }
@@ -36,7 +36,7 @@ export const Segmented = <T extends string>({ label, value, onChange, options, i
             <span
               aria-hidden="true"
               className="block h-full rounded-full bg-accent"
-              style={{ width: `${(100 * option.progress.done) / Math.max(1, option.progress.total)}%` }}
+              style={{ width: `${100 * (option.progress.share ?? option.progress.done / Math.max(1, option.progress.total))}%` }}
             />
           </span>
         )}
