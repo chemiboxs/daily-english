@@ -1,4 +1,5 @@
 import React from 'react';
+import { getRules } from '../modes';
 import { collectDifficult, countDifficult } from '../progress/difficult';
 import { AGAIN_LIMIT, DAILY_LIMIT, countDue, countDueTomorrow } from '../progress/review';
 import { Review } from '../progress/useReview';
@@ -55,7 +56,7 @@ export const ReviewScreen: React.FC<ReviewScreenProps> = ({ review, onClose, chi
   }
 
   return (
-    <PracticeFrame isWide={current.dictionary.mode === 'irregular'}>
+    <PracticeFrame isWide={getRules(current.dictionary.mode).isWide}>
       <div className="text-[15px] font-semibold text-muted">
         <p className="text-ink short:hidden">
           {kind === 'review' ? 'You learned these before' : kind === 'difficult' ? 'You needed help with these' : 'Your learned words and review dates stay as they are'}

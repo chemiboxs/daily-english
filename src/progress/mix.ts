@@ -1,4 +1,5 @@
 import { Dictionary, dictionaries, findList } from '../dictionaries';
+import { getRules } from '../modes';
 import { SECTIONS, getSectionLists } from '../sections';
 import { createForLearning } from '../talks';
 import { findGap, pickVerbSentence } from '../sentences';
@@ -133,7 +134,7 @@ const collectStarted = (lists: Dictionary[]): { dictionary: Dictionary; id: stri
   lists.flatMap(dictionary => getStartedIds(dictionary).map(id => ({ dictionary, id })));
 
 export const countForMix = (): number =>
-  collectStarted(dictionaries.filter(({ mode }) => mode !== 'letters' && mode !== 'shadowing')).length;
+  collectStarted(dictionaries.filter(({ mode }) => getRules(mode).isReviewed)).length;
 
 /** Ten questions from everything that was started: tricky words, words to review, and the rest from one kind of list after another. */
 export const createMix = (): MixQuestion[] => {
@@ -142,7 +143,7 @@ export const createMix = (): MixQuestion[] => {
   const taken = new Set(questions.map(keyOf));
   // Letters stay in their section. "Everyday talk" is asked in its own way, so it takes turns with the other phrases
   const kinds = SECTIONS.flatMap(({ id, modes }) =>
-    modes.filter(mode => mode !== 'letters' && mode !== 'shadowing').map(mode => getSectionLists(id).filter(dictionary => dictionary.mode === mode))
+    modes.filter(mode => getRules(mode).isReviewed).map(mode => getSectionLists(id).filter(dictionary => dictionary.mode === mode))
   );
   const pools = shuffle(kinds).map(lists => shuffle(collectStarted(lists).filter(item => !taken.has(keyOf(item)))));
   while (questions.length < MIX_SIZE && pools.some(pool => pool.length > 0)) {

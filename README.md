@@ -28,6 +28,8 @@ Node 22.12 or newer.
 | `src/topics.ts` | Names, groups and levels of the lists |
 | `src/levels.ts`, `src/progress/level.ts` | The levels, from Start to B2, and how much of each is done |
 | `src/sections.ts` | The cards of the home screen |
+| `src/modes.ts` | What is different for each kind of list: reviews, search, summary |
+| `src/hooks/useApp.ts`, `src/components/AppPage.tsx`, `src/appHeader.ts` | What is open and what leads where, the screen for it, and its title |
 | `src/glossary.json` | Meanings shown when a word in a sentence is tapped |
 | `src/data/grammar/`, `src/grammar.ts` | Grammar: one JSON file for each topic, their order and exercises |
 | `src/typing.ts` | Typing: the keyboard, speed and accuracy |

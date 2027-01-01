@@ -152,6 +152,16 @@ export default defineConfig(({ command }) => ({
       },
     }),
   ],
+  build: {
+    rolldownOptions: {
+      output: {
+        codeSplitting: {
+          // The texts are four fifths of the app. In a file of their own they are loaded again only after a change of the texts
+          groups: [{ name: 'content', test: /[\\/]src[\\/](?:data[\\/].+|glossary)\.json$/ }],
+        },
+      },
+    },
+  },
   define: {
     __COMMIT_SHA__: JSON.stringify(sha),
     // "npm run deploy" builds the app right before it is published. Empty while developing

@@ -1,12 +1,11 @@
 import { useState } from 'react';
 import { Dictionary, getGroups } from '../dictionaries';
+import { MODES } from '../modes';
 import { getNextList } from '../sections';
 import { Mode } from '../types/vocabulary';
 import { readStorage, writeStorage } from '../utils/storage';
 
 const selectedKey = (mode: Mode) => `selectedDictionary_${mode}`;
-
-const MODES: Mode[] = ['words', 'phrases', 'irregular', 'mixups', 'talk', 'prepositions', 'letters', 'shadowing'];
 
 const loadMode = (): Mode => {
   const saved = readStorage('mode');

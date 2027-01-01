@@ -1,8 +1,9 @@
 import { Dictionary, dictionaries, getAllListEntries, getListEntries } from './dictionaries';
 import { GRAMMAR, getTopicTexts } from './grammar';
 import { findWord } from './lookup';
+import { MODES, getRules } from './modes';
 import type { EntryKey } from './progress/history';
-import { ListEntry, Mode } from './types/vocabulary';
+import { ListEntry } from './types/vocabulary';
 import { acceptedAnswers } from './utils/answer';
 import { splitWords } from './utils/lookup';
 import { getDistance, hasFromWordStart, hasWholeWords, normalize, switchKeyboard } from './utils/search';
@@ -13,7 +14,6 @@ interface AnyEntry {
   entry: ListEntry;
 }
 
-const MODES: Mode[] = ['words', 'phrases', 'irregular', 'mixups', 'talk', 'prepositions'];
 /** A frequent word like "the" stands in thousands of sentences. */
 const MAX_SENTENCES = 3;
 
@@ -66,7 +66,7 @@ const getGrammarSentences = (): AnySentence[] =>
   GRAMMAR.flatMap(topic => getTopicTexts(topic).spoken.map(phrase => ({ phrase, topic: topic.id })));
 
 const collect = (): { entries: AnyEntry[]; sentences: AnySentence[] } => {
-  const taught = MODES.flatMap(mode =>
+  const taught = MODES.filter(mode => getRules(mode).isSearched).flatMap(mode =>
     getAllListEntries(mode).map((entry): AnyEntry => ({ key: `${mode}:${entry.id}`, entry }))
   );
   const known = new Set(taught.map(({ entry }) => entry.english.toLowerCase()));

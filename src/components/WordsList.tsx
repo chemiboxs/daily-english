@@ -1,6 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { Dictionary, getListEntries } from '../dictionaries';
 import { EntryContext } from '../context/EntryContext';
+import { getRules } from '../modes';
 import { getStartedIds, learnAfterAll, learnAgain } from '../progress/exercises';
 import { setKnown } from '../progress/known';
 import { loadProgress } from '../progress/progress';
@@ -13,8 +14,7 @@ import { Segmented } from './Segmented';
 
 type Tab = 'all' | 'new' | 'learning' | 'learned' | 'known';
 
-/** Letters and texts are few and have their own way. */
-const hasKnown = ({ mode }: Dictionary) => mode !== 'letters' && mode !== 'shadowing';
+const hasKnown = ({ mode }: Dictionary) => getRules(mode).hasKnown;
 
 const STATES = { new: 'New', learning: 'Learning', learned: 'Learned', known: 'Known', all: '' };
 

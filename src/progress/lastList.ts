@@ -1,3 +1,4 @@
+import { getRules } from '../modes';
 import { getDictionaryMode } from '../utils/dictionarySchema';
 import { readStorage, removeStorage, writeStorage } from '../utils/storage';
 
@@ -7,7 +8,10 @@ const KEY = 'lastList';
 let shown: string | undefined;
 
 /** The alphabet is an extra, so "Continue" goes on with the list before it. */
-const isOffered = (name: string): boolean => getDictionaryMode(name) !== 'letters';
+const isOffered = (name: string): boolean => {
+  const mode = getDictionaryMode(name);
+  return mode === null || !getRules(mode).isExtra;
+};
 
 /** The list on the screen, or undefined in reviews and on the other screens. */
 export const setShownList = (name: string | undefined): void => {

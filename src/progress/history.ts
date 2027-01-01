@@ -1,5 +1,6 @@
 import { Dictionary, dictionaries } from '../dictionaries';
 import { getBasketItems } from '../games';
+import { getRules } from '../modes';
 import { Mode } from '../types/vocabulary';
 import { getDictionaryMode } from '../utils/dictionarySchema';
 import { protectStorage, readJson, removeStorage, writeStorage } from '../utils/storage';
@@ -252,7 +253,7 @@ export const TYPING = 'typing';
 /** Named when tenses were the only topics. */
 export const GRAMMAR = 'tenses';
 
-const counted = dictionaries.filter(({ mode }) => mode !== 'letters');
+const counted = dictionaries.filter(({ mode }) => !getRules(mode).isExtra);
 const letterLists = new Set(dictionaries.filter(({ mode }) => mode === 'letters').map(({ name }) => name));
 
 /** Alphabet, Typing and Grammar are extras: nothing done there counts in the summary, only their time is mentioned. */

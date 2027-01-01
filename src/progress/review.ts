@@ -1,5 +1,5 @@
 import { Dictionary, dictionaries } from '../dictionaries';
-import { Mode } from '../types/vocabulary';
+import { MODES, getRules } from '../modes';
 import { shuffle } from '../utils/shuffle';
 import { readJson, removeStorage, writeStorage } from '../utils/storage';
 import { collectTricky, loadDifficult, markHelped, markKnown } from './difficult';
@@ -25,7 +25,7 @@ const COUNT_KEY = 'reviewedToday';
 const MISSED_KEY = 'missedToday';
 
 /** Verbs and mix-ups have other screens, so every kind is reviewed in one go. */
-const ORDER: Mode[] = ['words', 'phrases', 'irregular', 'mixups', 'talk', 'prepositions'];
+const ORDER = MODES.filter(mode => getRules(mode).isReviewed);
 
 export interface ReviewItem {
   dictionary: Dictionary;
@@ -77,8 +77,7 @@ const findDue = (): { due: ReviewItem[]; missed: ReviewItem[] } => {
   const missedKeys = new Set(loadMissed());
   const missed: ReviewItem[] = [];
   const due = dictionaries.flatMap(dictionary => {
-    // Letters are only heard and picked, and texts are read aloud, which is no review
-    if (dictionary.mode === 'letters' || dictionary.mode === 'shadowing') return [];
+    if (!getRules(dictionary.mode).isReviewed) return [];
     const progress = loadProgress(dictionary.name);
     const learned = new Set(progress.learned);
     const isMissed = (id: string) => missedKeys.has(`${dictionary.mode}:${id}`);
@@ -106,7 +105,7 @@ export const countDue = (): number => {
 export const countDueTomorrow = (): number => {
   const tomorrow = getToday() + 1;
   return dictionaries
-    .filter(({ mode }) => mode !== 'letters' && mode !== 'shadowing')
+    .filter(({ mode }) => getRules(mode).isReviewed)
     .reduce((sum, { name, ids }) => {
       const { learned, reviews } = loadProgress(name);
       return sum + learned.filter(id => reviews[id]?.due === tomorrow && ids.includes(id)).length;

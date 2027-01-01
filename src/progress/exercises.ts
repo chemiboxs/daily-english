@@ -8,7 +8,7 @@ import { readJson, readStorage, removeStorage, writeStorage } from '../utils/sto
 import { markHelped } from './difficult';
 import { forgetExercise, forgetLearned, recordExercise, setInTask } from './history';
 import { setKnown } from './known';
-import { loadProgress, pickInTurn, saveProgress, unmarkLearned } from './progress';
+import { loadProgress, pickInTurn, progressKey, saveProgress, unmarkLearned } from './progress';
 import { forgetMissed } from './review';
 import { clearRound, clearSteps, hasSteps } from './savedRound';
 import { Practice } from './usePractice';
@@ -124,8 +124,7 @@ export const countDone = (dictionary: Dictionary, exercise: Exercise): { done: n
   return { done: targets.filter(id => marks.has(id)).length, total: targets.length };
 };
 
-/** How much of each exercise of a list is done, from 0 to 1. Unlike the bars it counts the whole list, not only what was chosen. "New" is no exercise. */
-export const getShares = (dictionary: Dictionary): number[] => {
+const countShares = (dictionary: Dictionary): number[] => {
   if (dictionary.mode === 'shadowing') {
     const { done, total } = countRounds(dictionary);
     return [done / total];
@@ -140,6 +139,24 @@ export const getShares = (dictionary: Dictionary): number[] => {
     const open = new Set(getOpenTargets(dictionary, exercise));
     return targets.filter(id => marks.has(id) || !open.has(id)).length / targets.length;
   });
+};
+
+/** The last result for each list, with the saved texts it was made from. */
+const shares = new Map<string, { saved: string; result: number[] }>();
+
+/**
+ * How much of each exercise of a list is done, from 0 to 1. Unlike the bars it counts the whole list, not only what was chosen. "New" is no exercise.
+ * The home screen needs it for all lists at once, so it is counted again only if something was saved, here or in another tab.
+ * `countShares` must read nothing but these two records.
+ */
+export const getShares = (dictionary: Dictionary): number[] => {
+  const { name } = dictionary;
+  const saved = `${readStorage(progressKey(name))} ${readStorage(doneKey(name))}`;
+  const last = shares.get(name);
+  if (last?.saved === saved) return last.result;
+  const result = countShares(dictionary);
+  shares.set(name, { saved, result });
+  return result;
 };
 
 /** The next exercise that still has something to ask, for the button at the end of a round. */

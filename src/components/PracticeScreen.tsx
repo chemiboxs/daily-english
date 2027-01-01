@@ -1,11 +1,11 @@
 import React from 'react';
 import { Dictionary } from '../dictionaries';
+import { getRules } from '../modes';
 import { ExerciseWords } from '../progress/exercises';
 import { AGAIN_LIMIT } from '../progress/review';
 import { countOf, getSection } from '../sections';
 import { Practice } from '../progress/usePractice';
 import { Exercise, ExerciseOption } from '../settings';
-import { Mode } from '../types/vocabulary';
 import { Button } from './Button';
 import { PracticeFrame } from './PracticeFrame';
 import { ProgressLine } from './ProgressLine';
@@ -54,8 +54,6 @@ interface PracticeScreenProps {
   children: React.ReactNode;
 }
 
-const TYPED: Mode[] = ['words', 'phrases', 'irregular'];
-
 /** Frame shared by all practice modes: the counters, and what to do next when a dictionary is finished. */
 export const PracticeScreen: React.FC<PracticeScreenProps> = ({
   dictionary,
@@ -91,7 +89,7 @@ export const PracticeScreen: React.FC<PracticeScreenProps> = ({
   const counts = [`${learned} learned`, known > 0 && `${known} known`, `${countOf(left, noun)} left`].filter(Boolean).join(' · ');
 
   return (
-    <PracticeFrame isWide={dictionary.mode === 'irregular'}>
+    <PracticeFrame isWide={getRules(dictionary.mode).isWide}>
       {exercises && (
         <div className="mb-4 typing:hidden">
           <Segmented label="Exercise" value={exercise} onChange={onExercise} options={exercises} isRaised />
@@ -155,14 +153,14 @@ export const PracticeScreen: React.FC<PracticeScreenProps> = ({
           onChange={practice.refresh}
           count={met === undefined ? counts : `${learned + answered} of ${met} done`}
           note={
-            TYPED.includes(dictionary.mode) && !onHideAnswers
+            getRules(dictionary.mode).isTyped && !onHideAnswers
               ? `Type ${/^[aeiou]/.test(noun) ? 'an' : 'a'} ${noun} correctly and it counts as learned.`
               : undefined
           }
         >
           {/* The tabs have bars of their own */}
           {!exercises && <ProgressLine done={learned + known} total={total} className="mt-1.5" />}
-          {TYPED.includes(dictionary.mode) && onHideAnswers && (
+          {getRules(dictionary.mode).isTyped && onHideAnswers && (
             <p className="text-[15px] font-medium text-muted">
               The sentences show the answer, so nothing is marked as learned here.
               <button type="button" onClick={onHideAnswers} className="text-button">
