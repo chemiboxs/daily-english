@@ -13,9 +13,9 @@ type Theme = (typeof THEMES)[number]['value'];
 
 /** The sentences in "Write", chosen there and the same for every list. Reviews and Daily mix always have the gap. */
 export const SENTENCE_MODES = [
-  { value: 'gap', label: 'Hide the answer', help: 'The sentence has a gap, and you can listen to it.' },
-  { value: 'full', label: 'Show the answer', help: 'The answer is in the sentence. Good for a first try or a quick look.' },
-  { value: 'listen', label: 'Listen only', help: 'The sentence is hidden. Listen to it.' },
+  { value: 'gap', label: 'Hide the answer', icon: 'hide', help: 'The sentence has a gap, and you can listen to it.' },
+  { value: 'full', label: 'Show the answer', icon: 'show', help: 'The answer is in the sentence. Good for a first try or a quick look. Your progress doesn’t change.' },
+  { value: 'listen', label: 'Listen only', icon: 'ear', help: 'The sentence is hidden. Listen to it.' },
 ] as const;
 export type SentenceMode = (typeof SENTENCE_MODES)[number]['value'];
 

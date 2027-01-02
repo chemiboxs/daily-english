@@ -1,16 +1,16 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { Dictionary } from '../dictionaries';
 import { getRules } from '../modes';
 import { ExerciseWords } from '../progress/exercises';
 import { AGAIN_LIMIT } from '../progress/review';
 import { countOf, getSection } from '../sections';
 import { Practice } from '../progress/usePractice';
-import { Exercise, ExerciseOption, SENTENCE_MODES, SentenceMode } from '../settings';
+import { Exercise, ExerciseOption, SentenceMode } from '../settings';
+import { AnswerMenu } from './AnswerMenu';
 import { Button } from './Button';
 import { PracticeFrame } from './PracticeFrame';
 import { ProgressLine } from './ProgressLine';
 import { Segmented } from './Segmented';
-import { Select } from './Select';
 import { WithPrevious } from './WithPrevious';
 
 interface PracticeScreenProps {
@@ -88,9 +88,6 @@ export const PracticeScreen: React.FC<PracticeScreenProps> = ({
 }) => {
   const isWriting = getRules(dictionary.mode).isTyped;
   const isAnswerShown = isWriting && sentenceMode === 'full';
-  /** The entry on the screen when the sentences were changed: the explanation stays until the next one. */
-  const [changedAt, setChangedAt] = useState<string | null>(null);
-  const help = changedAt !== null && changedAt === practice.currentId ? SENTENCE_MODES.find(({ value }) => value === sentenceMode)?.help : undefined;
   const total = dictionary.ids.length;
   const learned = practice.learnedIds.length;
   const known = practice.knownIds.length;
@@ -164,25 +161,9 @@ export const PracticeScreen: React.FC<PracticeScreenProps> = ({
           onChange={practice.refresh}
           count={isAnswerShown ? `${copied.done} of ${copied.total} practiced` : met === undefined ? counts : `${learned + answered} of ${met} done`}
           note={
-            help ?? (isWriting && !isAnswerShown ? `Type ${/^[aeiou]/.test(noun) ? 'an' : 'a'} ${noun} correctly and it counts as learned.` : undefined)
+            isWriting && !isAnswerShown ? `Type ${/^[aeiou]/.test(noun) ? 'an' : 'a'} ${noun} correctly and it counts as learned.` : undefined
           }
-          side={
-            isWriting && (
-              <label className="flex items-center gap-2 text-[15px] font-medium text-muted">
-                <span className="sr-only md:not-sr-only">Sentence</span>
-                <Select
-                  id="sentence-mode"
-                  isSmall
-                  value={sentenceMode}
-                  onChange={value => {
-                    onSentenceMode(value as SentenceMode);
-                    setChangedAt(practice.currentId);
-                  }}
-                  options={SENTENCE_MODES}
-                />
-              </label>
-            )
-          }
+          side={isWriting && <AnswerMenu value={sentenceMode} onChange={onSentenceMode} />}
         >
           {/* The tabs have bars of their own */}
           {!exercises && <ProgressLine done={learned + known} total={total} className="mt-1.5" />}
