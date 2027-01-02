@@ -18,7 +18,8 @@ interface EntryPracticeProps {
   dictionary: Dictionary;
   id: string | null;
   practice: PracticeActions;
-  sentenceMode: SentenceMode;
+  /** Only for "Write". Reviews and Daily mix always have the gap. */
+  sentenceMode?: SentenceMode;
   /** Missing in reviews and in Daily mix: there everything is written. */
   exercise?: Exercise;
   isReview?: boolean;
@@ -26,12 +27,11 @@ interface EntryPracticeProps {
   onRight?: (isRight: boolean) => void;
 }
 
-const renderEntry = ({ dictionary, id, practice, sentenceMode, exercise, isReview = false, asksMeaning = false, onRight }: EntryPracticeProps) => {
+const renderEntry = ({ dictionary, id, practice, sentenceMode = 'gap', exercise, isReview = false, asksMeaning = false, onRight }: EntryPracticeProps) => {
   // A review goes through many lists; with one key the input stays, and so does the keyboard on phones
-  const shownMode = isReview && sentenceMode === 'full' ? 'gap' : sentenceMode;
   // Another mode begins afresh: an answer that was copied must not count after a change to the gap
-  const key = `${isReview ? 'review' : dictionary.name} ${shownMode === 'full'}`;
-  const props = { practice, sentenceMode: shownMode, onRight, taskKey: isReview ? undefined : gameKey('type', dictionary.name) };
+  const key = `${isReview ? 'review' : dictionary.name} ${sentenceMode === 'full'}`;
+  const props = { practice, sentenceMode, onRight, taskKey: isReview ? undefined : gameKey('type', dictionary.name) };
   if (dictionary.mode === 'irregular') {
     const verb = dictionary.items.find(item => item.id === id);
     if (verb && exercise === 'choose') return <VerbChoiceApp key={`${dictionary.name} choose`} verb={verb} practice={practice} taskKey={gameKey('choose', dictionary.name)} onRight={onRight} />;

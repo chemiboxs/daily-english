@@ -1,8 +1,9 @@
 import React, { useState } from 'react';
 import { Dictionary } from '../dictionaries';
 import { getTargets } from '../games';
+import { getRules } from '../modes';
 import { REVIEW, useTimedList } from '../progress/activity';
-import { ExerciseProgress, countDone, countRounds, getNextExercise, isDoneWithMet } from '../progress/exercises';
+import { ExerciseProgress, countDone, clearCopied, countRounds, getCopiedIds, getNextExercise, isDoneWithMet } from '../progress/exercises';
 import { setKnown } from '../progress/known';
 import { ReviewItem } from '../progress/review';
 import { GameProgress, clearRound } from '../progress/savedRound';
@@ -13,6 +14,7 @@ import { Word } from '../types/vocabulary';
 import { shuffle } from '../utils/shuffle';
 import { BasketsGame, canSort } from './BasketsGame';
 import { Button } from './Button';
+import { CopyEnd } from './CopyEnd';
 import { EntryPractice } from './EntryPractice';
 import { LettersMeet } from './LettersMeet';
 import { ListenGame } from './ListenGame';
@@ -110,7 +112,8 @@ export const PracticePage: React.FC<PracticePageProps> = ({
     clearRound('meet', dictionary.name);
     onExercise('meet');
   };
-  const nextExercise = getNextExercise(dictionary, exercise, metIds);
+  const isAnswerShown = settings.sentenceMode === 'full';
+  const nextExercise = getNextExercise(dictionary, exercise, metIds, isAnswerShown);
   /** Leads from one exercise to the next, so that the learner need not choose. */
   const openNextExercise = () => {
     if (!nextExercise) return;
@@ -199,6 +202,23 @@ export const PracticePage: React.FC<PracticePageProps> = ({
   const meetFirst = asksOnlyMet(mode) && !isMeeting && fresh > 0 && (isNew || (isDone && !isRound && !progress.isRepeating)) && (
     <MeetFirst noun={noun} met={metIds.length} fresh={fresh} isDone={!isNew} asked={asked} onRepeat={exercise === 'type' ? practiceAgain : progress.repeat} onMeet={startMeeting} nextStep={nextExercise && nextStep} />
   );
+  /** "Write" with the answer shown: every chosen entry once, and then it is over, though nothing is learned. */
+  const toCopy = metIds.filter(id => !practice.learnedIds.includes(id));
+  const copiedIds = getCopiedIds(dictionary.name);
+  const copied = { done: toCopy.filter(id => copiedIds.includes(id)).length, total: toCopy.length };
+  const copyEnd = exercise === 'type' && getRules(mode).isTyped && isAnswerShown && copied.total > 0 && copied.done === copied.total && (
+    <CopyEnd
+      noun={noun}
+      total={copied.total}
+      onHide={() => settings.setSentenceMode('gap')}
+      onMeet={fresh > 0 ? startMeeting : undefined}
+      next={fresh === 0 && next && nextLabel ? { label: nextLabel, onClick: onOpenNext } : undefined}
+      onRepeat={() => {
+        clearCopied(dictionary.name);
+        practice.refresh();
+      }}
+    />
+  );
   const answered = isRight && !progress.isRepeating ? 1 : 0;
   // Each exercise with its own bar. A list without them has one bar in the header
   const exercises =
@@ -217,7 +237,7 @@ export const PracticePage: React.FC<PracticePageProps> = ({
         });
   const getTimedList = () => {
     if (mode === 'letters') return dictionary.name;
-    if (meetFirst || words?.isCompleted || (practice.isCompleted && !words && !game) || hasNothing) return undefined;
+    if (copyEnd || meetFirst || words?.isCompleted || (practice.isCompleted && !words && !game) || hasNothing) return undefined;
     return (game && !isMeeting) || isAllClosed ? REVIEW : dictionary.name;
   };
   useTimedList(isCounted ? getTimedList() : undefined);
@@ -244,9 +264,11 @@ export const PracticePage: React.FC<PracticePageProps> = ({
       nextStep={nextStep}
       leftExercise={nextExercise && <Button variant="outline" onClick={openNextExercise}>{nextExercise.label}</Button>}
       met={asksOnlyMet(mode) ? metIds.length : undefined}
-      onHideAnswers={settings.sentenceMode === 'full' ? () => settings.setSentenceMode('gap') : undefined}
+      sentenceMode={settings.sentenceMode}
+      onSentenceMode={settings.setSentenceMode}
+      copied={copied}
       game={game}
-      meetFirst={meetFirst || undefined}
+      meetFirst={copyEnd || meetFirst || undefined}
     >
       <EntryPractice
         dictionary={dictionary}

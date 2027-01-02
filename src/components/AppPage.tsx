@@ -38,13 +38,13 @@ export const AppPage: React.FC<{ app: AppState }> = ({ app }) => {
         </EntryContext.Provider>
       )}
       {mix.current?.kind === 'type' && (
-        <EntryPractice dictionary={mix.current.dictionary} id={mix.current.id} practice={mix} sentenceMode={settings.sentenceMode} isReview asksMeaning={mix.current.asksMeaning} />
+        <EntryPractice dictionary={mix.current.dictionary} id={mix.current.id} practice={mix} isReview asksMeaning={mix.current.asksMeaning} />
       )}
     </MixScreen>
   ) : isReviewing ? (
     <ReviewScreen review={review} onClose={leaveReview}>
       {review.current && (
-        <EntryPractice dictionary={review.current.dictionary} id={review.current.id} practice={review} sentenceMode={settings.sentenceMode} isReview asksMeaning={review.asksMeaning} />
+        <EntryPractice dictionary={review.current.dictionary} id={review.current.id} practice={review} isReview asksMeaning={review.asksMeaning} />
       )}
     </ReviewScreen>
   ) : page === 'practice' && dictionary && practiceBack ? (

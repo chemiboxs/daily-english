@@ -1,15 +1,16 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Dictionary } from '../dictionaries';
 import { getRules } from '../modes';
 import { ExerciseWords } from '../progress/exercises';
 import { AGAIN_LIMIT } from '../progress/review';
 import { countOf, getSection } from '../sections';
 import { Practice } from '../progress/usePractice';
-import { Exercise, ExerciseOption } from '../settings';
+import { Exercise, ExerciseOption, SENTENCE_MODES, SentenceMode } from '../settings';
 import { Button } from './Button';
 import { PracticeFrame } from './PracticeFrame';
 import { ProgressLine } from './ProgressLine';
 import { Segmented } from './Segmented';
+import { Select } from './Select';
 import { WithPrevious } from './WithPrevious';
 
 interface PracticeScreenProps {
@@ -34,8 +35,11 @@ interface PracticeScreenProps {
   leftExercise?: React.ReactNode;
   /** How many were chosen in "New". Missing if the list has none: then the whole list is asked. */
   met?: number;
-  /** Set while the example sentences show the answer: nothing is marked as learned then. */
-  onHideAnswers?: () => void;
+  /** The sentences in "Write". If they show the answer, nothing is marked as learned. */
+  sentenceMode: SentenceMode;
+  onSentenceMode: (mode: SentenceMode) => void;
+  /** The round in "Write" with the answer shown. */
+  copied: { done: number; total: number };
   exercise: Exercise;
   onExercise: (exercise: Exercise) => void;
   /** Missing if there is only one way to practice the list. */
@@ -68,7 +72,9 @@ export const PracticeScreen: React.FC<PracticeScreenProps> = ({
   nextStep,
   leftExercise,
   met,
-  onHideAnswers,
+  sentenceMode,
+  onSentenceMode,
+  copied,
   exercise,
   onExercise,
   exercises,
@@ -80,6 +86,11 @@ export const PracticeScreen: React.FC<PracticeScreenProps> = ({
   meetFirst,
   children,
 }) => {
+  const isWriting = getRules(dictionary.mode).isTyped;
+  const isAnswerShown = isWriting && sentenceMode === 'full';
+  /** The entry on the screen when the sentences were changed: the explanation stays until the next one. */
+  const [changedAt, setChangedAt] = useState<string | null>(null);
+  const help = changedAt !== null && changedAt === practice.currentId ? SENTENCE_MODES.find(({ value }) => value === sentenceMode)?.help : undefined;
   const total = dictionary.ids.length;
   const learned = practice.learnedIds.length;
   const known = practice.knownIds.length;
@@ -151,22 +162,32 @@ export const PracticeScreen: React.FC<PracticeScreenProps> = ({
           dictionary={dictionary}
           currentId={practice.currentId}
           onChange={practice.refresh}
-          count={met === undefined ? counts : `${learned + answered} of ${met} done`}
+          count={isAnswerShown ? `${copied.done} of ${copied.total} practiced` : met === undefined ? counts : `${learned + answered} of ${met} done`}
           note={
-            getRules(dictionary.mode).isTyped && !onHideAnswers
-              ? `Type ${/^[aeiou]/.test(noun) ? 'an' : 'a'} ${noun} correctly and it counts as learned.`
-              : undefined
+            help ?? (isWriting && !isAnswerShown ? `Type ${/^[aeiou]/.test(noun) ? 'an' : 'a'} ${noun} correctly and it counts as learned.` : undefined)
+          }
+          side={
+            isWriting && (
+              <label className="flex items-center gap-2 text-[15px] font-medium text-muted">
+                <span className="sr-only md:not-sr-only">Sentence</span>
+                <Select
+                  id="sentence-mode"
+                  isSmall
+                  value={sentenceMode}
+                  onChange={value => {
+                    onSentenceMode(value as SentenceMode);
+                    setChangedAt(practice.currentId);
+                  }}
+                  options={SENTENCE_MODES}
+                />
+              </label>
+            )
           }
         >
           {/* The tabs have bars of their own */}
           {!exercises && <ProgressLine done={learned + known} total={total} className="mt-1.5" />}
-          {getRules(dictionary.mode).isTyped && onHideAnswers && (
-            <p className="text-[15px] font-medium text-muted">
-              The sentences show the answer, so nothing is marked as learned here.
-              <button type="button" onClick={onHideAnswers} className="text-button">
-                Hide the answers
-              </button>
-            </p>
+          {isAnswerShown && (
+            <p className="mt-2.5 rounded-xl bg-warn px-3 py-2 text-[15px] font-semibold text-warn-ink">Practice with the answer · progress doesn’t change</p>
           )}
           {children}
         </WithPrevious>

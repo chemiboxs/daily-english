@@ -6,7 +6,7 @@ import { findTopic, getTopicLevel } from '../grammar';
 import { compareLevels } from '../levels';
 import { REVIEW, useTimedList } from '../progress/activity';
 import { Backup, restoreBackup } from '../progress/backup';
-import { countRounds, getEntryState, getStartedIds, useExerciseProgress, useMetIds } from '../progress/exercises';
+import { countRounds, getEntryState, getStartedIds, useExerciseProgress, useMetIds, useWriteIds } from '../progress/exercises';
 import { clearGrammar } from '../progress/grammar';
 import { GRAMMAR as GRAMMAR_TIME, TYPING } from '../progress/history';
 import { clearLastList, keepLastList, loadLastList, setShownList } from '../progress/lastList';
@@ -37,9 +37,10 @@ const isClearingSummary = () => new URLSearchParams(window.location.search).has(
 export const useApp = () => {
   const { mode, dictionary, next, select } = useDictionaries();
   const metIds = useMetIds(dictionary);
-  const practice = usePractice(dictionary?.name ?? '', dictionary?.ids ?? NO_IDS, metIds);
-  const review = useReview();
   const settings = useSettings();
+  const writeIds = useWriteIds(dictionary, metIds, settings.sentenceMode === 'full');
+  const practice = usePractice(dictionary?.name ?? '', dictionary?.ids ?? NO_IDS, writeIds);
+  const review = useReview();
   const { page: address, open: openPage, goUp, keepShown } = usePage((returned, shown, from) => {
     if (returned === 'practice' && shown !== dictionary?.name) {
       const list = findList(shown);

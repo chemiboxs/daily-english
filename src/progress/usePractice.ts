@@ -4,7 +4,7 @@ import { getDictionaryMode } from '../utils/dictionarySchema';
 import { playSound } from '../utils/sounds';
 import { onStorageChange, readStorage, writeStorage } from '../utils/storage';
 import { markHelped, markKnown, removeDifficult } from './difficult';
-import { clearExercises, currentKey } from './exercises';
+import { clearExercises, currentKey, mergeExercises } from './exercises';
 import { recordAnswered, recordLearned, setInTask } from './history';
 import { setKnown } from './known';
 import { EMPTY, Progress, getPool, loadProgress, markLearned, pickInTurn, progressKey, saveProgress } from './progress';
@@ -120,11 +120,13 @@ export const usePractice = (dictionary: string, ids: string[], metIds: string[])
       playSound('skipped');
       show(true, [...later.filter(id => id !== currentId), currentId]);
     },
-    /** The answer was in the sentence: it is practice, but the word is not learned. It comes after all the others. */
+    /** The answer was in the sentence: it is practice, but the word is not learned. It is not asked again in this round. */
     copyCurrent: () => {
       if (!currentId) return;
       if (mode) recordAnswered(mode, currentId);
-      show(true, [...later.filter(id => id !== currentId), currentId]);
+      mergeExercises(dictionary, { copied: [currentId] });
+      show(true);
+      if (pool.length === 1) playSound('finished');
     },
     /** Shows another item and leaves this one for later, without a mark. Used after "Show answer". */
     postponeCurrent: (isShown = true) => {

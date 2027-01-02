@@ -22,11 +22,13 @@ interface WithPreviousProps {
   count: string;
   /** A line under the count. */
   note?: string;
+  /** On the right of the count. */
+  side?: React.ReactNode;
   children: React.ReactNode;
 }
 
 /** The count with a way back to the entries asked before. They are only shown: nothing is asked or marked again. */
-export const WithPrevious: React.FC<WithPreviousProps> = ({ dictionary, currentId, onChange, count, note, children }) => {
+export const WithPrevious: React.FC<WithPreviousProps> = ({ dictionary, currentId, onChange, count, note, side, children }) => {
   const [stored, setTrail] = useState({ currentId, before: [] as string[], shown: null as number | null });
   let trail = stored;
   if (stored.currentId !== currentId) {
@@ -59,7 +61,7 @@ export const WithPrevious: React.FC<WithPreviousProps> = ({ dictionary, currentI
 
   return (
     <>
-      <div className="flex items-start gap-0.5">
+      <div className={`flex gap-0.5 ${side ? 'items-center' : 'items-start'}`}>
         {/* Grey at the first question, so that the count does not move later */}
         {hasCard(currentId) && (
           <button
@@ -74,6 +76,7 @@ export const WithPrevious: React.FC<WithPreviousProps> = ({ dictionary, currentI
           </button>
         )}
         <div className="min-w-0 text-[15px] font-semibold text-muted">{count}</div>
+        {side && <div className="mb-1 ml-auto shrink-0 pl-2">{side}</div>}
       </div>
       {note && <p className="text-[15px] font-medium text-muted">{note}</p>}
       {/* The card is lower than the question, and without the height the page would jump */}

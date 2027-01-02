@@ -11,10 +11,11 @@ export const THEMES = [
 ] as const;
 type Theme = (typeof THEMES)[number]['value'];
 
+/** The sentences in "Write", chosen there and the same for every list. Reviews and Daily mix always have the gap. */
 export const SENTENCE_MODES = [
-  { value: 'gap', label: 'With a gap', help: 'The answer is left out until you type it.' },
-  { value: 'full', label: 'Full', help: 'The answer is in the sentence, so typing it marks nothing as learned. “Choose”, groups, reviews and Daily mix keep the gap.' },
-  { value: 'listen', label: 'Listen only', help: 'Only the sound, until you answer.' },
+  { value: 'gap', label: 'Hide the answer', help: 'The sentence has a gap, and you can listen to it.' },
+  { value: 'full', label: 'Show the answer', help: 'The answer is in the sentence. Good for a first try or a quick look.' },
+  { value: 'listen', label: 'Listen only', help: 'The sentence is hidden. Listen to it.' },
 ] as const;
 export type SentenceMode = (typeof SENTENCE_MODES)[number]['value'];
 

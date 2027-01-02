@@ -60,7 +60,9 @@ Node 22.12 or newer.
   mix asks only what was begun.
 - "Again" is one more round of a finished exercise and never clears its bar. "Learn it after all" puts a known word among the chosen ones.
 - "Later" puts an entry after all the others and leaves no mark. A group keeps its finished steps. "Practice again" changes neither the learned words nor review dates.
-- A word is learned when it is typed, but not if "Example sentences: Full" shows the answer. "Pairs", "Baskets", "Listen" and "Make a sentence" type nothing, so they mark nothing. A
+- The menu in "Write" hides the answer, shows it, or leaves only the sound. The choice is kept for all lists; reviews and Daily mix always have the gap.
+  With the answer shown nothing counts, neither right nor wrong, and every chosen word is asked once (`copied` in `src/progress/exercises.ts`).
+- A word is learned when it is typed, but not if the sentence shows the answer. "Pairs", "Baskets", "Listen" and "Make a sentence" type nothing, so they mark nothing. A
   sentence is built only if it has one clear order (`src/utils/wordOrder.ts`). Words without one are left out of "Make a sentence" (`FITS` in `src/games.ts`).
 - An answer counts as soon as it is given, even if the learner leaves without "Next" (`src/progress/pending.ts`).
 - The alphabet has "New" and "Listen". A letter is learned when it was heard and picked, and it does not come back for review. It can be typed too.

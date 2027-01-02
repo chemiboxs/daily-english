@@ -15,9 +15,9 @@ import { Practice } from './usePractice';
 
 /**
  * What was done in the exercises of a list, apart from the learned words: those are only the typed ones.
- * Every exercise goes through the whole list by itself.
+ * Every exercise goes through the whole list by itself. "copied" is for "Write" with the answer shown: it was typed, but it is not learned.
  */
-export type Done = Partial<Record<Exercise, string[]>>;
+export type Done = Partial<Record<Exercise | 'copied', string[]>>;
 
 const NO_IDS: string[] = [];
 
@@ -45,10 +45,19 @@ export const clearExercises = (dictionary: string): void => {
 /** Adds what was done on another device or in an older version. */
 export const mergeExercises = (dictionary: string, other: Done): void => {
   const own = loadDone(dictionary);
-  for (const [exercise, ids = []] of Object.entries(other) as [Exercise, string[] | undefined][]) {
+  for (const [exercise, ids = []] of Object.entries(other) as [keyof Done, string[] | undefined][]) {
     own[exercise] = [...new Set([...(own[exercise] ?? []), ...ids])];
   }
   writeStorage(doneKey(dictionary), JSON.stringify(own));
+};
+
+/** What was typed with the answer shown. */
+export const getCopiedIds = (dictionary: string): string[] => loadDone(dictionary).copied ?? NO_IDS;
+
+/** One more round with the answer shown. */
+export const clearCopied = (dictionary: string): void => {
+  const { copied: _copied, ...others } = loadDone(dictionary);
+  writeStorage(doneKey(dictionary), JSON.stringify(others));
 };
 
 /** Everything that was begun or learned, the last chosen at the end, without what the learner knew before. */
@@ -68,10 +77,19 @@ const getMetIds = (dictionary: Dictionary): string[] => {
   return dictionary.ids.filter(id => !known.includes(id));
 };
 
-/** What may be asked now. The same array until something changes. */
-export const useMetIds = (dictionary: Dictionary | undefined): string[] => {
-  const key = JSON.stringify(dictionary ? getMetIds(dictionary) : NO_IDS);
+/** The same array until something changes. */
+const useSameIds = (ids: string[]): string[] => {
+  const key = JSON.stringify(ids);
   return useMemo(() => JSON.parse(key), [key]);
+};
+
+/** What may be asked now. */
+export const useMetIds = (dictionary: Dictionary | undefined): string[] => useSameIds(dictionary ? getMetIds(dictionary) : NO_IDS);
+
+/** What "Write" asks. With the answer shown each entry comes once. */
+export const useWriteIds = (dictionary: Dictionary | undefined, metIds: string[], isAnswerShown: boolean): string[] => {
+  const copied = dictionary && isAnswerShown ? getCopiedIds(dictionary.name) : NO_IDS;
+  return useSameIds(metIds.filter(id => !copied.includes(id)));
 };
 
 /** The four states of an entry. Together they are the whole list. */
@@ -160,7 +178,7 @@ export const getShares = (dictionary: Dictionary): number[] => {
 };
 
 /** The next exercise that still has something to ask, for the button at the end of a round. */
-export const getNextExercise = (dictionary: Dictionary, exercise: Exercise, metIds: string[]): ExerciseOption | undefined => {
+export const getNextExercise = (dictionary: Dictionary, exercise: Exercise, metIds: string[], isAnswerShown: boolean): ExerciseOption | undefined => {
   if (!asksOnlyMet(dictionary.mode)) return undefined;
   const tabs = EXERCISES[dictionary.mode] ?? [];
   const index = tabs.findIndex(({ value }) => value === exercise);
@@ -169,6 +187,7 @@ export const getNextExercise = (dictionary: Dictionary, exercise: Exercise, metI
     .filter(({ value }) => value !== 'meet' && (value !== 'pairs' || met.size >= MIN_PAIRS))
     .find(tab => {
       const marks = new Set(getMarks(dictionary, tab.value));
+      if (tab.value === 'type' && isAnswerShown) getCopiedIds(dictionary.name).forEach(id => marks.add(id));
       return getOpenTargets(dictionary, tab.value).some(id => met.has(id) && !marks.has(id));
     });
 };

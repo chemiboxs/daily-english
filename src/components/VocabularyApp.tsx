@@ -72,7 +72,7 @@ export const VocabularyApp: React.FC<VocabularyAppProps> = ({ word, practice, se
     } else {
       const isEmpty = value.trim() === '';
       if (!isEmpty) play('wrong');
-      if (!isEmpty && entry) recordWrong(entry);
+      if (!isEmpty && entry && !copy) recordWrong(entry);
       setState({ checked: isEmpty ? 'empty' : 'wrong' });
     }
   };
@@ -119,7 +119,7 @@ export const VocabularyApp: React.FC<VocabularyAppProps> = ({ word, practice, se
         ) : (
           <PracticeControls
             canPutOff={practice.canPutOff}
-            onShowAnswer={() => setState({ isShown: true, value: '', checked: 'no' })}
+            onShowAnswer={copy ? undefined : () => setState({ isShown: true, value: '', checked: 'no' })}
             onPutOff={leave(practice.putOffCurrent)}
             onKnow={leave(practice.knowCurrent)}
           />

@@ -91,7 +91,8 @@ export const PairsGame: React.FC<{ name: string; mode: 'words' | 'phrases'; word
         lang={side === 'ukrainian' ? 'uk' : undefined}
         aria-pressed={isPicked}
         disabled={isDone}
-        onClick={() => pick({ [side]: word.id })}
+        // A second click takes the choice back. After a wrong pair, a click starts a new choice
+        onClick={() => pick({ [side]: isPicked && !isWrong ? '' : word.id })}
         className={`min-h-14 w-full break-words rounded-2xl border-2 px-3 py-1.5 text-[17px] font-bold leading-tight ${
           isDone
             ? 'border-ok-ink bg-ok text-ok-ink'

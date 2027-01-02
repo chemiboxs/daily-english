@@ -93,7 +93,7 @@ export const IrregularVerbApp: React.FC<IrregularVerbAppProps> = ({ verb, practi
     // An empty form is unfinished, not wrong
     if (wrong.length > 0) {
       play('wrong');
-      if (entry) recordWrong(entry);
+      if (entry && !copy) recordWrong(entry);
     }
     setState({ isWrong: true });
   };
@@ -171,7 +171,7 @@ export const IrregularVerbApp: React.FC<IrregularVerbAppProps> = ({ verb, practi
         ) : (
           <PracticeControls
             canPutOff={practice.canPutOff}
-            onShowAnswer={() => setState({ ...NEW, isShown: true })}
+            onShowAnswer={copy ? undefined : () => setState({ ...NEW, isShown: true })}
             onPutOff={putOffCurrent && (() => moveOn(putOffCurrent))}
             onKnow={knowCurrent && (() => moveOn(knowCurrent))}
           />
