@@ -27,6 +27,7 @@
     "preview": "vite preview",
     "predeploy": "npm run build",
     "deploy": "node scripts/check-release.mjs && gh-pages -d dist --remove \"{*,assets/**}\" -r git@github-new:daily-lingo/daily-lingo.github.io.git",
+    "levels": "node scripts/content/levels.mjs",
     "voices": "node scripts/voices/index.mjs"
   }
 }

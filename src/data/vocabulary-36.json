@@ -10,6 +10,15 @@
       "My wrists hurt after typing all day.",
       "The doctor looked at my wrist.",
       "She tied a ribbon around her wrist."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -23,6 +32,15 @@
       "Move your hips when you dance.",
       "Grandma has a new hip.",
       "These jeans are tight around the hips."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -36,6 +54,15 @@
       "The doctor listened to my lungs.",
       "My lungs hurt in the cold air.",
       "Fish don't have lungs."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -49,6 +76,15 @@
       "How did you get that scar?",
       "The scar is hard to see now.",
       "This scar is from a bike accident."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -62,6 +98,19 @@
       "My knee is healing well.",
       "Time heals everything.",
       "This cream helps the skin heal."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -75,6 +124,19 @@
       "Scientists are looking for a cure.",
       "Sleep is the best cure.",
       "Nothing cures my headache."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -88,6 +150,23 @@
       "How do you treat a cold?",
       "She treats everyone the same.",
       "Ice cream is a special treat."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -101,6 +180,15 @@
       "Our dog snores more than Grandpa.",
       "He was snoring on the couch.",
       "She says she never snores."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -114,6 +202,15 @@
       "Grandpa is losing his hearing.",
       "The doctor tested my hearing.",
       "Cats have better hearing than people."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -127,6 +224,15 @@
       "The flags moved in the breeze.",
       "I love the evening breeze.",
       "There isn't even a breeze."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -140,6 +246,19 @@
       "Pour the water slowly.",
       "It poured all weekend.",
       "She was pouring coffee when I called."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -153,6 +272,15 @@
       "A tropical storm is coming.",
       "It feels tropical in here.",
       "The zoo has tropical fish."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -166,6 +294,15 @@
       "The house stands on a slope.",
       "Beginners should start on the easy slope.",
       "The ball rolled down the slope."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -179,6 +316,19 @@
       "Use a shallow bowl.",
       "The lake is too shallow for boats.",
       "It was a shallow conversation."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      },
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -192,6 +342,12 @@
       "Whales can dive to great depths.",
       "The depth is written on the wall.",
       "Check the depth before you jump in."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -205,6 +361,15 @@
       "A green beetle landed on the leaf.",
       "Some beetles can fly.",
       "This beetle eats potato leaves."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -218,6 +383,15 @@
       "I'm scared of wasps.",
       "We found a wasp nest under the roof.",
       "Don't move and the wasp will fly away."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -234,6 +408,16 @@
       "Ladybugs are good for the garden.",
       "The ladybug flew off my finger.",
       "My daughter drew a red ladybug."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -247,6 +431,15 @@
       "We saw a hedgehog last night.",
       "Never give a hedgehog milk.",
       "The little hedgehog hid under the leaves."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -260,6 +453,15 @@
       "It's a suburb of London.",
       "The suburb has good schools.",
       "She grew up in a suburb of Paris."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "city"
     ]
   },
   {
@@ -273,6 +475,16 @@
       "She works at a small rural school.",
       "I prefer rural places to big cities.",
       "The internet is slow in rural areas."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "city",
+      "nature"
     ]
   },
   {
@@ -286,6 +498,20 @@
       "A film crew came to our town.",
       "The whole crew was very friendly.",
       "He joined the crew last year."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "travel",
+      "culture"
     ]
   },
   {
@@ -299,6 +525,12 @@
       "The cat stared at the bird.",
       "She stared out of the window.",
       "Everyone was staring at my hat."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -312,6 +544,16 @@
       "He glanced over his shoulder.",
       "Take a quick glance at this.",
       "I knew it was her at first glance."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -325,6 +567,15 @@
       "I nodded, but I didn't understand.",
       "The teacher nodded at me.",
       "Everyone was nodding to the music."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -338,6 +589,15 @@
       "Yawn and I'll yawn too.",
       "The baby yawned and closed her eyes.",
       "He yawned behind his hand."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -351,6 +611,19 @@
       "Mom sighed when she saw my room.",
       "\"I'm tired,\" he sighed.",
       "I heard a deep sigh."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -364,6 +637,16 @@
       "Roll the dough into a ball.",
       "The coin rolled across the floor.",
       "We need a roll of paper towels."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -377,6 +660,19 @@
       "The monkey was swinging from a branch.",
       "Push me on the swing!",
       "The door swings both ways."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -390,6 +686,16 @@
       "Leaves were floating on the lake.",
       "Astronauts float in space.",
       "The toy boat floats really well."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -403,6 +709,16 @@
       "These shoes grip well on ice.",
       "I lost my grip and fell.",
       "Don't grip the pen so hard."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      },
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -416,6 +732,15 @@
       "She steered the car with one hand.",
       "It's hard to steer on ice.",
       "He learned to steer a boat at ten."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -429,6 +754,15 @@
       "I felt myself blushing.",
       "Tom blushed and looked away.",
       "Why are you blushing?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   }
 ]

@@ -4,7 +4,7 @@ import { defineConfig, type Plugin } from 'vite'
 import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
 import { withhold } from './scripts/withheld.mjs'
-import { findContentProblems, type Reviews } from './src/utils/contentCheck.ts'
+import { findContentProblems, type Evidence, type Reviews } from './src/utils/contentCheck.ts'
 import { getDictionaryName, parseDictionary, type ParsedDictionary } from './src/utils/dictionarySchema.ts'
 import { findTopicProblems } from './src/utils/grammarSchema.ts'
 
@@ -36,7 +36,10 @@ const validateDictionaries = (): Plugin => ({
         }
       })
     const reviews = JSON.parse(readFileSync(new URL('./scripts/content/reviewed.json', import.meta.url), 'utf8')) as Reviews
-    problems.push(...findContentProblems(lists, reviews))
+    // Not in Git. Without it the levels are not compared with their sources
+    const levels = new URL('./scripts/content/sources/levels.json', import.meta.url)
+    const evidence = existsSync(levels) ? (JSON.parse(readFileSync(levels, 'utf8')) as Evidence) : undefined
+    problems.push(...findContentProblems(lists, reviews, evidence))
     const grammar = new URL('grammar/', folder)
     for (const file of readdirSync(grammar).filter(name => name.endsWith('.json'))) {
       try {

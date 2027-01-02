@@ -10,6 +10,16 @@
       "We need open-minded people on this team.",
       "He's pretty open-minded for his age.",
       "Travel makes you more open-minded."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -23,6 +33,16 @@
       "Stop being so judgmental!",
       "People online are often judgmental.",
       "He gave me a judgmental look."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -36,6 +56,15 @@
       "Success made him arrogant.",
       "Confident is good. Arrogant is not.",
       "Nobody wants to work with an arrogant boss."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -49,6 +78,16 @@
       "She's not stingy, she's just careful with money.",
       "They're a bit stingy with vacation days.",
       "The stingy landlord won't fix the heating."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "people",
+      "money"
     ]
   },
   {
@@ -62,6 +101,16 @@
       "She's insecure about her height.",
       "Even famous people feel insecure sometimes.",
       "Don't let one comment make you insecure."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "people",
+      "feelings"
     ]
   },
   {
@@ -75,6 +124,16 @@
       "It's hard to tell if he's sarcastic in a text.",
       "His sarcastic comments hurt people.",
       "\"Great job,\" she said in a sarcastic voice."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "people",
+      "talking"
     ]
   },
   {
@@ -88,6 +147,17 @@
       "To be blunt, your plan won't work.",
       "I like that she's blunt with me.",
       "Sorry if that sounded blunt."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "people",
+      "talking"
     ]
   },
   {
@@ -101,6 +171,16 @@
       "He's the most considerate person I know.",
       "It would be considerate to let them know.",
       "She's considerate enough to ask first."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -114,6 +194,16 @@
       "Stop it, you're being immature!",
       "Some of his jokes are pretty immature.",
       "She finds boys her age immature."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -127,6 +217,16 @@
       "He's gullible, so don't joke like that.",
       "I'm not gullible enough to click on that link.",
       "My brother is so gullible that he believes every ad."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -140,6 +240,15 @@
       "I need a trustworthy babysitter.",
       "The news came from a trustworthy source.",
       "You have to prove that you're trustworthy."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -153,6 +262,15 @@
       "She's fun and spontaneous.",
       "His proposal was completely spontaneous.",
       "We're not very spontaneous. We plan everything."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -166,6 +284,15 @@
       "They were tired but determined.",
       "What a determined little girl!",
       "I've never seen him so determined."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -179,6 +306,19 @@
       "Don't sound too desperate in your message.",
       "We were lost and getting desperate.",
       "She's desperate for a new job."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      },
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -192,6 +332,15 @@
       "She felt relieved after the exam.",
       "I'm just relieved that nobody got hurt.",
       "He was relieved to be home again."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -205,6 +354,15 @@
       "He wasn't exactly thrilled about the idea.",
       "My parents were thrilled to meet him.",
       "The kids are thrilled that it's snowing."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -218,6 +376,16 @@
       "The whole family was devastated.",
       "We were devastated to lose the house.",
       "I'd be devastated if you left."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -231,6 +399,17 @@
       "She looked heartbroken.",
       "Fans are heartbroken that the show is ending.",
       "Don't call him now. He's heartbroken."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings",
+      "family"
     ]
   },
   {
@@ -244,6 +423,17 @@
       "She was homesick during her first year abroad.",
       "Call me if you get homesick.",
       "He was too busy to be homesick."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings",
+      "travel"
     ]
   },
   {
@@ -257,6 +447,15 @@
       "You should be ashamed of yourself!",
       "She felt ashamed of her messy car.",
       "I'm not ashamed of my mistakes."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -270,6 +469,16 @@
       "He gets offended so easily!",
       "Many people were offended by the joke.",
       "Would you be offended if I left early?"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -283,6 +492,16 @@
       "We left because we were disgusted by the dirty room.",
       "I'm disgusted at how they treated her.",
       "The cat sniffed the food and walked away, disgusted."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -296,6 +515,19 @@
       "I'm suspicious of deals that look too good.",
       "He was acting suspicious all day.",
       "The dog is suspicious of strangers."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      },
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -312,6 +544,16 @@
       "Many scientists are skeptical.",
       "It's good to be a little skeptical online.",
       "I told him my plan, but he was skeptical."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -325,6 +567,16 @@
       "We're not very optimistic about the weather.",
       "That's an optimistic plan for one weekend.",
       "She's always optimistic, even on Mondays."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "people",
+      "feelings"
     ]
   },
   {
@@ -338,6 +590,16 @@
       "The news makes me pessimistic.",
       "She has a pessimistic view of people.",
       "You sound pessimistic. What's wrong?"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "people",
+      "feelings"
     ]
   },
   {
@@ -351,6 +613,17 @@
       "She overthinks every message.",
       "I tend to overthink simple questions.",
       "Stop overthinking and choose one!"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions",
+      "feelings"
     ]
   },
   {
@@ -364,6 +637,15 @@
       "He hesitated for a second and then jumped.",
       "Why are you hesitating?",
       "I wouldn't hesitate to do it again."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -377,6 +659,12 @@
       "We all struggle sometimes.",
       "I'm struggling to stay awake.",
       "Many small shops are struggling."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -390,6 +678,15 @@
       "Do you regret moving here?",
       "I don't regret anything.",
       "He regretted his words right away."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -403,6 +700,16 @@
       "She never procrastinates.",
       "We procrastinated until the last day.",
       "Why do I procrastinate so much?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -416,6 +723,20 @@
       "She insulted the waiter.",
       "They shouted insults at each other.",
       "That's an insult to all cooks!"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "talking",
+      "family"
     ]
   },
   {
@@ -429,6 +750,17 @@
       "She listened with real empathy.",
       "A little empathy goes a long way.",
       "Try to show some empathy."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings",
+      "people"
     ]
   },
   {
@@ -442,6 +774,15 @@
       "She cut toxic people out of her life.",
       "The smoke was toxic.",
       "His toxic comments ruined the game."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -455,6 +796,15 @@
       "What a charming café!",
       "She has a charming smile.",
       "He was charming, but I didn't trust him."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -468,6 +818,16 @@
       "He's tall and intimidating, but really kind.",
       "It's intimidating to walk into a room full of strangers.",
       "The list of rules looked intimidating."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -481,6 +841,13 @@
       "The price was really tempting.",
       "Pizza again? Tempting!",
       "It was tempting to say yes."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
     ]
   }
 ]

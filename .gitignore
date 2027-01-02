@@ -36,6 +36,10 @@ src/withheld
 scripts/voices/model
 scripts/voices/preview
 
+# Level lists, word counts, what was found in them, and notes about them (scripts/content/levels.mjs). Not ours to publish: each has its own license.
+# Files of the English Vocabulary Profile and BNC2014 belong here too
+scripts/content/sources
+
 # Local files
 *.local
 
@@ -52,6 +56,9 @@ CLAUDE.local.md
 # Operating systems
 .DS_Store
 Thumbs.db
+
+# Ideas for later
+LATER.md
 
 # List of faulty recordings, made by .claude/voice-build/problems.mjs
 PROBLEM-WORDS.md

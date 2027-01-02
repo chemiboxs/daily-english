@@ -10,6 +10,15 @@
       "He broke the bad news to his team.",
       "They broke the news to the kids gently.",
       "Let me break the news to Mom."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -23,6 +32,12 @@
       "Kids learn faster, generally speaking.",
       "Generally speaking, trains here are on time.",
       "The food is good, generally speaking."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -36,6 +51,12 @@
       "He forgot again, needless to say.",
       "Needless to say, the kids loved it.",
       "It rained, so, needless to say, we stayed home."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -49,6 +70,15 @@
       "He tried to get the message across to us.",
       "I don't think I got my message across.",
       "Use simple words to get your message across."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -62,6 +92,16 @@
       "With all due respect, it's not your decision.",
       "I think, with all due respect, that it's too late.",
       "With all due respect, have you read it?"
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking",
+      "opinions"
     ]
   },
   {
@@ -75,6 +115,15 @@
       "Why can't you give me a straight answer?",
       "Nobody could give me a straight answer.",
       "I'll give you a straight answer."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -88,6 +137,16 @@
       "His review was brutally honest.",
       "Kids can be brutally honest.",
       "Thanks for being brutally honest with me."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "people",
+      "talking"
     ]
   },
   {
@@ -101,6 +160,12 @@
       "It's common knowledge that cats hate water.",
       "I thought it was common knowledge.",
       "It isn't common knowledge yet."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -114,6 +179,15 @@
       "She gave it some thought and said yes.",
       "Have you given it some thought?",
       "Give it some thought before you decide."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -127,6 +201,12 @@
       "She never takes the easy way out.",
       "It's tempting to take the easy way out.",
       "They took the easy way out and gave up."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -140,6 +220,12 @@
       "We've made a commitment to use less plastic.",
       "Think before you make a commitment.",
       "The company made a commitment to hire locals."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -153,6 +239,15 @@
       "I need to make room for my books.",
       "They made room for us at the table.",
       "Leave the cake, make room for dinner!"
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -166,6 +261,15 @@
       "Smile if you want to make a good impression.",
       "Did I make a good impression?",
       "A clean shirt makes a good impression."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -179,6 +283,16 @@
       "He doesn't spend enough quality time with her.",
       "Sundays are for spending quality time together.",
       "Let's spend some quality time without phones."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "family",
+      "time"
     ]
   },
   {
@@ -192,6 +306,15 @@
       "Everyone cooks for our family gathering.",
       "Family gatherings can be loud.",
       "I met him at a family gathering."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -205,6 +328,15 @@
       "A wedding is a special occasion.",
       "She bakes this cake for special occasions.",
       "What's the special occasion?"
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -218,6 +350,15 @@
       "Tom and Jack are lifelong friends.",
       "He invited his lifelong friends.",
       "You'll meet lifelong friends at camp."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -231,6 +372,15 @@
       "He read the letter and burst into tears.",
       "Why did she burst into tears?",
       "The bride burst into tears of joy."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -244,6 +394,15 @@
       "It's not worth losing sleep over.",
       "She never loses sleep over money.",
       "Are you losing sleep over your job?"
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -257,6 +416,12 @@
       "There's only a slim chance he'll come.",
       "He had a slim chance of getting the job.",
       "A slim chance is better than none."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -273,6 +438,16 @@
       "It's hard to stay in shape in winter.",
       "He walks every day to stay in shape.",
       "My grandma stays in shape too."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health",
+      "freetime"
     ]
   },
   {
@@ -286,6 +461,15 @@
       "This map gives you a rough idea.",
       "I only have a rough idea of the plan.",
       "She had a rough idea of what to do."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   }
 ]

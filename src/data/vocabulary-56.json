@@ -13,6 +13,15 @@
       "School starts at the beginning of September.",
       "It's boring at the beginning, but then it gets exciting.",
       "This is only the beginning!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -29,6 +38,12 @@
       "She continued talking, but nobody was listening.",
       "To be continued!",
       "The rain continued all night."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -42,6 +57,19 @@
       "The band walked onto the stage.",
       "We're at the last stage of the game!",
       "A cat ran across the stage during the play."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -55,6 +83,16 @@
       "My dad was there for my birth.",
       "A giraffe can stand an hour after its birth.",
       "Write your name and place of birth here."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "family",
+      "people"
     ]
   },
   {
@@ -68,6 +106,19 @@
       "My grandparents have been married for fifty years.",
       "They aren't married, but they live together.",
       "She's married to my dad's best friend."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      },
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -81,6 +132,16 @@
       "You have to practice a lot to be a musician.",
       "All the musicians wore black.",
       "He's a great musician, but he can't sing."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "culture",
+      "work"
     ]
   },
   {
@@ -94,6 +155,19 @@
       "He can play five different instruments!",
       "That's a strange instrument. What is it?",
       "We made our own instruments out of bottles."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -107,6 +181,15 @@
       "Our local cinema is very small.",
       "It was in the local newspaper.",
       "A local man showed us the way."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "city"
     ]
   },
   {
@@ -120,6 +203,15 @@
       "I collect foreign coins.",
       "Have you ever been to a foreign country?",
       "There are lots of foreign students here."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -133,6 +225,20 @@
       "We were stuck in traffic for an hour.",
       "The traffic on this road is slow.",
       "Look out for traffic when you cross."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "travel",
+      "city"
     ]
   },
   {
@@ -146,6 +252,15 @@
       "He makes furniture.",
       "The cat ruined our furniture.",
       "We moved the furniture to dance."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -159,6 +274,15 @@
       "It gets crowded after five.",
       "The store was crowded because of the sale.",
       "Let's go somewhere less crowded."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "city"
     ]
   },
   {
@@ -172,6 +296,12 @@
       "They're looking for a lost city.",
       "Where do they keep lost umbrellas?",
       "The pirates found the lost treasure."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -185,6 +315,15 @@
       "The thief stole a painting from the museum.",
       "My sister keeps stealing my socks.",
       "He was caught stealing candy."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -198,6 +337,16 @@
       "I found a phone on the desk, but I don't know who it belongs to.",
       "Put it back where it belongs.",
       "I really feel that I belong here."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -211,6 +360,16 @@
       "What will happen if we're late?",
       "It all happened so fast!",
       "What's happening over there?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -227,6 +386,15 @@
       "Until recently, I didn't like fish.",
       "I haven't seen her recently.",
       "They've only recently moved here."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -240,6 +408,16 @@
       "The hotel was small. However, it was very clean.",
       "It was raining. However, we still had fun.",
       "He's only seven. However, he plays like an adult."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      },
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -253,6 +431,16 @@
       "He gave me a book instead of a toy.",
       "Why don't you help instead of laughing?",
       "We went to the park instead of going to the cinema."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      },
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -266,6 +454,16 @@
       "I've done everything except math.",
       "Nobody knew except my sister.",
       "There was nothing in the box except paper."
+    ],
+    "senses": [
+      {
+        "pos": "preposition",
+        "level": "A2"
+      },
+      {
+        "pos": "preposition",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -279,6 +477,12 @@
       "I don't like getting up, especially in winter.",
       "I wasn't especially hungry.",
       "I miss everyone, especially my dog."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -292,6 +496,16 @@
       "That's exactly what I need.",
       "She looks exactly like her mom.",
       "I don't know exactly where it is."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "B1"
+      },
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
     ]
   }
 ]

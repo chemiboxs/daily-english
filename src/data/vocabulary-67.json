@@ -10,6 +10,12 @@
       "I've never been so scared in my entire life.",
       "He read the entire book in one evening.",
       "Our entire street lost power."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -23,6 +29,12 @@
       "There was a massive traffic jam.",
       "We got a massive discount.",
       "A massive tree fell across the road."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -40,6 +52,12 @@
       "There are multiple ways to solve this.",
       "He has multiple jobs.",
       "We have multiple copies of this book."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -53,6 +71,12 @@
       "He needs constant attention.",
       "We're in constant contact.",
       "I'm tired of his constant complaints."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -66,6 +90,12 @@
       "The movie is based on actual events.",
       "She looks younger than her actual age.",
       "This is the actual dress from the movie."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -79,6 +109,19 @@
       "What are the potential risks?",
       "She never reached her full potential.",
       "We discussed potential problems."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      },
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -92,6 +135,16 @@
       "A random guy started talking to me.",
       "Play some random songs.",
       "The colors look completely random."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      },
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -108,6 +161,16 @@
       "Overall, I'm happy with the result.",
       "She finished third overall.",
       "The food was salty, but overall I liked it."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "B2"
+      },
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -121,6 +184,12 @@
       "His answer was somewhat confusing.",
       "She seemed somewhat disappointed.",
       "The rules are somewhat different here."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -137,6 +206,12 @@
       "She was so tired she could barely walk.",
       "I barely recognized you!",
       "There was barely enough food for everyone."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -150,6 +225,16 @@
       "Let me briefly introduce myself.",
       "The sun came out briefly.",
       "He briefly considered leaving."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "B2"
+      },
+      {
+        "pos": "adverb",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -167,6 +252,12 @@
       "He gently touched her hand.",
       "Stir gently until the sugar melts.",
       "The boat rocked gently on the water."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -180,6 +271,12 @@
       "We became friends instantly.",
       "The page should load instantly.",
       "She instantly regretted her words."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -196,6 +293,12 @@
       "Someone deliberately broke the window.",
       "They deliberately kept it secret.",
       "The question was deliberately vague."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -209,6 +312,12 @@
       "Measure the flour precisely.",
       "I don't know precisely how many people came.",
       "That is precisely why I called you."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -222,6 +331,16 @@
       "You're technically right.",
       "Technically, he's my boss.",
       "The dance is technically difficult."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "B2"
+      },
+      {
+        "pos": "adverb",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -235,6 +354,12 @@
       "Ultimately, the customer pays for it.",
       "They ultimately agreed on a price.",
       "Who is ultimately responsible?"
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -248,6 +373,12 @@
       "We want someone with experience, preferably a local.",
       "Let's meet soon, preferably this week.",
       "Bring a friend, preferably one who can cook."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -261,6 +392,16 @@
       "Come out, whoever you are!",
       "I'll talk to whoever is in charge.",
       "Whoever broke it should say so."
+    ],
+    "senses": [
+      {
+        "pos": "pronoun",
+        "level": "B2"
+      },
+      {
+        "pos": "pronoun",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -274,6 +415,20 @@
       "The watch comes with a lifetime warranty.",
       "It can take a lifetime to master the piano.",
       "I've seen many changes in my lifetime."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      },
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -287,6 +442,15 @@
       "Sorry, bad timing. I'll call back.",
       "It's all about timing.",
       "The timing couldn't be worse."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -300,6 +464,12 @@
       "They met under strange circumstances.",
       "Her financial circumstances have changed.",
       "He was a victim of circumstance."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
     ]
   }
 ]

@@ -87,6 +87,16 @@ export const SOUNDS = [
   { word: 'I should think', when: /to-night, I should think/i, voice: 'b', from: / aɪ ʃ/g, to: ' ˈaɪ ʃ' },
   { word: "Dinah'll", voice: 'b', from: /dˈaɪnəɹəl/g, to: 'dˈaɪnə wɪl' },
   { word: "shan't", voice: 'a', from: /ʃ[ˈˌ]?ɑːnt/g, to: 'ʃˈænt' },
+  // The Time Machine: both voices swallowed the first "I" in most of these ("Pushed the first one")
+  {
+    word: 'I',
+    when: /^I (checked everything again|pushed the first one|gave it a last|took the (starting )?lever|seemed to reel|drew a breath|saw (trees|big build|huge build|the sun hop|the garden and)|stopped the machine|stood up and looked|pointed (at my machine|to the Time)|wanted to tell them about|ran down the hill|looked (everywhere, but I could not|at the lawn)|went into the water|caught the poor|lit a match|put out my hand|turned with my heart)/,
+    from: /^aɪ /g,
+    to: 'ˈaɪ ',
+  },
+  { word: 'said I stoutly', from: / aɪ st/g, to: ' ˈaɪ st' },
+  { word: 'I gave a cry of surprise', from: /([.] )aɪ /g, to: '$1ˈaɪ ' },
+  { word: 'I came from the past to see you', voice: 'b', from: /^([“"]?)aɪ /g, to: '$1ˈaɪ ' },
   ...own.SOUNDS,
   // With a falling end no version was good. Also in SLOWER
   { when: /^(age|end|makes|booked|giraffe|cows|tops)$/i, voice: 'a', from: /\.$/g, to: ',' },

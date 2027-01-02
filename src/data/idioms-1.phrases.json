@@ -10,6 +10,15 @@
       "By the way, did you feed the fish?",
       "I like your hat, by the way.",
       "Oh, by the way, your mom called."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -26,6 +35,11 @@
       "Of course not!",
       "He was late, of course.",
       "\"Do you like pizza?\" \"Of course I do!\""
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
     ]
   },
   {
@@ -42,6 +56,15 @@
       "Oh, never mind. I'll do it myself.",
       "Never mind the rain, let's go!",
       "You lost? Never mind, you'll win next time."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -55,6 +78,17 @@
       "No way! You met him?",
       "There's no way we can win.",
       "No way am I going in there!"
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      },
+      {
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -68,6 +102,14 @@
       "Good luck tomorrow!",
       "This hat brings me good luck.",
       "We said good luck to the team."
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -81,6 +123,11 @@
       "It's cold, but at least it's sunny.",
       "She has at least ten cats.",
       "At least try it!"
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
     ]
   },
   {
@@ -97,6 +144,14 @@
       "The water feels cold at first.",
       "At first I thought it was a joke.",
       "Nobody believed me at first."
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -110,6 +165,14 @@
       "Did you hand in your homework on time?",
       "Lessons always start on time.",
       "I ran all the way to be on time."
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -126,6 +189,14 @@
       "He didn't stop in time.",
       "If we run, we'll be in time for the bus.",
       "The firefighters came in time."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -143,6 +214,14 @@
       "I lost my hat on the way to school.",
       "Help is on the way.",
       "We saw three foxes on the way home."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -156,6 +235,12 @@
       "She stepped on my foot on purpose.",
       "Nobody would do that on purpose.",
       "Did you break it on purpose?"
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -173,6 +258,12 @@
       "He opened the wrong door by mistake.",
       "Sorry, I did it by mistake.",
       "I deleted the game by mistake!"
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -191,6 +282,11 @@
       "She learned to swim by herself.",
       "He lives by himself in a big house.",
       "You can't lift it by yourself."
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
     ]
   },
   {
@@ -204,6 +300,15 @@
       "He learned the whole book by heart.",
       "Say it by heart, don't look!",
       "I know the way by heart."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -220,6 +325,15 @@
       "Take your time, we're not in a hurry.",
       "He's always in a hurry in the morning.",
       "I got dressed in a hurry and forgot my socks."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -236,6 +350,11 @@
       "Let's check again, just in case.",
       "Keep my number, just in case.",
       "I'll wait here, just in case."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
     ]
   },
   {
@@ -257,6 +376,15 @@
       "We need a doctor right away!",
       "I knew right away that something was wrong.",
       "You don't have to decide right away."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -273,6 +401,15 @@
       "All of a sudden, I heard a noise.",
       "We were laughing, and all of a sudden she cried.",
       "The dog jumped up all of a sudden."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -292,6 +429,15 @@
       "Everybody makes mistakes from time to time.",
       "She calls me from time to time.",
       "From time to time, I like to be alone."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -308,6 +454,14 @@
       "I need it as soon as possible.",
       "I'll be there as soon as possible.",
       "We'll fix it as soon as possible."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -325,6 +479,15 @@
       "Don't rush. Take your time.",
       "She took her time and did it right.",
       "Take your time! The bus leaves in an hour."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -342,6 +505,15 @@
       "The doctor told him to take it easy.",
       "Let's take it easy this weekend.",
       "Bye! Take it easy!"
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -358,6 +530,12 @@
       "It's not a big deal, I have another one.",
       "Why are you crying? It's not a big deal!",
       "It's not a big deal if you're a little late."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -375,6 +553,15 @@
       "It's up to you! I like both.",
       "I can't decide for you. It's up to you.",
       "It's up to you if you want to tell her."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -391,6 +578,12 @@
       "No wonder he's angry.",
       "No wonder I couldn't find it, you were sitting on it!",
       "It's no wonder she won, she practices every day."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
     ]
   }
 ]

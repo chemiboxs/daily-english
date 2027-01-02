@@ -10,6 +10,15 @@
       "The bus here isn't very reliable.",
       "He is always on time. He's so reliable!",
       "Is this website reliable?"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -23,6 +32,15 @@
       "She made a generous gift to the school.",
       "The cook gives generous portions.",
       "You are too generous!"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -36,6 +54,15 @@
       "She made a selfish decision.",
       "I felt selfish, so I gave him half.",
       "Selfish people have few friends."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -49,6 +76,20 @@
       "Are you jealous?",
       "She has a jealous boyfriend.",
       "Don't be jealous. You'll get one too."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      },
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "feelings",
+      "people"
     ]
   },
   {
@@ -62,6 +103,15 @@
       "I'm not very ambitious. I just like my job.",
       "Our team has ambitious goals.",
       "An ambitious student never stops learning."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -75,6 +125,15 @@
       "I was impatient to open my present.",
       "The impatient customer left.",
       "I get impatient when I wait in line."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -88,6 +147,15 @@
       "Don't be stubborn. Take an umbrella!",
       "He has always been stubborn.",
       "I have a stubborn cat."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -101,6 +169,15 @@
       "Dogs have very sensitive noses.",
       "My teeth are sensitive to cold.",
       "Be kind. He is a sensitive boy."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -114,6 +191,15 @@
       "Be sensible and go to bed early.",
       "It was sensible to wait for the rain to stop.",
       "He gave me some sensible advice."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -127,6 +213,15 @@
       "She is a little bossy, but she's kind.",
       "My bossy cat wakes me up at five.",
       "Nobody likes a bossy friend."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -140,6 +235,16 @@
       "You're not very talkative today.",
       "He gets talkative after dinner.",
       "The class was too talkative."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people",
+      "talking"
     ]
   },
   {
@@ -153,6 +258,15 @@
       "The café has many loyal customers.",
       "The knight was loyal to the king.",
       "A loyal friend tells you the truth."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -166,6 +280,16 @@
       "We followed her suggestion.",
       "His suggestion was to wait.",
       "It was only a suggestion."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "opinions",
+      "talking"
     ]
   },
   {
@@ -179,6 +303,16 @@
       "The doctor recommended a week of rest.",
       "Which phone do you recommend?",
       "I don't recommend this hotel."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "opinions",
+      "talking"
     ]
   },
   {
@@ -192,6 +326,15 @@
       "I'm sorry, but I disagree.",
       "My parents never disagree in front of us.",
       "You can disagree and still be friends."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -205,6 +348,16 @@
       "She always blames her brother.",
       "They blamed the weather for the delay.",
       "Nobody is blaming you."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "opinions",
+      "talking"
     ]
   },
   {
@@ -218,6 +371,15 @@
       "I have to admit, the cake is good.",
       "He admitted breaking the window.",
       "Just admit it!"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -234,6 +396,16 @@
       "It's easy to criticize.",
       "She criticized my plan, but she was right.",
       "Try to help, not to criticize."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "opinions",
+      "talking"
     ]
   },
   {
@@ -247,6 +419,15 @@
       "The sign warns people about the dog.",
       "I must warn you, the soup is very hot.",
       "Nobody warned me."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -260,6 +441,16 @@
       "My grandma insisted that I eat more.",
       "If you insist, I'll take another piece.",
       "They insisted on a window seat."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "talking",
+      "opinions"
     ]
   },
   {
@@ -273,6 +464,19 @@
       "Please respect the rules.",
       "She treats everyone with respect.",
       "You have to earn respect."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -286,6 +490,15 @@
       "The dog doesn't know how to behave.",
       "She behaved strangely yesterday.",
       "How did they behave at the party?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -302,6 +515,15 @@
       "She studies the behavior of wolves.",
       "I don't understand his behavior.",
       "The puppy's behavior is getting better."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -315,6 +537,16 @@
       "You need to change your attitude.",
       "People's attitudes have changed.",
       "A good attitude helps when things go wrong."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "opinions",
+      "people"
     ]
   },
   {
@@ -328,6 +560,15 @@
       "He has the perfect personality for this job.",
       "Your clothes show your personality.",
       "I like her personality."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -341,6 +582,16 @@
       "Unless it rains, we'll eat outside.",
       "Don't call me unless it's important.",
       "She never sings unless she's happy."
+    ],
+    "senses": [
+      {
+        "pos": "conjunction",
+        "level": "B1"
+      },
+      {
+        "pos": "conjunction",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -354,6 +605,12 @@
       "The change had an immediate effect.",
       "Too much sun has bad effects on your skin.",
       "The movie has great special effects."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -367,6 +624,12 @@
       "Sugar can cause problems with your teeth.",
       "The storm caused a delay.",
       "He didn't want to cause trouble."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -380,6 +643,15 @@
       "It's easy to misunderstand a short message.",
       "I'm sorry, I misunderstood.",
       "She often misunderstands my jokes."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -393,6 +665,19 @@
       "She loves gossip.",
       "Stop gossiping and help me!",
       "The whole office was full of gossip."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -409,6 +694,15 @@
       "Who started this rumor?",
       "There is a rumor that the school will close.",
       "Rumors spread fast."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -422,6 +716,15 @@
       "She got a lot of compliments on her dress.",
       "That was a strange compliment.",
       "Compliments make people smile."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -435,6 +738,12 @@
       "The soup was salty, but otherwise it was a good meal.",
       "I had to run; otherwise, I would have missed the bus.",
       "Eat something now. Otherwise, you'll be hungry later."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -448,6 +757,15 @@
       "What an annoying song!",
       "These ads are annoying.",
       "I have an annoying cough."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -461,6 +779,15 @@
       "It's awkward to ask for money.",
       "We had an awkward conversation.",
       "He gave me an awkward hug."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -474,6 +801,15 @@
       "He made an obvious mistake.",
       "It was obvious that he was tired.",
       "There's no obvious reason."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -487,6 +823,12 @@
       "It's definitely not my fault.",
       "Are you coming? Definitely!",
       "She's definitely older than me."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -500,6 +842,16 @@
       "He's moving to London, apparently.",
       "Apparently, nobody told her.",
       "I was wrong, apparently."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      },
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -513,6 +865,16 @@
       "I'm not picky. Any seat is fine.",
       "She's picky about shoes.",
       "He's too picky to find a girlfriend."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "people",
+      "food"
     ]
   },
   {
@@ -526,6 +888,16 @@
       "Why are you so moody today?",
       "I'm moody before my first coffee.",
       "Our cat is old and moody."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "people",
+      "feelings"
     ]
   },
   {
@@ -539,6 +911,16 @@
       "My brother is more outgoing than me.",
       "He was shy, but now he's really outgoing.",
       "Your dog is so outgoing!"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -552,6 +934,15 @@
       "Don't get frustrated. It takes time.",
       "I get frustrated when I can't find the right word.",
       "You sound frustrated. What's wrong?"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -565,6 +956,15 @@
       "She was confused by the question.",
       "Sorry, I got confused with the dates.",
       "Now I'm totally confused!"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -578,6 +978,16 @@
       "Every plan has a downside.",
       "It's a great apartment. The downside is the noise.",
       "I can't see any downside."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -591,6 +1001,15 @@
       "She's strict about bedtime.",
       "His first boss was really strict.",
       "They have strict rules about phones."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -604,6 +1023,16 @@
       "Her handwriting is messy.",
       "The kitchen got messy when we baked.",
       "Why is your desk always messy?"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "home",
+      "people"
     ]
   }
 ]

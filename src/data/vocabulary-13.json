@@ -10,6 +10,12 @@
       "I can't lift it alone.",
       "You shouldn't go there alone.",
       "My great-grandma lives alone, but we visit her a lot."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -27,6 +33,16 @@
       "My aunt is a police officer.",
       "Two police officers were standing outside.",
       "The police officer had a big dog with her."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "society",
+      "work"
     ]
   },
   {
@@ -43,6 +59,15 @@
       "The firefighter got our cat down from the tree.",
       "A firefighter came to our school today.",
       "The firefighters let us sit in their truck!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -56,6 +81,16 @@
       "Were you dreaming? You were talking in your sleep.",
       "She has always dreamed of living by the sea.",
       "I never dreamed that we would win!"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "feelings",
+      "opinions"
     ]
   },
   {
@@ -69,6 +104,16 @@
       "The singer took a photo with us.",
       "He wants to be a singer in a band.",
       "The singer's voice was amazing."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "culture",
+      "work"
     ]
   },
   {
@@ -85,6 +130,16 @@
       "My uncle is an actor in a small theater.",
       "That actor is in all my favorite movies.",
       "You're a terrible actor! I know you're not sick."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "culture",
+      "work"
     ]
   },
   {
@@ -98,6 +153,16 @@
       "The king lives in a huge palace.",
       "He thinks he's the king of the world!",
       "Move your king, or you'll lose the game."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "society",
+      "culture"
     ]
   },
   {
@@ -111,6 +176,16 @@
       "The queen is the strongest piece in chess.",
       "The evil queen gave her an apple.",
       "We saw the queen's bedroom in the palace."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "society",
+      "culture"
     ]
   },
   {
@@ -124,6 +199,15 @@
       "She's not a princess. She's a pirate!",
       "The prince and the princess ran away together.",
       "In this story, the princess saves the dragon."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -137,6 +221,15 @@
       "I'm not surprised that he forgot.",
       "We were all surprised when we won.",
       "She was so surprised that she dropped her cup."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -150,6 +243,15 @@
       "I was too excited to sleep.",
       "Don't get too excited. We haven't won yet!",
       "She's excited to meet her new cousin."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -163,6 +265,15 @@
       "I was so bored that I cleaned my room.",
       "You look bored. Do you want to play cards?",
       "We never get bored at Grandma's house."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -176,6 +287,15 @@
       "It's a sad story about a lonely monster.",
       "He has a lot of friends, but he still feels lonely.",
       "She was lonely after her best friend moved away."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -189,6 +309,15 @@
       "My cat is shy with new people.",
       "She's shy at first, but then she never stops talking!",
       "I felt too shy to sing alone."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -202,6 +331,15 @@
       "What a kind thing to say!",
       "A kind lady helped us find the station.",
       "My grandpa is the kindest person I know."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -215,6 +353,16 @@
       "He was polite, but he didn't smile.",
       "It's polite to wait for your turn.",
       "What a polite little boy!"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "people",
+      "talking"
     ]
   },
   {
@@ -228,6 +376,16 @@
       "She gave me a friendly smile.",
       "That cat doesn't look very friendly!",
       "It was only a friendly match."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "people",
+      "family"
     ]
   },
   {
@@ -241,6 +399,15 @@
       "I trust her because she's always honest.",
       "It wasn't easy to be honest with my parents.",
       "Thank you for being honest with me."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -257,6 +424,20 @@
       "Sorry, I didn't mean to be rude.",
       "He left without saying goodbye. How rude!",
       "She said something rude about my hat."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      },
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "people",
+      "talking"
     ]
   },
   {
@@ -270,6 +451,16 @@
       "Take a deep breath and stay calm.",
       "She spoke in a calm voice.",
       "Try to keep calm and think."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people",
+      "feelings"
     ]
   },
   {
@@ -283,6 +474,15 @@
       "Why are you smiling? What did you do?",
       "The baby smiled for the first time today.",
       "You should smile more often!"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -296,6 +496,15 @@
       "She was laughing so hard that she cried.",
       "The baby cried all night.",
       "I cried when we said goodbye."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -312,6 +521,16 @@
       "I hugged my dog when I got home.",
       "You look sad. Do you need a hug?",
       "They hugged each other at the airport."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "family",
+      "feelings"
     ]
   },
   {
@@ -329,6 +548,15 @@
       "Our coach shouts a lot.",
       "I had to shout because the music was so loud.",
       "He shouted my name across the street."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -348,6 +576,15 @@
       "Quick, call an ambulance!",
       "Mom called to say she'll be late.",
       "I called you three times. Where were you?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -361,6 +598,15 @@
       "This sweater feels so soft!",
       "I felt sorry for him.",
       "It feels like summer today."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -374,6 +620,15 @@
       "My aunt's husband is from Spain.",
       "Her husband forgot their anniversary!",
       "She and her husband have three kids."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -387,6 +642,15 @@
       "He's always talking about his wife.",
       "The king and his wife had no children.",
       "My wife will be here in a minute."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -403,6 +667,12 @@
       "Nobody's perfect!",
       "There was nobody in the pool, so we had it all to ourselves.",
       "Nobody wanted to go first."
+    ],
+    "senses": [
+      {
+        "pos": "pronoun",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -416,6 +686,15 @@
       "It's already dark outside.",
       "She's only four, but she can already read.",
       "We're already late, so hurry up!"
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -429,6 +708,15 @@
       "Is he still asleep?",
       "We've still got time for a game.",
       "I still have my first teddy bear."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -442,6 +730,15 @@
       "There's nothing to worry about.",
       "I was worried that you weren't coming.",
       "Don't worry, be happy!"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -455,6 +752,15 @@
       "She hates being late.",
       "I don't hate it, but I don't love it.",
       "She hated the movie because it was too long."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -468,6 +774,15 @@
       "Feel free to take some fruit.",
       "I play video games in my free time.",
       "Are you free now, or are you busy with your homework?"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   }
 ]

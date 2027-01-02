@@ -4,13 +4,14 @@ import { AppHeader } from './components/AppHeader';
 import { AppPage } from './components/AppPage';
 import { ClearSummaryDialog } from './components/ClearSummaryDialog';
 import { Notice } from './components/Notice';
+import { WordTypesContext } from './context/WordTypesContext';
 import { useApp } from './hooks/useApp';
 
 function App() {
   const app = useApp();
   const {
     dictionary, practice, settings, page, isReviewing, isMixing, isTyping, section, wordsTitle, foundId, open, setOpen,
-    isSaving, notice, setNotice, isClearing, setIsClearing, backup, setBackup, openFound, openTopic, restore, reset,
+    isSaving, notice, setNotice, isClearing, setIsClearing, backup, setBackup, openSearch, restore, reset,
   } = app;
 
   return (
@@ -21,8 +22,10 @@ function App() {
         </p>
       )}
       {/* A review has no search: it would give the answers away */}
-      <AppHeader {...getHeader(app)} onSearch={isMixing || isReviewing ? undefined : () => setOpen('all')} onOpenSettings={() => setOpen('settings')} />
-      <AppPage app={app} />
+      <AppHeader {...getHeader(app)} onSearch={isMixing || isReviewing || page === 'topics' ? undefined : openSearch} onOpenSettings={() => setOpen('settings')} />
+      <WordTypesContext.Provider value={() => app.openPage('word-types')}>
+        <AppPage app={app} />
+      </WordTypesContext.Provider>
 
       <AppDialogs
         open={open}
@@ -32,12 +35,10 @@ function App() {
         foundId={foundId}
         settings={settings}
         onChange={practice.refresh}
-        onOpenList={openFound}
-        onOpenTopic={openTopic}
         shown={{
           dictionary: page === 'practice' ? dictionary : undefined,
           section: section?.id,
-          extra: isTyping ? 'typing' : page === 'grammar' || page === 'grammar-mixed' || page === 'topic' ? 'grammar' : undefined,
+          extra: isTyping ? 'typing' : page === 'grammar' || page === 'grammar-mixed' || page === 'topic' || page === 'word-types' ? 'grammar' : undefined,
         }}
         onReset={reset}
         backup={backup}

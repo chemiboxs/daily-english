@@ -10,6 +10,16 @@
       "I finished the last level in ten minutes.",
       "There's a secret door on level five.",
       "Each level has a new monster."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "freetime",
+      "study"
     ]
   },
   {
@@ -23,6 +33,15 @@
       "She has the highest score in our class.",
       "Nobody can beat my score!",
       "Look at the score, we're winning!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -36,6 +55,16 @@
       "You need a sword to fight this enemy.",
       "He was my enemy, but now we're friends.",
       "Every enemy has a weak spot."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society",
+      "freetime"
     ]
   },
   {
@@ -49,6 +78,16 @@
       "She was born to be a leader.",
       "The leader of the pirates has one eye.",
       "We need a leader with a plan."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society",
+      "work"
     ]
   },
   {
@@ -62,6 +101,15 @@
       "The prince lost his way in the forest.",
       "She didn't want to marry the prince.",
       "In this game, you play as a prince."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -78,6 +126,16 @@
       "The villain laughed and ran away.",
       "Who's the villain in this movie?",
       "In the end, the villain said sorry."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -91,6 +149,15 @@
       "My grandma told me a scary legend.",
       "That football player is a legend!",
       "The legend says a dragon sleeps here."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -104,6 +171,15 @@
       "A dragon attacked the kingdom.",
       "The whole kingdom came to the wedding.",
       "Welcome to my kingdom!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -120,6 +196,12 @@
       "You can't park in this zone.",
       "There's a play zone for little kids.",
       "The next zone is full of ice."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -133,6 +215,16 @@
       "We found gold in the dungeon.",
       "How do I get out of this dungeon?",
       "The castle has a real dungeon!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -146,6 +238,15 @@
       "I got a new quest from the old man.",
       "The knights went on a quest.",
       "You get a sword after this quest."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -159,6 +260,15 @@
       "It was a secret mission.",
       "We failed the mission again.",
       "They're on a mission to Mars."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -172,6 +282,16 @@
       "Each team got a different task.",
       "It's not a simple task.",
       "My task was to feed the fish."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "work",
+      "study"
     ]
   },
   {
@@ -185,6 +305,12 @@
       "What's the first item on your list?",
       "I sold a rare item for a hundred coins.",
       "That item is useless, throw it away."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -198,6 +324,15 @@
       "He dropped his weapon and ran.",
       "You need a better weapon to win.",
       "The guard had no weapon."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -211,6 +346,15 @@
       "Put down that sword!",
       "He pulled the sword out of the stone.",
       "A magic sword can break any wall."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -224,6 +368,15 @@
       "You can't swim with a shield!",
       "There's a lion on his shield.",
       "A strong shield will protect you."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -240,6 +393,16 @@
       "My armor is almost broken.",
       "Turtles have their own armor.",
       "You need better armor for this level."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -253,6 +416,12 @@
       "Use your power to open the door.",
       "I wish I had the power to fly.",
       "The power of the wind moves the boat."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -266,6 +435,15 @@
       "We use energy from the sun to heat our water.",
       "Save your energy for the last race.",
       "These lights use very little energy."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -279,6 +457,12 @@
       "Bats have the ability to find food in the dark.",
       "I unlocked a new ability!",
       "She has a great ability to make people laugh."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -292,6 +476,15 @@
       "As a bonus, we got free ice cream.",
       "Collect all the stars for a bonus.",
       "Is there a bonus question?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -305,6 +498,15 @@
       "They offered a reward for the lost dog.",
       "I cleaned my room and got a reward.",
       "A big hug is the best reward."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -318,6 +520,15 @@
       "My arrow missed the target.",
       "That big balloon is an easy target.",
       "Who can hit the moving target?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -331,6 +542,15 @@
       "Don't aim at people, even in a game!",
       "Aim a little higher.",
       "He took his time to aim."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -344,6 +564,15 @@
       "Let's attack from the left.",
       "Wolves usually attack at night.",
       "We were ready to attack."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -357,6 +586,15 @@
       "The cat fought to defend her kittens.",
       "I'll defend you!",
       "They couldn't defend the bridge."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -373,6 +611,15 @@
       "How do you defeat the last enemy?",
       "Together we can defeat them!",
       "He defeated three giants."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -386,6 +633,12 @@
       "Let's destroy that wall and get out.",
       "The fire destroyed everything.",
       "My little brother will destroy your tower."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -399,6 +652,15 @@
       "My character can punch and kick.",
       "Boxers punch very hard.",
       "Never punch a robot, it hurts!"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -412,6 +674,16 @@
       "She's quick and can dodge anything.",
       "Jump left to dodge the fire.",
       "I tried to dodge the ball, but it hit me."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -428,6 +700,12 @@
       "A monster began to chase me.",
       "My puppy will chase any ball.",
       "Why does he always chase me?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -441,6 +719,12 @@
       "Grab the key and run!",
       "Let's grab a snack first.",
       "He tried to grab the rope."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -454,6 +738,12 @@
       "Nobody can control the weather.",
       "Try to control your dog, please.",
       "Which button do I use to control the ship?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -467,6 +757,15 @@
       "The wind changed direction.",
       "A compass shows the direction.",
       "Look in that direction!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -480,6 +779,16 @@
       "Press here to pause.",
       "Pause it, I need the bathroom!",
       "Let's pause and think."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "freetime",
+      "technology"
     ]
   },
   {
@@ -496,6 +805,17 @@
       "Do you want to restart the game?",
       "My phone is slow, so I'll restart it.",
       "Don't restart, I'm winning!"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "technology",
+      "freetime"
     ]
   },
   {
@@ -509,6 +829,12 @@
       "We have to complete the project by Friday.",
       "Nobody could complete the last mission.",
       "Complete three tasks and win a prize."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -525,6 +851,15 @@
       "Use the other exit, please.",
       "There's a monster next to the exit!",
       "I'll wait for you at the exit."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "city"
     ]
   },
   {
@@ -538,6 +873,12 @@
       "The key was hidden under a stone.",
       "Can you see the hidden cat in this picture?",
       "A hidden camera filmed the fox."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -551,6 +892,15 @@
       "The ancient Egyptians loved cats.",
       "We walked around the ancient castle.",
       "My computer is ancient, it's older than me!"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -564,6 +914,12 @@
       "Who sent this mysterious letter?",
       "Our new neighbor is very mysterious.",
       "A mysterious light moved across the sky."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -577,6 +933,12 @@
       "This car has a powerful engine.",
       "That's a powerful weapon!",
       "Words can be powerful."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -590,6 +952,16 @@
       "Is that wizard good or evil?",
       "My cat isn't evil, she's just hungry.",
       "The evil king locked the gates."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "people",
+      "culture"
     ]
   }
 ]

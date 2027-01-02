@@ -1,0 +1,182 @@
+[
+  {
+    "id": "8050",
+    "ukrainian": "до, перед (офіційно)",
+    "english": "prior to",
+    "phrases": [
+      "Please arrive one hour prior to your flight.",
+      "Read the instructions prior to use.",
+      "Call us prior to your visit.",
+      "He lived in Rome prior to 2020.",
+      "Prior to this job, she was a teacher.",
+      "Tickets must be bought prior to the event."
+    ],
+    "tone": "formal",
+    "plain": "before",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
+    ]
+  },
+  {
+    "id": "8051",
+    "ukrainian": "через, унаслідок (офіційно)",
+    "english": "due to",
+    "phrases": [
+      "The flight was late due to bad weather.",
+      "The office is closed due to the holiday.",
+      "Due to an accident, the road is closed.",
+      "The game was canceled due to rain.",
+      "Due to high demand, tickets sold out.",
+      "She missed work due to illness."
+    ],
+    "tone": "formal",
+    "plain": "because of",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ]
+  },
+  {
+    "id": "8052",
+    "ukrainian": "на додаток (офіційно)",
+    "english": "in addition",
+    "phrases": [
+      "In addition, we offer free breakfast.",
+      "You will need the form and, in addition, a photo.",
+      "In addition, all rooms have a sea view.",
+      "She speaks French and, in addition, some Spanish.",
+      "The job is interesting. In addition, it pays well.",
+      "In addition, you can use the gym."
+    ],
+    "tone": "formal",
+    "plain": "also",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ]
+  },
+  {
+    "id": "8053",
+    "ukrainian": "не мати змоги",
+    "english": "be unable to",
+    "phrases": [
+      "I am unable to attend the meeting.",
+      "We are unable to change your order.",
+      "He was unable to finish the test.",
+      "They were unable to find the key.",
+      "She is unable to come today.",
+      "We were unable to reach you by phone."
+    ],
+    "tone": "formal",
+    "plain": "can't",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ]
+  },
+  {
+    "id": "8054",
+    "ukrainian": "від імені",
+    "english": "on behalf of",
+    "phrases": [
+      "I am writing on behalf of my son.",
+      "On behalf of the team, thank you!",
+      "She spoke on behalf of all the parents.",
+      "He accepted the prize on behalf of his sister.",
+      "On behalf of everyone here, welcome.",
+      "I am calling on behalf of Mr. Brown."
+    ],
+    "tone": "formal",
+    "plain": "for",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ]
+  },
+  {
+    "id": "8055",
+    "ukrainian": "безкоштовно (офіційно)",
+    "english": "free of charge",
+    "phrases": [
+      "Parking is free of charge.",
+      "We deliver free of charge.",
+      "Children travel free of charge.",
+      "You can cancel free of charge.",
+      "The museum is free of charge on Sundays.",
+      "Breakfast is free of charge for guests."
+    ],
+    "tone": "formal",
+    "plain": "free",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "money"
+    ]
+  },
+  {
+    "id": "8056",
+    "ukrainian": "до окремого повідомлення",
+    "english": "until further notice",
+    "phrases": [
+      "The pool is closed until further notice.",
+      "The store will close at six until further notice.",
+      "All trips are canceled until further notice.",
+      "Please work from home until further notice.",
+      "The elevator is out of order until further notice.",
+      "Classes will be online until further notice."
+    ],
+    "tone": "formal",
+    "plain": "until we tell you",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
+    ]
+  },
+  {
+    "id": "8057",
+    "ukrainian": "не вагайтеся (щось зробити)",
+    "english": "don't hesitate to",
+    "phrases": [
+      "Please don't hesitate to contact us.",
+      "Don't hesitate to ask for help.",
+      "If you have questions, don't hesitate to call.",
+      "Don't hesitate to write to me.",
+      "Please don't hesitate to tell us what you need.",
+      "If anything changes, don't hesitate to let us know."
+    ],
+    "tone": "formal",
+    "plain": "feel free to",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
+    ]
+  }
+]

@@ -10,6 +10,16 @@
       "You don't need a reservation on Mondays.",
       "The reservation is in my name.",
       "I called to cancel our reservation."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "travel",
+      "food"
     ]
   },
   {
@@ -23,6 +33,15 @@
       "He helped me with my luggage.",
       "Is this all your luggage?",
       "We are waiting for our luggage."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -36,6 +55,20 @@
       "The snow delayed the train.",
       "We left without any delay.",
       "What is the reason for the delay?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "travel",
+      "time"
     ]
   },
   {
@@ -49,6 +82,15 @@
       "Check the departure time.",
       "After her departure the house was quiet.",
       "The departures are on this screen."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -62,6 +104,15 @@
       "The whole town knew about her arrival.",
       "The arrival of spring makes me happy.",
       "Call me after your arrival."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -75,6 +126,15 @@
       "Customs is on the left.",
       "They stopped him at customs.",
       "You can't take meat through customs."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -88,6 +148,16 @@
       "Her village is near the border.",
       "There was a long line at the border.",
       "The border is open all day."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "travel",
+      "society"
     ]
   },
   {
@@ -101,6 +171,15 @@
       "You can't go there without a visa.",
       "He applied for a student visa.",
       "The visa is in my passport."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -114,6 +193,15 @@
       "The platform was full of people.",
       "Which platform is it?",
       "She stood on the platform and waved."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -127,6 +215,15 @@
       "It took ten hours to get to our destination.",
       "The island is a perfect destination for families.",
       "Write your destination here."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -140,6 +237,15 @@
       "I met Jack at a hostel in Rome.",
       "There were six beds in our hostel room.",
       "The hostel is five minutes from the station."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -153,6 +259,19 @@
       "The guide spoke very fast.",
       "She works as a mountain guide.",
       "This guide has good maps."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -166,6 +285,15 @@
       "The bus is great for sightseeing.",
       "We had no time for sightseeing.",
       "Let's do some sightseeing tomorrow."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -179,6 +307,15 @@
       "Do you want a souvenir?",
       "We went to a souvenir shop.",
       "He brings me a souvenir from every trip."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -192,6 +329,16 @@
       "I don't have any local currency.",
       "Every country in the game has its own currency.",
       "The app shows prices in any currency."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "money",
+      "travel"
     ]
   },
   {
@@ -205,6 +352,15 @@
       "He wants to study abroad.",
       "My brother works abroad.",
       "It was my first trip abroad."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -218,6 +374,15 @@
       "The direct bus is faster.",
       "I like her direct answers.",
       "There are no direct flights on Sundays."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -231,6 +396,16 @@
       "The taxi fare was very high.",
       "Fares went up in January.",
       "I don't have enough money for the fare."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "travel",
+      "money"
     ]
   },
   {
@@ -244,6 +419,15 @@
       "He walked down the aisle.",
       "A child was running in the aisle.",
       "The bread is in aisle five."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -257,6 +441,16 @@
       "The tree blocks the view.",
       "We stopped to enjoy the view.",
       "I'd like a room with a view."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "travel",
+      "nature"
     ]
   },
   {
@@ -270,6 +464,15 @@
       "We changed our route because of the snow.",
       "The bus route goes past my house.",
       "He runs the same route every day."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -283,6 +486,15 @@
       "You can't ride a bike on the highway.",
       "The new highway goes to the sea.",
       "The house is too close to the highway."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -296,6 +508,21 @@
       "You can rent bikes here.",
       "She pays the rent on the first of the month.",
       "They rented a house by the lake."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "home",
+      "travel",
+      "money"
     ]
   },
   {
@@ -312,6 +539,15 @@
       "Where is the nearest gas station?",
       "He works at a gas station.",
       "There is no gas station for fifty miles."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -325,6 +561,16 @@
       "This boat has a powerful engine.",
       "He knows how to fix an engine.",
       "The engine is too hot."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "travel",
+      "technology"
     ]
   },
   {
@@ -341,6 +587,15 @@
       "My bike needs a new tire.",
       "The tire is flat again!",
       "You need winter tires in the mountains."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -354,6 +609,15 @@
       "The receipt is in the bag.",
       "You need a receipt to return the shoes.",
       "He threw away the receipt."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -367,6 +631,15 @@
       "I got my refund in three days.",
       "She asked for a refund.",
       "We don't give refunds on tickets."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -380,6 +653,15 @@
       "You can exchange it within two weeks.",
       "They exchange presents every year.",
       "I want to exchange these shoes."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -393,6 +675,20 @@
       "The hotel offers a free taxi service.",
       "We complained about the service.",
       "There is no bus service on Sundays."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "money",
+      "food"
     ]
   },
   {
@@ -406,6 +702,15 @@
       "Our landlord doesn't allow pets.",
       "I pay the landlord every month.",
       "She has a very kind landlord."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -419,6 +724,20 @@
       "I lost my deposit because I broke the window.",
       "Is there a deposit for the bikes?",
       "He paid the deposit in cash."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "money",
+      "home"
     ]
   },
   {
@@ -432,6 +751,16 @@
       "I forgot to pay the electricity bill.",
       "We split the bill.",
       "There is a mistake in the bill."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "money",
+      "food"
     ]
   },
   {
@@ -448,6 +777,15 @@
       "Is it a safe neighborhood?",
       "A new café opened in our neighborhood.",
       "We walked around the neighborhood."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "city"
     ]
   },
   {
@@ -461,6 +799,16 @@
       "The house has no electricity.",
       "Turn off the lights to save electricity.",
       "When will the electricity come back?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "home",
+      "technology"
     ]
   },
   {
@@ -474,6 +822,15 @@
       "The heating starts in October.",
       "It's cold because the heating is off.",
       "The new heating is very quiet."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -487,6 +844,15 @@
       "We bought it at a discount.",
       "The discount ends today.",
       "Can you give me a discount?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -500,6 +866,15 @@
       "The pizza delivery was very quick.",
       "You can pay on delivery.",
       "There are no deliveries on Sunday."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -513,6 +888,15 @@
       "The sound quality is terrible.",
       "The quality of the food was poor.",
       "Good quality costs more."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -526,6 +910,15 @@
       "The brand is popular with teenagers.",
       "I don't care about brands.",
       "It's a new brand of juice."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -539,6 +932,15 @@
       "The gate number is on your boarding pass.",
       "She printed two boarding passes.",
       "You can't get on the plane without a boarding pass."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -555,6 +957,15 @@
       "My roommate and I share the bills.",
       "We were roommates in college.",
       "My roommate never washes the dishes!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -568,6 +979,17 @@
       "How do you deal with jet lag?",
       "Sleep on the plane, and you won't get jet lag.",
       "I never get jet lag."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "travel",
+      "health"
     ]
   },
   {
@@ -581,6 +1003,16 @@
       "You can take one carry-on for free.",
       "My carry-on is under the seat.",
       "She travels with just a carry-on."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -597,6 +1029,16 @@
       "We made the round trip in one day.",
       "I'd like a round trip to London, please.",
       "Do I need a round trip ticket?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -610,6 +1052,16 @@
       "That game is sold out everywhere.",
       "The bread was already sold out.",
       "The show is sold out until May."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -623,6 +1075,20 @@
       "He hates doing laundry.",
       "There's a pile of laundry on the floor.",
       "Whose turn is it to do the laundry?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "home",
+      "clothes"
     ]
   }
 ]

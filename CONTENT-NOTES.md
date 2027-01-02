@@ -12,8 +12,9 @@ How to change the lists in `src/data`. `npm run build` stops if a file is broken
 - Before adding, search all lists for the same word, another spelling and another expression with the same meaning ("You can say that again" =
   "I couldn't agree more"). `alternatives`, `british`, Word Traps and Everyday talk count too.
 - Every new entry of words, phrases and Everyday talk needs a line in `scripts/content/reviewed.json`, or the build stops (`src/utils/contentCheck.ts`):
-  - `value`: Practical Value from 1 to 10, an opinion. Think of today's conversations, messages and films, the level and natural examples. Below 7 stays out.
-  - `popularity`: the name of the source. "unverified" is only for older entries. Never invent a number.
+  - `usefulness`: from 1 to 10, how useful it is for building sentences. An opinion, which only helps to sort candidates.
+  - `natural`: who checked that the wording is natural, needed for entries from id 8033 on.
+  - `source`: only for Everyday talk, the published list with its level. Words and phrases have theirs from `npm run levels`, see [Levels and priority](#levels-and-priority).
   - `near`: similar entries, and why both stay. The build finds the same spelling, the same accepted answer and the same Ukrainian meaning. It can't
     find similar English meanings ("piece of cake" = "very easy"): compare those yourself.
   - The same spelling with another meaning ("make up", "makeup") goes into `allowed`.
@@ -64,7 +65,7 @@ December 2026; this is not legal advice.
 | L. Frank Baum | 1919 | *The Wonderful Wizard of Oz* (1900), [55](https://www.gutenberg.org/ebooks/55), used |
 | Lewis Carroll | 1898 | *Alice’s Adventures in Wonderland* (1865), [11](https://www.gutenberg.org/ebooks/11), used |
 | Kenneth Grahame | 1932 | *The Wind in the Willows* (1908), [289](https://www.gutenberg.org/ebooks/289), used |
-| H. G. Wells | 1946 | *The Time Machine* (1895), [35](https://www.gutenberg.org/ebooks/35), not published before 2 January 2027, see below |
+| H. G. Wells | 1946 | *The Time Machine* (1895), [35](https://www.gutenberg.org/ebooks/35), used |
 | J. M. Barrie | 1937 | *Peter and Wendy* (1911), the novel about Peter Pan, [16](https://www.gutenberg.org/ebooks/16), not published. See the royalty below |
 | Joseph Jacobs | 1916 | *English Fairy Tales* (1890), [7439](https://www.gutenberg.org/ebooks/7439), The Three Little Pigs and Jack and the Beanstalk used. Other people wrote down some of the other tales |
 | Mark Twain | 1910 | *The Adventures of Tom Sawyer* (1876), [74](https://www.gutenberg.org/ebooks/74), used. Left out: racist words, pipes and the murder |
@@ -79,9 +80,7 @@ December 2026; this is not legal advice.
 - *The Wind in the Willows* has no special right like *Peter Pan*. Grahame left his royalties to Oxford University, but its old perpetual
   copyright covers only what it already had in 1911 ([law](https://www.legislation.gov.uk/ukpga/Geo5/1-2/46/section/33/enacted)). Don't use
   E. H. Shepard's pictures: he died in 1976.
-- *The Time Machine* is free in Spain only from 1 January 2027 (80 years there for authors who died before 7 December 1987). Until
-  2 January its 10 texts are in `src/withheld`, like *Peter Pan*'s. Then move only its parts out, as described at the end of the next point, and
-  remove "Time Traveller" from `MARKS` in `scripts/withheld.mjs`, or the build stops.
+- *The Time Machine* is free in Spain since 1 January 2027 (80 years there for authors who died before 7 December 1987).
 - *Peter Pan* is out of copyright, but in the UK Great Ormond Street Hospital's charity has a right to a royalty for the play and its
   adaptations, also when a "substantial part" is put online ([law](https://www.legislation.gov.uk/ukpga/1988/48/schedule/6)). The charity
   [says](https://neverlandofficial.com/discover/peter-pan-copyright/) that this includes the novel, publications and audiobooks. Whether it
@@ -90,7 +89,7 @@ December 2026; this is not legal advice.
   `src/withheld` on one computer: Git ignores the folder and its recordings, builds leave them out, and `npm run deploy` stops if any are in
   `dist` (`scripts/withheld.mjs`). A build deletes them from its output folder, and stops if `dist/voices` is a link
   to other recordings, because the originals would be deleted. To publish it: move the files to `src/data`, their contents to the files with the same names, and the
-  `/public/voices/` lines out of `.git/info/exclude`.
+  `/public/voices/` lines out of `.git/info/exclude` (any `npm run voices` command does this), and take its names off `MARKS` in `scripts/withheld.mjs`.
 
 ### Free books to add next
 
@@ -162,10 +161,9 @@ Tested on 2 January 2027 with plain downloads. Use them for checking only: some 
 | --- | --- | --- |
 | Words, A1–B2 | [CEFR-J Vocabulary Profile](https://github.com/openlanguageprofiles/olp-en-cefrj), Tokyo University of Foreign Studies | A level for each word. Free to use if cited |
 | Words, A1–C1 | [EFLLex](https://cental.uclouvain.be/cefrlex/efllex/download/), UCLouvain, [paper](https://aclanthology.org/L18-1140.pdf). CC BY-NC-SA | How often a word stands in textbooks and readers of each level. Covers 1,966 of our 2,204 words, almost no phrases. Not a level by itself: words often appear there earlier than in the Oxford lists |
-| Grammar | [CEFR-J Grammar Profile](https://raw.githubusercontent.com/openlanguageprofiles/olp-en-cefrj/master/cefrj-grammar-profile-20180315.csv) | Levels for about 500 structures, with those of the English Grammar Profile (Cambridge) and Pearson beside them |
+| Grammar | [CEFR-J Grammar Profile](https://raw.githubusercontent.com/openlanguageprofiles/olp-en-cefrj/master/cefrj-grammar-profile-20180315.csv) | Levels for about 500 structures, with those of other lists beside them |
 | Sentences, A1–C2 | [CEFR-SP](https://github.com/yukiar/CEFR-SP), [paper](https://aclanthology.org/2022.emnlp-main.416.pdf). CC BY-SA and CC BY-NC-SA | Sentences with levels from two teachers, to compare ours with. The two often differ by one level, so one level off is no fault |
 | Texts | [OneStopEnglish](https://github.com/nishkalavallabhi/OneStopEnglishCorpus). CC BY-SA | The same articles at three levels, for Shadowing. Not CEFR levels |
-| Phrasal verbs, A1–B2 | [Negishi, Tono, Fujita 2012](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/3D29DC20DAB3F15BFE88819B4731DC2B/S2041536212000037a.pdf/div-class-title-a-validation-study-of-the-cefr-levels-of-phrasal-verbs-in-the-english-vocabulary-profile-div.pdf) | Levels of the English Vocabulary Profile, tested on 1,600 learners. Has about 60 of our 198 |
 | Idioms | Rafatbakhsh and Ahmadi [2019](https://sfleducation.springeropen.com/articles/10.1186/s40862-019-0076-4), [2020](https://are.ui.ac.ir/article_24238_d247a71eb2906e5271d5d9ac5cff5680.pdf) | How common idioms are in American English. No levels |
 | Academic collocations | [Academic Collocation List](https://www.eapfoundation.com/vocab/academic/acl/), Pearson | Useful in academic English. No levels |
 | More studies | [OpenAlex](https://api.openalex.org/works?search=CEFR%20vocabulary), [ERIC](https://api.ies.ed.gov/eric/?search=CEFR&format=json) | Free search; gives links to open papers |
@@ -176,7 +174,7 @@ Blocked: Council of Europe (CEFR itself), Victoria University of Wellington (Aca
 ### Adding new materials
 
 1. **Topics and grammar first:** read what the syllabus teaches at this level, compare it with the app, and add only what is missing.
-2. **Choose words and phrases from the lists of this level**, leave out what the app already has (see [Rules](#rules)), and take the most useful and common ones. Keep it balanced. `popularity` names the list. No label for this level, no entry.
+2. **Choose words and phrases from the lists of this level**, leave out what the app already has (see [Rules](#rules)), and take the most useful and common ones. Keep it balanced. A word without a published level gets no entry; a phrase may have an estimated one, see [Levels and priority](#levels-and-priority).
    For everyday English, rank the words with this label by SUBTLEX-US and check them in [wordfreq](https://github.com/rspeer/wordfreq) (also Reddit, Twitter, news). The 102 words of B2 were found this way: leave out words of a family that the app has, crime, war, religion and technical words.
 3. **Write the entries** so that the sentences are not harder than the level. An entry of words or phrases has six different sentences. Words that are entries elsewhere can't be `alternatives`, so the Ukrainian prompt needs a hint instead: "(формально)", "(одним словом)".
 4. **Someone else proofreads every item** and does the exercises like a learner: one reader for words, one for phrases and talks, one for grammar. Found most often: a second answer that also fits; a prompt that leads to a more common word or doesn't suit all sentences; two sentences joined only by a comma; British words in American sentences; wrong replies that are nonsense.
@@ -195,7 +193,7 @@ A report first. Change nothing before the user agrees.
 3. Grammar: compare the topics with the syllabus and the CEFR-J Grammar Profile, in both directions: a topic at the wrong level, and a topic that is missing.
 4. Sentences: list those with words far above the level of their list, and compare them with CEFR-SP.
 5. Report for each level: how many fit, every doubtful entry with its sources, and what to do.
-6. After the user agrees: keep every `id`, and use `src/progress/moveSortedMarks.ts` when an entry moves, or learners lose their marks. Write the source into `popularity` of entries that have a review.
+6. After the user agrees: keep every `id`, and use `src/progress/moveSortedMarks.ts` when an entry moves, or learners lose their marks. Then run `npm run levels`.
 
 ### How many words fit their level
 
@@ -224,18 +222,63 @@ Counted on 2 January 2027, by spelling, with Oxford, CEFR-J, Octanove and the Ca
 
 **When a word may move:** three sources agree on the other level for the meaning that the app teaches, and it gets the highest level that they give. The sources are Oxford, CEFR-J and a Cambridge list: Starters or Movers for A1, A2 Key for A2, B1 Preliminary for B1. For B2 words, EFLLex counts as the third if one of them is missing.
 
+## Levels and priority
+
+Every word and phrase has `senses`: one for each meaning in `ukrainian`, in the same order, with a `level` and, for words, a part of speech (`pos`).
+So "price" can be A1 as a noun and B2 as a verb. A second meaning at another level can also be an entry of its own. The level of a list stays in `src/topics.ts`.
+
+**Required**, or the build stops (`src/utils/contentCheck.ts`):
+
+1. **A level with a source.** `npm run levels -- --update` looks them up and keeps them in `scripts/content/sources`, which is not in Git. Without that folder the build can't compare levels. A phrase without one gets `"estimated": true`, and the app shows "Level estimated".
+2. **Natural wording**, checked by a person or in a dictionary, and named in `natural`.
+3. **No repeat**, see [Rules](#rules).
+
+**Priority** only puts candidates in order: how common it is (half), in how many films it is said (three tenths), and `usefulness` (two tenths). For phrases no count of films exists, so the other two decide.
+"Used by native speakers" is not a criterion of its own: it is the same data as how common it is.
+
+| Command | What it does |
+| --- | --- |
+| `npm run levels` | Compares the levels in the app with their sources and lists what to look at |
+| `npm run levels -- --update` | Looks up new entries, needed before the build. `--all` looks up every entry again |
+| `npm run levels -- --rank candidates.json` | Sorts candidates: `[{"english": "keep going", "usefulness": 9}]` |
+
+- **Estimated level of a phrase:** halfway between its hardest word and how rare it is in books, and never easier than that word. Tested on the Oxford Phrase List: about 3 of 10 were exact and 8 of 10 at most one level off.
+  So the level of the list stays, and the command names phrases that are two or more levels away. Idioms of easy words ("make ends meet") are estimated too low.
+- **Words of older lists without a published level** ("screenshot") have the level of their list, marked as estimated. New words need a published one.
+- If sources disagree, the level of the list stays if one of them gives it, otherwise the nearest one is taken. `chosen` says where Oxford separates the meanings.
+  CEFR-J and Octanove give a level for each part of speech, Oxford for each meaning, read from a [copy](https://github.com/rapids2/oxford5000).
+- AI may suggest candidates and look for faults. It is never the source of a level or the one who checked.
+
+## Natural English
+
+Lists `natural-*.phrases.json`: what people really say where a learner would say something plainer. They are ordinary phrases with two more fields:
+
+- `tone`: `formal`, `neutral` or `conversational` (`src/tones.ts`). Every list has one tone, because the filter of the section shows whole lists. Levels B1 and B2 have all three.
+- `plain`: the simpler way to say it, shown as "Simpler: quite good". It has nearly the same meaning and is not read aloud. Leave it out if there is none.
+
+The wording of the first 50 was checked in [Longman](https://www.ldoceonline.com/). It gives a tone for few of them, so most tones are our own judgment.
+
+## Topics
+
+`topics` of a word or phrase says what it is about: one to three ids from `src/wordTopics.ts`, the clearest first. The build stops at an unknown one. They need no recordings.
+
+- Ask: would a learner who opens this topic look for it there? If not, leave the topic out. General words ("however", "take", "big") have no `topics`: 795 of 3,214 on 2 January 2027.
+- The meaning in `ukrainian` counts, not the picture: "break the ice" is about talking, not nature.
+- A new topic is one more line in `src/wordTopics.ts`, and its id in the entries. A tone is no topic.
+- The list of topics follows the Council of Europe's Threshold and the British Council's Core Inventory, as given in [CEFR-J](https://github.com/openlanguageprofiles/olp-en-cefrj). It has topics for 725 of our words, and three quarters of them agree with ours.
+  The tags were chosen by AI and compared with that list; no person has checked them.
+
 ## Sources of C1
 
-Every C1 word and phrase has the label C1 in a published list, and `popularity` in `reviewed.json` names it. Don't add one without it. Read on 1 January 2027:
+Every C1 word and phrase has the label C1 in a published list, and `npm run levels` checks it. Don't add one without it. Read on 1 January 2027:
 
 - **Words** (112 of 120): [Oxford 5000](https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000), American edition, part C1. Oxford's site refuses automatic reading, so its PDF was read from a [public copy](https://github.com/ittuann/The-Oxford-5000-Word-Lists).
   The other 8: [Octanove Vocabulary Profile](https://github.com/openlanguageprofiles/olp-en-cefrj) (CC BY-SA 4.0). Nearly all are among the 30,000 most common words of [film subtitles](https://github.com/hermitdave/FrequencyWords).
-- **Phrases** (55 of 67): [Oxford Phrase List](https://www.oxfordlearnersdictionaries.com/wordlists/oxford-phrase-list), part C1, read from its [PDF](https://cpianapoliunotitolivio.wordpress.com/wp-content/uploads/2021/01/oxford-phrase-list.pdf) on a school's site. The other 12: English Vocabulary Profile, named as C1 by its
-  [editor](https://www.cambridge.org/core/product/418955FC7ED2455E98A499BC40C2C816/core-reader) (Capel, 2012).
+- **Phrases** (55 of 67): [Oxford Phrase List](https://www.oxfordlearnersdictionaries.com/wordlists/oxford-phrase-list), part C1, read from its [PDF](https://cpianapoliunotitolivio.wordpress.com/wp-content/uploads/2021/01/oxford-phrase-list.pdf) on a school's site. The other 12 have the label C1 in another published list.
 - **Word Traps** (list 22): the meanings are checked in [Longman](https://www.ldoceonline.com/). These pairs are common mistakes, but have no C1 label as pairs.
 - **Grammar**: British Council C1 pages for `inversion`, `unreal-time` and `say-it-once` ([list](https://learnenglish.britishcouncil.org/free-resources/grammar/c1)). `report-proposal` and `nouns-not-verbs` prepare for its [C1 writing](https://learnenglish.britishcouncil.org/free-resources/writing/c1)
   and the [Cambridge C1 exam](https://www.cambridgeenglish.org/exams-and-tests/advanced/exam-format/), `hear-the-tone` for implied meaning in its [C1 level](https://learnenglish.britishcouncil.org/level/understand-your-level/c1-advanced).
-- The sources prove the level and the meaning. The sentences, translations and `value` are our own.
+- The sources prove the level and the meaning. The sentences, translations and `usefulness` are our own.
 
 ## Adding or changing
 

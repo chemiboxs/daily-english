@@ -10,6 +10,15 @@
       "Did you make a plan for the weekend?",
       "I made a plan, but it didn't work.",
       "First we make a plan, then we build the tree house."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -26,6 +35,12 @@
       "She makes a list every Sunday.",
       "Did you make a list of your friends for the party?",
       "Santa is making a list!"
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -45,6 +60,15 @@
       "She made the right decision.",
       "Don't make a decision when you're angry.",
       "We made a decision to get a dog."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -61,6 +85,15 @@
       "It's hard to make a choice.",
       "She made a good choice.",
       "You can't have both, so make a choice."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -77,6 +110,12 @@
       "I'm making an effort to get up early.",
       "If you make an effort, you can do it.",
       "She made an effort to learn our names."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -90,6 +129,11 @@
       "Small things can make a big difference.",
       "A smile can make a difference.",
       "It doesn't make any difference to me."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
     ]
   },
   {
@@ -106,6 +150,15 @@
       "She made an excuse for being late.",
       "You can't make an excuse every time.",
       "Don't make an excuse, just clean your room!"
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -119,6 +172,15 @@
       "Our team set a goal to win every game.",
       "Why don't you set a goal for this month?",
       "She set a goal, and she did it!"
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -137,6 +199,12 @@
       "It took me a year to reach my goal.",
       "How will you reach your goal?",
       "Every step helps you reach a goal."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -150,6 +218,11 @@
       "Do wishes really come true?",
       "Work hard, and your dreams will come true.",
       "His biggest dream came true."
+    ],
+    "senses": [
+      {
+        "level": "B2"
+      }
     ]
   },
   {
@@ -163,6 +236,11 @@
       "Everything went wrong today.",
       "If anything goes wrong, call me.",
       "Where did we go wrong?"
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
     ]
   },
   {
@@ -179,6 +257,11 @@
       "She takes part in every competition.",
       "Fifty kids took part in the contest.",
       "I'm too shy to take part in the show."
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
     ]
   },
   {
@@ -195,6 +278,11 @@
       "The concert took place in the park.",
       "Where did the first Olympic Games take place?",
       "The game can't take place in this rain."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
     ]
   },
   {
@@ -211,6 +299,12 @@
       "Don't take a risk, wear a helmet.",
       "It's dangerous, but I'll take the risk.",
       "She's not afraid to take a risk."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -228,6 +322,12 @@
       "I took a look, but I didn't see anything.",
       "Come here and take a look.",
       "The doctor will take a look at your arm."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -241,6 +341,12 @@
       "I didn't have a chance to say thank you.",
       "They don't have a chance against us.",
       "If you have a chance, visit the castle."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -254,6 +360,12 @@
       "I have a problem with my computer.",
       "She had a problem with her bike.",
       "Houston, we have a problem!"
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -267,6 +379,15 @@
       "Stop wasting my time!",
       "We can't waste time, the bus is leaving!",
       "He wastes time looking for his shoes every morning."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -280,6 +401,15 @@
       "I pack my bag at night to save time.",
       "It saved time to do it on the computer.",
       "Want to save time? Ask for help."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -293,6 +423,15 @@
       "She spends all her time with her horse.",
       "Dad wants to spend more time with us.",
       "Let's spend time together this weekend."
+    ],
+    "senses": [
+      {
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time",
+      "freetime"
     ]
   },
   {
@@ -306,6 +445,15 @@
       "Do you have a good reason for this?",
       "Give me one good reason to say yes.",
       "That's not a good reason to hit your brother."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -319,6 +467,15 @@
       "He has a bad habit of being late.",
       "I have one bad habit. I eat in bed!",
       "Don't make it a bad habit."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -332,6 +489,15 @@
       "Sorry, it's bad news.",
       "She cried when she heard the bad news.",
       "Bad news! The trip is canceled."
+    ],
+    "senses": [
+      {
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "talking",
+      "society"
     ]
   },
   {
@@ -348,6 +514,15 @@
       "When I grow up, I'll get a job as a pilot.",
       "Did your dad get the job?",
       "She got a job in a candy store."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -364,6 +539,14 @@
       "Will you get married one day?",
       "My parents got married in winter.",
       "At the end of the story, they get married."
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   }
 ]

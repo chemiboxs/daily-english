@@ -10,6 +10,12 @@
       "I have a lot of stuff to do today.",
       "Don't touch my stuff!",
       "They sell cool stuff in that store."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -23,6 +29,19 @@
       "We stayed there for a couple of days.",
       "The couple got married in Rome.",
       "Can I ask you a couple of questions?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -36,6 +55,20 @@
       "Alaska is the biggest state.",
       "The state pays for the schools.",
       "We drove through five states."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "travel",
+      "society"
     ]
   },
   {
@@ -49,6 +82,12 @@
       "It's a sort of soup.",
       "This sort of thing happens a lot.",
       "You can find all sorts of things at the market."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -62,6 +101,15 @@
       "The heating system is broken.",
       "It's a simple system, and it works.",
       "Our solar system has eight planets."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -75,6 +123,19 @@
       "It's only human to make mistakes.",
       "Dogs understand human feelings.",
       "Humans need water to live."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -88,6 +149,16 @@
       "What's the next step?",
       "There are three steps to the front door.",
       "Follow these simple steps."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -101,6 +172,19 @@
       "The bird landed on my hand.",
       "After two weeks at sea, they saw land.",
       "Cats usually land on their feet."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -114,6 +198,16 @@
       "Cover your mouth when you cough.",
       "She covered the baby with a blanket.",
       "Her photo was on the cover of a magazine."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -127,6 +221,15 @@
       "They married young.",
       "Who did she marry?",
       "He asked her to marry him on the beach."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -140,6 +243,16 @@
       "Music helps me relax.",
       "We relaxed by the pool all day.",
       "You need to relax more."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "freetime",
+      "feelings"
     ]
   },
   {
@@ -153,6 +266,19 @@
       "He took off his tie after work.",
       "She tied the dog to a tree.",
       "That tie looks good with your shirt."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -166,6 +292,19 @@
       "This suit is too big for me.",
       "Short hair really suits her.",
       "She looks great in a suit."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -179,6 +318,19 @@
       "The soup tastes too salty.",
       "We have the same taste in music.",
       "Can I taste your ice cream?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -192,6 +344,16 @@
       "There's a picture on the front of the card.",
       "I lost my front tooth.",
       "Can I sit in the front seat?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -205,6 +367,16 @@
       "There's a big table in the middle of the room.",
       "The middle button is missing.",
       "I'm in the middle of something. Can I call you back?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -218,6 +390,16 @@
       "She has a good position at the bank.",
       "From this position, I can see the whole stage.",
       "The players took their positions on the field."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -231,6 +413,19 @@
       "They filmed this scene in London.",
       "The fight scene took a week to film.",
       "I missed the opening scene."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -244,6 +439,23 @@
       "She didn't make a single mistake.",
       "I've been single for two years.",
       "We won by a single point."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      },
+      {
+        "pos": "adjective",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   }
 ]

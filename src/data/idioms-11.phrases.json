@@ -15,6 +15,15 @@
     "wrongMeanings": [
       "A cat that looks like another cat.",
       "A machine that makes copies."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -33,6 +42,16 @@
     "wrongMeanings": [
       "A person who loves animals.",
       "Someone who always wears black."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "family",
+      "people"
     ]
   },
   {
@@ -51,6 +70,16 @@
     "wrongMeanings": [
       "A pain in your stomach.",
       "The feeling when you are hungry."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings",
+      "opinions"
     ]
   },
   {
@@ -69,6 +98,16 @@
     "wrongMeanings": [
       "Take off a heavy jacket.",
       "Do exercises to become strong."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking",
+      "feelings"
     ]
   },
   {
@@ -87,6 +126,15 @@
     "wrongMeanings": [
       "Eat too fast.",
       "Speak a foreign language badly."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -105,6 +153,15 @@
     "wrongMeanings": [
       "Be very tall.",
       "Travel by plane a lot."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -123,6 +180,15 @@
     "wrongMeanings": [
       "An animal that behaves badly.",
       "A favorite toy."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -141,6 +207,16 @@
     "wrongMeanings": [
       "Be bitten by a bird.",
       "Fall and hurt yourself."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings",
+      "health"
     ]
   },
   {
@@ -159,6 +235,15 @@
     "wrongMeanings": [
       "Have a comfortable place to sit.",
       "Have a pain somewhere in your body."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -177,6 +262,16 @@
     "wrongMeanings": [
       "Walk quietly behind someone.",
       "Wear someone's old shoes."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "family",
+      "work"
     ]
   },
   {
@@ -195,6 +290,16 @@
     "wrongMeanings": [
       "A very bad photo.",
       "A rude person."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "people",
+      "family"
     ]
   },
   {
@@ -213,6 +318,15 @@
     "wrongMeanings": [
       "Give someone money or a present.",
       "Tell someone that they are wrong."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -231,6 +345,15 @@
     "wrongMeanings": [
       "Tell someone to be quiet.",
       "Correct someone's mistakes."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -249,6 +372,15 @@
     "wrongMeanings": [
       "Put on a warm scarf.",
       "Look behind you."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -267,6 +399,15 @@
     "wrongMeanings": [
       "A song that is too loud.",
       "Headphones of good quality."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -285,6 +426,15 @@
     "wrongMeanings": [
       "Watch a film without paying.",
       "Take something from a theater."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -303,6 +453,15 @@
     "wrongMeanings": [
       "Leave a room quietly.",
       "Turn off the lamp."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -321,6 +480,15 @@
     "wrongMeanings": [
       "Buy the wrong pair of shoes.",
       "Walk very fast."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -339,6 +507,12 @@
     "wrongMeanings": [
       "A danger that is coming soon.",
       "A nice place for a walk."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -357,6 +531,12 @@
     "wrongMeanings": [
       "Arrest a police officer.",
       "Help someone who is falling."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -375,6 +555,15 @@
     "wrongMeanings": [
       "Turn off all the lights.",
       "Put a child to bed."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -393,6 +582,16 @@
     "wrongMeanings": [
       "Sitting on an uncomfortable chair.",
       "Ready to go home."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings",
+      "culture"
     ]
   },
   {
@@ -411,6 +610,15 @@
     "wrongMeanings": [
       "Healthy food for your brain.",
       "A snack for students."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -429,6 +637,12 @@
     "wrongMeanings": [
       "At the last possible minute.",
       "Very slowly and carefully."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   }
 ]

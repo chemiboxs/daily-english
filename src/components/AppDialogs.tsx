@@ -1,16 +1,15 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { Dictionary } from '../dictionaries';
 import { Backup } from '../progress/backup';
 import { Settings } from '../settings';
-import { AllWords } from './AllWords';
 import { describeBackup } from './BackupSection';
 import { ConfirmDialog } from './ConfirmDialog';
 import { ResetDialog } from './ResetDialog';
 import { SettingsPanel } from './SettingsPanel';
 import { WordsList } from './WordsList';
 
-/** The search, the words of the list, the settings and "Reset progress". */
-export type OpenWindow = 'all' | 'list' | 'settings' | 'reset' | null;
+/** The words of the list, the settings and "Reset progress". */
+export type OpenWindow = 'list' | 'settings' | 'reset' | null;
 
 interface AppDialogsProps {
   open: OpenWindow;
@@ -22,8 +21,6 @@ interface AppDialogsProps {
   settings: Settings;
   /** Something was marked, so the exercise has to look again. */
   onChange: () => void;
-  onOpenList: (dictionary: Dictionary, word?: string) => void;
-  onOpenTopic: (id: string) => void;
   /** What is on the screen, for "Reset progress". */
   shown: Pick<React.ComponentProps<typeof ResetDialog>, 'dictionary' | 'section' | 'extra'>;
   onReset: React.ComponentProps<typeof ResetDialog>['onReset'];
@@ -42,23 +39,18 @@ export const AppDialogs: React.FC<AppDialogsProps> = ({
   foundId,
   settings,
   onChange,
-  onOpenList,
-  onOpenTopic,
   shown,
   onReset,
   backup,
   onBackup,
   onRestore,
 }) => {
-  /** Kept after a result was followed, so that the learner can go on with the others. */
-  const [lastSearch, setLastSearch] = useState('');
   const close = () => onOpen(null);
   return (
     <>
       {open === 'list' && dictionary && (
         <WordsList dictionary={dictionary} title={wordsTitle} foundId={foundId} onChange={onChange} onClose={close} />
       )}
-      {open === 'all' && <AllWords lastSearch={lastSearch} onSearch={setLastSearch} onChange={onChange} onOpenList={onOpenList} onOpenTopic={onOpenTopic} onClose={close} />}
       {open === 'settings' && (
         <SettingsPanel
           settings={settings}

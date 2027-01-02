@@ -13,6 +13,12 @@
       "So far, so good! Nobody has seen us.",
       "\"Is the cake okay?\" \"So far, so good!\"",
       "It's my third lesson. So far, so good."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -26,6 +32,15 @@
       "Don't worry, he'll come back sooner or later.",
       "Sooner or later, the rain will stop.",
       "We'll find the key sooner or later."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -43,6 +58,15 @@
       "The old store closed for good.",
       "This time I'm quitting for good.",
       "Is he gone for good?"
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -56,6 +80,12 @@
       "We have one thing in common. We love dogs.",
       "Cats and tigers have a lot in common.",
       "They became friends because they had so much in common."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -69,6 +99,14 @@
       "In other words, the answer is no.",
       "So, in other words, you like her?",
       "She's very careful with money. In other words, no candy."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -86,6 +124,11 @@
       "It was hard, but I did it in the end.",
       "What happened in the end?",
       "In the end, the good guys win."
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
     ]
   },
   {
@@ -103,6 +146,15 @@
       "I listened to that song over and over again.",
       "We practiced it over and over again.",
       "The baby threw the spoon on the floor over and over again."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -120,6 +172,15 @@
       "He ate the whole pizza in no time.",
       "You'll feel better in no time.",
       "She learned to ski in no time."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -136,6 +197,12 @@
       "Did you see the president in person?",
       "We talk online, but never in person.",
       "He's shorter in person."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -149,6 +216,15 @@
       "The coffee machine is out of order again.",
       "We walked up because the elevator was out of order.",
       "Half of the games there were out of order."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -165,6 +241,14 @@
       "Mom's out, so I'm in charge of you two!",
       "He was in charge of the tickets, and he lost them.",
       "Let's put Anna in charge of the map."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -178,6 +262,14 @@
       "They got to the door at the same time.",
       "I was happy and sad at the same time.",
       "Can you walk and read at the same time?"
+    ],
+    "senses": [
+      {
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -195,6 +287,12 @@
       "He discovered it by chance.",
       "Nothing happens by chance.",
       "By chance, we had the same birthday."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -208,6 +306,15 @@
       "\"Your birthday card came in May!\" \"Better late than never.\"",
       "I finally cleaned my room. Better late than never.",
       "Better late than never! Come in and sit down."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -221,6 +328,12 @@
       "Let's check it again. Better safe than sorry.",
       "Better safe than sorry, so I made two copies.",
       "I know it's only a small boat, but better safe than sorry."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -234,6 +347,12 @@
       "First things first, let's eat!",
       "You can play later. First things first.",
       "First things first, is everyone okay?"
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -250,6 +369,16 @@
       "Sit down, make yourself at home.",
       "The cat came in and made itself at home on my bed.",
       "He made himself at home and opened the fridge!"
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "home",
+      "talking"
     ]
   },
   {
@@ -263,6 +392,11 @@
       "She got rid of her old bike.",
       "Let's get rid of the box.",
       "Did you get rid of the spider?"
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
     ]
   },
   {
@@ -276,6 +410,14 @@
       "We all look forward to Friday.",
       "The kids look forward to the trip.",
       "Are you looking forward to seeing him?"
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -292,6 +434,15 @@
       "She woke up in a good mood.",
       "Why are you in such a good mood?",
       "I'm always in a good mood on Fridays."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -308,6 +459,15 @@
       "She woke up in a bad mood.",
       "Rain puts me in a bad mood.",
       "He can't stay in a bad mood for long."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -321,6 +481,15 @@
       "Is it really September? Time flies.",
       "Time flies so fast in summer.",
       "Grandma always says that time flies."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -334,6 +503,20 @@
       "Once upon a time, there lived a poor boy.",
       "Once upon a time, there were three bears.",
       "Once upon a time, people had no phones."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      },
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "culture",
+      "time"
     ]
   },
   {
@@ -352,6 +535,15 @@
       "Keep in mind that the store closes at six.",
       "Please keep in mind what I told you.",
       "Here's one thing to keep in mind."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -368,6 +560,15 @@
       "I found my passport at the last minute.",
       "Don't pack at the last minute!",
       "The party was canceled at the last minute."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   }
 ]

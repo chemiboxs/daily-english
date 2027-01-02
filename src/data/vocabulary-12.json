@@ -10,6 +10,15 @@
       "I've got grass all over my pants.",
       "The grass was still wet, so we couldn't sit down.",
       "I love the smell of fresh grass."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -23,6 +32,15 @@
       "We jumped into a big pile of leaves.",
       "The caterpillar ate the whole leaf.",
       "There's only one leaf left on the tree."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -36,6 +54,15 @@
       "That plant eats flies!",
       "Don't touch that plant. It's poisonous.",
       "There are plants all over her flat."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -49,6 +76,15 @@
       "I don't like grapes with seeds.",
       "We give the birds seeds in winter.",
       "Water the seeds every day and wait."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -66,6 +102,15 @@
       "We picked mushrooms in the forest all morning.",
       "The path through the forest is shorter.",
       "They live in a little house on the edge of the forest."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -79,6 +124,15 @@
       "You can walk around the whole lake in two hours.",
       "Our dog loves to swim in the lake.",
       "There's a small island in the middle of the lake."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -92,6 +146,15 @@
       "The ball rolled all the way down the hill.",
       "You can see the sea from that hill.",
       "There's a great hill for sledding near our house."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -105,6 +168,15 @@
       "The kids were digging a hole in the sand.",
       "He wrote her name in the sand with a stick.",
       "There was sand in our sandwiches, but we ate them."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -121,6 +193,15 @@
       "The old church is made of stone.",
       "I painted a face on a smooth stone.",
       "The stone was so heavy that two people had to lift it."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -134,6 +215,15 @@
       "The school has a big playing field.",
       "The field is full of yellow flowers.",
       "Farmers work in the fields every day."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -147,6 +237,15 @@
       "My father made a fire, and we cooked sausages on it.",
       "There was a fire in an old building last night.",
       "Firefighters put out the fire in ten minutes."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -160,6 +259,15 @@
       "He threw his hat up in the air.",
       "There's no air in this tire.",
       "Open the window and let some air in."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -173,6 +281,15 @@
       "The Earth moves around the Sun every year.",
       "From space, the Earth looks blue and white.",
       "No other animal on Earth is as big as a blue whale."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -186,6 +303,15 @@
       "You can sometimes see the moon during the day.",
       "The moon is very bright tonight.",
       "We walked home by the light of the moon."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -199,6 +325,15 @@
       "By the time I got my camera, the rainbow was gone.",
       "They say there's gold at the end of the rainbow.",
       "I've never seen a double rainbow before."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -212,6 +347,16 @@
       "My little brother has a toy tent in his bedroom.",
       "Close the tent, or the mosquitoes will get in!",
       "It rained all night, but our tent stayed dry."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "freetime",
+      "travel"
     ]
   },
   {
@@ -225,6 +370,15 @@
       "We always decorate the house for the holidays.",
       "Happy holidays, everyone!",
       "What do you usually eat on this holiday?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -238,6 +392,12 @@
       "Oops! I think you dropped something.",
       "He drops everything!",
       "I was so surprised that I dropped my spoon."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -251,6 +411,16 @@
       "The plane was high above the clouds.",
       "The waves were really high yesterday.",
       "She threw the ball high into the air."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      },
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -264,6 +434,16 @@
       "I got a low mark for my drawing.",
       "The plane flew really low over the beach.",
       "He can sing very low notes."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      },
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -277,6 +457,12 @@
       "We dug a deep hole in the sand.",
       "He has a very deep voice.",
       "Don't go in. It's too deep!"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -294,6 +480,12 @@
       "My brother ate a huge plate of pasta.",
       "It was a huge surprise for everyone.",
       "That dog is huge! Is it friendly?"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -307,6 +499,12 @@
       "She has dark hair and green eyes.",
       "It gets dark at four in winter.",
       "There was no moon, and the night was very dark."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -320,6 +518,12 @@
       "It was a bright, cold morning.",
       "I like bright colors.",
       "The screen is too bright. Turn it down."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -333,6 +537,16 @@
       "The cat got in through the bathroom window.",
       "I'm halfway through the book.",
       "The ball went right through the window!"
+    ],
+    "senses": [
+      {
+        "pos": "preposition",
+        "level": "A2"
+      },
+      {
+        "pos": "preposition",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -346,6 +560,16 @@
       "Don't throw it away!",
       "He ran away when he saw the dog.",
       "Put your toys away, please."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      },
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -359,6 +583,15 @@
       "They sailed across the ocean in a small boat.",
       "Too much plastic ends up in the ocean.",
       "I've never swum in the ocean."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -372,6 +605,16 @@
       "The road goes north to the mountains.",
       "There's a cold wind from the north.",
       "They sailed north for ten days."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "travel",
+      "nature"
     ]
   },
   {
@@ -385,6 +628,16 @@
       "My room faces south, so it's always sunny.",
       "We spent a week in the south of France.",
       "Penguins live in the south, not in the north."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "travel",
+      "nature"
     ]
   },
   {
@@ -398,6 +651,16 @@
       "They traveled west to look for gold.",
       "The west side of the city is quieter.",
       "The rain is coming from the west."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "travel",
+      "nature"
     ]
   },
   {
@@ -411,6 +674,19 @@
       "It's always cold at the pole.",
       "The flag is at the top of the pole.",
       "We need a long pole for the tent."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -424,6 +700,16 @@
       "The hotel is just east of the river.",
       "The river runs from west to east.",
       "The market is in the east of the city."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "travel",
+      "nature"
     ]
   },
   {
@@ -437,6 +723,16 @@
       "You're so funny!",
       "The store was closed, so we came back later.",
       "There were so many bugs!"
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      },
+      {
+        "pos": "conjunction",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -450,6 +746,16 @@
       "I can't move my arm. It really hurts.",
       "My best friend moved away last year.",
       "Help me move this table, please."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -463,6 +769,15 @@
       "The top of the tower disappeared in the fog.",
       "I could hear him, but I couldn't see him in the fog.",
       "The fog will be gone by lunchtime."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   }
 ]

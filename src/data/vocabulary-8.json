@@ -10,6 +10,15 @@
       "This orange is sweet and juicy.",
       "There's only one orange left. Do you want half?",
       "These oranges are full of seeds, but they taste great."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -23,6 +32,15 @@
       "The horse ate the carrot right out of my hand.",
       "My carrot cake was a bit dry, but everyone ate it.",
       "We made the snowman's nose from a carrot."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -36,6 +54,15 @@
       "My grandfather grows potatoes in his garden.",
       "My job was to peel the potatoes, and it took ages.",
       "This potato is too big for the soup, so cut it in half."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -49,6 +76,15 @@
       "I had a cheese and cucumber sandwich for lunch.",
       "We made a salad with tomatoes and cucumbers.",
       "My grandmother grows cucumbers in her garden."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -62,6 +98,15 @@
       "She cut the tomato into small pieces.",
       "The tomatoes from my grandma's garden are the best.",
       "I had cheese and tomato on my sandwich."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -75,6 +120,15 @@
       "Do we have any onions? I need one for the soup.",
       "My dad fried an onion with some mushrooms.",
       "Add one small onion to the soup."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -88,6 +142,15 @@
       "There's one strawberry left. Who wants it?",
       "We picked strawberries in my grandmother's garden.",
       "The birds ate most of our strawberries this year."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -101,6 +164,15 @@
       "She was eating grapes and watching TV.",
       "Have you washed the grapes?",
       "He drank a glass of grape juice."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -114,6 +186,15 @@
       "She cut the lemon in half.",
       "We need one lemon for the cake.",
       "Life gave us lemons, so we made lemonade!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -131,6 +212,15 @@
       "We couldn't choose a name for the puppy.",
       "It's your birthday, so you choose the film.",
       "He was chosen for the school team."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -148,6 +238,12 @@
       "It's cheap, and it's also really good.",
       "My mom is also called Anna.",
       "You can also get there by train."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -161,6 +257,15 @@
       "She put a cherry on top of the ice cream.",
       "The birds ate all our cherries!",
       "I'd like some cherry juice."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -174,6 +279,15 @@
       "I'd like a pineapple juice, please.",
       "SpongeBob lives in a pineapple under the sea.",
       "The pineapple made my tongue hurt."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -187,6 +301,15 @@
       "There's a bowl of fruit on the table.",
       "We made fruit salad for everyone.",
       "This fruit smells really strange."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -200,6 +323,15 @@
       "What vegetables shall we put in the soup?",
       "Carrots are the only vegetable my brother eats.",
       "We need to eat more vegetables."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -213,6 +345,15 @@
       "The dog stole the meat from the table!",
       "We're cooking meat on the barbecue.",
       "I like the potatoes more than the meat."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -226,6 +367,15 @@
       "Wash the rice before you cook it.",
       "We had fish with rice for dinner last night.",
       "My little sister got rice all over the floor."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -242,6 +392,15 @@
       "We made our own pasta in Italy.",
       "There's some cold pasta in the fridge.",
       "What kind of pasta do you like best?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -255,6 +414,15 @@
       "There's a snail in my salad!",
       "Would you like salad with that?",
       "Dad's making a salad, and I'm doing the pasta."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -268,6 +436,15 @@
       "There's one slice of pizza left.",
       "The pizza was cold when it arrived.",
       "We made our own pizza at home."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -281,6 +458,19 @@
       "What's in your sandwich?",
       "A seagull stole my sandwich!",
       "We made sandwiches for the trip."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      },
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -294,6 +484,15 @@
       "You need 200 grams of sugar for this cake.",
       "We're out of sugar. Can you buy some?",
       "No sugar for me, thanks."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -307,6 +506,15 @@
       "The sea is full of salt.",
       "You forgot the salt!",
       "Do you want salt on your popcorn?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -320,6 +528,15 @@
       "Melt the butter and add the sugar.",
       "I like popcorn with butter.",
       "The cat was licking the butter!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -333,6 +550,15 @@
       "Be careful, the honey is really sticky!",
       "Winnie the Pooh got stuck because he ate too much honey.",
       "You can use honey instead of sugar in this recipe."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -346,6 +572,15 @@
       "We made ten jars of strawberry jam.",
       "I had toast and jam for breakfast.",
       "Who put the empty jam jar back?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -363,6 +598,15 @@
       "These cookies are still warm!",
       "There are cookies in the jar. Help yourself.",
       "My grandma makes the best chocolate cookies."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -380,6 +624,15 @@
       "This candy is so sour!",
       "We got lots of candy on Halloween.",
       "Candy is bad for your teeth."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -393,6 +646,15 @@
       "My chocolate melted in the sun.",
       "Would you like milk or dark chocolate?",
       "The baby got chocolate in her hair."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -406,6 +668,15 @@
       "Do you want milk in your coffee?",
       "Don't talk to Dad before his first coffee!",
       "They're having coffee in the garden."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -419,6 +690,15 @@
       "Who baked this cake?",
       "I love baking with my mom.",
       "We baked a pie for our new neighbors."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -432,6 +712,15 @@
       "I'm learning to fry pancakes.",
       "Don't fry it for too long.",
       "We caught a fish and fried it for dinner."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -448,6 +737,15 @@
       "Just add water and mix.",
       "I mixed all the paints together and got brown.",
       "Don't mix the white clothes with the red ones!"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -461,6 +759,15 @@
       "The cake is a bit too sweet for me.",
       "These grapes are much sweeter than the ones we bought yesterday.",
       "What a sweet puppy!"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -478,6 +785,15 @@
       "Your grandma's pies are delicious.",
       "We had a delicious lunch by the sea.",
       "It looks strange, but it's delicious."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -491,6 +807,15 @@
       "These eggs are fresh from the farm.",
       "Put some fresh water in the dog's bowl.",
       "Do you have any fresh fish today?"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -504,6 +829,15 @@
       "The recipe says to add two eggs.",
       "I found an easy recipe for pancakes.",
       "Do you have a recipe without nuts?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -517,6 +851,19 @@
       "The menu was only in French!",
       "Click on the menu in the top corner.",
       "There's nothing on the menu that I like."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      },
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -530,6 +877,15 @@
       "We don't have enough chairs.",
       "That's enough! Stop fighting!",
       "The water isn't warm enough for me."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -546,6 +902,15 @@
       "I don't eat much meat.",
       "There's too much salt in this.",
       "It's much warmer today."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -559,6 +924,15 @@
       "Very few people know about this beach.",
       "We stayed there for a few days.",
       "He invited a few friends to his house."
+    ],
+    "senses": [
+      {
+        "pos": "determiner",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -572,6 +946,15 @@
       "Next time, use less salt.",
       "There was less traffic than usual.",
       "I have less homework than my brother."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -585,6 +968,16 @@
       "My cousin works in a restaurant kitchen.",
       "We always go to the same restaurant.",
       "Is there a good restaurant near the hotel?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food",
+      "city"
     ]
   },
   {
@@ -601,6 +994,16 @@
       "My brother is working as a waiter this summer.",
       "We gave the waiter a tip.",
       "Excuse me, are you our waiter?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food",
+      "work"
     ]
   },
   {
@@ -614,6 +1017,15 @@
       "She enjoys being on her own.",
       "Enjoy your vacation!",
       "I don't enjoy getting up early."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -627,6 +1039,15 @@
       "Who cut a hole in my jeans?",
       "Dad is cutting the grass.",
       "These scissors don't cut very well."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -640,6 +1061,20 @@
       "Let's try something different today.",
       "It's the same shirt, but in a different color.",
       "Things were different when my grandma was young."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      },
+      {
+        "pos": "adjective",
+        "level": "A1"
+      },
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -653,6 +1088,12 @@
       "We were born on the same day.",
       "I'll have the same, please.",
       "It's not the same without you."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -666,6 +1107,15 @@
       "What's in this pie?",
       "We made a pie with cherries from our tree.",
       "Nobody makes a pie like my grandma."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -679,6 +1129,15 @@
       "Do you want syrup on your pancakes?",
       "We always have pancakes on Sundays.",
       "The dog got the last pancake."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   }
 ]

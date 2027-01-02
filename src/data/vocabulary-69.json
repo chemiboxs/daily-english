@@ -10,6 +10,19 @@
       "I don't mind the noise.",
       "I can't read your mind.",
       "Would you mind closing the door?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -23,6 +36,16 @@
       "It's a personal matter.",
       "Your health matters more than money.",
       "It doesn't matter if we're a little late."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -36,6 +59,15 @@
       "What do you suppose she wants?",
       "I suppose we could take the bus.",
       "\"Is it far?\" \"I suppose so.\""
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -49,6 +81,12 @@
       "They seem to know each other.",
       "The test seemed easy at first.",
       "It seems that nobody is home."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -62,6 +100,15 @@
       "In fact, I've never been there.",
       "Check your facts before you write.",
       "He told us some fun facts about space."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -75,6 +122,19 @@
       "In most cases, it's nothing serious.",
       "It was a difficult case for the detective.",
       "In this case, you need a doctor."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -88,6 +148,16 @@
       "Does this sentence make sense to you?",
       "There's no sense in waiting any longer.",
       "She has a good sense of direction."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -101,6 +171,19 @@
       "To my surprise, he said yes.",
       "We're planning a surprise party for Jack.",
       "Her visit was a complete surprise."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -114,6 +197,12 @@
       "He wasn't paying attention in class.",
       "She loves being the center of attention.",
       "Thank you for your attention."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -127,6 +216,19 @@
       "My biggest fear is flying.",
       "The dog showed no fear.",
       "She couldn't hide her fear."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -140,6 +242,16 @@
       "It's clear that he doesn't want to go.",
       "The sky is clear tonight.",
       "He gave me a clear answer."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      },
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -153,6 +265,15 @@
       "It's only fair to share the work.",
       "I think that's a fair price.",
       "Be fair. He did his best."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -166,6 +287,12 @@
       "He looks awful. Is he sick?",
       "The hotel was awful.",
       "We had awful weather on our trip."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -182,6 +309,12 @@
       "He doesn't play tennis anymore.",
       "We don't talk anymore.",
       "It doesn't hurt anymore."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -195,6 +328,12 @@
       "I'd rather have tea than coffee.",
       "He'd rather read than watch TV.",
       "She'd rather not talk about it."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -208,6 +347,12 @@
       "She lives somewhere near the station.",
       "Can we talk somewhere quiet?",
       "I read about it somewhere."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -221,6 +366,20 @@
       "Is there a bank anywhere near here?",
       "I'd know that voice anywhere.",
       "I'm not going anywhere."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      },
+      {
+        "pos": "adverb",
+        "level": "A2"
+      },
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -234,6 +393,15 @@
       "Take two steps forward, please.",
       "I can't go forward or back.",
       "He ran forward and caught the ball."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -247,6 +415,12 @@
       "Wow, I didn't know that.",
       "\"I got the job!\" \"Wow, congratulations!\"",
       "Wow, what a view!"
+    ],
+    "senses": [
+      {
+        "pos": "interjection",
+        "level": "A2"
+      }
     ]
   }
 ]

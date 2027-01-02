@@ -13,6 +13,15 @@
       "The city is very noisy, but there's always something to do.",
       "What's the best way to get into the city from here?",
       "My cousins live in the city, and we live in the country."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "city"
     ]
   },
   {
@@ -26,6 +35,15 @@
       "There's a new bakery on our street.",
       "Which street do you live on?",
       "Don't play on the street. It's dangerous."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "city"
     ]
   },
   {
@@ -39,6 +57,15 @@
       "The park closes when it gets dark.",
       "You can rent a boat on the lake in the park.",
       "We had a picnic in the park until it started to rain."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "city"
     ]
   },
   {
@@ -55,6 +82,16 @@
       "My mom works in a shoe shop.",
       "There's only one shop in our village.",
       "We went into every shop, but we couldn't find the right size."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "money",
+      "city"
     ]
   },
   {
@@ -68,6 +105,16 @@
       "I was born in this hospital.",
       "They took him to the hospital, but he's fine now.",
       "She was in the hospital for a week."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "health",
+      "city"
     ]
   },
   {
@@ -81,6 +128,16 @@
       "You can't eat in the library.",
       "I got this book from the library.",
       "Shh! We're in a library."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "culture",
+      "city"
     ]
   },
   {
@@ -94,6 +151,16 @@
       "There's a chocolate museum in this town!",
       "How much does it cost to get into the museum?",
       "The museum closes at five, so let's hurry."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "culture",
+      "city"
     ]
   },
   {
@@ -107,6 +174,16 @@
       "I feel sorry for the animals in the zoo.",
       "My grandpa took us to the zoo.",
       "Look, there's a baby giraffe at the zoo!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature",
+      "city"
     ]
   },
   {
@@ -123,6 +200,16 @@
       "It was so dark in the cinema that I couldn't find my seat.",
       "I always get popcorn at the cinema.",
       "I left my jacket in the cinema."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "culture",
+      "city"
     ]
   },
   {
@@ -136,6 +223,15 @@
       "Is breakfast free at this hotel?",
       "I left my phone charger at the hotel.",
       "We arrived at the hotel late."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -149,6 +245,15 @@
       "The train was just leaving the station.",
       "The station was so big that we got lost.",
       "There's a clock at the station."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -162,6 +267,15 @@
       "We spent the whole night at the airport because of the snow.",
       "The airport is an hour away from our house.",
       "How do we get from the airport to the hotel?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -175,6 +289,16 @@
       "There's a Christmas market in the main square.",
       "Everything is cheaper at the market.",
       "We sell our apples at the market."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "money",
+      "city"
     ]
   },
   {
@@ -188,6 +312,16 @@
       "There's a bank next to the post office.",
       "Somebody robbed the bank last night!",
       "My aunt works in a bank."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "money",
+      "city"
     ]
   },
   {
@@ -201,6 +335,15 @@
       "We sang songs on the bus all the way home.",
       "Which bus goes to the city center?",
       "I got off the bus at the wrong stop."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -214,6 +357,15 @@
       "I always feel sick when I read in the car.",
       "Put your seat belt on before the car starts.",
       "We washed the car, and then it rained."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -227,6 +379,15 @@
       "We played cards on the train to make the time go faster.",
       "I left my hat on the train.",
       "The train stopped, and all the lights went out."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -246,6 +407,15 @@
       "My little brother slept the whole time we were on the plane.",
       "They make us turn off our phones on the plane.",
       "My ears always hurt when the plane goes down."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -262,6 +432,16 @@
       "My brother taught me to ride a bicycle.",
       "Someone stole her bicycle outside the supermarket.",
       "I go everywhere by bicycle in the summer."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "travel",
+      "freetime"
     ]
   },
   {
@@ -278,6 +458,15 @@
       "My little brother got a toy truck for his birthday.",
       "We rented a truck to move house.",
       "There was a slow truck in front of us."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -294,6 +483,15 @@
       "There's a cinema and a pool on the ship.",
       "I got sick on the ship because of the waves.",
       "We waved until the ship disappeared."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -311,6 +509,16 @@
       "My eyes are closed in every photo.",
       "Please send me the photos from the party.",
       "There's a photo of my family next to my bed."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "culture",
+      "freetime"
     ]
   },
   {
@@ -331,6 +539,16 @@
       "The subway was so full that I couldn't move.",
       "A man was playing the violin in the subway.",
       "The subway stops running at midnight."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "travel",
+      "city"
     ]
   },
   {
@@ -344,6 +562,16 @@
       "Is this the road to the beach?",
       "We were on the road all day.",
       "Our house is just across the road."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "travel",
+      "city"
     ]
   },
   {
@@ -357,6 +585,16 @@
       "The old bridge is made of stone.",
       "A troll lives under the bridge in that story.",
       "You can see the whole city from the bridge."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "city",
+      "travel"
     ]
   },
   {
@@ -370,6 +608,15 @@
       "We couldn't get tickets for the show.",
       "Do you need a ticket for the dog?",
       "Keep your ticket until the end of the trip."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -383,6 +630,16 @@
       "Don't talk to the driver while the bus is moving.",
       "The driver didn't see the red light.",
       "I want to be a racing driver."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "travel",
+      "work"
     ]
   },
   {
@@ -396,6 +653,15 @@
       "We rode the big roller coaster three times!",
       "You have to be tall enough to ride this one.",
       "It was a long ride home."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -409,6 +675,15 @@
       "Have you met my cousin?",
       "We met a famous actor at the airport!",
       "Where shall we meet?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -422,6 +697,19 @@
       "She left without saying goodbye.",
       "Leave the door open, please.",
       "The train leaves in two minutes."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -435,6 +723,15 @@
       "Text me when you arrive.",
       "The train arrived ten minutes early.",
       "The police arrived in five minutes."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -448,6 +745,15 @@
       "I don't want to live far from my family.",
       "The airport is quite far from the city center.",
       "It's too far to walk."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -461,6 +767,19 @@
       "Come straight home after school.",
       "Is this picture straight?",
       "He walked straight past me!"
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      },
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -474,6 +793,12 @@
       "Let's walk around the park.",
       "There were kids running around everywhere.",
       "The moon travels around the Earth."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -487,6 +812,12 @@
       "They built a bridge across the river.",
       "A spider ran across the floor!",
       "My best friend lives across from me."
+    ],
+    "senses": [
+      {
+        "pos": "preposition",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -500,6 +831,16 @@
       "She put a blanket over the baby.",
       "I can't see over the wall.",
       "The ball went over the fence again!"
+    ],
+    "senses": [
+      {
+        "pos": "preposition",
+        "level": "A1"
+      },
+      {
+        "pos": "preposition",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -513,6 +854,12 @@
       "When are you coming back?",
       "It started raining, so we went back.",
       "Put it back where you found it."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -526,6 +873,15 @@
       "Are you busy? I need your help.",
       "Mom was busy, so I made my own dinner.",
       "We've had a really busy week."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -542,6 +898,15 @@
       "Do you have anything less expensive?",
       "That was the most expensive ice cream ever!",
       "It looks expensive, but it only cost ten euros."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -555,6 +920,15 @@
       "These sneakers weren't cheap!",
       "We found some cheap tickets to Rome.",
       "Tickets are cheaper for children."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -568,6 +942,15 @@
       "I'm saving my money for a new bike.",
       "How much money have you got? We could buy an ice cream.",
       "I don't have enough money for the cinema."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -581,6 +964,15 @@
       "Dad paid for everyone's ice cream.",
       "We forgot to pay!",
       "You don't have to pay to go in."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -594,6 +986,15 @@
       "Did you save the file?",
       "We walk to school to save money.",
       "Turn off the light to save energy."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -607,6 +1008,15 @@
       "We found an old treasure map in a book.",
       "There's a map of the zoo at the entrance.",
       "Can you show me Italy on the map?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -620,6 +1030,19 @@
       "Is there another way to do it?",
       "I dropped my keys on the way home.",
       "You're going the wrong way!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      },
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -637,6 +1060,15 @@
       "We returned home late on Sunday night.",
       "The swallows return every spring.",
       "The shoes were too small, so I returned them."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -650,6 +1082,16 @@
       "Which of these bags is yours?",
       "I can't remember which house it is.",
       "Which team are you on?"
+    ],
+    "senses": [
+      {
+        "pos": "determiner",
+        "level": "A1"
+      },
+      {
+        "pos": "determiner",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -663,6 +1105,12 @@
       "I don't know why she's upset.",
       "Why don't we order a pizza?",
       "Why not? It'll be fun!"
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -676,6 +1124,16 @@
       "What are you talking about?",
       "It's about ten minutes from here.",
       "Tell me about your trip!"
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      },
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -689,6 +1147,19 @@
       "The shop is open until eight.",
       "Don't open it until your birthday!",
       "She laughed until she cried."
+    ],
+    "senses": [
+      {
+        "pos": "preposition",
+        "level": "A1"
+      },
+      {
+        "pos": "conjunction",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   }
 ]

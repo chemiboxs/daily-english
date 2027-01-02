@@ -10,6 +10,15 @@
       "She left her country when she was a child.",
       "People drive on the left in some countries.",
       "It's a small country, but it has a lot of mountains."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -23,6 +32,16 @@
       "Most of Europe was covered in snow.",
       "They won every match in Europe.",
       "She's never been outside Europe."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -36,6 +55,16 @@
       "I miss Ukraine when I'm away.",
       "Ukraine won the match!",
       "My cousins are coming to Ukraine this summer."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -49,6 +78,16 @@
       "We drank tea every day in England!",
       "I'm going to a summer camp in England.",
       "My friend has family in England."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -62,6 +101,16 @@
       "The best pizza I ever had was in Italy.",
       "It's still warm in Italy in October.",
       "My aunt married a man from Italy."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -75,6 +124,16 @@
       "My pen pal lives in France.",
       "We drove through France to get to Spain.",
       "France won the World Cup in 2018."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -88,6 +147,16 @@
       "They have great Christmas markets in Germany.",
       "I bought this toy train in Germany.",
       "My German is getting better because we live in Germany."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -101,6 +170,16 @@
       "I'd love to see the cherry trees in Japan.",
       "Karate comes from Japan.",
       "People take off their shoes at home in Japan."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -114,6 +193,16 @@
       "I tried to speak Spanish in Spain.",
       "It was forty degrees in Spain!",
       "Flamenco dancing comes from Spain."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -127,6 +216,15 @@
       "My friend and I made up our own secret language.",
       "English isn't my first language, so please speak slowly.",
       "Is Chinese a difficult language to learn?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -140,6 +238,19 @@
       "There's a small shop in the center of the village.",
       "She grew up in a tiny village.",
       "The village is hidden in the mountains."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "city"
     ]
   },
   {
@@ -153,6 +264,16 @@
       "My grandma goes to church on Sundays.",
       "Turn left after the church.",
       "It was cold and quiet inside the church."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "city",
+      "society"
     ]
   },
   {
@@ -166,6 +287,16 @@
       "The princess ran away from the palace.",
       "There were soldiers outside the palace.",
       "I'd get lost in a palace like that!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "city",
+      "culture"
     ]
   },
   {
@@ -179,6 +310,16 @@
       "The castle has a hundred rooms and one bathroom.",
       "You can walk around the castle walls.",
       "The princess escaped from the castle at night."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "city",
+      "culture"
     ]
   },
   {
@@ -198,6 +339,15 @@
       "My parents met at university.",
       "Which university did you go to?",
       "The university is just across the river."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -211,6 +361,15 @@
       "The office is on the top floor.",
       "There was nobody in the office.",
       "The office is closed on Sundays."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -228,6 +387,20 @@
       "Our neighbors are on vacation, so we're feeding their cat.",
       "It rained for our whole vacation.",
       "Mom needs a vacation!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "freetime",
+      "travel"
     ]
   },
   {
@@ -241,6 +414,19 @@
       "I slept for the whole flight.",
       "We arrived at the airport two hours before our flight.",
       "Which gate is our flight?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -254,6 +440,15 @@
       "A tourist dropped his camera in the river.",
       "Not many tourists come here in winter.",
       "The market is mostly for tourists."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -267,6 +462,15 @@
       "The passengers got off at the last stop.",
       "We're still waiting for two more passengers.",
       "A passenger helped me with my suitcase."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -280,6 +484,16 @@
       "Getting lost was part of the adventure.",
       "He told us about his adventures in Africa.",
       "Let's go on an adventure this weekend!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "travel",
+      "freetime"
     ]
   },
   {
@@ -293,6 +507,15 @@
       "My little brother keeps his treasures in a shoebox.",
       "Let's play a treasure hunt!",
       "The dragon was guarding the treasure."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -306,6 +529,15 @@
       "A lot of desert animals only come out at night.",
       "The Sahara is the biggest hot desert in the world.",
       "How do plants live in the desert?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -319,6 +551,15 @@
       "You can hear monkeys all over the jungle.",
       "They walked through the jungle for three days.",
       "There's an old city hidden in the jungle."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -332,6 +573,15 @@
       "The sun is millions of kilometers away.",
       "You're one in a million!",
       "A million years ago, there were no people here."
+    ],
+    "senses": [
+      {
+        "pos": "number",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -345,6 +595,16 @@
       "The path was too muddy for our bikes.",
       "They followed a narrow path through the trees.",
       "Is this the right path?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature",
+      "travel"
     ]
   },
   {
@@ -361,6 +621,15 @@
       "We found a crab under a rock.",
       "Be careful, the rocks are slippery!",
       "That rock looks like a sleeping bear."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -374,6 +643,12 @@
       "Enter your password here.",
       "They entered the castle at night.",
       "I'm going to enter the drawing competition."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -387,6 +662,23 @@
       "Wait for the green light before you cross.",
       "X marks the spot with a big red cross.",
       "A black cat crossed our path."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -404,6 +696,15 @@
       "I've got a thousand things to do today.",
       "This puzzle has a thousand pieces.",
       "It costs over two thousand euros."
+    ],
+    "senses": [
+      {
+        "pos": "number",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -417,6 +718,12 @@
       "The new library looks really modern.",
       "My grandma doesn't like modern music.",
       "It's an old castle with a modern kitchen!"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -433,6 +740,12 @@
       "It feels strange to be back at school.",
       "This milk tastes strange.",
       "It's strange that he hasn't called."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -446,6 +759,12 @@
       "She made a special cake for the party.",
       "What's so special about this place?",
       "He keeps his special coins in a box."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -459,6 +778,15 @@
       "The next bus is in five minutes.",
       "Can you wait a minute? I forgot my phone.",
       "He was here a minute ago."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -472,6 +800,15 @@
       "The flight was three hours late.",
       "I slept for eleven hours last night!",
       "You've been on your phone for hours."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -488,6 +825,15 @@
       "The sun is really strong at noon, so stay in the shade.",
       "We have to leave the hotel by noon.",
       "My brother slept until noon today."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -501,6 +847,15 @@
       "The last train leaves at midnight.",
       "I heard a strange noise just after midnight.",
       "At midnight everyone went outside to watch the fireworks."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -514,6 +869,15 @@
       "The dog was sitting in the corner and looked guilty.",
       "I'll meet you on the corner at five.",
       "Write the date in the top corner of the page."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "city"
     ]
   },
   {
@@ -530,6 +894,20 @@
       "You can have two cookies each.",
       "Each room is a different color.",
       "Write one word on each card."
+    ],
+    "senses": [
+      {
+        "pos": "determiner",
+        "level": "A2"
+      },
+      {
+        "pos": "determiner",
+        "level": "A2"
+      },
+      {
+        "pos": "determiner",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -543,6 +921,15 @@
       "You're our guest, so sit down!",
       "All the guests brought presents.",
       "Our guests stayed until midnight."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -556,6 +943,12 @@
       "A mouse ran along the wall.",
       "We rode our bikes along the lake.",
       "There are little shops all along the street."
+    ],
+    "senses": [
+      {
+        "pos": "preposition",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -572,6 +965,16 @@
       "This traffic light is taking forever!",
       "The traffic light isn't working, so be careful.",
       "He didn't stop at the traffic light."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "city",
+      "travel"
     ]
   },
   {
@@ -585,6 +988,16 @@
       "They're building a new stadium.",
       "How many people can fit in this stadium?",
       "Everyone in the stadium stood up."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "freetime",
+      "city"
     ]
   },
   {
@@ -598,6 +1011,16 @@
       "He goes everywhere by bike.",
       "There are toys everywhere in this room!",
       "You can't be everywhere at once."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      },
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -611,6 +1034,16 @@
       "Everyone clapped when the pilot landed the plane.",
       "Is that the pilot over there in the uniform?",
       "You need good eyes to be a pilot."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "travel",
+      "work"
     ]
   }
 ]

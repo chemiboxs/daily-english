@@ -10,6 +10,16 @@
       "Our house has three bedrooms and a small garden.",
       "My grandparents live in an old house in the village.",
       "The house was so quiet that I could hear the clock."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home",
+      "city"
     ]
   },
   {
@@ -23,6 +33,15 @@
       "My sister and I share a room, so we argue a lot.",
       "Our hotel room has a big window and two beds.",
       "Please turn off the light when you leave the room."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -36,6 +55,15 @@
       "There's someone at the door. Can you see who it is?",
       "I forgot my key, and the door was locked.",
       "Can you hold the door for me? My hands are full."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -49,6 +77,15 @@
       "I like sitting by the window on the train.",
       "Close the window before it starts raining.",
       "I looked out of the window and saw snow!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -62,6 +99,15 @@
       "Take your elbows off the table, please!",
       "We moved the table outside and had lunch in the garden.",
       "I left my keys on the table, but they aren't there now."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -75,6 +121,15 @@
       "There weren't enough chairs, so some of us stood.",
       "This chair isn't very comfortable. Can we swap?",
       "He left his coat on the back of the chair."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -88,6 +143,15 @@
       "I make my bed every morning before school.",
       "It's time for bed. Turn off the computer, please.",
       "My sister sleeps in the top bed, and I sleep below her."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -101,6 +165,15 @@
       "We slept on the floor because there weren't enough beds.",
       "I dropped my toast on the floor, and the dog ate it.",
       "We live on the third floor, but there's no lift."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -114,6 +187,15 @@
       "What did you learn at school today?",
       "There's no school on Saturday and Sunday.",
       "I left my lunch at school, and now I'm really hungry."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -127,6 +209,16 @@
       "I asked my teacher for help because I didn't understand the homework.",
       "My favorite teacher always makes us laugh in math.",
       "Our teacher was ill, so we had a different one today."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "study",
+      "work"
     ]
   },
   {
@@ -140,6 +232,16 @@
       "The book was so exciting that I read it in two days.",
       "I'm reading a very interesting book about animals.",
       "I forgot my book, so I had to share with my friend."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "culture",
+      "study"
     ]
   },
   {
@@ -153,6 +255,15 @@
       "I've lost my favorite pen. Have you seen it anywhere?",
       "He was chewing his pen while he was thinking.",
       "Whose pen is this? I found it under the table."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -166,6 +277,15 @@
       "He always has a pencil behind his ear.",
       "This pencil is too short to write with.",
       "I need a sharp pencil to draw the small details."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -179,6 +299,15 @@
       "We made a little boat out of paper.",
       "There's no more paper in the printer.",
       "Paper is made from wood."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -195,6 +324,16 @@
       "My water bottle opened, and now everything in my backpack is wet.",
       "He threw his backpack on the floor and lay down.",
       "Have you got room in your backpack for my sweater?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "study",
+      "travel"
     ]
   },
   {
@@ -211,6 +350,19 @@
       "The students were talking so loudly that nobody heard the teacher.",
       "My brother is a student at a university in Kyiv.",
       "Is there a cheaper ticket for students?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      },
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -224,6 +376,12 @@
       "She has a beautiful voice and likes singing.",
       "We have English three times a week.",
       "I have an idea! Let's make a cake."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -237,6 +395,12 @@
       "I don't want to go to bed yet!",
       "I wanted to help, but I made it worse.",
       "What do you want for your birthday?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -250,6 +414,12 @@
       "I can hear music. Where's it coming from?",
       "We can go by bus or we can walk.",
       "Can you teach me that trick?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -263,6 +433,16 @@
       "My dad used to read to me every night.",
       "She could already read when she was four.",
       "I like to read in bed before I go to sleep."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "culture",
+      "study"
     ]
   },
   {
@@ -276,6 +456,15 @@
       "I still write to my friend who moved to Canada.",
       "Can you write this word on the board?",
       "My little brother is learning to write."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -292,6 +481,16 @@
       "First, draw a big circle in the middle of the page.",
       "He drew a map to show us the way.",
       "I can't draw people, but I'm good at animals."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "culture",
+      "freetime"
     ]
   },
   {
@@ -305,6 +504,12 @@
       "I couldn't wait, so I opened my present early.",
       "Someone left the fridge open all night.",
       "What time does the shop open?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -321,6 +526,12 @@
       "Please close your book after reading.",
       "Who forgot to close the gate?",
       "Close the door! The cat will get out."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -334,6 +545,12 @@
       "Sit down. You're making me nervous.",
       "We were sitting in the dark, telling stories.",
       "There was nowhere to sit, so we stood."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -347,6 +564,12 @@
       "Everyone stood up and started clapping.",
       "He was standing in the rain without a coat.",
       "Don't stand so close to the edge."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -360,6 +583,12 @@
       "Listen! Can you hear the birds?",
       "You should listen to your parents.",
       "We listen to English songs in class."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -373,6 +602,12 @@
       "My parents bought a new car last week.",
       "I learn five new words every day.",
       "Is that a new dress? It looks lovely."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -386,6 +621,15 @@
       "This old book belonged to my grandmother.",
       "I gave my old toys to my little cousin.",
       "These shoes are too old, so I need new ones."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -399,6 +643,15 @@
       "Try to keep your new shoes clean, at least for one day!",
       "The water in this lake is very clean.",
       "Mom put clean plates on the table."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -412,6 +665,15 @@
       "The dog was dirty after it played in the mud.",
       "There are a lot of dirty plates in the sink.",
       "Don't sit on that bench because it's dirty."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -425,6 +687,16 @@
       "There's only one cinema in our town.",
       "The answer is in the book on page ten.",
       "Who's that in the photo with you?"
+    ],
+    "senses": [
+      {
+        "pos": "preposition",
+        "level": "A1"
+      },
+      {
+        "pos": "preposition",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -438,6 +710,12 @@
       "Don't put your feet on the table.",
       "There's a big map on the wall in our classroom.",
       "I left my lunch on the bus."
+    ],
+    "senses": [
+      {
+        "pos": "preposition",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -451,6 +729,12 @@
       "Here you are!",
       "It's so nice here. I don't want to leave.",
       "Are we there yet? Yes, we're here!"
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -464,6 +748,12 @@
       "Just put it down there, please.",
       "We'll be there in five minutes.",
       "Who's there?"
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -477,6 +767,12 @@
       "What time does the museum close?",
       "I don't know what to say.",
       "What's that smell?"
+    ],
+    "senses": [
+      {
+        "pos": "pronoun",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -490,6 +786,12 @@
       "I know who did it!",
       "Who are you talking to?",
       "Who left the lights on?"
+    ],
+    "senses": [
+      {
+        "pos": "pronoun",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -503,6 +805,12 @@
       "I don't know where he is.",
       "Where does it hurt?",
       "Where shall we sit?"
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -516,6 +824,15 @@
       "The baby is holding a soft toy in her hand.",
       "The dog has broken its new toy already.",
       "I bought this toy with my own money."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -529,6 +846,15 @@
       "The dog won't give the ball back.",
       "He kicked the ball so hard that it broke a window.",
       "The ball hit the post. We were so close!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -542,6 +868,15 @@
       "My little brother always cheats at games.",
       "Let's play a different game. This one's boring.",
       "Did you see the game last night?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -561,6 +896,19 @@
       "My friend and I walk to school together.",
       "She invited her best friend to the party.",
       "It's hard to find a good friend, so be nice to yours."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      },
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -574,6 +922,12 @@
       "Do you want the brown bread or the white bread?",
       "A big brown dog ran up to us in the park.",
       "She has brown eyes, just like her dad."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -587,6 +941,12 @@
       "I washed my socks, and now they're pink!",
       "There are pink flamingos in that lake.",
       "I don't really like pink."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -603,6 +963,12 @@
       "A gray cat was sitting on our car.",
       "The sea looked cold and gray.",
       "Everything looks gray in November."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -616,6 +982,12 @@
       "She painted her nails purple.",
       "I'll take the purple one, please.",
       "The purple grapes taste sweeter than the green ones."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -637,6 +1009,16 @@
       "She was on the phone with her friend for an hour.",
       "I dropped my phone, and now the screen is broken.",
       "We aren't allowed to use our phones in class."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "technology",
+      "talking"
     ]
   },
   {
@@ -650,6 +1032,12 @@
       "Are you coming with us or staying at home?",
       "Hurry up, or we'll miss the bus.",
       "We can go to the park or watch a film."
+    ],
+    "senses": [
+      {
+        "pos": "conjunction",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -663,6 +1051,12 @@
       "I want to go out, but it's raining.",
       "She looked for her keys but couldn't find them.",
       "The bag is old, but I still like it."
+    ],
+    "senses": [
+      {
+        "pos": "conjunction",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -676,6 +1070,12 @@
       "Who's the girl with the long hair?",
       "Can I play with you?",
       "What's wrong with your phone?"
+    ],
+    "senses": [
+      {
+        "pos": "preposition",
+        "level": "A1"
+      }
     ]
   }
 ]

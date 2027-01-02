@@ -10,6 +10,15 @@
       "We decorated our classroom for the holidays.",
       "It's so hot in this classroom that I can't think.",
       "I left my jacket in the classroom."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -23,6 +32,15 @@
       "I'm taking driving lessons next year.",
       "The lesson felt so long today.",
       "My piano lesson is at four."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -40,6 +58,15 @@
       "The teacher wrote my name on the board.",
       "Who drew that on the board?",
       "It's my turn to clean the board."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -53,6 +80,19 @@
       "Which subjects do you have on Monday?",
       "We're starting a new subject this year.",
       "Can we change the subject, please?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      },
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -66,6 +106,15 @@
       "I can't come out until I finish my homework.",
       "What was the homework for today?",
       "I forgot my homework at home again."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -82,6 +131,15 @@
       "I left my notebook at home, so I wrote on some paper.",
       "She opened her notebook and started writing.",
       "Can I look at your notebook? I missed the lesson."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -95,6 +153,15 @@
       "This ruler is only fifteen centimeters long.",
       "He measured the paper with a ruler.",
       "You'll need a pencil and a ruler for the test."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -111,6 +178,15 @@
       "He threw an eraser at me during the lesson.",
       "You don't need an eraser if you write in pen.",
       "I have an eraser that smells like strawberries."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -130,6 +206,15 @@
       "Can you help me with my math homework? I'm stuck.",
       "My brother is really good at math, so I always ask him.",
       "I left my math book at my friend's house."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -143,6 +228,20 @@
       "Our science teacher once set his sleeve on fire!",
       "She wants to study science at university.",
       "I need to do some reading for science."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      },
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "study",
+      "technology"
     ]
   },
   {
@@ -156,6 +255,19 @@
       "I studied for the test all weekend.",
       "There are twenty questions on the test.",
       "Our teacher forgot about the test!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      },
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -169,6 +281,16 @@
       "I can't think of the right word.",
       "He didn't say a word all evening.",
       "This word is hard to say."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "talking",
+      "study"
     ]
   },
   {
@@ -182,6 +304,19 @@
       "Please write your name in capital letters.",
       "What letter does your name start with?",
       "We wrote a letter to Santa."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      },
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -195,6 +330,16 @@
       "Turn the page. I've finished.",
       "This book has over 500 pages!",
       "I fell asleep after two pages."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "culture",
+      "study"
     ]
   },
   {
@@ -208,6 +353,16 @@
       "My little sister asks questions all day long.",
       "The last question on the test was the hardest.",
       "Does anyone have any questions before we start?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "talking",
+      "study"
     ]
   },
   {
@@ -221,6 +376,16 @@
       "It's a long story. I'll tell you later.",
       "I've heard this story a hundred times.",
       "We had to write a story about a dragon."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "culture",
+      "talking"
     ]
   },
   {
@@ -234,6 +399,16 @@
       "Mom met an old classmate in the street.",
       "All my classmates came to my party.",
       "I borrowed a pen from a classmate."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "study",
+      "family"
     ]
   },
   {
@@ -247,6 +422,15 @@
       "You can learn a lot from your mistakes.",
       "I learned this song by heart.",
       "It's never too late to learn!"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -260,6 +444,15 @@
       "I don't remember saying that!",
       "He never remembers where he puts his glasses.",
       "Remember that day when we got lost?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -273,6 +466,12 @@
       "I always forget his name.",
       "Sorry, I completely forgot.",
       "I'll never forget that day."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -286,6 +485,15 @@
       "I don't understand why he's so upset.",
       "Now I understand why you were so angry!",
       "Nobody understands my jokes."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -299,6 +507,15 @@
       "I told you it was hot!",
       "Can you tell me the way to the station?",
       "She tells her best friend everything."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -312,6 +529,16 @@
       "We counted the stairs, and there were 97.",
       "That one doesn't count!",
       "I'm counting the days until summer."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time",
+      "study"
     ]
   },
   {
@@ -328,6 +555,19 @@
       "The first level is easy, but then it gets really hard.",
       "Finding their house was easy because it's bright green.",
       "It's easy to say, but hard to do."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      },
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -344,6 +584,15 @@
       "Which question was the most difficult?",
       "My little brother can be really difficult.",
       "It's not as difficult as it looks."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -357,6 +606,15 @@
       "Sundays are boring when it rains.",
       "The lesson wasn't boring because we played games.",
       "I don't think history is boring at all."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -370,6 +628,16 @@
       "Did you have fun at the zoo?",
       "The trip was fun until it started raining.",
       "Swimming in the rain is fun!"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "feelings",
+      "freetime"
     ]
   },
   {
@@ -386,6 +654,15 @@
       "Please correct me if I'm wrong.",
       "Only one person got the correct answer.",
       "You were correct about the weather."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -402,6 +679,15 @@
       "Sorry, you have the wrong number.",
       "There's something wrong with my bike.",
       "I put my T-shirt on the wrong way."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -418,6 +704,16 @@
       "If you're so smart, what's the answer?",
       "She's the smartest person I know.",
       "You have to be smart to win this game."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "people",
+      "study"
     ]
   },
   {
@@ -431,6 +727,15 @@
       "We had a lazy Sunday at home.",
       "He's smart, but he's a bit lazy.",
       "It was too hot, and everybody felt lazy."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -444,6 +749,15 @@
       "We all make mistakes.",
       "I only made one mistake in the test!",
       "It was a big mistake to come here."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -460,6 +774,15 @@
       "That's the best idea I've heard all day.",
       "We've run out of ideas.",
       "Your idea sounds better than mine."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -473,6 +796,15 @@
       "I'll never forget my first day at school.",
       "Who wants to go first?",
       "First, wash your hands. Then we can eat."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -486,6 +818,15 @@
       "I always wake up on the second alarm.",
       "The second movie isn't as good as the first.",
       "Monday is the second day of the week in the USA."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -499,6 +840,15 @@
       "Take the third street on the left.",
       "This is his third bike this year.",
       "Our apartment is on the third floor."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -512,6 +862,15 @@
       "I was the last person in line.",
       "That was my last piece of cake.",
       "We got the last two tickets!"
+    ],
+    "senses": [
+      {
+        "pos": "determiner",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -525,6 +884,15 @@
       "The next bus is in twenty minutes.",
       "What happened next?",
       "The boy next to me was asleep."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -538,6 +906,15 @@
       "I was playing a computer game when the lights went out.",
       "There's something wrong with my computer. It won't turn on.",
       "Did you turn off the computer?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -551,6 +928,15 @@
       "We watched the film on my sister's laptop.",
       "My laptop battery is nearly dead. Where's the charger?",
       "My new laptop is really light, so I take it everywhere."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -564,6 +950,15 @@
       "Don't believe everything you read on the internet.",
       "How did people live without the internet?",
       "We bought the tickets on the internet."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -577,6 +972,12 @@
       "Be careful! You almost hit that tree.",
       "I'm almost as tall as my mom.",
       "It's almost midnight. Go to bed!"
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -590,6 +991,12 @@
       "Ready, steady, go!",
       "Your photos will be ready tomorrow.",
       "We're ready for our trip."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -603,6 +1010,15 @@
       "Send me a message when you get home.",
       "They sent me the wrong size.",
       "The teacher sent him home because he was ill."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -616,6 +1032,12 @@
       "I'll show you my room.",
       "You have to show your ticket at the door.",
       "He showed me a funny video."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -629,6 +1051,15 @@
       "It'll be summer soon.",
       "Dinner will be ready soon.",
       "It'll be dark soon, so let's go home."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -642,6 +1073,15 @@
       "Two days later, the cat came back.",
       "You'll thank me later!",
       "It's later than I thought."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -655,6 +1095,12 @@
       "We put the tent up together.",
       "The whole family got together for Christmas.",
       "If we work together, we'll finish faster."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -671,6 +1117,15 @@
       "I've read every book in this series.",
       "We practice English every day.",
       "The bus comes every ten minutes."
+    ],
+    "senses": [
+      {
+        "pos": "determiner",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -684,6 +1139,12 @@
       "If you're hungry, there's some soup in the fridge.",
       "I don't know if he's coming.",
       "Ask your mom if you can stay for dinner."
+    ],
+    "senses": [
+      {
+        "pos": "conjunction",
+        "level": "A1"
+      }
     ]
   }
 ]

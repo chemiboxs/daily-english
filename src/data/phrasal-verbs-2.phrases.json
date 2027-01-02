@@ -10,6 +10,14 @@
       "We got in a taxi.",
       "Hurry up and get in!",
       "She got in and closed the door."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -23,6 +31,17 @@
       "He got out and opened the gate.",
       "The dog wants to get out.",
       "How do we get out of here?"
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      },
+      {
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -36,6 +55,14 @@
       "She got on the plane with a big bag.",
       "Show your ticket when you get on.",
       "Three people got on at the last stop."
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -49,6 +76,14 @@
       "Don't get off yet!",
       "Let people get off first.",
       "I fell when I got off the bus."
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -65,6 +100,11 @@
       "We looked for the cat everywhere.",
       "Let's look for shells on the beach.",
       "I'll look for it tomorrow."
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
     ]
   },
   {
@@ -78,6 +118,11 @@
       "I want to find out who did it.",
       "We found out that he was lying.",
       "Did you ever find out her name?"
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
     ]
   },
   {
@@ -96,6 +141,14 @@
       "She looked after me when I was sick.",
       "Look after yourself!",
       "A babysitter looks after kids."
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -109,6 +162,15 @@
       "Let's look up the bus times.",
       "If you don't know, look it up!",
       "Did you look up how to make a kite?"
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "study",
+      "technology"
     ]
   },
   {
@@ -122,6 +184,14 @@
       "Did you write down the homework?",
       "Let me write that down.",
       "She writes down all her dreams."
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -138,6 +208,15 @@
       "You need a pen to fill out the form.",
       "We have to fill out a lot of papers.",
       "Fill out both pages."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -154,6 +233,14 @@
       "She handed in her test first.",
       "Hand in your papers, please.",
       "He always hands in his work late."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -170,6 +257,11 @@
       "He never gave back my game.",
       "You have to give the money back.",
       "When will you give back my pencil?"
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
     ]
   },
   {
@@ -183,6 +275,16 @@
       "Ask him to call back after six.",
       "He called back right away.",
       "I'm eating now, I'll call back."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking",
+      "technology"
     ]
   },
   {
@@ -196,6 +298,11 @@
       "Tell your brother to go away.",
       "My headache finally went away.",
       "The bee won't go away!"
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
     ]
   },
   {
@@ -209,6 +316,11 @@
       "In the story, a girl runs away from home.",
       "You can't run away from your problems.",
       "He took my hat and ran away."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
     ]
   },
   {
@@ -225,6 +337,15 @@
       "The baby fell down, but she didn't cry.",
       "The old tree fell down in the storm.",
       "If you run on ice, you'll fall down."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -238,6 +359,15 @@
       "I don't want to grow up!",
       "When I grow up, I'll have ten dogs.",
       "She grew up with three brothers."
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "people",
+      "family"
     ]
   },
   {
@@ -251,6 +381,15 @@
       "Calm down! It's just a bug.",
       "He finally calmed down.",
       "Music helps me calm down."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -264,6 +403,19 @@
       "Come on, cheer up!",
       "What can I do to cheer you up?",
       "She cheered up when she saw the puppy."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      },
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -277,6 +429,15 @@
       "They were just hanging out at home.",
       "Let's hang out this weekend.",
       "Where do you usually hang out?"
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "freetime",
+      "family"
     ]
   },
   {
@@ -293,6 +454,14 @@
       "She gets along with her new classmates.",
       "It's easy to get along with him.",
       "I didn't get along with Max at first."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -310,6 +479,19 @@
       "Hold on, that's not right.",
       "Hold on to my hand.",
       "He held on to the rope."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      },
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -327,6 +509,12 @@
       "You should watch out for snakes here.",
       "Watch out! It's hot!",
       "I told him to watch out, but he fell."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -343,6 +531,11 @@
       "He gave up after five minutes.",
       "It's too early to give up.",
       "We're losing, but we won't give up."
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
     ]
   },
   {
@@ -361,6 +554,14 @@
       "Please go on with your story.",
       "The movie went on for three hours.",
       "Go on, don't stop!"
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      },
+      {
+        "level": "B1"
+      }
     ]
   }
 ]

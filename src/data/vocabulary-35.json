@@ -10,6 +10,16 @@
       "We order our groceries online.",
       "Dad put the groceries in the fridge.",
       "We need groceries for dinner."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "food",
+      "money"
     ]
   },
   {
@@ -23,6 +33,15 @@
       "Cut the loaf into thin slices.",
       "We eat a loaf every two days.",
       "A fresh loaf smells wonderful."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -39,6 +58,15 @@
       "This pasta has eggplant and cheese.",
       "My brother never eats eggplant.",
       "We grow eggplants in the garden."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -52,6 +80,15 @@
       "Ginger has a strong taste.",
       "These cookies are made with ginger.",
       "Do you like ginger in soup?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -65,6 +102,15 @@
       "The kitchen smells of vinegar.",
       "Add a spoon of vinegar.",
       "We use vinegar to clean the sink."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -81,6 +127,16 @@
       "Throw it away, it has mold on it.",
       "Open a window to stop mold.",
       "The old cheese was covered in mold."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "home",
+      "food"
     ]
   },
   {
@@ -94,6 +150,16 @@
       "The plumber fixed our shower.",
       "We waited all day for the plumber.",
       "Do you know a good plumber?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "home",
+      "work"
     ]
   },
   {
@@ -107,6 +173,19 @@
       "The plumber fixed the leak.",
       "The pipe started to leak last night.",
       "My boots leak, so my feet are wet."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -123,6 +202,16 @@
       "Never put your fingers in an outlet.",
       "There are two outlets behind the couch.",
       "All the outlets in the café were taken."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "home",
+      "technology"
     ]
   },
   {
@@ -139,6 +228,15 @@
       "She turned on her flashlight.",
       "We only had one flashlight in the tent.",
       "Where do we keep the flashlight?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -152,6 +250,16 @@
       "You have to scrub it really hard.",
       "We scrubbed the walls all morning.",
       "She is scrubbing the bathtub."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -165,6 +273,15 @@
       "Take a tray and choose your food.",
       "Leave your tray on the table.",
       "The cookies are on a baking tray."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -178,6 +295,15 @@
       "He wiped his hands on a rag.",
       "Keep some rags in the garage.",
       "The rag was covered in paint."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -191,6 +317,20 @@
       "We dyed eggs for Easter.",
       "Does this dye wash out?",
       "I'm thinking of dyeing this shirt black."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1",
+        "estimated": true
+      },
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -204,6 +344,19 @@
       "Don't squeeze the bottle so hard!",
       "We all squeezed into a small car.",
       "She squeezed the last toothpaste out of the tube."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -217,6 +370,20 @@
       "The chocolate melted in my pocket.",
       "Ice melts in warm water.",
       "Melt some cheese on top."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "nature",
+      "food"
     ]
   },
   {
@@ -230,6 +397,16 @@
       "I sewed a patch on my jeans.",
       "He is learning to sew.",
       "I can't sew, but I can knit."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "clothes",
+      "freetime"
     ]
   },
   {
@@ -243,6 +420,12 @@
       "What do you do in your spare time?",
       "Keep a spare tire in the car.",
       "I always pack spare socks."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -256,6 +439,15 @@
       "There's a cat living in our shed.",
       "The shed door is locked.",
       "I painted the old shed green."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -269,6 +461,16 @@
       "A cat's tongue is rough.",
       "This is only a rough plan.",
       "The wood was rough, so I sanded it."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      },
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -282,6 +484,12 @@
       "He works in a steel factory.",
       "I bought a steel water bottle.",
       "The building has a steel door."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -295,6 +503,16 @@
       "He fell on the concrete and hurt his knee.",
       "It's an ugly concrete building.",
       "Flowers were growing through the concrete."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      },
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -308,6 +526,19 @@
       "Water is a chemical too.",
       "The factory uses a lot of chemicals.",
       "I can smell chemicals in this room."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -321,6 +552,15 @@
       "The queen put poison in the apple.",
       "This bottle has poison in it.",
       "The snake's poison is very strong."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -334,6 +574,19 @@
       "She chose a shirt with a flower pattern.",
       "There's a pattern in his mistakes.",
       "Every snowflake has its own pattern."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -347,6 +600,15 @@
       "The sleeves are too short for me.",
       "She pulled down her sleeves.",
       "I tore my sleeve on the door."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -360,6 +622,19 @@
       "Children shouldn't play with matches.",
       "He lit the candle with a match.",
       "The curtains match the couch."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -373,6 +648,12 @@
       "The surface of the lake was frozen.",
       "Don't put hot pans on this surface.",
       "The road has a rough surface."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -386,6 +667,12 @@
       "We live on the edge of the city.",
       "She walked to the edge of the water.",
       "The edge of this paper is sharp."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -399,6 +686,12 @@
       "Turn the glass upside down.",
       "He can hang upside down for a minute.",
       "The turtle was upside down on its back."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -412,6 +705,16 @@
       "The manual is only in German.",
       "I found the manual online.",
       "He drives a manual car."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      },
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
     ]
   }
 ]

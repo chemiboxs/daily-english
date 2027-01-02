@@ -13,6 +13,15 @@
       "The plot isn't very plausible, but it's fun.",
       "Can you think of a more plausible reason?",
       "None of his excuses were plausible."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -29,6 +38,19 @@
       "It's a compelling story. I read it in one night.",
       "He didn't offer a single compelling argument.",
       "What makes a speech compelling?"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      },
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -42,6 +64,12 @@
       "We need clear criteria, not arbitrary rules.",
       "The choice of color wasn't arbitrary.",
       "The workers complained about arbitrary changes to their hours."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -58,6 +86,12 @@
       "The problem is inherent in the system.",
       "He believes in the inherent goodness of people.",
       "Uncertainty is an inherent part of science."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -71,6 +105,16 @@
       "The underlying idea is simple.",
       "The joke has a serious underlying message.",
       "Doctors checked her for underlying conditions."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      },
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -84,6 +128,15 @@
       "His comments were brief and pertinent.",
       "He made one pertinent point about the budget.",
       "Keep only the facts that are pertinent to the case."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -97,6 +150,12 @@
       "The new law deserves more scrutiny.",
       "The company's finances came under scrutiny.",
       "She isn't used to public scrutiny."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -110,6 +169,12 @@
       "Are you trying to undermine the project?",
       "One lie can undermine years of work.",
       "His jokes undermined her authority."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -123,6 +188,12 @@
       "How could you overlook such a mistake?",
       "Don't overlook the costs of repairs.",
       "The report overlooks the needs of older people."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -136,6 +207,21 @@
       "I don't advocate violence of any kind.",
       "Few people advocate going back to the old system.",
       "They need an advocate who understands the law."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1",
+        "estimated": true
+      },
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "society",
+      "opinions"
     ]
   },
   {
@@ -149,6 +235,19 @@
       "She's the only credible candidate.",
       "His excuse was barely credible.",
       "We need a credible plan, not a dream."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      },
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -166,6 +265,12 @@
       "The argument has a fatal flaw.",
       "Almost every diamond has some tiny flaw.",
       "She can spot a flaw in any contract."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -182,6 +287,15 @@
       "The lawyer noticed a contradiction in her story.",
       "I see no contradiction between being kind and being firm.",
       "The two statements are in direct contradiction."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -198,6 +312,19 @@
       "We started from the premise that people want to learn.",
       "If the premise is wrong, so is the conclusion.",
       "It's an interesting premise for a novel."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      },
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -211,6 +338,12 @@
       "His death left a profound sadness in the family.",
       "There's a profound difference between hearing and listening.",
       "It was a profound speech, not just a clever one."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -227,6 +360,12 @@
       "A substantial number of voters are still undecided.",
       "It's a substantial amount of money for a student.",
       "There are substantial differences between the two drafts."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -240,6 +379,15 @@
       "Be explicit about what you expect from the team.",
       "He never made an explicit promise.",
       "The rules are quite explicit on this point."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -257,6 +405,12 @@
       "The price is irrelevant if the thing doesn't work.",
       "Half of the search results were irrelevant.",
       "What I think is irrelevant: it's your decision."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -270,6 +424,15 @@
       "Let's be rational about this.",
       "She's the most rational person I know.",
       "He had no rational reason to refuse."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -283,6 +446,15 @@
       "We had an absurd conversation about flying cows.",
       "What an absurd hat!",
       "The rules are so absurd that nobody follows them."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -296,6 +468,15 @@
       "Was that comment serious or ironic?",
       "It's ironic that I caught a cold in the hospital.",
       "Her tone was ironic, but nobody noticed."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -312,6 +493,15 @@
       "She was vague about her reasons for leaving.",
       "I had a vague feeling that something was wrong.",
       "The instructions are so vague that they're useless."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -325,6 +515,15 @@
       "The company had to concede that mistakes were made.",
       "I concede the point, but the problem remains.",
       "She would rather argue all night than concede."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -338,6 +537,20 @@
       "I don't dispute that he's talented.",
       "The pay dispute ended after a week of talks.",
       "It's a dispute about money, not about principles."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      },
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "opinions",
+      "society"
     ]
   },
   {
@@ -351,6 +564,19 @@
       "The report gives no justification for the cuts.",
       "She left early without any justification.",
       "Saving time is not a good enough justification."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      },
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -364,6 +590,15 @@
       "The distinction isn't always obvious.",
       "Young children can't make a distinction between ads and programs.",
       "That's a useful distinction to keep in mind."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -377,6 +612,15 @@
       "It's a good analogy, but it only goes so far.",
       "He drew an analogy between business and sports.",
       "A simple analogy can explain a difficult idea."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -390,6 +634,12 @@
       "The letter was lost, presumably in the mail.",
       "He's presumably stuck in traffic again.",
       "They presumably know what they're doing."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -403,6 +653,12 @@
       "Two seemingly unrelated events led to the crisis.",
       "The seemingly impossible task took him only an hour.",
       "He answered every question, seemingly without effort."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -419,6 +675,15 @@
       "She was fired, allegedly for being late.",
       "The letter was allegedly written by the mayor.",
       "They allegedly met in a hotel in Rome."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -439,6 +704,12 @@
       "Undoubtedly, mistakes were made.",
       "He's undoubtedly talented, but he's also lazy.",
       "The view is undoubtedly worth the climb."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -455,6 +726,12 @@
       "Money is merely a tool.",
       "This is merely the beginning.",
       "She didn't argue; she merely smiled."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -471,6 +748,12 @@
       "Don't judge a person solely by their clothes.",
       "She did it solely for her family.",
       "This entrance is solely for staff."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -484,6 +767,15 @@
       "There's still no consensus on the best method.",
       "The consensus was that the party should go on.",
       "She's good at building a consensus."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -497,6 +789,15 @@
       "If our trips coincide, let's have dinner in Paris.",
       "Their interests don't always coincide.",
       "The strike will coincide with the holidays."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -510,6 +811,12 @@
       "The scope of the investigation has grown.",
       "They agreed to widen the scope of the study.",
       "The new law is wide in scope."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -523,6 +830,12 @@
       "It's a worthwhile project, and it needs volunteers.",
       "The view made the long climb worthwhile.",
       "I didn't find the course very worthwhile."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -536,6 +849,12 @@
       "The most problematic part is the cost.",
       "It becomes problematic when two people share one password.",
       "I find this argument problematic."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -549,6 +868,12 @@
       "They had nothing to conceal.",
       "The trees conceal the house from the road.",
       "It's hard to conceal the truth forever."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -565,6 +890,15 @@
       "The company didn't disclose the price of the deal.",
       "I'm not free to disclose the details.",
       "Politicians have to disclose who pays them."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   }
 ]

@@ -1,4 +1,23 @@
+import type { WordTopicId } from '../wordTopics';
+
 export type Mode = 'words' | 'phrases' | 'irregular' | 'mixups' | 'talk' | 'prepositions' | 'letters' | 'shadowing';
+
+export type PartOfSpeech =
+  | 'noun' | 'verb' | 'adjective' | 'adverb' | 'pronoun' | 'determiner' | 'preposition' | 'conjunction' | 'number' | 'interjection';
+
+export type SenseLevel = 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2';
+
+/** With whom an expression fits. */
+export type Tone = 'formal' | 'neutral' | 'conversational';
+
+/** One meaning of an entry. Its sources are found by scripts/content/levels.mjs. */
+export interface Sense {
+  /** Phrases have none. */
+  pos?: PartOfSpeech;
+  level: SenseLevel;
+  /** No published list has a level for it: shown as "Level estimated". */
+  estimated?: true;
+}
 
 export interface Word {
   id: string;
@@ -12,6 +31,14 @@ export interface Word {
   meaning?: string;
   /** What it could mean if it is taken word for word. */
   wrongMeanings?: string[];
+  /** One for each meaning in `ukrainian`, in the same order: meanings are separated with ";". */
+  senses?: Sense[];
+  /** Only in Natural English. */
+  tone?: Tone;
+  /** What a learner would say instead: "very good" for "pretty good". Only shown, so it needs no recording. */
+  plain?: string;
+  /** What it is about, the clearest first. Missing for general words like "however". */
+  topics?: WordTopicId[];
 }
 
 /** A letter with its name in Ukrainian letters. */

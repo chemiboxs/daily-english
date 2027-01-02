@@ -10,6 +10,19 @@
       "She purchased a small apartment in Paris.",
       "Thank you for your purchase.",
       "Members can purchase the book at half price."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -23,6 +36,19 @@
       "She decided to withdraw her application.",
       "Where can I withdraw money around here?",
       "They may withdraw their offer at any time."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -36,6 +62,23 @@
       "Can you transfer these photos to my laptop?",
       "I'll transfer your call to the manager.",
       "She transferred to another school."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -49,6 +92,16 @@
       "All reports must be submitted on time.",
       "Did you click \"Submit\"?",
       "She forgot to submit her homework."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "study",
+      "work"
     ]
   },
   {
@@ -62,6 +115,19 @@
       "I consulted the map, but it was out of date.",
       "She made the decision without consulting her family.",
       "If you're not sure, consult the instructions."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -75,6 +141,15 @@
       "Can you convert this file to another format?",
       "Solar panels convert sunlight into electricity.",
       "The app converts dollars to euros."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -88,6 +163,16 @@
       "That win was a real boost for the team.",
       "Coffee gives me a boost in the morning.",
       "How can we boost sales?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -101,6 +186,16 @@
       "They're asking for a higher wage.",
       "She earns an hourly wage.",
       "Workers deserve fair wages."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "money",
+      "work"
     ]
   },
   {
@@ -114,6 +209,15 @@
       "Her pension covers the rent.",
       "Will our pensions be enough?",
       "You can start receiving your pension at sixty-five."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -127,6 +231,19 @@
       "My dad is enjoying his retirement.",
       "They bought a house by the sea for their retirement.",
       "The retirement age keeps going up."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      },
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -140,6 +257,20 @@
       "The penalties for speeding are serious.",
       "The referee gave them a penalty.",
       "You can change your ticket without penalty."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      },
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "society",
+      "freetime"
     ]
   },
   {
@@ -153,6 +284,16 @@
       "She reported the fraud right away.",
       "It's a clear case of insurance fraud.",
       "How can I protect myself from credit card fraud?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "society",
+      "money"
     ]
   },
   {
@@ -166,6 +307,16 @@
       "The residents voted against the new road.",
       "Every resident got a letter.",
       "Most residents have a dog."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "city",
+      "home"
     ]
   },
   {
@@ -179,6 +330,21 @@
       "You can get a fine if you litter.",
       "I hate seeing litter in the forest.",
       "There's less litter since they put in more trash cans."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      },
+      {
+        "pos": "verb",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "nature",
+      "city"
     ]
   },
   {
@@ -192,6 +358,15 @@
       "I had no expectations at all.",
       "The trip exceeded all our expectations.",
       "There's an expectation that everyone will help."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -205,6 +380,16 @@
       "I like your approach to teaching.",
       "Don't approach the horse from behind.",
       "We need a more practical approach."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      },
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -218,6 +403,16 @@
       "She learned to embrace her curly hair.",
       "The company embraced the idea of remote work.",
       "Many schools have embraced online learning."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      },
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -231,6 +426,16 @@
       "Keep the receipt as proof.",
       "This photo is proof that I was there.",
       "Show me some proof and I'll believe you."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "society",
+      "opinions"
     ]
   },
   {
@@ -244,6 +449,15 @@
       "She has a reputation for being honest.",
       "It takes years to build a reputation.",
       "The school lives up to its reputation."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   }
 ]

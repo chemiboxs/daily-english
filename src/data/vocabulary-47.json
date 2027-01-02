@@ -10,6 +10,16 @@
       "The chef came out to say hello.",
       "Our new chef is very young.",
       "A good chef uses fresh food."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "work",
+      "food"
     ]
   },
   {
@@ -26,6 +36,16 @@
       "A good lawyer is expensive.",
       "He is studying to be a lawyer.",
       "The lawyer read every page."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "work",
+      "society"
     ]
   },
   {
@@ -39,6 +59,16 @@
       "She wants to become an engineer.",
       "They need three new engineers.",
       "An engineer must be good at math."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "work",
+      "technology"
     ]
   },
   {
@@ -55,6 +85,15 @@
       "We pay our cleaner well.",
       "The office needs a new cleaner.",
       "The cleaner starts at six in the morning."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -71,6 +110,16 @@
       "The hairdresser washed my hair first.",
       "Can you recommend a good hairdresser?",
       "My hairdresser loves to talk."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work",
+      "people"
     ]
   },
   {
@@ -84,6 +133,16 @@
       "The mechanic found the problem.",
       "My sister is a mechanic.",
       "Ask the mechanic how much it costs."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "work",
+      "travel"
     ]
   },
   {
@@ -97,6 +156,16 @@
       "My brother is a soldier.",
       "The soldier wrote a letter to his wife.",
       "Two soldiers stood at the gate."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "work",
+      "society"
     ]
   },
   {
@@ -110,6 +179,15 @@
       "My nephew wants to be a pilot.",
       "I taught my nephew to swim.",
       "He has two nephews and a niece."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -123,6 +201,15 @@
       "I read stories to my niece.",
       "My niece looks like my sister.",
       "How old is your niece?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -136,6 +223,15 @@
       "My grandson was born in May.",
       "She has one grandson.",
       "Our grandson loves dinosaurs."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -149,6 +245,15 @@
       "He walks his granddaughter to school.",
       "Our granddaughter sings very well.",
       "I got a letter from my granddaughter."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -162,6 +267,15 @@
       "He has a twin brother.",
       "The twins look the same.",
       "My aunt had twins last month."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -175,6 +289,15 @@
       "Are you married or divorced?",
       "He has been divorced for five years.",
       "They are divorced, but they are still friends."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -188,6 +311,15 @@
       "It was a small wedding.",
       "Everybody danced at the wedding.",
       "Their wedding was in June."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -201,6 +333,16 @@
       "Did you get our invitation?",
       "I forgot to reply to the invitation.",
       "The invitation says seven o'clock."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "family",
+      "talking"
     ]
   },
   {
@@ -214,6 +356,16 @@
       "He forgot their anniversary.",
       "We had dinner for our anniversary.",
       "What did you do for your anniversary?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "family",
+      "time"
     ]
   },
   {
@@ -227,6 +379,16 @@
       "They celebrated with a big cake.",
       "I want to celebrate at home.",
       "She is celebrating her new job."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "family",
+      "freetime"
     ]
   },
   {
@@ -240,6 +402,16 @@
       "The park is free for visitors.",
       "The office had only one visitor today.",
       "The castle gets a thousand visitors a day."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "travel",
+      "city"
     ]
   },
   {
@@ -253,6 +425,15 @@
       "I asked a stranger for help.",
       "The dog barks at strangers.",
       "She smiled at a stranger on the bus."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -266,6 +447,15 @@
       "What a handsome man!",
       "You look handsome in that suit.",
       "My grandfather was a handsome young man."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -282,6 +472,15 @@
       "The blond boy is my cousin.",
       "Is her hair really blond?",
       "He was blond when he was little."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -295,6 +494,15 @@
       "My hair gets curly in the rain.",
       "The dog has curly brown hair.",
       "Is your hair curly or straight?"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -308,6 +516,15 @@
       "The bald man is our coach.",
       "The baby was bald for a year.",
       "I don't mind being bald."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -321,6 +538,15 @@
       "I knew his voice right away.",
       "The singer lost her voice.",
       "He spoke in a quiet voice."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -337,6 +563,15 @@
       "The cat is asleep on my bed.",
       "He was asleep in front of the TV.",
       "Be quiet, everybody is asleep."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -350,6 +585,20 @@
       "The battery is dead.",
       "There are dead leaves on the ground.",
       "These flowers are dead. Let's buy new ones."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      },
+      {
+        "pos": "adjective",
+        "level": "A2"
+      },
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -363,6 +612,15 @@
       "The film is about life and death.",
       "People still talk about his death.",
       "After her death the house was sold."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -376,6 +634,16 @@
       "The kids are noisy today.",
       "This washing machine is so noisy!",
       "I can't work in a noisy room."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home",
+      "city"
     ]
   }
 ]

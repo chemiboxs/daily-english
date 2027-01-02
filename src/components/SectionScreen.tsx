@@ -2,12 +2,21 @@ import React, { useState } from 'react';
 import { Dictionary } from '../dictionaries';
 import { LevelChoice, STUDY_LEVELS } from '../levels';
 import { SectionId, countLearned, countOf, getNoun, getSectionGroups } from '../sections';
+import { TONES, getToneLabel, getTones } from '../tones';
+import type { Tone } from '../types/vocabulary';
 import { LevelSwitch, pickLevel } from './LevelSwitch';
 import { ListGroup } from './ListGroup';
 import { ListLink } from './ListLink';
+import { Segmented } from './Segmented';
 
 /** With so few lists nothing is gained by hiding them. */
 const FEW_LISTS = 10;
+
+/** The tones of a list: none outside Natural English. */
+const getListTones = (list: Dictionary): Tone[] => (list.mode === 'phrases' ? getTones(list.items) : []);
+
+/** Kept while the app is open: the learner comes back from a list to the same filter. */
+let lastTone: Tone | 'all' = 'all';
 
 type Group = ReturnType<typeof getSectionGroups>[number];
 
@@ -46,7 +55,7 @@ const Lists: React.FC<ListsProps> = ({ groups, current, opened, onOpen }) => {
     <ListLink
       key={dictionary.name}
       dictionary={dictionary}
-      place={place}
+      place={place ?? (getListTones(dictionary).map(getToneLabel).join(', ') || undefined)}
       isCurrent={dictionary.name === current?.name}
       onOpen={() => onOpen(dictionary)}
     />
@@ -94,13 +103,25 @@ export const SectionScreen: React.FC<SectionScreenProps> = ({ id, level: wanted,
   const all = getSectionGroups(id);
   const levels = STUDY_LEVELS.filter(level => all.some(({ dictionaries }) => dictionaries.some(list => list.level === level)));
   const level = pickLevel(levels, wanted);
+  const [chosenTone, setTone] = useState(lastTone);
+  const tones = TONES.filter(({ value }) => all.some(({ dictionaries }) => dictionaries.some(list => getListTones(list).includes(value))));
+  const tone = tones.some(({ value }) => value === chosenTone) ? chosenTone : 'all';
   const groups = all
-    .map(({ name, dictionaries }) => ({ name, dictionaries: dictionaries.filter(list => level === 'All' || list.level === level) }))
+    .map(({ name, dictionaries }) => ({ name, dictionaries: dictionaries.filter(list => (level === 'All' || list.level === level) && (tone === 'all' || getListTones(list).includes(tone))) }))
     .filter(({ dictionaries }) => dictionaries.length > 0);
   return (
     <main className="mx-auto flex max-w-[720px] flex-col gap-3 px-5 pb-8 pt-5 md:px-7 md:pt-8">
       <LevelSwitch levels={levels} value={level} chosen={chosenLevel} onChange={onLevel} />
-      <Lists key={level} groups={groups} {...props} />
+      {tones.length > 1 && (
+        <Segmented<Tone | 'all'>
+          label="Tone"
+          value={tone}
+          onChange={value => setTone((lastTone = value))}
+          options={[{ value: 'all', label: 'All' }, ...tones]}
+          isRaised
+        />
+      )}
+      <Lists key={`${level} ${tone}`} groups={groups} {...props} />
     </main>
   );
 };

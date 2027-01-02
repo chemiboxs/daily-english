@@ -5,11 +5,11 @@ import { getTexts } from './voices/texts.mjs';
 
 /**
  * src/withheld has texts that must not be published yet, with their titles, meanings, word times and pronunciation: Peter Pan,
- * until the UK rights are settled, and The Time Machine, until 2 January 2027 (see CONTENT-NOTES.md, Books and copyright). Git
- * ignores the folder, so it is only on this computer. `npm run dev` and the recording tool use it, a build does not.
+ * until the UK rights are settled (see CONTENT-NOTES.md, Books and copyright). Git ignores the folder, so it is only on this
+ * computer. `npm run dev` and the recording tool use it, a build does not.
  */
 /** Words that only these texts have, so that a retyped or moved text is found too. */
-const MARKS = ['Peter and Wendy', 'Tinker Bell', 'Mrs. Darling', 'Kensington Gardens', 'Time Traveller'];
+const MARKS = ['Peter and Wendy', 'Tinker Bell', 'Mrs. Darling', 'Kensington Gardens'];
 
 export const root = path.resolve(import.meta.dirname, '..');
 const folder = path.join(root, 'src/withheld');

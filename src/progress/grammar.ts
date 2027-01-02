@@ -1,5 +1,6 @@
 import { GRAMMAR, GRAMMAR_EXERCISES, GRAMMAR_LEVELS, GrammarExercise, getExercises, getLevelCount } from '../grammar';
 import { Topic } from '../types/grammar';
+import { WORD_TYPES_ID } from '../wordTypes';
 import { readJson, removeStorage, writeStorage } from '../utils/storage';
 
 /** Its name from the time when tenses were the only topics. */
@@ -66,5 +67,5 @@ export const grammarRoundKey = (id: string, exercise: GrammarExercise, level: nu
 export const clearGrammar = (): void => {
   removeStorage(KEY);
   removeStorage(TABS_KEY);
-  for (const { id } of GRAMMAR) ALL_LEVELS.forEach(({ exercise, level }) => removeStorage(grammarRoundKey(id, exercise, level)));
+  for (const id of [...GRAMMAR.map(topic => topic.id), WORD_TYPES_ID]) ALL_LEVELS.forEach(({ exercise, level }) => removeStorage(grammarRoundKey(id, exercise, level)));
 };

@@ -10,6 +10,15 @@
       "The video didn't load.",
       "Let the game load first.",
       "My photos load very slowly."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -23,6 +32,12 @@
       "Our previous teacher was very strict.",
       "Look at the previous question again.",
       "We met him the previous summer."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -36,6 +51,12 @@
       "It's forbidden to feed the monkeys.",
       "Why is this room forbidden?",
       "Nobody comes back from the forbidden island!"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -49,6 +70,12 @@
       "They tried to force him to tell the truth.",
       "I won't force you, but it's fun.",
       "How can we force the enemy to leave?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -62,6 +89,15 @@
       "My little sister is my best ally.",
       "Every hero needs an ally.",
       "I lost my only ally in the battle."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -75,6 +111,15 @@
       "Our school has its own network.",
       "I can't see your network.",
       "Don't use a network you don't know."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -88,6 +133,15 @@
       "The connection is better upstairs.",
       "Sorry, it's a bad connection.",
       "We need a fast connection to watch this."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -101,6 +155,15 @@
       "How do I disconnect my headphones?",
       "If you disconnect now, we'll lose.",
       "Disconnect the old printer first."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -114,6 +177,16 @@
       "Do you really want to uninstall this?",
       "Try to uninstall it and start again.",
       "It's easy to uninstall a game."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -127,6 +200,16 @@
       "There's a chocolate fingerprint on the fridge!",
       "Whose fingerprint is this?",
       "Put your finger here to add a fingerprint."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -140,6 +223,15 @@
       "Call security, there's a goat in the store!",
       "We changed the password for security.",
       "The museum has very good security."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -153,6 +245,16 @@
       "There's no privacy with three brothers.",
       "This app doesn't respect your privacy.",
       "Everyone has a right to privacy."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society",
+      "technology"
     ]
   },
   {
@@ -166,6 +268,12 @@
       "The app wants permission to use the camera.",
       "I have permission to stay up late.",
       "Ask for permission first."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -179,6 +287,15 @@
       "We had no access to the internet.",
       "This card gives you access to the pool.",
       "You need a password to get access."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -192,6 +309,15 @@
       "We use the garage for storage.",
       "This game needs too much storage.",
       "There's more storage under the bed."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -205,6 +331,15 @@
       "They want to restore the old castle.",
       "How do I restore a lost photo?",
       "It took a year to restore the painting."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -218,6 +353,22 @@
       "Use this shortcut to copy the text.",
       "That shortcut took us an hour longer.",
       "Put a shortcut on the screen."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      },
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "technology",
+      "travel"
     ]
   },
   {
@@ -231,6 +382,15 @@
       "My cat tries to catch the cursor.",
       "Put the cursor on the picture.",
       "The cursor looks like a little arrow."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -244,6 +404,16 @@
       "Which tab has the map?",
       "Close every tab you don't need.",
       "Dad always has a hundred tabs open."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -257,6 +427,16 @@
       "I made a bookmark for Grandma.",
       "Where's my bookmark? I lost my page!",
       "Click on the bookmark to open the site."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "culture",
+      "technology"
     ]
   },
   {
@@ -270,6 +450,12 @@
       "The alert says there's heavy snow tomorrow.",
       "It was only a test alert.",
       "An alert popped up on the screen."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -283,6 +469,15 @@
       "Mom wrote a reminder on my hand.",
       "The reminder came too late.",
       "Here's a reminder about the trip."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -296,6 +491,17 @@
       "How do I change my wallpaper?",
       "The baby drew on the wallpaper.",
       "My wallpaper is a photo of my dog."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "home",
+      "technology"
     ]
   },
   {
@@ -309,6 +515,12 @@
       "You can change the theme in settings.",
       "Our school play has a space theme.",
       "Friendship is the main theme of this story."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -322,6 +534,16 @@
       "I can't see anything, turn up the brightness.",
       "The brightness of the sun surprised us.",
       "Lower brightness saves your battery."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -335,6 +557,15 @@
       "I only use vibration at school.",
       "The train came, and we felt the vibration.",
       "The vibration made my phone fall off the table."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -348,6 +579,16 @@
       "The navigation says turn right.",
       "Sailors used the stars for navigation.",
       "Our navigation doesn't know this road."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "travel",
+      "technology"
     ]
   },
   {
@@ -364,6 +605,16 @@
       "The new board at school is a big touch screen.",
       "Does this camera have a touch screen?",
       "The baby thinks the window is a touch screen."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -377,6 +628,16 @@
       "Everything looks cool in dark mode.",
       "I can't read this in dark mode.",
       "Dark mode is better for my eyes."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -393,6 +654,17 @@
       "You can still play in airplane mode.",
       "Oh, it's in airplane mode!",
       "I forgot to turn off airplane mode."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "technology",
+      "travel"
     ]
   },
   {
@@ -406,6 +678,15 @@
       "The feature is only for adults.",
       "They added a new feature last week.",
       "My favorite feature is the big map."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -419,6 +700,12 @@
       "This function doesn't work.",
       "The watch has a timer function.",
       "A tail has an important function."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -432,6 +719,16 @@
       "The menu is behind this QR code.",
       "My phone can't read the QR code.",
       "There's a QR code on the box."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -449,6 +746,15 @@
       "Each jewel gives you ten points.",
       "Is that a real jewel or just glass?",
       "The dragon is guarding a magic jewel."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -465,6 +771,15 @@
       "He put his foot in the bucket.",
       "The bucket has a hole in it.",
       "Bring a bucket, the roof is leaking!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -478,6 +793,15 @@
       "A dozen kids came to my party.",
       "How much is a dozen roses?",
       "There are a dozen ducks on the pond."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -491,6 +815,15 @@
       "I drew a smile in the steam on the mirror.",
       "Old trains ran on steam.",
       "I can see steam coming from my soup."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   }
 ]

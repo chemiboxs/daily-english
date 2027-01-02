@@ -10,6 +10,15 @@
       "This photo is a nice memory of our trip.",
       "An elephant has a very good memory.",
       "She knows the whole poem from memory."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -23,6 +32,15 @@
       "Believe me, it's not a good idea.",
       "Nobody believed his story.",
       "Believe in yourself!"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -36,6 +54,15 @@
       "Who decides what we watch?",
       "Have you decided yet?",
       "I've decided to learn the guitar."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -49,6 +76,19 @@
       "Mom gets worried when I don't answer.",
       "We were worried that we might miss the train.",
       "The vet looked worried."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      },
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -62,6 +102,19 @@
       "He laughs when he's nervous.",
       "I was so nervous that I forgot my words.",
       "There's nothing to be nervous about."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      },
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -75,6 +128,15 @@
       "That's just your opinion!",
       "Nobody asked for my opinion.",
       "My sister has an opinion about everything."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -91,6 +153,15 @@
       "His advice helped me make a decision.",
       "He never listens to my advice.",
       "Let me give you a piece of advice."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -104,6 +175,16 @@
       "He suggested a better plan.",
       "Can you suggest a good movie?",
       "I suggest that we leave early."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "opinions",
+      "talking"
     ]
   },
   {
@@ -117,6 +198,19 @@
       "Would you prefer to sit inside?",
       "I prefer walking to taking the bus.",
       "I'd prefer to stay at home tonight."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -130,6 +224,16 @@
       "These are my lucky socks. They bring me luck.",
       "With a bit of luck, we'll catch the last bus.",
       "I never have any luck in games."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -143,6 +247,16 @@
       "You were lucky that nobody saw you.",
       "He was lucky enough to find his lost phone.",
       "I was lucky to get a ticket."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      },
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -156,6 +270,15 @@
       "In the story, a poor boy finds some magic beans.",
       "They were poor, but they always had enough to eat.",
       "They give food to poor families."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -172,6 +295,20 @@
       "The hotel room was clean and comfortable.",
       "Make yourself comfortable.",
       "These boots aren't very comfortable."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      },
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home",
+      "clothes"
     ]
   },
   {
@@ -189,6 +326,16 @@
       "We met at the usual place.",
       "I woke up earlier than usual today.",
       "She wasn't her usual happy self."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      },
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -202,6 +349,16 @@
       "Did you see anything unusual?",
       "It's unusual to have snow in May.",
       "My uncle has an unusual job. He tastes ice cream!"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      },
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -215,6 +372,15 @@
       "He looks attractive in that suit.",
       "They made me an attractive offer.",
       "Bright flowers are attractive to bees."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -228,6 +394,20 @@
       "The main character is a brave girl.",
       "I gave my character green hair.",
       "Our dog has a funny character."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "culture",
+      "people"
     ]
   },
   {
@@ -244,6 +424,12 @@
       "The problem is that we don't have a car.",
       "We had a few problems on the way.",
       "That's your problem, not mine!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -257,6 +443,12 @@
       "He put his own life in danger to save her.",
       "The children didn't see the danger.",
       "There's no danger if you stay on the path."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -270,6 +462,12 @@
       "I learned some useful words for our trip.",
       "My phone's flashlight is so useful at night.",
       "That's the most useful present I've ever got!"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -283,6 +481,12 @@
       "That's not very helpful!",
       "I found a helpful video about it.",
       "You've been so helpful today."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -296,6 +500,12 @@
       "You'll improve if you practice every day.",
       "This picture is good, but you could improve the colors.",
       "A bit of salt will improve the soup."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -309,6 +519,20 @@
       "They discovered a secret door behind the bookcase.",
       "Who discovered America?",
       "He discovered that he was good at drawing."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "technology",
+      "travel"
     ]
   }
 ]

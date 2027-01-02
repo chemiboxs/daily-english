@@ -1,5 +1,5 @@
 import React from 'react';
-import { StudyLevel } from '../levels';
+import { LevelChoice, StudyLevel } from '../levels';
 
 /** Also in Ukrainian, because a beginner cannot read the English text. */
 const CHOICES: { level: StudyLevel; about: string; ukrainian: string; example: string }[] = [
@@ -11,13 +11,24 @@ const CHOICES: { level: StudyLevel; about: string; ukrainian: string; example: s
   { level: 'C1', about: 'I speak with ease, and I want to be exact: fine differences, tone, formal texts', ukrainian: 'Говорю без зусиль і хочу точності: відтінки значень, тон, офіційні тексти', example: 'Not only did she call, she apologized.' },
 ];
 
-/** Shown once, before the home screen of a new learner. */
-export const LevelQuestion: React.FC<{ onChoose: (level: StudyLevel) => void }> = ({ onChoose }) => (
+/** Shown once, before the home screen of a new learner. "Skip" shows all levels. */
+export const LevelQuestion: React.FC<{ onChoose: (level: LevelChoice) => void }> = ({ onChoose }) => (
   <main className="mx-auto max-w-[720px] px-5 pb-8 pt-5 md:px-7 md:pt-8">
     <h2 className="text-[24px] font-bold leading-tight">What is your level of English?</h2>
     <p lang="uk" className="mb-4 mt-1 text-[15px] text-muted">
       Який у вас рівень англійської?
     </p>
+    <button
+      type="button"
+      onClick={() => onChoose('All')}
+      className="mb-3 w-full rounded-2xl border-2 border-line bg-line px-4 py-3 text-left hover:border-accent"
+    >
+      <span className="block text-[18px] font-bold leading-tight">Skip</span>
+      <span className="mt-1 block text-[17px] leading-snug">I am not sure. Show me all levels</span>
+      <span lang="uk" className="mt-0.5 block text-[15px] leading-snug">
+        Не знаю. Показати всі рівні
+      </span>
+    </button>
     <div className="grid auto-rows-fr gap-3">
       {CHOICES.map(({ level, about, ukrainian, example }) => (
         <button

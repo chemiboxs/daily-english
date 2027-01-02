@@ -15,6 +15,15 @@
       "Chocolate or vanilla? Make up your mind!",
       "She made up her mind to learn to ski.",
       "It took him an hour to make up his mind."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -32,6 +41,15 @@
       "She never loses her temper.",
       "Don't lose your temper over a game!",
       "If you lose your temper, you lose the game."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -46,6 +64,15 @@
       "Pull yourself together, it's only a mouse.",
       "He tried to pull himself together.",
       "Come on, pull yourself together. We can still win."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -63,6 +90,15 @@
       "\"Where's Emma?\" \"Speak of the devil, there she is!\"",
       "Well, speak of the devil! Come in, Jack.",
       "Speak of the devil, that's him calling now."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -77,6 +113,15 @@
       "Hang in there! Only one more week of school.",
       "Just hang in there, you're doing great.",
       "\"I'm so tired.\" \"Hang in there, we're almost home.\""
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -91,6 +136,15 @@
       "She always gets cold feet before a show.",
       "What if I get cold feet?",
       "They got cold feet and didn't come."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -110,6 +164,15 @@
       "We were on cloud nine after the concert.",
       "You look like you're on cloud nine!",
       "Dad was on cloud nine when his team won the cup."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -127,6 +190,15 @@
       "This is the last straw, I'm leaving!",
       "For Mom, the mud on the couch was the last straw.",
       "The rain was the last straw, so we went home."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -141,6 +213,15 @@
       "Good, now we're all on the same page.",
       "Are we on the same page about the trip?",
       "The team talked until everyone was on the same page."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -155,6 +236,12 @@
       "We had no plan, so we went with the flow.",
       "She's easy to travel with, she just goes with the flow.",
       "Let's go with the flow and see what happens."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -172,6 +259,15 @@
       "Mom and Grandma don't see eye to eye about candy.",
       "They saw eye to eye from the start.",
       "You don't have to see eye to eye to be friends."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -189,6 +285,12 @@
       "No pain, no gain! Ten more jumps!",
       "I practiced for hours. No pain, no gain, right?",
       "You want to win? No pain, no gain."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -203,6 +305,15 @@
       "Don't miss the point of the story.",
       "If you only look at the pictures, you'll miss the point.",
       "They argued for an hour and still missed the point."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -220,6 +331,15 @@
       "Mom has a point, it's too cold to swim.",
       "He's rude, but he has a point.",
       "Okay, you had a point about the umbrella."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -234,6 +354,15 @@
       "Why don't you sleep on it?",
       "She slept on it and said yes.",
       "It's a big decision, so sleep on it."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -248,6 +377,15 @@
       "It's too late to have second thoughts!",
       "I wanted to jump, but then I had second thoughts.",
       "If you have second thoughts, just call me."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -262,6 +400,12 @@
       "Keep going, you're on the right track.",
       "The detective was on the right track.",
       "Are we on the right track with this project?"
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -279,6 +423,12 @@
       "The game is getting out of hand!",
       "Stop now, or things will get out of hand.",
       "The water fight got out of hand, and we all got wet."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -293,6 +443,12 @@
       "If this fails, we go back to square one.",
       "We were back to square one after the rain broke our tent.",
       "Wrong key. Back to square one!"
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -307,6 +463,12 @@
       "She killed two birds with one stone.",
       "Reading on the bus kills two birds with one stone.",
       "Why not kill two birds with one stone?"
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -324,6 +486,12 @@
       "Don't throw that box away, it may come in handy.",
       "English always comes in handy when you travel.",
       "A long rope can come in handy."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -341,6 +509,15 @@
       "He's rich, but still down to earth.",
       "Her family is friendly and down to earth.",
       "Stay down to earth, even if you win."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -355,6 +532,15 @@
       "This puzzle is hard, so think outside the box.",
       "Inventors think outside the box.",
       "If you think outside the box, you'll find the answer."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -372,6 +558,15 @@
       "Cleaning the fish tank is a pain in the neck.",
       "That noisy dog is a pain in the neck.",
       "It's a pain in the neck to get there by bus."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -386,6 +581,15 @@
       "See? You're getting the hang of it!",
       "Once you get the hang of it, it's easy.",
       "She got the hang of chess very fast."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -400,6 +604,12 @@
       "Don't click on that link. It smells fishy.",
       "The whole thing smelled fishy from the start.",
       "If it smells fishy, don't pay."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   }
 ]

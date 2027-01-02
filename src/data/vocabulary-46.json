@@ -10,6 +10,15 @@
       "Come in, please.",
       "One more, please.",
       "Please don't run!"
+    ],
+    "senses": [
+      {
+        "pos": "interjection",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -26,6 +35,15 @@
       "I want to say thank you.",
       "Thank you for the flowers.",
       "It's beautiful, thank you!"
+    ],
+    "senses": [
+      {
+        "pos": "interjection",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -39,6 +57,15 @@
       "Sorry, what's your name?",
       "Say sorry to your sister.",
       "Sorry, we are closed."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -52,6 +79,15 @@
       "Excuse me, how much is this?",
       "Excuse me, is this seat taken?",
       "Excuse me, can you help me?"
+    ],
+    "senses": [
+      {
+        "pos": "interjection",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -65,6 +101,19 @@
       "Write your name here.",
       "That's a beautiful name.",
       "What's the name of this street?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      },
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -84,6 +133,15 @@
       "Please write your last name here.",
       "We have the same last name.",
       "Her last name is very long."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -97,6 +155,19 @@
       "Write the number here.",
       "This is the wrong number.",
       "Our room number is twelve."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      },
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -110,6 +181,15 @@
       "We have forty minutes.",
       "Forty and ten is fifty.",
       "The bus has forty seats."
+    ],
+    "senses": [
+      {
+        "pos": "number",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -123,6 +203,15 @@
       "Sixty people work here.",
       "The book has sixty pages.",
       "Thirty and thirty is sixty."
+    ],
+    "senses": [
+      {
+        "pos": "number",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -136,6 +225,15 @@
       "Seventy people live here.",
       "Sixty and ten is seventy.",
       "I have seventy photos."
+    ],
+    "senses": [
+      {
+        "pos": "number",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -149,6 +247,15 @@
       "The book has eighty pages.",
       "Forty and forty is eighty.",
       "We need eighty chairs."
+    ],
+    "senses": [
+      {
+        "pos": "number",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -162,6 +269,15 @@
       "There are ninety students here.",
       "Eighty and ten is ninety.",
       "We have ninety tickets."
+    ],
+    "senses": [
+      {
+        "pos": "number",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -175,6 +291,15 @@
       "Is it ten o'clock already?",
       "Come at two o'clock.",
       "We have lunch at one o'clock."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -188,6 +313,16 @@
       "We go to the park every weekend.",
       "It's the weekend! Let's sleep.",
       "See you after the weekend."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time",
+      "freetime"
     ]
   },
   {
@@ -204,6 +339,15 @@
       "Let's eat pizza tonight.",
       "It's very cold tonight.",
       "Can you call me tonight?"
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -220,6 +364,12 @@
       "Winter is her favorite season.",
       "Who is your favorite singer?",
       "He is my favorite teacher."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -233,6 +383,12 @@
       "You look great!",
       "She is a great cook.",
       "It's a great game."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -246,6 +402,15 @@
       "She is glad it's Friday.",
       "I'm so glad!",
       "Are you glad to be home?"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -259,6 +424,16 @@
       "They often visit their friends.",
       "We can visit the museum tomorrow.",
       "My cousins visit us in summer."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "family",
+      "travel"
     ]
   },
   {
@@ -272,6 +447,12 @@
       "Stay with me!",
       "I want to stay in bed.",
       "You can stay for dinner."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -285,6 +466,12 @@
       "Put your hands up.",
       "Go up the stairs.",
       "The balloon goes up."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -298,6 +485,12 @@
       "The ball rolls down the hill.",
       "Come down from the tree!",
       "Go down the stairs, please."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -311,6 +504,15 @@
       "Her grandparents have a big garden.",
       "My grandparents are very kind.",
       "Do your grandparents live near you?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -324,6 +526,15 @@
       "This is Jack, my boyfriend.",
       "Anna's boyfriend works in a bank.",
       "Her boyfriend has a dog."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -337,6 +548,15 @@
       "This is Emma, my girlfriend.",
       "His girlfriend plays the guitar.",
       "My girlfriend likes old movies."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -353,6 +573,15 @@
       "There are two chairs in the living room.",
       "The cat sleeps in the living room.",
       "Our living room is very warm."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -366,6 +595,16 @@
       "Her desk is always clean.",
       "Your book is under the desk.",
       "He sits at his desk all day."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home",
+      "study"
     ]
   },
   {
@@ -382,6 +621,15 @@
       "We go home by taxi.",
       "Where can I find a taxi?",
       "The taxi driver is very friendly."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -395,6 +643,15 @@
       "Where is my credit card?",
       "It's a new credit card.",
       "Her credit card is in her bag."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -408,6 +665,15 @@
       "Swimming is a good sport for everyone.",
       "What sport do you play?",
       "This sport isn't easy."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -421,6 +687,15 @@
       "That's the reason I didn't call you.",
       "There's no reason to be scared.",
       "Give me one reason why I should help you!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -434,6 +709,16 @@
       "This game is for all ages.",
       "I don't know her exact age.",
       "At your age, I was afraid of the dark!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "people",
+      "time"
     ]
   },
   {
@@ -447,6 +732,16 @@
       "She has about twenty pairs of shoes.",
       "The teacher put us into pairs.",
       "Do you have a pair of scissors?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "clothes",
+      "time"
     ]
   },
   {
@@ -460,6 +755,12 @@
       "The caterpillar became a butterfly.",
       "He became famous when he was only ten.",
       "How do you become an astronaut?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -473,6 +774,19 @@
       "You can't teach an old dog new tricks!",
       "She teaches at my school.",
       "I'm teaching my dog to sit."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      },
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -486,6 +800,16 @@
       "These flowers look real, but they're plastic.",
       "It's a real problem.",
       "She's a real friend."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      },
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -502,6 +826,15 @@
       "The leaves are changing color.",
       "Do you have it in a different color?",
       "My hair is the same color as my mom's."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -515,6 +848,12 @@
       "I would help you, but I'm busy.",
       "I would never lie to you.",
       "She said she would call me."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -528,6 +867,16 @@
       "She's a famous scientist.",
       "The scientist was working in her lab all night.",
       "Ask a scientist, not me!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "technology",
+      "work"
     ]
   },
   {
@@ -547,6 +896,16 @@
       "The crayons melted in the hot car.",
       "Who broke my green crayon?",
       "We drew a big picture with crayons."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "culture",
+      "study"
     ]
   },
   {
@@ -560,6 +919,16 @@
       "There's nothing to discuss!",
       "I'd like to discuss something with you.",
       "They discussed it all evening but didn't decide anything."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "talking",
+      "opinions"
     ]
   },
   {
@@ -573,6 +942,12 @@
       "A cat has nine lives, but I have one life.",
       "That helmet saved his life.",
       "I've never been so scared in my life!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -586,6 +961,15 @@
       "One of the players hurt his knee.",
       "Who's your favorite basketball player?",
       "We need one more player."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -599,6 +983,12 @@
       "My dad cooks very well.",
       "Can you swim well?",
       "I can't see well without my glasses."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -612,6 +1002,15 @@
       "How much is the course?",
       "There are ten people on my course.",
       "This course is for beginners."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -625,6 +1024,16 @@
       "Did you see the article about our school?",
       "He sent me a link to the article.",
       "The article says that coffee is good for you."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "society",
+      "culture"
     ]
   }
 ]

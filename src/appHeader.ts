@@ -5,7 +5,7 @@ import { getPlace } from './sections';
 
 /** The title of the page, and where "Back" leads. */
 export const getHeader = (app: AppState): Omit<React.ComponentProps<typeof AppHeader>, 'onSearch' | 'onOpenSettings'> => {
-  const { mode, dictionary, page, isMixing, isReviewing, review, section, topic, typing, isFromMixed, wordsTitle, found, practiceBack } = app;
+  const { mode, dictionary, page, isMixing, isReviewing, review, section, topic, typing, topicFrom, wordsTitle, found, practiceBack } = app;
   const { setFound, setOpen, goHome, goUp, leaveReview } = app;
   if (isMixing) return { title: 'Daily mix', isReview: true, back: { label: 'the home screen', onClick: goHome } };
   if (isReviewing) {
@@ -26,8 +26,11 @@ export const getHeader = (app: AppState): Omit<React.ComponentProps<typeof AppHe
     };
   }
   const toGrammar = { label: 'Grammar', onClick: () => goUp('grammar') };
-  if (page === 'topic' && topic) return { title: topic.title, section: 'Grammar', back: isFromMixed ? { label: 'Mixed practice', onClick: () => goUp('grammar-mixed') } : toGrammar };
+  if (page === 'topic' && topic) return { title: topic.title, section: 'Grammar', back: topicFrom === 'grammar-mixed' ? { label: 'Mixed practice', onClick: () => goUp('grammar-mixed') } : topicFrom === 'topics' ? app.toSearch : toGrammar };
   if (page === 'grammar-mixed') return { title: 'Mixed practice', section: 'Grammar', back: toGrammar };
+  if (page === 'word-types') return { title: 'Word types', section: 'Grammar', back: { label: 'the screen before', onClick: app.leaveWordTypes } };
+  if (page === 'topic-words' && app.wordTopic) return { title: app.wordTopic.name, section: 'Topics', back: app.toSearch };
+  if (page === 'topics') return { title: 'Search', back: { label: 'the screen before', onClick: app.leaveSearch } };
   const toTyping = { label: 'Typing', onClick: () => goUp('typing') };
   if (page === 'typing-keys') return { title: 'Tricky keys', section: 'Typing', back: toTyping };
   if (page === 'typing-text' && typing.item) return { title: typing.item.title, section: `Typing · ${typing.item.book}`, back: toTyping };

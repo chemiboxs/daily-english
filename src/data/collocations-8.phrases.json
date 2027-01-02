@@ -13,6 +13,16 @@
       "He was always a quick learner.",
       "Is your new colleague a quick learner?",
       "Quick learners do well here."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "study",
+      "people"
     ]
   },
   {
@@ -26,6 +36,16 @@
       "The food was fine, with some room for improvement.",
       "There's still room for improvement.",
       "My English has room for improvement."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "study",
+      "work"
     ]
   },
   {
@@ -39,6 +59,15 @@
       "He never shows any initiative.",
       "You can show initiative by asking questions.",
       "They want students to show initiative."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -52,6 +81,20 @@
       "We're doing research for a school project.",
       "They did a lot of research.",
       "Scientists do research at the North Pole."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      },
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "study",
+      "technology"
     ]
   },
   {
@@ -65,6 +108,16 @@
       "He makes a good living as a plumber.",
       "They make a living by selling cheese.",
       "You can't make a living from this."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work",
+      "money"
     ]
   },
   {
@@ -78,6 +131,12 @@
       "Can you run some errands for me?",
       "We ran errands all morning.",
       "Dad runs errands on his bike."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -91,6 +150,15 @@
       "I'd like to take on new responsibilities.",
       "Teenagers should take on some responsibility.",
       "Nobody wanted to take on the responsibility."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -104,6 +172,16 @@
       "Unpaid overtime isn't fair.",
       "She quit because of unpaid overtime.",
       "Is unpaid overtime legal?"
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work",
+      "money"
     ]
   },
   {
@@ -117,6 +195,16 @@
       "He replaced a colleague on maternity leave.",
       "How long is maternity leave in your country?",
       "She came back from maternity leave."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work",
+      "family"
     ]
   },
   {
@@ -130,6 +218,16 @@
       "Don't make decisions under pressure.",
       "The team was under pressure to win.",
       "Some people cook badly under pressure."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work",
+      "feelings"
     ]
   },
   {
@@ -143,6 +241,12 @@
       "Health should take priority over money.",
       "Her exams took priority over parties.",
       "Sick children take priority over everyone else."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -156,6 +260,16 @@
       "Did you reach an agreement with your landlord?",
       "The two countries reached an agreement.",
       "It took weeks to reach an agreement."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions",
+      "work"
     ]
   },
   {
@@ -169,6 +283,16 @@
       "The company made her a good offer.",
       "Make me an offer!",
       "He made an offer I couldn't refuse."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work",
+      "money"
     ]
   },
   {
@@ -182,6 +306,15 @@
       "I want a full refund, please.",
       "The airline gave us a full refund.",
       "Is this a full refund?"
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -195,6 +328,15 @@
       "Place your order before noon.",
       "You can place an order by phone.",
       "We've just placed a big order."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -208,6 +350,15 @@
       "I hate it when they put me on hold.",
       "He put me on hold and forgot about me.",
       "Please don't put me on hold again."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -221,6 +372,15 @@
       "We offer a ten percent discount.",
       "Some museums offer discounts to families.",
       "He offered us a small discount."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -234,6 +394,15 @@
       "I'm looking for good value for money.",
       "These shoes were good value for money.",
       "The course is really good value for money."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -247,6 +416,16 @@
       "Several customers filed complaints.",
       "He filed a complaint against the company.",
       "Where do I file a complaint?"
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking",
+      "money"
     ]
   },
   {
@@ -260,6 +439,16 @@
       "Identity theft often starts with an email.",
       "The bank warned us about identity theft.",
       "Strong passwords help prevent identity theft."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "society",
+      "technology"
     ]
   },
   {
@@ -273,6 +462,15 @@
       "Fierce competition makes us work harder.",
       "She won despite fierce competition.",
       "Small shops face fierce competition from supermarkets."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -289,6 +487,15 @@
       "I got my priorities straight after I got sick.",
       "She has to get her priorities straight.",
       "Let's get our priorities straight first."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   }
 ]

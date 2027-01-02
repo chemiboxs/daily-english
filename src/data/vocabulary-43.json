@@ -10,6 +10,15 @@
       "Some species are very rare.",
       "The species was saved just in time.",
       "How many species of whales are there?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -23,6 +32,15 @@
       "Many languages are endangered too.",
       "They study endangered birds.",
       "Polar bears may soon be endangered."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -36,6 +54,15 @@
       "The zoo looks like a real habitat.",
       "Many animals are losing their habitat.",
       "A pond is a habitat for frogs."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -49,6 +76,15 @@
       "He takes photos of wildlife.",
       "She works for a wildlife charity.",
       "The island is famous for its wildlife."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -62,6 +98,15 @@
       "One new fish changed the whole ecosystem.",
       "A forest is a complex ecosystem.",
       "Pollution damages the ecosystem."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -75,6 +120,15 @@
       "It was the worst drought in fifty years.",
       "Cactuses can survive a drought.",
       "After the drought came the floods."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -91,6 +145,16 @@
       "Nobody could sleep during the heat wave.",
       "The heat wave broke all records.",
       "Schools closed because of the heat wave."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -104,6 +168,15 @@
       "The city wants zero emissions by 2040.",
       "The factory reduced its emissions.",
       "Carbon emissions are a global problem."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -117,6 +190,15 @@
       "The company measures its carbon footprint.",
       "Trains have a smaller carbon footprint than planes.",
       "This website calculates your carbon footprint."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -130,6 +212,17 @@
       "The solar panel doesn't work at night.",
       "Our neighbors have solar panels too.",
       "How much does a solar panel cost?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "nature",
+      "technology"
     ]
   },
   {
@@ -143,6 +236,15 @@
       "This website is a great resource for teachers.",
       "Time is a limited resource.",
       "Use your resources wisely."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -156,6 +258,15 @@
       "We got through the crisis together.",
       "The housing crisis is getting worse.",
       "Call me if there's a crisis."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -169,6 +280,15 @@
       "Is this a real threat?",
       "Climate change is a global threat.",
       "The storm is no longer a threat."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -182,6 +302,15 @@
       "This could be a real breakthrough.",
       "We're close to a breakthrough.",
       "The song was her big breakthrough."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -195,6 +324,16 @@
       "It's one of the best innovations of the year.",
       "Innovation takes time and money.",
       "They invest a lot in innovation."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "technology",
+      "work"
     ]
   },
   {
@@ -208,6 +347,15 @@
       "Her style has evolved over the years.",
       "Our small club evolved into a school.",
       "How did humans evolve?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -224,6 +372,16 @@
       "She studies artificial intelligence.",
       "The film is about artificial intelligence.",
       "Artificial intelligence can recognize faces."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -237,6 +395,16 @@
       "It's the most user-friendly camera I've had.",
       "The new menu is user-friendly.",
       "Is the program user-friendly?"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -250,6 +418,15 @@
       "These two systems are fully compatible.",
       "Check if the parts are compatible.",
       "My old headphones aren't compatible."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -263,6 +440,16 @@
       "My subscription ends in May.",
       "You need a subscription to read this.",
       "She gave me a music subscription."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "money",
+      "technology"
     ]
   },
   {
@@ -276,6 +463,16 @@
       "They fixed the glitch overnight.",
       "The video has a weird glitch.",
       "The glitch deleted my photos."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -289,6 +486,16 @@
       "The factory is fully automated.",
       "It's easy to automate this.",
       "They want to automate the whole process."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C2"
+      }
+    ],
+    "topics": [
+      "technology",
+      "work"
     ]
   },
   {
@@ -302,6 +509,16 @@
       "The rocket is partly reusable.",
       "The café gives a discount for reusable cups.",
       "Is this box reusable?"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -315,6 +532,19 @@
       "We want to make the website accessible to everyone.",
       "The beach is easily accessible on foot.",
       "Is the building accessible?"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      },
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "city"
     ]
   },
   {
@@ -328,6 +558,15 @@
       "Cameras monitor the entrance.",
       "They're monitoring the situation closely.",
       "This watch monitors your heart rate."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -341,6 +580,16 @@
       "It's beautiful by the lake at dawn.",
       "My uncle is a baker, so he starts work before dawn.",
       "We left at dawn to miss the traffic."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "time",
+      "nature"
     ]
   },
   {
@@ -354,6 +603,15 @@
       "What does this icon mean?",
       "Put the icon on the first screen.",
       "Each app has its own icon."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -367,6 +625,15 @@
       "Upgrade your shield before the fight.",
       "Let's upgrade our house in the game.",
       "It's expensive to upgrade everything."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -380,6 +647,15 @@
       "You can play it in the browser.",
       "Close the browser and try again.",
       "Type the address in the browser."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   }
 ]

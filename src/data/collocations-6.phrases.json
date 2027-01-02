@@ -13,6 +13,16 @@
       "He made a phone call and left.",
       "You can't make a phone call during the lesson.",
       "Be quiet, Mom is making a phone call."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking",
+      "technology"
     ]
   },
   {
@@ -29,6 +39,16 @@
       "I couldn't answer the phone, I was in the shower.",
       "Why didn't you answer the phone?",
       "He never answers the phone."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking",
+      "technology"
     ]
   },
   {
@@ -45,6 +65,16 @@
       "Did you send a message to Anna?",
       "Oops! I sent the message to the wrong person.",
       "Can I send a message from your phone?"
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking",
+      "technology"
     ]
   },
   {
@@ -61,6 +91,15 @@
       "Where can I charge my phone?",
       "She forgot to charge her phone.",
       "Charge your phone before the trip."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -77,6 +116,15 @@
       "He wants to make a lot of money.",
       "You can make money doing what you love.",
       "We made some money selling lemonade."
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "money",
+      "work"
     ]
   },
   {
@@ -90,6 +138,14 @@
       "It's hard to save money when there's so much candy!",
       "She saved money for a whole year.",
       "I want to save some money for the trip."
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -103,6 +159,15 @@
       "My brother spends his money on games.",
       "We didn't spend any money today.",
       "I don't like to spend money on clothes."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -116,6 +181,15 @@
       "Why waste money on a taxi? We can walk.",
       "She never wastes money.",
       "That game is terrible, don't waste your money!"
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -129,6 +203,15 @@
       "If you borrow money, you have to give it back.",
       "She never borrows money from friends.",
       "I had to borrow money for lunch."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -145,6 +228,15 @@
       "We can't leave until we pay the bill.",
       "Let me pay the bill this time.",
       "They forgot to pay the bill!"
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -161,6 +253,15 @@
       "Do you want to pay in cash or by card?",
       "Grandpa always pays in cash.",
       "I have to pay in cash because I don't have a card."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -174,6 +275,15 @@
       "There's nothing in the fridge, so let's order food.",
       "They ordered too much food.",
       "Can we order food tonight, please?"
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -194,6 +304,15 @@
       "They're standing in line for ice cream.",
       "Do we have to stand in line for tickets?",
       "Everybody has to stand in line, even you!"
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "money",
+      "city"
     ]
   },
   {
@@ -210,6 +329,12 @@
       "The dog made a strange noise.",
       "The kids next door make a lot of noise.",
       "Try not to make noise when you come in."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -223,6 +348,15 @@
       "The puppy made a mess on the carpet.",
       "You can paint, but don't make a mess.",
       "We made a big mess when we baked the cake."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -239,6 +373,12 @@
       "Did you get in trouble?",
       "She never gets in trouble.",
       "If Dad sees this, we'll get in trouble!"
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -252,6 +392,12 @@
       "I got stuck on question five.",
       "Help! I think I'm going to get stuck!",
       "If you get stuck, ask the teacher."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -268,6 +414,12 @@
       "She asked me to do her a favor.",
       "I'll do you a favor if you do one for me.",
       "Will you do us a favor and be quiet?"
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -285,6 +437,14 @@
       "The baby finally fell asleep.",
       "I always fall asleep with a book in my hand.",
       "Dad falls asleep in front of the TV."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -298,6 +458,15 @@
       "I don't want to fall in love, I want to play football!",
       "We fell in love with this puppy.",
       "How did Grandma and Grandpa fall in love?"
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "family",
+      "feelings"
     ]
   },
   {
@@ -311,6 +480,14 @@
       "Sorry, I have no idea what you mean.",
       "She has no idea about the surprise.",
       "They have no idea how to fix it."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -324,6 +501,12 @@
       "Things often go missing in this house.",
       "A famous picture went missing from the museum.",
       "If anything goes missing, tell me."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -337,6 +520,15 @@
       "Even a king can't break the law.",
       "They didn't know they were breaking the law.",
       "Is it okay to break the law to help someone?"
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -350,6 +542,12 @@
       "We solved the mystery! The dog ate it.",
       "Can you help me solve a mystery?",
       "In this book, three friends solve a mystery."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -363,6 +561,12 @@
       "We need to get permission from the teacher.",
       "Nobody got permission to leave.",
       "First get permission, then open the door."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   }
 ]

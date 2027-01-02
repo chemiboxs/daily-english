@@ -10,6 +10,16 @@
       "I want a pet, but my mom's allergic.",
       "A pig can be a good pet.",
       "Who looks after your pets when you're away?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature",
+      "home"
     ]
   },
   {
@@ -23,6 +33,15 @@
       "Can we keep the kitten? I promise I'll look after it!",
       "Our cat has one little kitten with white paws.",
       "The kitten climbed up the curtain and couldn't get down."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -36,6 +55,15 @@
       "The puppy was scared and hid behind my legs.",
       "The puppy is chewing my shoe.",
       "My little brother wants a puppy for his birthday."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -49,6 +77,16 @@
       "A hamster can keep a lot of food in its cheeks.",
       "Can you feed my hamster while we're on vacation?",
       "The hamster is running in its wheel."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -62,6 +100,15 @@
       "My friend is teaching his parrot to say hello.",
       "The pirate had a parrot on his shoulder.",
       "The parrot bit my finger when I gave it a nut."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -75,6 +122,16 @@
       "The cat won't stop looking at the goldfish.",
       "I have to change the water for my goldfish today.",
       "I named my goldfish Shark, but he's tiny."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -88,6 +145,15 @@
       "A bat uses its ears to find its way in the dark.",
       "A bat flies at night and eats insects.",
       "We saw a bat flying near the old house last night."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -101,6 +167,15 @@
       "We saw a big rat near the river.",
       "Rats are clever and can learn to do tricks.",
       "My cousin has a white rat as a pet."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -114,6 +189,15 @@
       "The three little pigs were hiding from the big bad wolf.",
       "The wolf in the story wore grandmother's clothes.",
       "Did you hear that? It sounded like a wolf!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -127,6 +211,15 @@
       "I saw a fox crossing the road early this morning.",
       "The fox has red fur and a long tail.",
       "There's a fox and her babies living behind the school."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -143,6 +236,15 @@
       "We had to stop the car because a turtle was crossing the road.",
       "A turtle has a hard shell on its back.",
       "Some turtles live for more than a hundred years."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -156,6 +258,15 @@
       "A crocodile can hide under the water and wait for hours.",
       "We saw a big crocodile at the zoo.",
       "Don't swim here! There might be crocodiles in the river."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -169,6 +280,15 @@
       "Some camels have two humps.",
       "Be careful, camels can spit!",
       "They crossed the desert on camels."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -182,6 +302,15 @@
       "We watched a zebra drinking from the river.",
       "Is a zebra white with black stripes, or black with white ones?",
       "A zebra can kick really hard."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -195,6 +324,15 @@
       "Get out of the water! There's a shark!",
       "A shark can smell blood from far away.",
       "Sharks have been around since before the dinosaurs."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -208,6 +346,15 @@
       "You can hear whales singing under the water.",
       "The whale jumped out of the water next to our boat!",
       "They helped the whale to get back into the sea."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -221,6 +368,15 @@
       "Dolphins talk to each other with clicks and whistles.",
       "I'd love to swim with dolphins.",
       "That dolphin is showing off!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -234,6 +390,15 @@
       "The octopus was hiding under a rock in the sea.",
       "We saw an octopus open a jar at the aquarium.",
       "My brother drew an octopus, but he forgot two of its arms."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -247,6 +412,16 @@
       "There's a squirrel that visits our balcony every morning.",
       "We fed the squirrels in the park.",
       "Look at that squirrel's big fluffy tail!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -260,6 +435,15 @@
       "The bees are busy in the garden today.",
       "My grandpa keeps bees and makes honey.",
       "If you stay still, the bee will go away."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -273,6 +457,15 @@
       "A caterpillar slowly turns into a butterfly.",
       "We saw a big butterfly in the garden this morning.",
       "I tried to take a photo, but the butterfly flew away."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -286,6 +479,15 @@
       "A few ants were walking across our picnic blanket.",
       "We watched the ants carry a dead fly to their nest.",
       "I stepped on an ant by accident."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -299,6 +501,15 @@
       "I put the spider in a glass and took it outside.",
       "Don't kill that spider! It eats the flies.",
       "The spider ran across my hand."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -315,6 +526,15 @@
       "I was bitten by an insect, and now my arm is red.",
       "My brother looks at insects through a magnifying glass.",
       "What's that insect on your shoulder? Don't move!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -328,6 +548,15 @@
       "This cheese is made from goat's milk.",
       "The baby goat was jumping around.",
       "A goat was standing on the roof of the car!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -341,6 +570,15 @@
       "A goose bit me when I was little.",
       "The goose was guarding her eggs.",
       "Don't go near the goose. It's angry."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -354,6 +592,15 @@
       "These chicken wings are too spicy for me.",
       "I had a window seat right above the wing.",
       "Penguins have wings, but they can't fly."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -367,6 +614,15 @@
       "You can't catch me!",
       "If we run, we can still catch the train.",
       "How many fish did you catch?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -380,6 +636,15 @@
       "Throw a stick, and the dog will bring it back.",
       "She can throw a ball really far.",
       "I threw my old shoes away."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -393,6 +658,15 @@
       "The horse kicked the door open.",
       "She kicked off her shoes and lay down.",
       "The baby kicks a lot at night."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -406,6 +680,12 @@
       "Where did you hide my phone?",
       "My brother hides candy under his bed.",
       "You can't hide from me!"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -419,6 +699,16 @@
       "Follow the recipe, and it'll be fine.",
       "I couldn't follow the story at all.",
       "The ducklings followed their mother across the road."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -432,6 +722,12 @@
       "This road is really dangerous at night.",
       "Is this snake dangerous?",
       "Being a firefighter is a dangerous job."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -445,6 +741,12 @@
       "The ice isn't safe. Don't walk on it!",
       "I keep my money in a safe place.",
       "The cat is home, safe and sound."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -458,6 +760,15 @@
       "A brave dog saved the boy from the river.",
       "I try to be brave, but I hate spiders.",
       "Who's brave enough to go first?"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -471,6 +782,15 @@
       "This tea is too weak. I can't taste it.",
       "The ice was too weak to walk on.",
       "My knees go weak when I look down."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -484,6 +804,15 @@
       "A wild rabbit comes to our garden.",
       "Is that a wild cat or somebody's pet?",
       "The party got a bit wild!"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -497,6 +826,12 @@
       "I'd like a burger without onions.",
       "You can't get in without a ticket.",
       "We did it without any help."
+    ],
+    "senses": [
+      {
+        "pos": "preposition",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -510,6 +845,15 @@
       "He fell to the ground and held his knee.",
       "The ground is too hard to dig.",
       "We sat on the ground because there were no chairs."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -523,6 +867,15 @@
       "They climbed to the top in six hours.",
       "The baby is trying to climb out of bed.",
       "It's harder to climb down than up."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -536,6 +889,12 @@
       "Even the teacher laughed.",
       "She can even ride a horse!",
       "He didn't even say goodbye."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
     ]
   }
 ]

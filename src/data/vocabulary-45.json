@@ -10,6 +10,15 @@
       "The plot is based on a true story.",
       "There's a big hole in the plot.",
       "The plot gets better in part two."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -23,6 +32,15 @@
       "He writes in every genre.",
       "It's a new genre of music.",
       "I'm not a fan of this genre."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -36,6 +54,15 @@
       "The museum has three masterpieces.",
       "My cake isn't a masterpiece, but it's tasty.",
       "He painted his masterpiece at thirty."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -49,6 +76,16 @@
       "We need a place to rehearse.",
       "The actors are rehearsing the last scene.",
       "She rehearsed what she wanted to say."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -62,6 +99,15 @@
       "Critics say the book is too long.",
       "The play was praised by the critics.",
       "You are your own biggest critic."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -75,6 +121,19 @@
       "Twist the lid to open it.",
       "There's an unexpected twist.",
       "It's an old tale with a modern twist."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -88,6 +147,16 @@
       "Is that a spoiler?",
       "He told me a huge spoiler.",
       "Stop reading if you don't want spoilers."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -101,6 +170,15 @@
       "Are there English subtitles?",
       "I don't need subtitles anymore.",
       "The subtitles don't match the words."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -114,6 +192,15 @@
       "It was a predictable result.",
       "Her reaction was predictable.",
       "I like predictable stories when I'm tired."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -127,6 +214,16 @@
       "It was a gripping film from start to finish.",
       "She wrote a gripping novel about the sea.",
       "The first chapter isn't very gripping."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -140,6 +237,16 @@
       "His talk was thought-provoking.",
       "I like thought-provoking books.",
       "The exhibition is really thought-provoking."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "culture",
+      "opinions"
     ]
   },
   {
@@ -153,6 +260,15 @@
       "The film is based on a biography.",
       "I prefer biographies to novels.",
       "The biography is 800 pages long."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -166,6 +282,15 @@
       "He has Irish ancestors.",
       "This house belonged to my ancestors.",
       "Wolves are the ancestors of dogs."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -179,6 +304,15 @@
       "The town has a rich cultural heritage.",
       "Food is an important part of our heritage.",
       "The old songs are our heritage."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -192,6 +326,15 @@
       "My upbringing was very different from yours.",
       "Manners are part of a good upbringing.",
       "They had a religious upbringing."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -205,6 +348,15 @@
       "They're looking for a bilingual secretary.",
       "We need a bilingual dictionary.",
       "Being bilingual is a big advantage."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -221,6 +373,16 @@
       "We speak our mother tongue at home.",
       "He writes poems in his mother tongue.",
       "It's easier to count in your mother tongue."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -234,6 +396,15 @@
       "Old photos always bring nostalgia.",
       "There's a lot of nostalgia for the nineties.",
       "It's not love, it's just nostalgia."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C2"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -247,6 +418,15 @@
       "She has a lot of motivation.",
       "Small wins keep your motivation high.",
       "On Mondays I have zero motivation."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -260,6 +440,16 @@
       "Changing your mindset takes time.",
       "He has the mindset of a winner.",
       "With that mindset, you'll go far."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -273,6 +463,15 @@
       "Her instinct was right.",
       "It's a natural instinct to protect your child.",
       "My instincts told me to wait."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -286,6 +485,15 @@
       "You need some imagination for this game.",
       "The book leaves a lot to the imagination.",
       "He has no imagination at all."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -299,6 +507,16 @@
       "Willpower alone isn't enough.",
       "He has amazing willpower.",
       "You don't need willpower if you have a good habit."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -312,6 +530,15 @@
       "Hard times made them resilient.",
       "These plants are surprisingly resilient.",
       "You're more resilient than you think."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -325,6 +552,12 @@
       "Is that a coincidence?",
       "By coincidence, we have the same birthday.",
       "I don't believe in coincidences."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
     ]
   }
 ]

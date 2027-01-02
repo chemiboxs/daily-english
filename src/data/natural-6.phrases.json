@@ -1,0 +1,193 @@
+[
+  {
+    "id": "8075",
+    "ukrainian": "викликати або висловлювати занепокоєння",
+    "english": "raise concerns",
+    "phrases": [
+      "The report raises concerns about water quality.",
+      "Several parents raised concerns about the new schedule.",
+      "The delay has raised concerns among customers.",
+      "Employees can raise concerns with their manager.",
+      "The results raise concerns about safety.",
+      "She raised concerns at the last meeting."
+    ],
+    "tone": "formal",
+    "plain": "make people worry, or say that you worry",
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "society",
+      "opinions"
+    ]
+  },
+  {
+    "id": "8076",
+    "ukrainian": "відповідати вимогам",
+    "english": "meet the requirements",
+    "phrases": [
+      "Your application meets the requirements.",
+      "Only two candidates met the requirements.",
+      "The building does not meet the requirements.",
+      "To meet the requirements, you need a degree.",
+      "Please check that your photo meets the requirements.",
+      "We changed the design to meet the requirements."
+    ],
+    "tone": "formal",
+    "plain": "have everything that is needed",
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work"
+    ]
+  },
+  {
+    "id": "8077",
+    "ukrainian": "я був би вдячний (якби)",
+    "english": "I would be grateful if",
+    "phrases": [
+      "I would be grateful if you could reply by Friday.",
+      "I would be grateful if you could send me the details.",
+      "I would be grateful if we could meet next week.",
+      "I would be grateful if someone could explain this charge.",
+      "I would be grateful if you would consider my request.",
+      "I would be grateful if you could confirm the date."
+    ],
+    "tone": "formal",
+    "plain": "please",
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
+    ]
+  },
+  {
+    "id": "8078",
+    "ukrainian": "підлягати (чомусь), залежати від",
+    "english": "subject to",
+    "phrases": [
+      "All prices are subject to change.",
+      "The trip is subject to weather conditions.",
+      "The offer is subject to approval.",
+      "Late payments are subject to a small fee.",
+      "The schedule is subject to change without notice.",
+      "The plan is subject to the board's agreement."
+    ],
+    "tone": "formal",
+    "plain": "depending on, can be affected by",
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ]
+  },
+  {
+    "id": "8079",
+    "ukrainian": "понад, більше ніж (офіційно)",
+    "english": "in excess of",
+    "phrases": [
+      "The repairs cost in excess of ten thousand dollars.",
+      "In excess of five hundred people attended.",
+      "He was driving at speeds in excess of ninety miles an hour.",
+      "Bags weighing in excess of fifty pounds cost extra.",
+      "The company has in excess of two hundred employees.",
+      "The project will take in excess of three years."
+    ],
+    "tone": "formal",
+    "plain": "more than",
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
+    ]
+  },
+  {
+    "id": "8080",
+    "ukrainian": "утримуватися від",
+    "english": "refrain from",
+    "phrases": [
+      "Please refrain from using your phone.",
+      "Visitors are asked to refrain from touching the paintings.",
+      "Please refrain from eating in the library.",
+      "She refrained from making any comment.",
+      "We ask guests to refrain from playing loud music after ten.",
+      "He refrained from asking personal questions."
+    ],
+    "tone": "formal",
+    "plain": "avoid, not do",
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ]
+  },
+  {
+    "id": "8081",
+    "ukrainian": "дотримуватися (закону, правил)",
+    "english": "comply with",
+    "phrases": [
+      "All drivers must comply with the law.",
+      "The company did not comply with the rules.",
+      "The kitchen complies with safety standards.",
+      "Please comply with all staff instructions.",
+      "They refused to comply with our request.",
+      "New cars have to comply with strict rules."
+    ],
+    "tone": "formal",
+    "plain": "follow, obey",
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "society"
+    ]
+  },
+  {
+    "id": "8082",
+    "ukrainian": "набувати чинності",
+    "english": "come into effect",
+    "alternatives": [
+      "go into effect",
+      "take effect"
+    ],
+    "phrases": [
+      "The new law comes into effect in March.",
+      "The changes will come into effect next week.",
+      "When does the new policy come into effect?",
+      "The agreement came into effect last year.",
+      "The new prices come into effect on Monday.",
+      "The rule came into effect after a long debate."
+    ],
+    "tone": "formal",
+    "plain": "start to apply",
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "society"
+    ]
+  }
+]

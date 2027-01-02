@@ -13,6 +13,16 @@
       "We had a candid talk about money.",
       "His candid answer surprised everyone.",
       "I'd like your candid opinion."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "talking",
+      "people"
     ]
   },
   {
@@ -29,6 +39,16 @@
       "That wasn't a very tactful question.",
       "Try to be tactful when you give feedback.",
       "A tactful silence followed."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "people",
+      "talking"
     ]
   },
   {
@@ -42,6 +62,16 @@
       "We need a versatile player for this team.",
       "It's a small but versatile tool.",
       "He's one of our most versatile designers."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      },
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -55,6 +85,15 @@
       "It was a cynical attempt to win votes.",
       "Don't be so cynical. Some people just like to help.",
       "She's funny, but a little cynical."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -71,6 +110,15 @@
       "Parents are often apprehensive about a new school.",
       "We were apprehensive but excited.",
       "There's no need to be apprehensive."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -84,6 +132,15 @@
       "Isn't that a bit hypocritical?",
       "He called the decision hypocritical.",
       "It felt hypocritical to smile and say nothing."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -97,6 +154,15 @@
       "Patients need privacy and dignity.",
       "It was beneath her dignity to argue.",
       "The old lady spoke with quiet dignity."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -110,6 +176,15 @@
       "A good doctor develops a rapport with patients.",
       "There was no rapport between the host and the guest.",
       "Small talk helps you build rapport with clients."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -123,6 +198,15 @@
       "A journalist without integrity is just a gossip.",
       "He resigned to protect his integrity.",
       "We hire for skill, but also for integrity."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -139,6 +223,15 @@
       "They gave their reluctant agreement.",
       "Many people are reluctant to change their habits.",
       "Why are you so reluctant to tell me?"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -152,6 +245,16 @@
       "Her letter was full of compassion.",
       "A leader needs compassion as well as strength.",
       "We help them out of compassion, not duty."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "feelings",
+      "people"
     ]
   },
   {
@@ -165,6 +268,15 @@
       "Old computers are vulnerable to viruses.",
       "It's hard to be open and vulnerable with strangers.",
       "The coast is vulnerable to storms."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -178,6 +290,16 @@
       "It's on my conscience that I never thanked her.",
       "She couldn't do it with a clear conscience.",
       "A bad conscience kept him awake."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "people",
+      "feelings"
     ]
   },
   {
@@ -194,6 +316,15 @@
       "Time helps, but grief never fully goes away.",
       "The song is about love and grief.",
       "They shared their grief with close friends."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -210,6 +341,15 @@
       "Road rage is a real danger.",
       "The decision filled me with rage.",
       "In a fit of rage, he tore up the letter."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -226,6 +366,19 @@
       "The novel describes the misery of the poor.",
       "Rush hour is an hour of misery.",
       "The long winter brought them nothing but misery."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      },
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -239,6 +392,15 @@
       "There's no room for big egos on this team.",
       "Leave your ego at the door.",
       "Losing to his little sister was a blow to his ego."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -252,6 +414,15 @@
       "She's looking for a companion for the trip.",
       "The old man needs a companion, not a nurse.",
       "My walking companion knows every path here."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -268,6 +439,15 @@
       "Why are you so hostile to new ideas?",
       "The interview began in a hostile tone.",
       "The locals weren't hostile, just shy."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -284,6 +464,16 @@
       "The light in this office is too harsh.",
       "It's a harsh lesson, but a useful one.",
       "His words sounded harsh, and he knew it."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "people",
+      "nature"
     ]
   },
   {
@@ -300,6 +490,15 @@
       "He gave a cautious smile.",
       "Investors have become more cautious.",
       "It was a cautious first step."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -313,6 +512,15 @@
       "The students were too passive to argue.",
       "Listening should never be passive.",
       "She's tired of her passive life."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -326,6 +534,19 @@
       "That's a very thoughtful answer.",
       "What a thoughtful neighbor you have!",
       "Thank you for your thoughtful letter."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      },
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -339,6 +560,15 @@
       "It started as a hobby and ended as an obsession.",
       "I don't understand this obsession with fame.",
       "She turned her obsession with maps into a job."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -352,6 +582,16 @@
       "Don't cling to the past.",
       "Some leaders cling to power for decades.",
       "We cling to the hope that she'll return."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      },
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -365,6 +605,19 @@
       "The team endured ten defeats in a row.",
       "Great music will endure.",
       "How did you endure his jokes for a week?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      },
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -378,6 +631,19 @@
       "He learned to tolerate his roommate's music.",
       "The school doesn't tolerate bullying.",
       "How do you tolerate this heat?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      },
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -391,6 +657,16 @@
       "Nothing could reassure the nervous passengers.",
       "The manager wanted to reassure the customers.",
       "A smile can reassure a frightened child."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "feelings",
+      "talking"
     ]
   },
   {
@@ -404,6 +680,19 @@
       "You betrayed my trust.",
       "Her red eyes betrayed her real feelings.",
       "He betrayed a secret to the newspapers."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      },
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -417,6 +706,15 @@
       "The decision will provoke anger.",
       "Her question provoked laughter.",
       "The film is meant to provoke discussion."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -433,6 +731,16 @@
       "It's nothing to boast about.",
       "Stop boasting and show us!",
       "He boasted that he could run a marathon."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "talking",
+      "people"
     ]
   },
   {
@@ -446,6 +754,16 @@
       "He rarely indulges in gossip.",
       "She indulged her passion for travel.",
       "Don't indulge him every time he cries."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      },
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -459,6 +777,16 @@
       "She never neglects her duties.",
       "The old theater fell apart because of neglect.",
       "Parents shouldn't neglect their own needs."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      },
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -472,6 +800,19 @@
       "The first week at a new job can be overwhelming.",
       "The evidence against him is overwhelming.",
       "There was an overwhelming smell of paint."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      },
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -488,6 +829,12 @@
       "She gave me a peculiar look.",
       "There was something peculiar about the letter.",
       "The old house has a peculiar smell."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -501,6 +848,12 @@
       "He was wearing a bizarre costume.",
       "It's bizarre to see snow in May.",
       "Her behavior was bizarre even for an artist."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -514,6 +867,20 @@
       "The matter was handled with great discretion.",
       "The judge has discretion in such cases.",
       "Her discretion is why people tell her secrets."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      },
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "people",
+      "talking"
     ]
   },
   {
@@ -531,6 +898,15 @@
       "There was contempt in her voice.",
       "They treated the workers with contempt.",
       "I feel pity for him, not contempt."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -544,6 +920,12 @@
       "Don't tempt me: I'm on a diet.",
       "The smell of bread tempted us into the bakery.",
       "They tried to tempt him with a higher salary."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -557,6 +939,15 @@
       "Guilt kept me awake all night.",
       "The jury was sure of his guilt.",
       "Parents often feel guilt about working too much."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   }
 ]

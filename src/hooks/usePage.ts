@@ -2,9 +2,9 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { SECTIONS, SectionId } from '../sections';
 import { whenHistoryIsReady } from './useBackToClose';
 
-const OTHER_PAGES = ['practice', 'review', 'mix', 'summary', 'typing', 'typing-text', 'typing-keys', 'grammar', 'grammar-mixed', 'topic'] as const;
+const OTHER_PAGES = ['practice', 'review', 'mix', 'summary', 'typing', 'typing-text', 'typing-keys', 'grammar', 'grammar-mixed', 'topic', 'word-types', 'topics', 'topic-words'] as const;
 
-/** "home", a section with its lists, or the screen with the questions. "typing" has the texts, "typing-text" one of them, "typing-keys" the practice of tricky keys. "grammar" has the list, "topic" one of them, "grammar-mixed" questions from several. */
+/** "home", a section with its lists, or the screen with the questions. "typing" has the texts, "typing-text" one of them, "typing-keys" the practice of tricky keys. "grammar" has the list, "topic" one of them, "grammar-mixed" questions from several, "word-types" what a noun or a verb is. "topics" has the search and what words are about, "topic-words" the words of one topic. */
 export type Page = 'home' | SectionId | (typeof OTHER_PAGES)[number];
 
 const readPage = (): Page => {

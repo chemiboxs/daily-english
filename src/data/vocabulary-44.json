@@ -10,6 +10,15 @@
       "Put on a hat, it's freezing outside.",
       "We waited in the freezing rain.",
       "Close the window, I'm freezing!"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -23,6 +32,15 @@
       "I'm absolutely starving.",
       "The dog acts like it's always starving.",
       "You must be starving after that hike."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -36,6 +54,16 @@
       "His car is always filthy.",
       "My hands got filthy in the garden.",
       "The windows are absolutely filthy."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -49,6 +77,16 @@
       "The hotel was old but spotless.",
       "I want this floor spotless!",
       "She wore a spotless white shirt."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -62,6 +100,15 @@
       "The boss will be furious!",
       "I've never seen her so furious.",
       "They had a furious argument."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -75,6 +122,15 @@
       "It's hilarious when the cat does that.",
       "She told us a hilarious story.",
       "I don't see why that's so hilarious."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -88,6 +144,15 @@
       "I had a terrifying dream.",
       "The idea of speaking in public is terrifying.",
       "We heard a terrifying noise."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -101,6 +166,15 @@
       "She wore a gorgeous dress.",
       "The garden is gorgeous in spring.",
       "They have a gorgeous little house."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -114,6 +188,16 @@
       "The dancers were breathtaking.",
       "The mountains are breathtaking at sunrise.",
       "She gave a breathtaking performance."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "feelings",
+      "travel"
     ]
   },
   {
@@ -127,6 +211,15 @@
       "They moved to a more spacious office.",
       "The rooms aren't very spacious.",
       "I'd love a spacious garden."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -140,6 +233,16 @@
       "It's a bit cramped with five people.",
       "I hate cramped buses.",
       "Our first kitchen was very cramped."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -153,6 +256,16 @@
       "They got lost in a deserted village.",
       "In winter the town looks deserted.",
       "The mall was almost deserted."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "city"
     ]
   },
   {
@@ -166,6 +279,12 @@
       "Her health is still fragile.",
       "The peace between the two is fragile.",
       "Pack the fragile things last."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -179,6 +298,12 @@
       "The book is full of vivid descriptions.",
       "He painted it in vivid colors.",
       "Her story was so vivid that I could see it."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -192,6 +317,16 @@
       "The sauce was bland.",
       "His speech was bland and boring.",
       "I don't like bland food."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -205,6 +340,16 @@
       "Work is pretty hectic right now.",
       "Our trip was fun but hectic.",
       "After a hectic day, I need silence."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -218,6 +363,12 @@
       "The changes are subtle but important.",
       "I like her subtle humor.",
       "You weren't very subtle about it!"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -231,6 +382,12 @@
       "The whole trip was pointless.",
       "It seems pointless to try again.",
       "We had a pointless fight about a cup."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -244,6 +401,12 @@
       "What a remarkable story!",
       "The change is remarkable.",
       "He made a remarkable recovery."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -257,6 +420,12 @@
       "The service here is outstanding.",
       "He won a prize for outstanding work.",
       "The museum has an outstanding collection."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -270,6 +439,19 @@
       "He was miserable in that job.",
       "It was a cold, miserable day.",
       "Don't be so miserable, smile!"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      },
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -283,6 +465,16 @@
       "The dog wandered off.",
       "They wandered along the beach for hours.",
       "Don't wander too far."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "travel",
+      "city"
     ]
   },
   {
@@ -296,6 +488,15 @@
       "Teenagers often mumble.",
       "He always mumbles on the phone.",
       "Stop mumbling and speak up!"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -309,6 +510,12 @@
       "I could gaze at the sea for hours.",
       "The cat gazed at the fish.",
       "We stood and gazed at the view."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -322,6 +529,15 @@
       "The ground began to tremble.",
       "He trembled as he opened the letter.",
       "I was so nervous that my knees trembled."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -335,6 +551,15 @@
       "We stood there shivering.",
       "The thought made me shiver.",
       "He shivered and closed the window."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -348,6 +573,16 @@
       "Stop giggling, this is serious!",
       "They giggled all through the lesson.",
       "I always giggle when I'm nervous."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -361,6 +596,15 @@
       "The horse stumbled but didn't fall.",
       "He stumbled over the long words.",
       "Don't stumble in the dark, take a light."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -374,6 +618,12 @@
       "The taste lingers in your mouth.",
       "A few guests lingered by the door.",
       "The memory lingered for years."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
     ]
   }
 ]

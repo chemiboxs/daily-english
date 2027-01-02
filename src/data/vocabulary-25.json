@@ -10,6 +10,15 @@
       "This little device can find your keys.",
       "My dad fixes broken devices.",
       "Connect your device to the TV."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -26,6 +35,15 @@
       "Open the app and tap the star.",
       "Is this app free?",
       "There's an app for everything!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -39,6 +57,15 @@
       "Don't tap so hard, you'll break it!",
       "Tap twice to jump.",
       "If you tap this, the music stops."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -52,6 +79,16 @@
       "Swipe down to close the game.",
       "You have to swipe fast to cut the fruit.",
       "Don't swipe yet, I'm still looking!"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -65,6 +102,16 @@
       "Don't scroll so fast, I'm reading!",
       "If you scroll down, you'll see the map.",
       "He can scroll on his phone for hours."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -78,6 +125,15 @@
       "Drag this file to the folder.",
       "The bag was so heavy that I had to drag it.",
       "Use one finger to drag the car."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -91,6 +147,15 @@
       "Dad helped me install the app.",
       "I can't install it, my phone is full.",
       "Install it and play with us!"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -104,6 +169,15 @@
       "Don't update it now, we're playing!",
       "I forgot to update my computer.",
       "They update the news every hour."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -117,6 +191,15 @@
       "It takes too long to upload.",
       "She wants to upload her song.",
       "I'll upload my homework tonight."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -133,6 +216,15 @@
       "Delete the last word.",
       "If you delete it, it's gone.",
       "Oops, I didn't mean to delete that."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -149,6 +241,12 @@
       "Remove the lid and look inside.",
       "How do I remove a player from the team?",
       "Mom used salt to remove the spot."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -165,6 +263,12 @@
       "I want to cancel my order.",
       "They may cancel the game because of the rain.",
       "Did you cancel it by mistake?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -178,6 +282,12 @@
       "Mom called the hotel to confirm.",
       "Can you confirm that you're coming?",
       "Click yes to confirm."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -191,6 +301,16 @@
       "Click here to paste.",
       "Just copy and paste!",
       "Paste your answer in the box."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -204,6 +324,15 @@
       "How do I attach a picture?",
       "He forgot to attach his homework.",
       "Attach your name to the bag."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -217,6 +346,19 @@
       "Unlock the gate, please.",
       "My sister knows how to unlock my tablet!",
       "Finish the quest to unlock the map."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -230,6 +372,15 @@
       "The folder is empty!",
       "What's in the secret folder?",
       "I keep my drawings in a blue folder."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -243,6 +394,15 @@
       "Is this an important document?",
       "Dad has to sign a document.",
       "My document has ten pages."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -259,6 +419,16 @@
       "This screenshot is so funny.",
       "How do you take a screenshot on this phone?",
       "I have a screenshot, so I can prove it!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -272,6 +442,16 @@
       "My grandma sent me a selfie.",
       "Is that a selfie or did someone help you?",
       "The monkey took a selfie with his phone."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "technology",
+      "freetime"
     ]
   },
   {
@@ -285,6 +465,16 @@
       "I want to record how my cat snores.",
       "Shh! We're starting to record.",
       "We record a new show every week."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "technology",
+      "culture"
     ]
   },
   {
@@ -301,6 +491,16 @@
       "She took the microphone and started to sing.",
       "My microphone is broken.",
       "Don't shout into the microphone!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "technology",
+      "culture"
     ]
   },
   {
@@ -317,6 +517,16 @@
       "I got a small pink speaker for my birthday.",
       "Turn off the speaker, please.",
       "Water got into the speaker."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "technology",
+      "culture"
     ]
   },
   {
@@ -334,6 +544,16 @@
       "My headphones fell in the soup.",
       "These headphones are too big for me.",
       "Use headphones on the bus, please."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "technology",
+      "culture"
     ]
   },
   {
@@ -347,6 +567,15 @@
       "This cable doesn't fit.",
       "Don't pull the cable.",
       "There's a cable behind the desk."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -360,6 +589,15 @@
       "Don't forget to charge the camera.",
       "You can charge it in the car.",
       "Did you charge your headphones?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -373,6 +611,19 @@
       "Did you charge the battery?",
       "The clock stopped, so I changed the battery.",
       "Don't throw old batteries in the trash."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -386,6 +637,15 @@
       "Climb the hill to get a signal.",
       "Wait for my signal, then run!",
       "Is the signal better by the window?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -403,6 +663,16 @@
       "We had no Wi-Fi for a week.",
       "Turn on the Wi-Fi.",
       "Grandma's house has no Wi-Fi, but it has cookies."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -416,6 +686,15 @@
       "How do I connect my headphones?",
       "A long bridge will connect the two islands.",
       "Try to connect again."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -429,6 +708,15 @@
       "Be careful when you talk to people online.",
       "Mom buys our clothes online.",
       "Is Max online? Let's call him."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -442,6 +730,15 @@
       "Somebody stole my account!",
       "My brother uses my account.",
       "Can I delete my account?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -455,6 +752,15 @@
       "Can I see your profile?",
       "She changed her profile again.",
       "Click on his profile to see his games."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -472,6 +778,16 @@
       "Choose a funny username.",
       "Type your username and password.",
       "I forgot my username again."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -485,6 +801,15 @@
       "Here's the link to the video.",
       "The link is at the bottom of the page.",
       "Can you share the link with me?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -502,6 +827,15 @@
       "Don't trust every website.",
       "I made a website about snakes.",
       "The website is down today."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -515,6 +849,15 @@
       "You can turn off the sound in settings.",
       "Check your settings first.",
       "Dad helped me with the settings."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -528,6 +871,12 @@
       "There's an option to play with friends.",
       "Staying home is not an option!",
       "This option is too expensive."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -541,6 +890,16 @@
       "Dad keeps every tool in a box.",
       "This tool makes the picture brighter.",
       "That's not a toy, it's a tool!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home",
+      "work"
     ]
   },
   {
@@ -554,6 +913,16 @@
       "I didn't see the notification.",
       "A notification woke me up at night.",
       "There's a new notification on your phone."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -567,6 +936,15 @@
       "Add a photo to this contact.",
       "I have only one contact with that name.",
       "Send me his contact, please."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -580,6 +958,15 @@
       "Check the calendar, is it Friday?",
       "Mom writes everything on the calendar.",
       "Turn the page of the calendar, it's June!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -593,6 +980,16 @@
       "Press here to mute the sound.",
       "Mute your phone during the movie.",
       "I want to mute this noisy ad!"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -606,6 +1003,15 @@
       "There was a note under my pillow.",
       "I make a note on my phone every day.",
       "She passed me a secret note."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -619,6 +1025,16 @@
       "Where's the volume button?",
       "Check the volume, I can't hear anything.",
       "At full volume, the whole house can hear it."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "technology",
+      "culture"
     ]
   },
   {
@@ -632,6 +1048,16 @@
       "Never share your location with strangers.",
       "This is a great location for a picnic.",
       "I can't see your location on the map."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "travel",
+      "city"
     ]
   }
 ]

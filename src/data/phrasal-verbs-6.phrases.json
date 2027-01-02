@@ -10,6 +10,15 @@
       "New neighbors have moved in.",
       "You can move in on Friday.",
       "I moved in with my sister."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -23,6 +32,15 @@
       "She moved out at eighteen.",
       "Our neighbors are moving out.",
       "We have to move out by June."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -36,6 +54,12 @@
       "Come in and look around.",
       "She looked around the room.",
       "We have an hour to look around the museum."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -49,6 +73,16 @@
       "She settled down in Rome.",
       "One day I'll settle down.",
       "Most of my friends have settled down."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "family",
+      "home"
     ]
   },
   {
@@ -62,6 +96,12 @@
       "You can try out the app for free.",
       "She's trying out a new hairstyle.",
       "Let's try out that new café."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -75,6 +115,16 @@
       "Come inside and warm up.",
       "It's finally warming up outside.",
       "The players are warming up."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "freetime",
+      "food"
     ]
   },
   {
@@ -88,6 +138,15 @@
       "She locks up the store at nine.",
       "Lock up your bike here.",
       "Dad locked up and went to bed."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -101,6 +160,15 @@
       "She zoomed in to see the details.",
       "This camera zooms in really well.",
       "Zoom in a little more."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -114,6 +182,12 @@
       "We used up all the paper.",
       "She used up her vacation days.",
       "Don't use up all the hot water!"
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -127,6 +201,14 @@
       "He put the fire out with water.",
       "It took hours to put out the fire.",
       "Please put out that candle."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -140,6 +222,15 @@
       "His phone went off during the test.",
       "Car alarms go off for no reason.",
       "What time does your alarm go off?"
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "home",
+      "time"
     ]
   },
   {
@@ -153,6 +244,15 @@
       "I hope to hear from you soon.",
       "We never heard from him again.",
       "She heard from the school yesterday."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -166,6 +266,16 @@
       "When can we get together?",
       "They got together to watch the game.",
       "My friends and I get together once a month."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "family",
+      "freetime"
     ]
   },
   {
@@ -179,6 +289,12 @@
       "I'll stick around and help you clean.",
       "She stuck around until the end.",
       "Are you sticking around for dinner?"
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -192,6 +308,16 @@
       "She came over after school.",
       "Can I come over tomorrow?",
       "He comes over every Sunday."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "family",
+      "home"
     ]
   },
   {
@@ -205,6 +331,16 @@
       "The kids love staying over at Grandma's.",
       "Do you want to stay over?",
       "He stays over on weekends."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "family",
+      "home"
     ]
   },
   {
@@ -218,6 +354,12 @@
       "Even their mom can't tell them apart.",
       "Can you tell the two keys apart?",
       "I tell them apart by their voices."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -231,6 +373,16 @@
       "He takes after his grandfather.",
       "The baby takes after you.",
       "My son doesn't take after me at all."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "family",
+      "people"
     ]
   },
   {
@@ -244,6 +396,12 @@
       "Leave out the salt this time.",
       "They left him out of the game.",
       "She left out the most important part."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -257,6 +415,14 @@
       "Cross it out and write it again.",
       "She crossed out the last line.",
       "Cross out the things you've done."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -270,6 +436,14 @@
       "She handed out invitations.",
       "He hands out candy on Halloween.",
       "We handed out food to people."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -283,6 +457,17 @@
       "She filled up my glass.",
       "Don't fill up on bread before dinner.",
       "We filled up at the gas station."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      },
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -296,6 +481,12 @@
       "Thanks for helping out.",
       "My brother helped me out with money.",
       "We all help out at home."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   }
 ]

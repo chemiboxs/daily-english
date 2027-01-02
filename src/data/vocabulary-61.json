@@ -13,6 +13,15 @@
       "My dad gets really excited when he watches football.",
       "My brother hurt his knee playing football.",
       "Which football team do you support?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -26,6 +35,15 @@
       "The final tennis match lasted almost five hours.",
       "My friend wants to learn how to play tennis.",
       "I prefer table tennis because it's faster."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -39,6 +57,15 @@
       "The music was so good that everyone started dancing.",
       "Our music teacher can play five instruments.",
       "I always listen to music when I'm on the bus."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -52,6 +79,15 @@
       "Do you know the words of this song?",
       "I heard this song on the radio.",
       "He wrote a song about his home town."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -65,6 +101,15 @@
       "My dad plays the guitar in a band.",
       "She got a guitar for Christmas.",
       "My fingers hurt from playing the guitar."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -81,6 +126,15 @@
       "They need a drummer for their band.",
       "I've never heard of that band.",
       "The school band played at the party."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -97,6 +151,15 @@
       "It's the best movie I've ever seen.",
       "I fell asleep during the movie.",
       "Is it a scary movie?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -115,6 +178,23 @@
       "That's a great picture of you!",
       "This book has no pictures!",
       "I hung the picture above my bed."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      },
+      {
+        "pos": "noun",
+        "level": "A1"
+      },
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -128,6 +208,19 @@
       "My new hobby is baking.",
       "It's an expensive hobby.",
       "Having a hobby is a good way to relax."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      },
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -144,6 +237,16 @@
       "She practiced the song until it was perfect.",
       "I practice my English with my cousin.",
       "The band practices in our garage every weekend."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "study",
+      "freetime"
     ]
   },
   {
@@ -157,6 +260,16 @@
       "The radio in our car doesn't work.",
       "My grandpa always falls asleep with the radio on.",
       "Can you turn the radio down?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "culture",
+      "technology"
     ]
   },
   {
@@ -170,6 +283,16 @@
       "Can you send me the video?",
       "My video has a hundred likes!",
       "I learned this trick from a video."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "technology",
+      "culture"
     ]
   },
   {
@@ -183,6 +306,15 @@
       "Is your camera on? I can't see you.",
       "I got my first camera when I was eight.",
       "He never goes anywhere without his camera."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -196,6 +328,15 @@
       "There was a secret message in the letter.",
       "I read your message, but I forgot to answer.",
       "Twenty new messages! What happened?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -209,6 +350,16 @@
       "There was a funny photo in the email.",
       "I forgot to answer her email.",
       "Don't open emails from strangers."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "talking",
+      "technology"
     ]
   },
   {
@@ -222,6 +373,16 @@
       "What's your email address?",
       "I know the street, but not the exact address.",
       "The dog has our address on his collar."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home",
+      "city"
     ]
   },
   {
@@ -235,6 +396,16 @@
       "She made a mistake in the last sentence.",
       "Can you translate this sentence into Ukrainian?",
       "Start every sentence with a capital letter."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "study",
+      "talking"
     ]
   },
   {
@@ -248,6 +419,12 @@
       "Look at the example first.",
       "For example, you could take the bus.",
       "Follow your sister's example!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -261,6 +438,16 @@
       "Do you want to add anything?",
       "First add the eggs, then the milk.",
       "I added your number to my phone."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food",
+      "time"
     ]
   },
   {
@@ -274,6 +461,12 @@
       "Today was the best day of my vacation.",
       "I did my best, but the other team was too strong.",
       "Anna is my best friend."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -290,6 +483,16 @@
       "My grandfather has an old gold watch.",
       "I take off my watch before I swim.",
       "My watch is five minutes slow, so I nearly missed the bus."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time",
+      "clothes"
     ]
   }
 ]

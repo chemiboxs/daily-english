@@ -15,6 +15,12 @@
     "wrongMeanings": [
       "Eat too fast.",
       "Order too much food."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -33,6 +39,15 @@
     "wrongMeanings": [
       "Be very hungry.",
       "Eat more than others."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -51,6 +66,12 @@
     "wrongMeanings": [
       "Carry your shopping badly.",
       "Cook a very big breakfast."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -69,6 +90,12 @@
     "wrongMeanings": [
       "The worst part of a bad day.",
       "A sweet present for a birthday."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -87,6 +114,16 @@
     "wrongMeanings": [
       "Win a game of baseball.",
       "Put something on the ground."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work",
+      "talking"
     ]
   },
   {
@@ -105,6 +142,16 @@
     "wrongMeanings": [
       "Something to close a box with.",
       "A sign that a road is closed."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "society",
+      "work"
     ]
   },
   {
@@ -123,6 +170,16 @@
     "wrongMeanings": [
       "Go to bed very early.",
       "Drive a car at night."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "study",
+      "work"
     ]
   },
   {
@@ -141,6 +198,16 @@
     "wrongMeanings": [
       "Practice climbing in a gym.",
       "Study how to sail a boat."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work",
+      "study"
     ]
   },
   {
@@ -159,6 +226,12 @@
     "wrongMeanings": [
       "Repair a car or a bicycle.",
       "Make a great discovery."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -177,6 +250,12 @@
     "wrongMeanings": [
       "Too high to reach.",
       "Already sold."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -195,6 +274,12 @@
     "wrongMeanings": [
       "A good place for skiing.",
       "An easy way to win."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -213,6 +298,12 @@
     "wrongMeanings": [
       "The holiday has started well.",
       "Someone went on a long trip."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -231,6 +322,15 @@
     "wrongMeanings": [
       "Pay for someone's ticket.",
       "Push someone to work faster."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -249,6 +349,12 @@
     "wrongMeanings": [
       "Have a party on the water.",
       "Help a child fall asleep."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -267,6 +373,12 @@
     "wrongMeanings": [
       "A long walk in the mountains.",
       "An old war story."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -285,6 +397,12 @@
     "wrongMeanings": [
       "Keep a house warm.",
       "Help people who are cold."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -303,6 +421,12 @@
     "wrongMeanings": [
       "Make too much noise.",
       "Be afraid of dogs."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -321,6 +445,16 @@
     "wrongMeanings": [
       "Feel sick after eating.",
       "Ask a difficult question."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      },
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -339,6 +473,12 @@
     "wrongMeanings": [
       "Take a photo from below.",
       "Sit on a low chair."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -357,6 +497,15 @@
     "wrongMeanings": [
       "Be late for a meeting.",
       "Leave before the end."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -375,6 +524,12 @@
     "wrongMeanings": [
       "A person in a costume.",
       "A secret present."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -393,6 +548,12 @@
     "wrongMeanings": [
       "Eat something very hard.",
       "Start a fight."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -411,6 +572,15 @@
     "wrongMeanings": [
       "Shake someone's hand.",
       "See someone painting a wall."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -429,6 +599,12 @@
     "wrongMeanings": [
       "Without cables, like a phone.",
       "A guitar that is broken."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -447,6 +623,15 @@
     "wrongMeanings": [
       "Much too early.",
       "After a long wait."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   }
 ]

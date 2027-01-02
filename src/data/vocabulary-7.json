@@ -10,6 +10,15 @@
       "Who left all these plates in the kitchen?",
       "We always end up talking in the kitchen at parties.",
       "My dad is in the kitchen making pancakes."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -23,6 +32,15 @@
       "I left my towel in the bathroom.",
       "The bathroom light has stopped working again.",
       "Is there anyone in the bathroom?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -36,6 +54,15 @@
       "I keep my toys and books in my bedroom.",
       "You can see the sea from my bedroom window.",
       "She ran to her bedroom and closed the door."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -49,6 +76,15 @@
       "This lamp isn't working. I think it needs a new bulb.",
       "She left the lamp on all night because she's scared of the dark.",
       "We bought a lamp that looks like the moon."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -62,6 +98,15 @@
       "The bathroom mirror was covered in steam.",
       "The dog barked at itself in the mirror.",
       "I broke a mirror. Is that bad luck?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -75,6 +120,16 @@
       "The clock on the wall says it's five o'clock.",
       "There's a big clock at the train station.",
       "The clock stopped, so I didn't know the time."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time",
+      "home"
     ]
   },
   {
@@ -88,6 +143,12 @@
       "Write your name at the top of the page.",
       "I live on the top floor.",
       "She was standing at the top of the stairs."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -105,6 +166,15 @@
       "Don't leave your toys on the stairs!",
       "I ran up the stairs two at a time.",
       "His room is at the top of the stairs."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -118,6 +188,15 @@
       "There's a hole in the wall.",
       "The cat jumped onto the garden wall.",
       "I can hear my neighbors through the wall."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -131,6 +210,12 @@
       "Look at the bottom of the page.",
       "I touched the bottom of the pool.",
       "He was waiting at the bottom of the stairs."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -147,6 +232,16 @@
       "The kids are playing in the garden.",
       "We don't have a garden, just a balcony.",
       "I helped my grandpa in the garden all day."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home",
+      "nature"
     ]
   },
   {
@@ -160,6 +255,15 @@
       "Where did you put the car keys?",
       "I left my key in the door all night.",
       "You need a key to open this box."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -173,6 +277,15 @@
       "It's on the shelf behind you.",
       "Put the book back on the shelf, please.",
       "Dad put up a shelf, and it fell down!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -189,6 +302,19 @@
       "I left it at home.",
       "My parents are waiting for me at home.",
       "There's no place like home."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      },
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -205,6 +331,15 @@
       "My aunt has just moved into a new apartment.",
       "Which apartment do you live in?",
       "You can't have pets in this apartment."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -218,6 +353,15 @@
       "There are no clean cups left.",
       "Our team won the cup!",
       "Be careful, that cup is very full."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -231,6 +375,15 @@
       "He took so much food that his plate was full.",
       "Put your dirty plate in the sink.",
       "These plates belonged to my great-grandmother."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -244,6 +397,15 @@
       "He eats pizza with a knife and fork.",
       "There aren't enough forks for everyone.",
       "Don't point your fork at people!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -257,6 +419,15 @@
       "There's a spoon in the cup.",
       "She put the spoon on her nose, and it stayed there!",
       "The baby threw his spoon on the floor."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -270,6 +441,15 @@
       "He cut the rope with a knife.",
       "Never run with a knife in your hand.",
       "You need a big knife to cut a watermelon."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -283,6 +463,15 @@
       "I drank three glasses of lemonade.",
       "Whose glass is this?",
       "The glass fell, but it didn't break."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -296,6 +485,15 @@
       "Can I have another bowl of soup?",
       "The bowl was so hot that I dropped it.",
       "The cat was sleeping in the salad bowl!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -309,6 +507,15 @@
       "The baby wants her bottle.",
       "My water bottle is leaking.",
       "There's a ship inside this bottle!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -322,6 +529,15 @@
       "This towel is still wet from yesterday.",
       "Someone is using my towel!",
       "He came out with a towel around his head."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -335,6 +551,15 @@
       "This soap smells like lemon.",
       "The soap was so slippery that I dropped it.",
       "We used soap and water to clean the bikes."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -348,6 +573,15 @@
       "This pillow is too high for me.",
       "She hid her diary under the pillow.",
       "My head hit the pillow, and I fell asleep."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -361,6 +595,15 @@
       "He won't sleep without his old blanket.",
       "The dog stole my blanket.",
       "We made a tent out of blankets."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -381,6 +624,19 @@
       "Is there a toilet on this train?",
       "The toilet is broken, so don't use it.",
       "Someone left the toilet seat up."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      },
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -394,6 +650,15 @@
       "Who's in the shower?",
       "A cold shower really wakes you up!",
       "He sings in the shower every morning."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -407,6 +672,15 @@
       "He turned around and waved.",
       "Where do I turn?",
       "The bus turned the corner and disappeared."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -420,6 +694,15 @@
       "Can we stop for something to eat?",
       "My watch has stopped.",
       "The car stopped right in front of us."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -433,6 +716,12 @@
       "Can you push me on the swing?",
       "What happens if I push this button?",
       "He pushed past everyone to get on the bus."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -446,6 +735,12 @@
       "Our dog pulls so hard on walks that my arm hurts.",
       "He pulled a coin out of my ear!",
       "I pulled the door, but it was locked."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -459,6 +754,12 @@
       "Hold on tight!",
       "He was holding something behind his back.",
       "She held the door open for me."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -472,6 +773,12 @@
       "The cupboard is full of old toys.",
       "The pool was full of noisy kids.",
       "Is your bottle full?"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -485,6 +792,12 @@
       "The beach was almost empty.",
       "I looked in the cookie jar, but it was empty.",
       "Can you empty the trash, please?"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -498,6 +811,12 @@
       "You're being too loud. The baby's asleep!",
       "Say it louder. I can't hear you!",
       "The fireworks were so loud that the dog hid."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -511,6 +830,12 @@
       "The whole class went quiet.",
       "Let's find a quiet place to talk.",
       "Keep quiet, or they'll hear us!"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -524,6 +849,16 @@
       "The sun went behind a cloud.",
       "I left my umbrella behind.",
       "There's a small garden behind the house."
+    ],
+    "senses": [
+      {
+        "pos": "preposition",
+        "level": "A1"
+      },
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -537,6 +872,12 @@
       "Come between two and three o'clock.",
       "There's something stuck between my teeth.",
       "This is a secret between you and me."
+    ],
+    "senses": [
+      {
+        "pos": "preposition",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -555,6 +896,12 @@
       "I always sit near the window.",
       "There's a good pizza place near my school.",
       "Come and stand near me."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -568,6 +915,12 @@
       "There's nothing inside. It's empty!",
       "I left my keys inside the car.",
       "Is your cat allowed inside the house?"
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -581,6 +934,12 @@
       "There's a strange man outside the house.",
       "I left my bike outside, and it got wet.",
       "Wait for me outside the school."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -594,6 +953,15 @@
       "We stayed up late and watched films.",
       "Is it too late to change my mind?",
       "The train was twenty minutes late."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -607,6 +975,15 @@
       "Let's do it again!",
       "I lost, so I want to play again.",
       "It's raining again."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -620,6 +997,15 @@
       "He looked at me, and then he laughed.",
       "What did you do then?",
       "I was only five then."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -636,6 +1022,16 @@
       "There's a photo of us on the fridge.",
       "What's that smell in the fridge?",
       "I found my phone in the fridge!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home",
+      "food"
     ]
   },
   {
@@ -649,6 +1045,12 @@
       "The box was empty when I opened it.",
       "Our cat loves sitting in boxes.",
       "I ate the whole box of chocolates by myself."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -662,6 +1064,16 @@
       "Can you leave the light on?",
       "It gets light at five in summer.",
       "I had a light lunch, so I'm hungry again."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      },
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -678,6 +1090,12 @@
       "She let me hold her hamster.",
       "Let him try!",
       "Dad let us eat in front of the TV."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
     ]
   }
 ]

@@ -1,8 +1,12 @@
-import React from 'react';
+import React, { useContext, useState } from 'react';
+import { WordTypesContext } from '../context/WordTypesContext';
 import { Dictionary } from '../dictionaries';
 import { VERB_FORMS, findGap, getAllForms, getVerbExample } from '../sentences';
-import { IrregularVerb, Letter, Word } from '../types/vocabulary';
+import { describeSense, getMeanings } from '../senses';
+import { getToneLabel } from '../tones';
+import { IrregularVerb, Letter, PartOfSpeech, Sense, Word } from '../types/vocabulary';
 import { GapSentence } from '../utils/gap';
+import { findWordType } from '../wordTypes';
 import { LookupWords } from './LookupWords';
 import { SpeakButton } from './SpeakButton';
 
@@ -22,6 +26,76 @@ interface CardProps {
   flagsRef?: React.RefObject<HTMLSpanElement>;
 }
 
+/** "verb · B1". The word type can be tapped. */
+const SenseText: React.FC<{ sense: Sense; onExplain: (pos: PartOfSpeech) => void }> = ({ sense: { pos, ...level }, onExplain }) => (
+  <>
+    {pos && (
+      <>
+        <button
+          type="button"
+          onClick={() => onExplain(pos)}
+          title="What is this?"
+          className="-my-1.5 py-1.5 underline decoration-dotted underline-offset-4 hover:text-accent"
+        >
+          {pos}
+        </button>
+        {' · '}
+      </>
+    )}
+    {describeSense(level)}
+  </>
+);
+
+/** What a noun or a verb is, under the line with the word type. */
+const TypeNote: React.FC<{ type: PartOfSpeech }> = ({ type }) => {
+  const openPage = useContext(WordTypesContext);
+  const { ukrainian, gist, words } = findWordType(type);
+  return (
+    <div role="status" className="mt-2 rounded-2xl bg-accent/10 px-4 py-3 text-[17px] leading-snug">
+      <p>
+        <strong>{type}</strong>{' '}
+        <span lang="uk" className="text-[15px] text-muted">
+          {ukrainian}
+        </span>
+      </p>
+      <p>{gist}</p>
+      <p className="text-[15px] text-muted">{words}</p>
+      {openPage && (
+        <button type="button" onClick={openPage} className="text-button -mb-2 -ml-3">
+          All word types
+        </button>
+      )}
+    </div>
+  );
+};
+
+/** The part of speech and the level. Several meanings are named only if they differ. */
+const Senses: React.FC<{ word: Word }> = ({ word }) => {
+  const [explained, setExplained] = useState<PartOfSpeech>();
+  const meanings = getMeanings(word);
+  const texts = new Set(meanings.map(describeSense));
+  if (texts.size === 0) return null;
+  const explain = (pos: PartOfSpeech) => setExplained(pos === explained ? undefined : pos);
+  return (
+    <>
+      {texts.size === 1 ? (
+        <p className="mt-1 text-[15px] text-muted">
+          <SenseText sense={meanings[0]} onExplain={explain} />
+        </p>
+      ) : (
+        <ul className="mt-1 text-[15px] text-muted">
+          {meanings.map(meaning => (
+            <li key={meaning.ukrainian}>
+              <span lang="uk">{meaning.ukrainian}</span>: <SenseText sense={meaning} onExplain={explain} />
+            </li>
+          ))}
+        </ul>
+      )}
+      {explained && <TypeNote type={explained} />}
+    </>
+  );
+};
+
 const PhraseCard: React.FC<CardProps & { word: Word }> = ({ word, flagsRef }) => {
   const sentences = (word.phrases ?? []).flatMap(phrase => findGap(phrase, word.english) ?? []);
   const sentence = sentences.find(({ isExact }) => isExact) ?? sentences[0];
@@ -37,6 +111,18 @@ const PhraseCard: React.FC<CardProps & { word: Word }> = ({ word, flagsRef }) =>
       <p lang="uk" className="mt-1 text-[19px] font-semibold leading-snug">
         {word.ukrainian}
       </p>
+      <Senses word={word} />
+      {word.tone && (
+        <p className="mt-2 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[17px]">
+          <span className="rounded-lg bg-accent/10 px-2.5 py-0.5 text-[15px] font-semibold">{getToneLabel(word.tone)}</span>
+          {word.plain && (
+            <span>
+              <span className="text-muted">Simpler: </span>
+              {word.plain}
+            </span>
+          )}
+        </p>
+      )}
       {word.meaning && (
         <p className="mt-4 rounded-2xl bg-accent/10 px-4 py-3 text-[18px] leading-snug">
           <span className="block text-[14px] font-semibold text-muted">It means</span>

@@ -4,11 +4,11 @@ import { GRAMMAR_EXERCISES, GRAMMAR_LEVELS, GrammarExercise, getExercises, getLe
 import { SectionId } from '../sections';
 import { Topic } from '../types/grammar';
 import { Button } from './Button';
-import { Icon } from './Icon';
 import { PracticeFrame } from './PracticeFrame';
 import { Segmented } from './Segmented';
 import { GrammarExplanation } from './GrammarExplanation';
 import { GrammarRound } from './GrammarRound';
+import { GrammarSteps } from './GrammarSteps';
 
 interface GrammarAppProps {
   topic: Topic;
@@ -76,27 +76,7 @@ export const GrammarApp: React.FC<GrammarAppProps> = ({ topic, onOpenTopic, onOp
         </GrammarExplanation>
       ) : (
         <>
-          <div role="group" aria-label="Step" className="mb-4 flex gap-1 typing:hidden">
-            {GRAMMAR_LEVELS.map((name, i) => (
-              <button
-                key={name}
-                type="button"
-                aria-pressed={i === level}
-                onClick={() => open(tab, i)}
-                className={`flex min-h-11 items-center gap-1 border-b-[3px] px-2.5 text-[16px] font-bold ${
-                  i === level ? 'border-accent text-ink' : 'border-transparent text-muted hover:text-ink'
-                }`}
-              >
-                {i + 1}. {name}
-                {isLevelDone(id, tab, i, progress) && (
-                  <span className="text-ok-ink">
-                    <Icon name="check" size={18} />
-                    <span className="sr-only">done</span>
-                  </span>
-                )}
-              </button>
-            ))}
-          </div>
+          <GrammarSteps value={level} isDone={i => isLevelDone(id, tab, i, progress)} onOpen={i => open(tab, i)} />
           <GrammarRound key={`${tab} ${level}`} topic={topic} exercise={tab} level={level} nextStep={getNextStep()} onDone={() => setProgress(loadGrammar())} />
         </>
       )}

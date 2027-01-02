@@ -13,6 +13,12 @@
       "The dog recognized me after two years.",
       "I recognize that building from the film.",
       "He didn't recognize his old school."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -26,6 +32,12 @@
       "He ignored the doctor's advice.",
       "Don't ignore that strange noise in the car.",
       "I tried to ignore the pain."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -39,6 +51,12 @@
       "The book contains some great photos.",
       "Oranges contain vitamin C.",
       "The email contained a strange link."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -52,6 +70,15 @@
       "We measured the distance on the map.",
       "Measure two cups of flour.",
       "The nurse measured my height."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -65,6 +92,16 @@
       "Hot water can damage this fabric.",
       "Loud music can damage your hearing.",
       "Who will pay for the damage?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -78,6 +115,19 @@
       "The pain will decrease after a few days.",
       "The speed slowly decreased.",
       "There was a small decrease in crime."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -91,6 +141,12 @@
       "I don't deserve this!",
       "They worked hard and deserve the prize.",
       "Everybody deserves respect."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -107,6 +163,12 @@
       "Am I disturbing you?",
       "Nobody will disturb us here.",
       "The sign says “Do not disturb”."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -120,6 +182,15 @@
       "The game was interrupted by rain.",
       "She interrupted him in the middle of a sentence.",
       "May I interrupt for a second?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -133,6 +204,12 @@
       "They provided us with a map.",
       "Can you provide an example?",
       "The trees provide shade in summer."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -146,6 +223,15 @@
       "How much plastic do we produce?",
       "The company produces electric cars.",
       "These cows produce a lot of milk."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -159,6 +245,16 @@
       "The “k” in “knife” isn't pronounced.",
       "She pronounces every word clearly.",
       "It's hard to pronounce “th”."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "talking",
+      "study"
     ]
   },
   {
@@ -172,6 +268,16 @@
       "It's hard to translate jokes.",
       "He translated every word I said.",
       "Don't translate word for word."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "talking",
+      "study"
     ]
   },
   {
@@ -185,6 +291,12 @@
       "Replace the butter with oil.",
       "Who will replace her when she leaves?",
       "Can machines replace teachers?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -198,6 +310,12 @@
       "The course requires three hours a week.",
       "These plants require a lot of light.",
       "All visitors are required to sign in."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -211,6 +329,15 @@
       "She rescued the dog and took it home.",
       "Two swimmers were rescued this morning.",
       "He was rescued after two days on an island."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -227,6 +354,19 @@
       "The company responded quickly.",
       "I don't know how to respond to that.",
       "The patient is responding well to treatment."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -240,6 +380,12 @@
       "One rude guest spoiled the party.",
       "Too much salt will spoil the soup.",
       "I don't want to spoil your plans."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -253,6 +399,16 @@
       "Many people suffer from stress.",
       "His work suffered when he was sick.",
       "The town suffered a lot in the flood."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health",
+      "feelings"
     ]
   },
   {
@@ -266,6 +422,15 @@
       "Only one house survived the fire.",
       "I can't survive Monday without coffee!",
       "The fish didn't survive the trip home."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -279,6 +444,12 @@
       "The bright sign attracted my attention.",
       "The city attracts young people.",
       "What attracted you to this job?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -292,6 +463,16 @@
       "Can you arrange a taxi for me?",
       "We arranged a surprise party.",
       "She arranged an interview for Monday."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "talking",
+      "family"
     ]
   },
   {
@@ -305,6 +486,15 @@
       "We congratulated them on their wedding.",
       "Did you congratulate him on passing the exam?",
       "The boss congratulated the whole team."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -318,6 +508,16 @@
       "Words can't express how happy I am.",
       "Kids express emotions in different ways.",
       "Feel free to express your ideas."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "talking",
+      "feelings"
     ]
   },
   {
@@ -331,6 +531,15 @@
       "They explored the cave with a flashlight.",
       "I'd like to explore Japan one day.",
       "She explores a new city every summer."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -344,6 +553,15 @@
       "The brothers always compete with each other.",
       "I run for fun, I don't want to compete.",
       "He's competing against the best players."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -357,6 +575,19 @@
       "What influenced your decision?",
       "Parents influence their children.",
       "His music influenced many artists."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   }
 ]

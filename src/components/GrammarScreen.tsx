@@ -5,6 +5,7 @@ import { canMixGrammar, countMissingTopics, getMixedTopics } from '../progress/m
 import { countOf } from '../sections';
 import { getLevelCount, getTopics } from '../grammar';
 import { Topic } from '../types/grammar';
+import { WORD_TYPES_ID, WORD_TYPE_STEPS } from '../wordTypes';
 import { Icon } from './Icon';
 import { LevelSwitch, pickLevel } from './LevelSwitch';
 import { ProgressLine } from './ProgressLine';
@@ -91,6 +92,23 @@ const MixedCard: React.FC<{ onOpen: () => void }> = ({ onOpen }) => {
   );
 };
 
+/** The same at every level: the word cards use these names everywhere. */
+const WordTypesCard: React.FC<{ onOpen: () => void }> = ({ onOpen }) => {
+  const done = countLevels(WORD_TYPES_ID);
+  return (
+    <button type="button" onClick={onOpen} className="flex w-full items-center justify-between gap-3 rounded-2xl border-2 border-line bg-surface px-5 py-3.5 text-left hover:border-accent">
+      <span className="min-w-0">
+        <span className="block text-[19px] font-bold leading-tight">Word types</span>
+        <span className="mt-1 block text-[15px] text-muted">Noun, verb, pronoun: what they mean</span>
+      </span>
+      <span className="flex w-[116px] shrink-0 flex-col items-end gap-1 whitespace-nowrap text-[15px] text-muted">
+        {done} of {WORD_TYPE_STEPS} steps
+        <ProgressLine done={done} total={WORD_TYPE_STEPS} label="steps done" />
+      </span>
+    </button>
+  );
+};
+
 interface GrammarScreenProps {
   /** Only its topics are shown: the chosen level, or the one of the topic that was opened. */
   level: LevelChoice;
@@ -99,15 +117,17 @@ interface GrammarScreenProps {
   currentId?: string;
   onOpen: (id: string) => void;
   onOpenMixed: () => void;
+  onOpenWordTypes: () => void;
 }
 
 /** The topics of a level, or all of them, with the finished steps of each. Mixed practice has the topics of all levels. */
-export const GrammarScreen: React.FC<GrammarScreenProps> = ({ level: wanted, chosenLevel, onLevel, currentId, onOpen, onOpenMixed }) => {
+export const GrammarScreen: React.FC<GrammarScreenProps> = ({ level: wanted, chosenLevel, onLevel, currentId, onOpen, onOpenMixed, onOpenWordTypes }) => {
   const level = pickLevel(LEVELS, wanted);
   const all = getTopics(level);
   return (
     <main className="mx-auto flex max-w-[720px] flex-col gap-3 px-5 pb-8 pt-5 md:px-7 md:pt-8">
       <MixedCard onOpen={onOpenMixed} />
+      <WordTypesCard onOpen={onOpenWordTypes} />
       <LevelSwitch levels={LEVELS} value={level} chosen={chosenLevel} onChange={onLevel} />
       <p className="text-[15px] font-medium text-muted">
         {countTopics(loadGrammar(), all)} of {countOf(all.length, 'topic')} done

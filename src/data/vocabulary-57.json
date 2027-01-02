@@ -10,6 +10,15 @@
       "I'd be grateful if you could call me back.",
       "He never sounds grateful.",
       "I'm grateful to my first teacher."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -23,6 +32,20 @@
       "You look guilty. What did you do?",
       "She felt guilty for lying to her mom.",
       "He says that he's not guilty."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      },
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "feelings",
+      "society"
     ]
   },
   {
@@ -36,6 +59,15 @@
       "He's qualified for a much better job.",
       "There aren't enough qualified nurses.",
       "Am I qualified to give advice? Probably not."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -49,6 +81,19 @@
       "I'm too competitive to play for fun.",
       "Getting into this school is very competitive.",
       "Board games make my family really competitive."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      },
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -62,6 +107,15 @@
       "Weddings are fun, but stressful.",
       "The last week was pretty stressful for everyone.",
       "I find crowded stores stressful."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -75,6 +129,15 @@
       "The city is investing in new buses.",
       "She invested all her energy in the show.",
       "We need to invest in better tools."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -88,6 +151,20 @@
       "See you in court!",
       "They took the company to court.",
       "The court made its decision today."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society",
+      "freetime"
     ]
   },
   {
@@ -101,6 +178,16 @@
       "Nobody believed what he claimed.",
       "The company claims it didn't know.",
       "He claimed he was at home that night."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "talking",
+      "opinions"
     ]
   },
   {
@@ -114,6 +201,12 @@
       "Which school do you attend?",
       "He attended a course in Rome.",
       "All students must attend."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -130,6 +223,12 @@
       "He never participates in class.",
       "Ten teams participated.",
       "Parents are welcome to participate."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -143,6 +242,16 @@
       "She likes to involve the kids in cooking.",
       "Learning involves making mistakes.",
       "He was involved in an accident."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -156,6 +265,15 @@
       "You look like you've seen a ghost!",
       "The ghost in the story is friendly.",
       "There's no such thing as a ghost."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -169,6 +287,16 @@
       "Three generations live in this house.",
       "It's a problem for the next generation.",
       "Every generation has its own music."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "family",
+      "society"
     ]
   },
   {
@@ -182,6 +310,15 @@
       "You need something to prove your identity.",
       "The club has its own identity.",
       "Work is not your whole identity."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -198,6 +335,15 @@
       "It's the biggest exhibition of the year.",
       "Her first exhibition was a success.",
       "The exhibition is free for students."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -211,6 +357,19 @@
       "They come from different backgrounds.",
       "She has a background in science.",
       "The photo has a blue background."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -224,6 +383,12 @@
       "The business expanded into Europe.",
       "Metal expands when it gets hot.",
       "They plan to expand the airport."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   }
 ]

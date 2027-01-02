@@ -13,6 +13,16 @@
       "We had breakfast at a little cafe.",
       "You can't go to school until you have breakfast.",
       "Do you want to have breakfast with us?"
+    ],
+    "senses": [
+      {
+        "level": "A1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "food",
+      "home"
     ]
   },
   {
@@ -29,6 +39,15 @@
       "I'm starving! Can we have lunch now?",
       "Let's have lunch by the lake.",
       "She had lunch with her grandpa."
+    ],
+    "senses": [
+      {
+        "level": "A1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -45,6 +64,16 @@
       "Dad's late, so we'll have dinner without him.",
       "Let's have dinner outside tonight.",
       "We had dinner in front of the TV."
+    ],
+    "senses": [
+      {
+        "level": "A1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "food",
+      "home"
     ]
   },
   {
@@ -62,6 +91,15 @@
       "Don't have a snack now, dinner is almost ready.",
       "We stopped to have a snack in the park.",
       "He had a snack at midnight."
+    ],
+    "senses": [
+      {
+        "level": "A1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -78,6 +116,15 @@
       "I always take a shower after football.",
       "He sings when he takes a shower.",
       "Take a shower, you smell like a wet dog!"
+    ],
+    "senses": [
+      {
+        "level": "A1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -94,6 +141,16 @@
       "You should brush your teeth twice a day.",
       "I brush my teeth before breakfast.",
       "He forgot to brush his teeth again."
+    ],
+    "senses": [
+      {
+        "level": "A1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "home",
+      "health"
     ]
   },
   {
@@ -107,6 +164,15 @@
       "Can your little brother get dressed by himself?",
       "I'm not ready, I still have to get dressed.",
       "Hurry up and get dressed!"
+    ],
+    "senses": [
+      {
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "clothes",
+      "home"
     ]
   },
   {
@@ -120,6 +186,14 @@
       "Get ready for a big surprise!",
       "She takes forever to get ready.",
       "Three, two, one... get ready to jump!"
+    ],
+    "senses": [
+      {
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -133,6 +207,15 @@
       "I went to bed at nine last night.",
       "Can I go to bed later on Saturday?",
       "He was so tired that he went to bed without dinner."
+    ],
+    "senses": [
+      {
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home",
+      "health"
     ]
   },
   {
@@ -150,6 +233,15 @@
       "Close your eyes and go to sleep.",
       "I read until I go to sleep.",
       "Stop talking and go to sleep!"
+    ],
+    "senses": [
+      {
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "health",
+      "home"
     ]
   },
   {
@@ -166,6 +258,15 @@
       "My brother never makes the bed.",
       "Can you help me make the bed?",
       "Why make the bed? I'll sleep in it again tonight!"
+    ],
+    "senses": [
+      {
+        "level": "A1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -182,6 +283,16 @@
       "We set the table for six people.",
       "Dinner's ready! Who's going to set the table?",
       "I forgot the forks when I set the table."
+    ],
+    "senses": [
+      {
+        "level": "A1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "home",
+      "food"
     ]
   },
   {
@@ -202,6 +313,15 @@
       "Can you do the dishes tonight?",
       "I'll play with you after I do the dishes.",
       "Dad does the dishes and sings."
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home",
+      "food"
     ]
   },
   {
@@ -221,6 +341,16 @@
       "I did the laundry and everything turned pink.",
       "Who's going to do the laundry this week?",
       "It's too much work to do the laundry every day."
+    ],
+    "senses": [
+      {
+        "level": "A1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "home",
+      "clothes"
     ]
   },
   {
@@ -237,6 +367,15 @@
       "She does her homework on the bus.",
       "Who helps you do your homework?",
       "I did my homework, but the dog ate it!"
+    ],
+    "senses": [
+      {
+        "level": "A1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -250,6 +389,14 @@
       "Do you want to go shopping on Saturday?",
       "We went shopping for new shoes.",
       "My aunt loves to go shopping."
+    ],
+    "senses": [
+      {
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -266,6 +413,14 @@
       "We went for a walk on the beach.",
       "It's too cold to go for a walk.",
       "Grandpa goes for a walk every morning."
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -282,6 +437,15 @@
       "It was dark when we got home.",
       "We can play when I get home from school.",
       "I got home and there was nobody there."
+    ],
+    "senses": [
+      {
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home",
+      "travel"
     ]
   },
   {
@@ -298,6 +462,15 @@
       "The cat found a sunny place to take a nap.",
       "Why don't you take a nap before the party?",
       "I'm not a baby, I don't take naps!"
+    ],
+    "senses": [
+      {
+        "level": "A1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -314,6 +487,15 @@
       "We took a break and ate some cookies.",
       "Take a break from your phone.",
       "I need to take a break from math."
+    ],
+    "senses": [
+      {
+        "level": "A1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -330,6 +512,16 @@
       "I watched TV until ten.",
       "Do you watch TV while you eat?",
       "There's nothing to do. Let's watch TV."
+    ],
+    "senses": [
+      {
+        "level": "A1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "culture",
+      "freetime"
     ]
   },
   {
@@ -343,6 +535,16 @@
       "Let's listen to music and dance!",
       "He can't hear you, he's listening to music.",
       "What do you do to relax? I listen to music."
+    ],
+    "senses": [
+      {
+        "level": "A1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "culture",
+      "freetime"
     ]
   },
   {
@@ -356,6 +558,15 @@
       "The train is always late.",
       "You can't be late for your own birthday party!",
       "I don't want to be late again."
+    ],
+    "senses": [
+      {
+        "level": "A1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -369,6 +580,15 @@
       "The baby cries when she gets tired.",
       "I never get tired of pizza.",
       "We played until we got tired."
+    ],
+    "senses": [
+      {
+        "level": "A1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -386,6 +606,16 @@
       "I forgot to set an alarm and slept until ten!",
       "Can you set an alarm on your phone?",
       "You don't have to set an alarm on Sunday."
+    ],
+    "senses": [
+      {
+        "level": "A1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time",
+      "home"
     ]
   }
 ]

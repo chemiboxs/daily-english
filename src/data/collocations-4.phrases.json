@@ -10,6 +10,14 @@
       "You don't need money to have fun.",
       "Let's go outside and have fun!",
       "I always have fun with my cousins."
+    ],
+    "senses": [
+      {
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -26,6 +34,15 @@
       "I hope you have a good time.",
       "Everybody had a good time at the party.",
       "You can't have a good time if you're worried."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -42,6 +59,16 @@
       "Can I have a party for my birthday?",
       "They're having a party next door.",
       "We can't have a party without music!"
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "freetime",
+      "family"
     ]
   },
   {
@@ -55,6 +82,12 @@
       "Make a wish and blow out the candles.",
       "I made a wish, but I can't tell you.",
       "You can only make one wish."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -68,6 +101,12 @@
       "We took turns reading the story.",
       "Why can't you two take turns?",
       "Mom and Dad take turns cooking dinner."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -81,6 +120,15 @@
       "I'm bored. Can we play a game?",
       "It takes four people to play this game.",
       "Grandma likes to play a game of cards."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -97,6 +145,15 @@
       "It feels great to win a game!",
       "Our team won the game by one point.",
       "You have to score three points to win the game."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -113,6 +170,15 @@
       "Our team never loses a game at home.",
       "If you lose the game, you wash the dishes!",
       "They lost the game in the last minute."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -126,6 +192,15 @@
       "Everybody wants to win a prize.",
       "My dog won a prize for the funniest costume.",
       "How do I win a prize?"
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -142,6 +217,15 @@
       "Nobody can break his record.",
       "Do you think she'll break the world record?",
       "You have to train hard to break a record."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -158,6 +242,16 @@
       "I can't sleep when I watch a scary movie.",
       "It's movie night, so we can watch a movie in bed!",
       "We ate popcorn and watched a movie."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "culture",
+      "freetime"
     ]
   },
   {
@@ -174,6 +268,14 @@
       "Don't take a photo now, my hair is a mess!",
       "You can't take photos in this museum.",
       "Stand here and I'll take a photo."
+    ],
+    "senses": [
+      {
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -190,6 +292,16 @@
       "Wear a helmet when you ride a bike.",
       "He rode his bike into a tree!",
       "It's fun to ride a bike in the park."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "freetime",
+      "travel"
     ]
   },
   {
@@ -206,6 +318,15 @@
       "Can we go swimming in the lake?",
       "We went swimming and saw a turtle.",
       "You shouldn't go swimming alone."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -219,6 +340,16 @@
       "We went camping, and it rained all night.",
       "I want to go camping under the stars.",
       "Take a flashlight when you go camping."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "freetime",
+      "travel"
     ]
   },
   {
@@ -232,6 +363,15 @@
       "You have to be quiet when you go fishing.",
       "Let's go fishing tomorrow morning.",
       "My uncle gets up at five to go fishing."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -248,6 +388,16 @@
       "They went on vacation to Italy.",
       "Who feeds the cat when you go on vacation?",
       "Let's go on vacation to the mountains."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "travel",
+      "freetime"
     ]
   },
   {
@@ -264,6 +414,15 @@
       "Our class is taking a trip to the museum.",
       "They took a trip on a boat.",
       "Let's take a trip this weekend."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -281,6 +440,15 @@
       "I packed my bag last night.",
       "Help me pack a bag for the beach.",
       "She packed her bags with ten books and no socks."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -299,6 +467,15 @@
       "It's too far to walk, so let's catch a bus.",
       "We caught the last bus home.",
       "She gets up at six to catch the bus."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -315,6 +492,15 @@
       "We missed the bus and had to walk.",
       "He always misses the bus on Mondays.",
       "I don't want to miss the bus again."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -328,6 +514,14 @@
       "Stay with me, or you'll get lost.",
       "I got lost on my first day at school.",
       "How did you get lost in a supermarket?"
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -341,6 +535,16 @@
       "The heavy traffic made us miss the plane.",
       "Let's leave early, before the heavy traffic starts.",
       "We were stuck in heavy traffic for an hour."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "travel",
+      "city"
     ]
   },
   {
@@ -354,6 +558,15 @@
       "The heavy rain lasted all night.",
       "You can't see anything in this heavy rain.",
       "After the heavy rain, the road was a river."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -367,6 +580,15 @@
       "There's a strong wind today, so wear a jacket.",
       "The strong wind knocked down a tree.",
       "The tent flew away in the strong wind."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   }
 ]

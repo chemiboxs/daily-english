@@ -10,6 +10,15 @@
       "Awareness is the first step.",
       "Public awareness is growing.",
       "The film raised awareness of the bees."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -23,6 +32,12 @@
       "The consequences were serious.",
       "She lost her job as a consequence.",
       "What will the consequences be if we do nothing?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -36,6 +51,12 @@
       "One teacher can make a big impact.",
       "The impact of the new law is still small.",
       "His words had no impact."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -49,6 +70,16 @@
       "This might be controversial, but I don't like chocolate.",
       "The decision was controversial from the start.",
       "They removed the most controversial scene."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "opinions",
+      "society"
     ]
   },
   {
@@ -62,6 +93,16 @@
       "We should stop repeating old stereotypes.",
       "The stereotype isn't true.",
       "He joked about the stereotype of rude waiters."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "society",
+      "opinions"
     ]
   },
   {
@@ -75,6 +116,16 @@
       "The judge was biased.",
       "Don't ask me. I'm biased.",
       "Most news sources are a little biased."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -88,6 +139,16 @@
       "The video was full of misinformation.",
       "Check the source, or you may share misinformation.",
       "Schools teach kids to spot misinformation."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -101,6 +162,17 @@
       "That headline is pure clickbait.",
       "I fell for clickbait again.",
       "The video is good, but the title is clickbait."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "technology",
+      "society"
     ]
   },
   {
@@ -114,6 +186,16 @@
       "How do you make something go viral?",
       "The photo of the sleepy cat went viral.",
       "His mistake went viral, unfortunately."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -127,6 +209,16 @@
       "The café was full of influencers.",
       "I don't trust influencers who sell vitamins.",
       "He became an influencer by accident."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -140,6 +232,16 @@
       "They changed the algorithm again.",
       "I watched one video, and now the algorithm thinks I love fishing.",
       "This algorithm finds the shortest route."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -153,6 +255,17 @@
       "I binge-watched until three in the morning.",
       "It's the perfect show to binge-watch.",
       "She binge-watches when she's sad."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "culture",
+      "freetime"
     ]
   },
   {
@@ -166,6 +279,13 @@
       "The show is really addictive.",
       "Sugar can be addictive.",
       "I deleted the app because it was too addictive."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -179,6 +299,17 @@
       "Honestly, that restaurant is overrated.",
       "Is Paris overrated? I don't think so.",
       "The most overrated food? Avocado toast."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "culture",
+      "opinions"
     ]
   },
   {
@@ -192,6 +323,17 @@
       "It's an underrated city. You should visit it.",
       "Her first book is really underrated.",
       "A good night's sleep is underrated."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "culture",
+      "opinions"
     ]
   },
   {
@@ -205,6 +347,16 @@
       "The information on the website is outdated.",
       "Our computers are slow and outdated.",
       "Some of these rules are outdated."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -218,6 +370,15 @@
       "She exaggerated a little to make it funny.",
       "You're exaggerating. It took ten minutes.",
       "The media exaggerated the problem."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -231,6 +392,15 @@
       "She assumed that I was the manager.",
       "Let's assume he's telling the truth.",
       "We assumed it was free, but it wasn't."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -244,6 +414,16 @@
       "Did you watch the debate last night?",
       "It's an old debate.",
       "The debate got pretty heated."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "opinions",
+      "society"
     ]
   },
   {
@@ -257,6 +437,15 @@
       "The campaign raised a lot of money.",
       "She ran a campaign against plastic bags.",
       "The campaign begins next month."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -270,6 +459,19 @@
       "The book was banned for years.",
       "He was banned from the game.",
       "I think they should ban it."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -283,6 +485,16 @@
       "There's a big fine for littering.",
       "He forgot to pay the fine.",
       "They gave us a fine for the noise."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society",
+      "money"
     ]
   },
   {
@@ -296,6 +508,16 @@
       "The teachers went on strike.",
       "Our flight was canceled because of a strike.",
       "They ended the strike after a deal."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society",
+      "work"
     ]
   },
   {
@@ -309,6 +531,16 @@
       "Education is a way out of poverty.",
       "Poverty is still a big problem.",
       "The charity helps families in poverty."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society",
+      "money"
     ]
   },
   {
@@ -322,6 +554,15 @@
       "Inequality starts in childhood.",
       "The new law should reduce inequality.",
       "We talked about inequality between men and women."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -335,6 +576,15 @@
       "The company was accused of discrimination.",
       "We need better laws against discrimination.",
       "Age discrimination is real."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -348,6 +598,15 @@
       "The debate about immigration continues.",
       "The city grew because of immigration.",
       "She studies the history of immigration."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -361,6 +620,15 @@
       "Corruption hurts everyone.",
       "People are tired of corruption.",
       "The journalist uncovered the corruption."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -374,6 +642,15 @@
       "He's wealthy, but you'd never guess it.",
       "A wealthy businessman bought the team.",
       "You don't have to be wealthy to travel."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -387,6 +664,15 @@
       "Remember the toilet paper shortage?",
       "The shortage lasted for months.",
       "There's no shortage of ideas!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -400,6 +686,15 @@
       "The building is modern and sustainable.",
       "Working twelve hours a day isn't sustainable.",
       "They grow coffee in a sustainable way."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -413,6 +708,17 @@
       "Is wood renewable?",
       "The country is investing in renewable power.",
       "Renewable energy is getting cheaper."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "nature",
+      "technology"
     ]
   },
   {
@@ -426,6 +732,16 @@
       "She talks openly about her anxiety.",
       "His anxiety got worse at night.",
       "Anxiety is more common than you think."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "feelings",
+      "health"
     ]
   },
   {
@@ -439,6 +755,16 @@
       "Exercise can help with depression.",
       "He wrote a book about his depression.",
       "Winter makes my depression worse."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "health",
+      "feelings"
     ]
   },
   {
@@ -452,6 +778,15 @@
       "Have you ever tried therapy?",
       "Walking my dog is my therapy.",
       "They're in couples therapy."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -465,6 +800,21 @@
       "She stood up to the bully.",
       "Kids get bullied online too.",
       "My old boss was a bully."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "noun",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "study",
+      "society"
     ]
   },
   {
@@ -478,6 +828,12 @@
       "She played a crucial role in the team.",
       "The first five minutes are crucial.",
       "One crucial detail was missing."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -491,6 +847,12 @@
       "The breakup was inevitable.",
       "An argument seemed inevitable.",
       "We tried to avoid the inevitable."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -504,6 +866,12 @@
       "The storm caused widespread damage.",
       "The use of phones in class is widespread.",
       "The new law has widespread support."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
     ]
   }
 ]

@@ -13,6 +13,15 @@
       "Thanks for reaching out!",
       "Reach out to me any time.",
       "He finally reached out for help."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -26,6 +35,14 @@
       "I'll bring it up at the meeting.",
       "He always brings up the past.",
       "Nobody wanted to bring up the problem."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -39,6 +56,12 @@
       "Can you look into flights to Rome?",
       "They promised to look into it.",
       "I looked into it, and it's not that expensive."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -52,6 +75,11 @@
       "He turned out to be right.",
       "How did your photos turn out?",
       "It turned out she was joking."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
     ]
   },
   {
@@ -68,6 +96,11 @@
       "I can't deal with this right now.",
       "He's dealing with a lot at home.",
       "We dealt with the problem quickly."
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
     ]
   },
   {
@@ -81,6 +114,14 @@
       "I lost everything because I didn't back it up.",
       "The app backs up your files at night.",
       "How do I back up my laptop?"
+    ],
+    "senses": [
+      {
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -97,6 +138,15 @@
       "He freaks out when he sees a spider.",
       "I totally freaked out.",
       "Why is everyone freaking out?"
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -113,6 +163,14 @@
       "We broke up, but we're still friends.",
       "They break up every summer!",
       "I heard Tom and Anna broke up."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -126,6 +184,16 @@
       "She asked me out for coffee.",
       "Nobody has ever asked me out.",
       "Did he finally ask you out?"
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "family",
+      "talking"
     ]
   },
   {
@@ -139,6 +207,15 @@
       "OK, let's wrap it up.",
       "The show wraps up next week.",
       "We wrapped up early today."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -152,6 +229,15 @@
       "I'll go over it with you tomorrow.",
       "We went over the rules before the game.",
       "Go over your notes before the test."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -165,6 +251,14 @@
       "Can you point her out in the photo?",
       "I'd like to point out one thing.",
       "My son pointed out that I was wrong."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -178,6 +272,12 @@
       "Your resume has to stand out.",
       "One photo stood out from the rest.",
       "She always stands out in a crowd."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -191,6 +291,15 @@
       "He hung up before I could answer.",
       "You hang up first!",
       "Why did you hang up?"
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "talking",
+      "technology"
     ]
   },
   {
@@ -208,6 +317,15 @@
       "Stop by any time!",
       "We stopped by your place, but you weren't home.",
       "He stops by every Sunday."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -224,6 +342,14 @@
       "Don't put it off until tomorrow.",
       "They put off the meeting.",
       "I can't put it off any longer."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -240,6 +366,15 @@
       "I hope I don't run into my ex.",
       "She ran into her old teacher.",
       "You never know who you'll run into."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -253,6 +388,15 @@
       "Tourists often get ripped off here.",
       "I think we got ripped off.",
       "He rips off his own customers."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -266,6 +410,14 @@
       "We need to work on our English.",
       "He worked on his car all day.",
       "I'm working on being on time."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -279,6 +431,12 @@
       "We missed out on the cheap tickets.",
       "Come with us, or you'll miss out.",
       "He was sick and missed out on the trip."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -295,6 +453,12 @@
       "The twins are easy to mix up.",
       "They mixed up our orders.",
       "Don't mix up the keys."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -308,6 +472,15 @@
       "He just wants to fit in.",
       "You'll fit in here.",
       "Do I fit in with your friends?"
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -324,6 +497,15 @@
       "Sit down before you pass out.",
       "He passed out when he saw the needle.",
       "Has she ever passed out before?"
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -340,6 +522,16 @@
       "You should cut down on screen time.",
       "We cut down on plastic last year.",
       "He's cutting down on salt."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health",
+      "food"
     ]
   },
   {
@@ -353,6 +545,15 @@
       "She paid back the loan.",
       "When can you pay me back?",
       "I still haven't paid Tom back."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "money"
     ]
   }
 ]

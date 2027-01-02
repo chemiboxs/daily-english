@@ -1,3 +1,6 @@
+import { PARTS_OF_SPEECH, SENSE_LEVELS, splitMeanings } from '../senses';
+import { TONES } from '../tones';
+import { MAX_TOPICS, isWordTopicId } from '../wordTopics';
 import type { IrregularVerb, Letter, MixUp, Mode, PrepositionGroup, ShadowText, TalkSet, Word } from '../types/vocabulary';
 
 /** Used by the app when it loads the JSON files and by vite.config.ts, where any problem fails the build. */
@@ -39,6 +42,21 @@ const isOptionalTextList = (value: unknown) => value === undefined || (Array.isA
 const isOptionalPerForm = (value: unknown, check: (form: unknown) => boolean) =>
   value === undefined || (isFields(value) && ['base', 'past', 'participle'].every(form => check(value[form])));
 
+const isSense = (sense: unknown): boolean =>
+  isFields(sense) &&
+  (SENSE_LEVELS as readonly unknown[]).includes(sense.level) &&
+  (sense.pos === undefined || (PARTS_OF_SPEECH as readonly unknown[]).includes(sense.pos)) &&
+  (sense.estimated === undefined || sense.estimated === true);
+
+/** As many as the prompt has meanings. */
+const isOptionalSenses = (senses: unknown, ukrainian: string): boolean =>
+  senses === undefined || (Array.isArray(senses) && senses.length === splitMeanings(ukrainian).length && senses.every(isSense));
+
+/** None is a missing field, not an empty list. */
+const isOptionalTopics = (topics: unknown): boolean =>
+  topics === undefined ||
+  (Array.isArray(topics) && topics.length > 0 && topics.length <= MAX_TOPICS && topics.every(isWordTopicId) && new Set(topics).size === topics.length);
+
 const isWord = (item: unknown): item is Word =>
   isFields(item) &&
   isText(item.id) &&
@@ -48,7 +66,11 @@ const isWord = (item: unknown): item is Word =>
   isOptionalTextList(item.british) &&
   isOptionalTextList(item.phrases) &&
   isOptionalText(item.meaning) &&
-  isOptionalTextList(item.wrongMeanings);
+  isOptionalTextList(item.wrongMeanings) &&
+  isOptionalSenses(item.senses, item.ukrainian) &&
+  (item.tone === undefined || TONES.some(({ value }) => value === item.tone)) &&
+  (item.plain === undefined || isText(item.plain)) &&
+  isOptionalTopics(item.topics);
 
 const isLetter = (item: unknown): item is Omit<Letter, 'speech'> =>
   isFields(item) && isOptionalText(item.tip) && isWord(item) && /^[A-Z]$/.test(item.english);

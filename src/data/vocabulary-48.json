@@ -10,6 +10,15 @@
       "She works at the post office.",
       "Is there a post office near here?",
       "He sent the box from the post office."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "city"
     ]
   },
   {
@@ -23,6 +32,16 @@
       "We waited at the bus stop for an hour.",
       "There's a bus stop in front of our house.",
       "Walk to the bus stop and turn left."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "travel",
+      "city"
     ]
   },
   {
@@ -36,6 +55,19 @@
       "My office is downtown.",
       "They opened a new store downtown.",
       "This bus goes downtown."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      },
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "city"
     ]
   },
   {
@@ -52,6 +84,16 @@
       "I can't find the car in this huge parking lot.",
       "Meet me in the parking lot.",
       "The parking lot is behind the store."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "city",
+      "travel"
     ]
   },
   {
@@ -68,6 +110,15 @@
       "The sidewalk is very narrow here.",
       "The kids drew on the sidewalk with chalk.",
       "Cars can't park on the sidewalk."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "city"
     ]
   },
   {
@@ -81,6 +132,16 @@
       "We went to the police station after the accident.",
       "There's a police station on this street.",
       "She called from the police station."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "city",
+      "society"
     ]
   },
   {
@@ -94,6 +155,15 @@
       "I left my phone upstairs.",
       "Can you carry this upstairs?",
       "I can hear music upstairs."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -107,6 +177,15 @@
       "I heard a noise downstairs.",
       "He ran downstairs to open the door.",
       "My parents sleep downstairs."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -123,6 +202,16 @@
       "The cupboard is empty.",
       "The mugs are in the top cupboard.",
       "She put the plates back in the cupboard."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home",
+      "food"
     ]
   },
   {
@@ -139,6 +228,16 @@
       "We have a gas stove.",
       "He put the pan on the stove.",
       "The stove isn't working."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home",
+      "food"
     ]
   },
   {
@@ -155,6 +254,15 @@
       "How do I turn on the washing machine?",
       "The washing machine is in the bathroom.",
       "I found a coin in the washing machine."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -168,6 +276,16 @@
       "Close the freezer, please.",
       "Take the bread out of the freezer.",
       "We have a big freezer in the garage."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "home",
+      "food"
     ]
   },
   {
@@ -181,6 +299,15 @@
       "You can see the sea from the balcony.",
       "The cat likes to sit on the balcony.",
       "Our balcony is small but sunny."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -194,6 +321,16 @@
       "We keep our tools in the garage.",
       "The garage door is open.",
       "They turned the garage into a bedroom."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home",
+      "travel"
     ]
   },
   {
@@ -207,6 +344,12 @@
       "The stairs are old and narrow.",
       "The river is narrow here.",
       "This door is too narrow for the couch."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -220,6 +363,12 @@
       "The road is wide enough for two trucks.",
       "The table is one meter wide.",
       "She gave me a wide smile."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -233,6 +382,12 @@
       "I like soft bread.",
       "These towels are soft and warm.",
       "Her voice was soft and quiet."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -246,6 +401,16 @@
       "The soup is too thick.",
       "I ate a thick slice of bread.",
       "There was thick fog in the morning."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      },
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -259,6 +424,15 @@
       "These scissors aren't sharp.",
       "The stone has a sharp edge.",
       "Watch out for the sharp corner of the table."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -272,6 +446,15 @@
       "This sauce is very spicy.",
       "Can I have something that isn't spicy?",
       "I drank a lot of water after the spicy noodles."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -285,6 +468,15 @@
       "I like sour candy.",
       "The soup tastes sour.",
       "Add sugar if it's too sour."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -301,6 +493,15 @@
       "The door is two meters high.",
       "The store is a hundred meters from here.",
       "I need three meters of this fabric."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -317,6 +518,16 @@
       "We walked ten kilometers.",
       "The next gas station is twenty kilometers away.",
       "A kilometer is a thousand meters."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time",
+      "travel"
     ]
   },
   {
@@ -333,6 +544,16 @@
       "The baby weighs four kilos.",
       "We need half a kilo of rice.",
       "I bought a kilo of oranges."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time",
+      "food"
     ]
   },
   {
@@ -349,6 +570,16 @@
       "How much is a liter of gas?",
       "We need half a liter of juice.",
       "This bucket holds ten liters."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time",
+      "food"
     ]
   },
   {
@@ -362,6 +593,16 @@
       "Watch your speed, please.",
       "The internet speed here is good.",
       "What's the wind speed today?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "travel",
+      "time"
     ]
   },
   {
@@ -375,6 +616,16 @@
       "We live in the 21st century.",
       "People lived here many centuries ago.",
       "The church is four centuries old."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time",
+      "culture"
     ]
   },
   {
@@ -391,6 +642,19 @@
       "She hurried to the station.",
       "Why are you always in a hurry?",
       "If we hurry, we'll catch the train."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   }
 ]

@@ -10,6 +10,15 @@
       "It snowed so much last January that our school closed.",
       "In January everybody says they're going to do more sport.",
       "We go skiing in the mountains every January."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -23,6 +32,15 @@
       "It's still cold in February, and I wear a warm coat.",
       "The lake is covered with ice in February.",
       "We're going skiing for a week in February."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -36,6 +54,15 @@
       "The days start to get longer in March.",
       "My birthday is in March, and I'm going to be eleven.",
       "We're moving to a new flat at the end of March."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -49,6 +76,15 @@
       "The trees become green in April.",
       "I have a week off school in April.",
       "We're going to Paris in April for my mom's birthday."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -62,6 +98,15 @@
       "There are flowers everywhere in May, and I can't stop sneezing!",
       "School finishes at the end of May, so I'm counting the days.",
       "We planted the tomatoes in May, and now they're huge."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -75,6 +120,15 @@
       "In June it's still light at ten o'clock in the evening.",
       "My cousin is getting married in June.",
       "We had our last exam in June and then went to the beach."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -88,6 +142,15 @@
       "We went to the lake almost every day in July.",
       "I'm going to summer camp for two weeks in July.",
       "It was so hot last July that we slept on the balcony."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -101,6 +164,15 @@
       "The beach is full of people in August, so we go early.",
       "In August you can see lots of shooting stars.",
       "We pick apples in my grandmother's garden in August."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -114,6 +186,15 @@
       "The new school year starts in September.",
       "We got a new math teacher in September.",
       "It was sunny all through September, so we played outside every day."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -127,6 +208,15 @@
       "Last October we made soup from a huge pumpkin.",
       "We pick mushrooms in the forest in October.",
       "It gets colder in October, and I wear a jacket."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -140,6 +230,15 @@
       "The first snow sometimes falls in November.",
       "My birthday is in November, so I never have a party outside.",
       "We stay at home and play board games on cold November evenings."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -153,6 +252,15 @@
       "We decorate the Christmas tree in December.",
       "The children hope for snow in December.",
       "The shops are full of people buying presents in December."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -166,6 +274,16 @@
       "My grandmother plants flowers in her garden every spring.",
       "In spring it can be warm one day and cold the next.",
       "We found a nest with three eggs in it last spring."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature",
+      "time"
     ]
   },
   {
@@ -179,6 +297,16 @@
       "I learned to ride a horse at camp in the summer.",
       "It was the hottest summer that anyone could remember.",
       "In summer we can play outside until nine in the evening."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature",
+      "time"
     ]
   },
   {
@@ -195,6 +323,16 @@
       "My grandpa and I pick mushrooms in the forest every autumn.",
       "It rained all autumn, and my boots were never dry.",
       "In autumn the park near our house is full of red and yellow leaves."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature",
+      "time"
     ]
   },
   {
@@ -208,6 +346,16 @@
       "Last winter the lake froze, and we went skating on it.",
       "The trees have no leaves in winter.",
       "I wear two pairs of socks in winter because my feet are always cold."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature",
+      "time"
     ]
   },
   {
@@ -221,6 +369,15 @@
       "Next month I'm getting braces.",
       "My mom goes to London once a month.",
       "There's only a month left until summer."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -234,6 +391,15 @@
       "The horse got scared and ran away from us.",
       "Have you ever ridden a horse?",
       "A horse can sleep standing up."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -247,6 +413,15 @@
       "I've never seen a cow this close before.",
       "We get milk, butter and cheese from cows.",
       "My little brother is scared of cows because they're so big."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -260,6 +435,15 @@
       "One of the little pigs ran away, and we had to catch it.",
       "You eat like a pig! Use a fork.",
       "My uncle has two pigs and lots of chickens."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -273,6 +457,15 @@
       "We get wool from sheep.",
       "One sheep got lost, and the dog found it.",
       "Look, that sheep is black!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -286,6 +479,15 @@
       "A white duck was swimming across the lake.",
       "Look, that duck has five little ducklings behind it!",
       "The duck started to quack when we stopped feeding it."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -302,6 +504,15 @@
       "I'd like the chicken with rice, please.",
       "The dog was running after the chickens.",
       "I had chicken soup when I was ill."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -318,6 +529,15 @@
       "My little brother has a rabbit and feeds it every day.",
       "Can I hold your rabbit? I'll be really careful.",
       "My rabbit thumps its foot on the floor when it's scared."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -331,6 +551,15 @@
       "A small gray mouse ran across the kitchen floor.",
       "My cousin has a pet mouse, and it sleeps in her pocket.",
       "The mouse ate a piece of cheese."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -344,6 +573,15 @@
       "The lion opened its mouth, and we could see all its teeth.",
       "The baby lions were playing with their mother's tail.",
       "The lion was sleeping under a tree."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -357,6 +595,15 @@
       "No two tigers have the same stripes.",
       "The tiger walked up to the glass and looked straight at me.",
       "A tiger is a very good swimmer, but most cats hate water."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -370,6 +617,15 @@
       "The monkey is eating a banana.",
       "My little brother climbs everything. He's like a monkey!",
       "A monkey was jumping from tree to tree."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -383,6 +639,15 @@
       "The elephant picked up the apple with its trunk.",
       "We saw a baby elephant at the zoo.",
       "They say that an elephant never forgets."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -396,6 +661,15 @@
       "The bear stood up on its back legs and looked around.",
       "The bears here sleep all winter and wake up in spring.",
       "The bear is catching fish in the river."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -412,6 +686,15 @@
       "A frog was sitting in the middle of the path.",
       "My brother put a frog in my bed!",
       "This tiny frog is very poisonous."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -425,6 +708,15 @@
       "The Earth goes around the sun once a year.",
       "The sun was in my eyes, so I couldn't see the ball.",
       "Come and sit in the sun. It's lovely out here!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -438,6 +730,15 @@
       "I like the sound of rain on the roof.",
       "We stayed at home because of the rain.",
       "The plants need some rain because the ground is very dry."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -451,6 +752,15 @@
       "There was no snow at Christmas.",
       "Our car got stuck in the snow.",
       "The snow melted before we got outside."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -464,6 +774,15 @@
       "The cold wind made my eyes water.",
       "There's no wind today, so we can't fly the kite.",
       "I could hear the wind all night."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -477,6 +796,15 @@
       "The top of the mountain was hidden in clouds.",
       "The plane went up through the clouds.",
       "The sun came out from behind a cloud."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -490,6 +818,15 @@
       "Look up at the sky! Can you see that plane?",
       "On clear nights the sky is full of stars.",
       "We lay on the grass and looked up at the sky."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -503,6 +840,15 @@
       "If it's sunny tomorrow, we'll go to the beach.",
       "Don't forget your hat. It's really sunny out there.",
       "When it's sunny outside, I like to ride my bike."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -516,6 +862,16 @@
       "We're going to fly to Italy this summer.",
       "Some birds fly south before winter.",
       "It took three hours to fly from Kyiv to London."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature",
+      "travel"
     ]
   },
   {
@@ -529,6 +885,12 @@
       "I looked everywhere, but I couldn't find it.",
       "That cake looks amazing!",
       "She looked at me and smiled."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -542,6 +904,12 @@
       "She found ten euros on the street.",
       "It was hard to find a parking space.",
       "We found a great place to swim."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -555,6 +923,15 @@
       "Let me think for a minute.",
       "I think you're right.",
       "I never thought it would be this hard!"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -568,6 +945,15 @@
       "How long have you lived here?",
       "Penguins don't live at the North Pole.",
       "Who lives in that old house?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -585,6 +971,16 @@
       "We took the fast train to the city.",
       "The river is deep and fast.",
       "She's the fastest swimmer in our class."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      },
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -601,6 +997,16 @@
       "He's a slow reader, but he remembers everything.",
       "The traffic is always slow in the morning.",
       "I like slow songs more than fast ones."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "B1"
+      },
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -614,6 +1020,12 @@
       "It's been a long day, and I'm tired.",
       "We had to wait a long time for our food.",
       "That giraffe has such a long tongue!"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -627,6 +1039,12 @@
       "We had a short break between lessons.",
       "Can you read us a short story?",
       "The days are so short in winter."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -640,6 +1058,23 @@
       "Think before you speak!",
       "I tidied my room before my friends came.",
       "Have we met before?"
+    ],
+    "senses": [
+      {
+        "pos": "preposition",
+        "level": "A1"
+      },
+      {
+        "pos": "conjunction",
+        "level": "A2"
+      },
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -653,6 +1088,12 @@
       "Look under your chair!",
       "The river goes under the bridge.",
       "Children under five don't pay."
+    ],
+    "senses": [
+      {
+        "pos": "preposition",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -666,6 +1107,12 @@
       "I like him because he makes me laugh.",
       "She was crying because she'd lost her cat.",
       "I didn't buy it because it was too expensive."
+    ],
+    "senses": [
+      {
+        "pos": "conjunction",
+        "level": "A1"
+      }
     ]
   }
 ]

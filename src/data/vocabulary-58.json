@@ -10,6 +10,15 @@
       "It's hard to predict how he'll react.",
       "Scientists predict warmer winters.",
       "The app predicts when the bus will come."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -23,6 +32,12 @@
       "Despite her age, she runs every day.",
       "I love her despite her mistakes.",
       "Despite everything, we're still friends."
+    ],
+    "senses": [
+      {
+        "pos": "preposition",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -36,6 +51,16 @@
       "I smile whenever I hear this song.",
       "You can leave whenever you're ready.",
       "Whenever it rains, the roof leaks."
+    ],
+    "senses": [
+      {
+        "pos": "conjunction",
+        "level": "B1"
+      },
+      {
+        "pos": "conjunction",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -49,6 +74,16 @@
       "He is known throughout the country.",
       "The museum is open throughout the year.",
       "There are cameras throughout the building."
+    ],
+    "senses": [
+      {
+        "pos": "preposition",
+        "level": "B1"
+      },
+      {
+        "pos": "preposition",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -62,6 +97,16 @@
       "You need variety in your diet.",
       "This is a new variety of apple.",
       "The menu doesn't have much variety."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -75,6 +120,15 @@
       "Give me one good argument for it.",
       "His argument makes no sense.",
       "There are good arguments on both sides."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -88,6 +142,15 @@
       "The report ends with a short conclusion.",
       "We all reached the same conclusion.",
       "That's an interesting conclusion."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -101,6 +164,15 @@
       "It was just an average film.",
       "My grades are above average.",
       "The average family has two children."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -114,6 +186,15 @@
       "The bridge is approximately a mile long.",
       "We need approximately ten chairs.",
       "The repair will take approximately two weeks."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -127,6 +208,15 @@
       "No amount of money can buy time.",
       "Check the total amount first.",
       "The right amount of light is important."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -140,6 +230,15 @@
       "She got an A on her essay.",
       "My essay needs a better ending.",
       "He wrote an essay about his grandfather."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -153,6 +252,16 @@
       "The lab needs new equipment.",
       "All the equipment is in the van.",
       "This is an expensive piece of equipment."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "technology",
+      "freetime"
     ]
   },
   {
@@ -166,6 +275,15 @@
       "This bus uses clean fuel.",
       "Wood was the only fuel they had.",
       "We stopped for fuel and coffee."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -179,6 +297,12 @@
       "One mistake doesn't define you.",
       "First, define the problem.",
       "It's hard to define love."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -192,6 +316,16 @@
       "There are many theories about the pyramids.",
       "She studied music theory.",
       "The theory was proved wrong."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "technology",
+      "opinions"
     ]
   },
   {
@@ -205,6 +339,15 @@
       "He's practical, not academic.",
       "My academic adviser helped me.",
       "They offer academic support."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -218,6 +361,15 @@
       "It's an extinct volcano.",
       "Scientists thought the fish was extinct.",
       "Many animals have gone extinct."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   }
 ]

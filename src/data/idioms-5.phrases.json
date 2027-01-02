@@ -11,6 +11,12 @@
       "Finding a cheap apartment here is easier said than done.",
       "I know I should eat less sugar, but that's easier said than done.",
       "Saying no to her is easier said than done."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -28,6 +34,15 @@
       "You'll get there. Practice makes perfect.",
       "I still park badly, but practice makes perfect.",
       "Don't give up after one try. Practice makes perfect."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -45,6 +60,15 @@
       "My roommate is starting to get on my nerves.",
       "This slow Internet is getting on my nerves.",
       "You're really getting on my nerves today."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -63,6 +87,15 @@
       "Where are my keys? This is driving me crazy!",
       "The kids are driving her crazy today.",
       "It drives me crazy when people are late."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -77,6 +110,12 @@
       "I learned to cook from scratch last year.",
       "This doesn't work. Let's start again from scratch.",
       "It's easier to buy a cake than make one from scratch."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -94,6 +133,12 @@
       "I know how you feel. I'm in the same boat.",
       "Half the office is in the same boat.",
       "It helps to talk to people in the same boat."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -112,6 +157,12 @@
       "Just follow the recipe step by step.",
       "He's getting better, step by step.",
       "I wrote it all down for you, step by step."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -126,6 +177,15 @@
       "I'm trying to look on the bright side.",
       "We missed the bus, but look on the bright side: we can get coffee.",
       "Come on, look on the bright side!"
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -140,6 +200,15 @@
       "To be honest, I have mixed feelings about it.",
       "We have mixed feelings about selling the house.",
       "He has mixed feelings about going back."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -157,6 +226,15 @@
       "I think you'll be happier in the long run.",
       "That won't work in the long run.",
       "In the long run, it's better to tell her the truth."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -171,6 +249,12 @@
       "He went the extra mile and drove us home.",
       "You don't have to go the extra mile every time.",
       "My boss likes people who go the extra mile."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -185,6 +269,12 @@
       "She knows these mountains like the back of her hand.",
       "I used to know this neighborhood like the back of my hand.",
       "He's driven here for years. He knows it like the back of his hand."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -203,6 +293,15 @@
       "I know, I know: don't judge a book by its cover.",
       "She turned out to be really nice. Don't judge a book by its cover!",
       "Try it first. Don't judge a book by its cover."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -217,6 +316,15 @@
       "You keep promising, but actions speak louder than words.",
       "She never says much, but actions speak louder than words.",
       "If you really care, help her. Actions speak louder than words."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -231,6 +339,16 @@
       "She really hit the nail on the head with that comment.",
       "He hit the nail on the head: we're just tired.",
       "That article hits the nail on the head."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking",
+      "opinions"
     ]
   },
   {
@@ -248,6 +366,15 @@
       "Please don't let the cat out of the bag!",
       "She let the cat out of the bag about the party.",
       "I almost let the cat out of the bag last night."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   }
 ]

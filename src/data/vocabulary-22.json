@@ -10,6 +10,15 @@
       "He had a serious accident last year.",
       "Please be serious and stop laughing.",
       "We had a serious talk about my marks at school."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -23,6 +32,15 @@
       "They found old pictures on the walls of the cave.",
       "We hid in a cave until the rain stopped.",
       "I shouted into the cave and heard an echo."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -36,6 +54,17 @@
       "We played outside until dusk.",
       "The street lights come on at dusk.",
       "Be home by dusk, please!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "nature",
+      "time"
     ]
   },
   {
@@ -49,6 +78,15 @@
       "After the storm there were branches all over the road.",
       "The dog brought back a whole branch!",
       "I hit my head on a low branch."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -68,6 +106,15 @@
       "I broke a glass, so I got the vacuum.",
       "Oh no! The vacuum ate my sock!",
       "The vacuum isn't working. I think it's full."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -81,6 +128,16 @@
       "I put some dried cranberries in the cookies.",
       "Mom makes a hot cranberry drink when we're ill.",
       "We buy frozen cranberries in winter."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -94,6 +151,16 @@
       "I got blackberry juice on my T-shirt.",
       "Let's make a blackberry pie.",
       "The blackberry bush has sharp thorns."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -110,6 +177,15 @@
       "The basement was full of water after the storm.",
       "My brother plays the drums in the basement.",
       "Dad has a table tennis table in the basement."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -126,6 +202,16 @@
       "My bedroom is in the attic, so it's hot in summer.",
       "The attic is full of dust and spiders.",
       "You need a ladder to get to the attic."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -143,6 +229,15 @@
       "I met the teacher in the corridor.",
       "We waited in the corridor for an hour.",
       "They ran down the corridor, laughing."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -156,6 +251,15 @@
       "I'm helping Dad to paint the fence.",
       "The cat was walking along the top of the fence.",
       "My jacket got caught on the fence."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -169,6 +273,19 @@
       "The handle on my suitcase is broken.",
       "This knife has a wooden handle.",
       "My little sister can't reach the door handle."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -185,6 +302,16 @@
       "There's always a queue at the café, so let's come back later.",
       "I was at the front of the queue, but then the shop closed!",
       "We had to wait in a queue for twenty minutes before getting inside."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "money",
+      "city"
     ]
   },
   {
@@ -198,6 +325,16 @@
       "Write your name on the top line.",
       "The ball went over the line. It's a goal!",
       "There's a yellow line on the road."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -217,6 +354,16 @@
       "Turn left at the crossroads by the church.",
       "There used to be an old tree at this crossroads.",
       "I'll wait for you at the crossroads."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "city",
+      "travel"
     ]
   },
   {
@@ -230,6 +377,15 @@
       "There's a small waterfall in the forest.",
       "We swam under a waterfall.",
       "That's the highest waterfall in the country."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -243,6 +399,15 @@
       "The bark feels rough and dry.",
       "This tree has white bark.",
       "I made a little picture frame out of bark."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -262,6 +427,16 @@
       "There are lots of little towns on the coast.",
       "The ship was near the coast when it hit a rock.",
       "It's always windy on the coast."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature",
+      "travel"
     ]
   },
   {
@@ -275,6 +450,15 @@
       "We fed the swans on the lake.",
       "The swan was sitting on her nest.",
       "I've never seen a black swan before."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -288,6 +472,16 @@
       "We had pasta with tuna last night.",
       "A real tuna can be bigger than you!",
       "Can you open this can of tuna?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "food",
+      "nature"
     ]
   },
   {
@@ -301,6 +495,16 @@
       "This artist only paints cats.",
       "You don't have to be an artist to enjoy drawing.",
       "The artist sold his first painting for ten euros."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "culture",
+      "work"
     ]
   },
   {
@@ -314,6 +518,16 @@
       "The cat loves it when I scratch her chin.",
       "He sat with his chin in his hands.",
       "The water came up to my chin."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health",
+      "people"
     ]
   },
   {
@@ -330,6 +544,16 @@
       "Your makeup looks great!",
       "I'm not allowed to wear makeup to school.",
       "She took off her makeup before going to bed."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "clothes",
+      "people"
     ]
   },
   {
@@ -343,6 +567,19 @@
       "The whole bus smelled of her perfume.",
       "This perfume makes me sneeze.",
       "The perfume was in a tiny blue bottle."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -356,6 +593,15 @@
       "There's too much garlic in this sauce.",
       "Fry the garlic for one minute.",
       "I love garlic, but my friends don't!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -369,6 +615,16 @@
       "The teacher broke the chalk in half.",
       "Can I have the blue chalk?",
       "The rain washed our chalk pictures away."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -382,6 +638,15 @@
       "Don't open the envelope yet!",
       "Someone left an envelope under our door.",
       "Write the address on the front of the envelope."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -395,6 +660,15 @@
       "The globe fell off the desk and rolled away.",
       "It looks so small on the globe!",
       "Let's look for the island on the globe."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -408,6 +682,16 @@
       "My cat bit through the charger!",
       "Can I borrow your charger?",
       "I always have a charger in my bag."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -421,6 +705,15 @@
       "I don't need a straw, thanks.",
       "He was blowing bubbles through his straw.",
       "We drank it with two straws."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -437,6 +730,19 @@
       "They built this railroad over 100 years ago.",
       "A cow was standing on the railroad!",
       "There's an old railroad bridge over the river."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -450,6 +756,19 @@
       "We couldn't find the entrance to the zoo.",
       "There was a long line at the entrance.",
       "A rock was blocking the entrance to the cave."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "city"
     ]
   },
   {
@@ -463,6 +782,19 @@
       "We read a book about an explorer who crossed the desert.",
       "The explorers lived in tents on the ice.",
       "Our cat is a real explorer!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -476,6 +808,19 @@
       "I took the photo from a better angle.",
       "From this angle, it looks like a face.",
       "What's the angle here?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -489,6 +834,21 @@
       "Cut out a rectangle about this big.",
       "The flag has two rectangles, blue and yellow.",
       "Draw a rectangle, and then add a roof."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      },
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -502,6 +862,12 @@
       "This is no ordinary cat!",
       "I'd rather have an ordinary pizza.",
       "He was an ordinary boy until he found the ring."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -515,6 +881,16 @@
       "I tried to sneak past my parents.",
       "He sneaked a look at his presents.",
       "They sneaked out of the party early."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -528,6 +904,23 @@
       "Can you turn up the heat? I'm cold.",
       "I'll heat up some soup for you.",
       "You could feel the heat from the fire."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   }
 ]

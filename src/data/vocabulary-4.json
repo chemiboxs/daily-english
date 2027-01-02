@@ -10,6 +10,15 @@
       "I have a piano lesson every Monday after school.",
       "See you on Monday! Have a great weekend!",
       "On Monday morning everyone was talking about the match."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -23,6 +32,15 @@
       "The library is open until seven on Tuesday.",
       "It's only Tuesday, and I'm already tired!",
       "On Tuesday we always have fish for dinner."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -36,6 +54,15 @@
       "Can you give the book back to me by Wednesday?",
       "I was ill on Wednesday and missed the English test.",
       "Wednesday is the middle of the week, so the weekend isn't far away!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -49,6 +76,15 @@
       "It's Dad's birthday on Thursday, and I still haven't got him a present!",
       "We're going to the cinema on Thursday evening.",
       "We went to the theater with our class last Thursday."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -62,6 +98,15 @@
       "Bring your project to school by Friday, please.",
       "We're leaving on Friday straight after school.",
       "I'm having a sleepover at my friend's house on Friday."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -75,6 +120,15 @@
       "I slept until ten on Saturday because I was so tired.",
       "The shops are really busy on Saturday afternoon.",
       "We played football on Saturday and lost five to one."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -88,6 +142,15 @@
       "There's no school on Sunday, so nobody wakes me up.",
       "We went for a long walk in the forest on Sunday.",
       "My dad makes pancakes for everyone on Sunday morning."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -101,6 +164,15 @@
       "Only eleven people came.",
       "We live at number eleven.",
       "It's already eleven o'clock!"
+    ],
+    "senses": [
+      {
+        "pos": "number",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -114,6 +186,15 @@
       "My sister is twelve.",
       "The clock struck twelve.",
       "I counted twelve cats in that yard!"
+    ],
+    "senses": [
+      {
+        "pos": "number",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -127,6 +208,15 @@
       "It's thirteen degrees outside.",
       "There are only thirteen pages left.",
       "I got thirteen out of fifteen."
+    ],
+    "senses": [
+      {
+        "pos": "number",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -140,6 +230,15 @@
       "The trip took fourteen hours.",
       "She has fourteen fish!",
       "Turn to page fourteen."
+    ],
+    "senses": [
+      {
+        "pos": "number",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -153,6 +252,15 @@
       "It costs fifteen euros.",
       "The bus comes every fifteen minutes.",
       "We need fifteen more chairs."
+    ],
+    "senses": [
+      {
+        "pos": "number",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -166,6 +274,15 @@
       "There are sixteen teams this year.",
       "Cut the pizza into sixteen pieces.",
       "She left home at sixteen."
+    ],
+    "senses": [
+      {
+        "pos": "number",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -179,6 +296,15 @@
       "We waited for seventeen minutes.",
       "The bus number is seventeen.",
       "He won when he was only seventeen."
+    ],
+    "senses": [
+      {
+        "pos": "number",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -192,6 +318,15 @@
       "It takes eighteen hours by train.",
       "My cousin will be eighteen soon.",
       "We live on the eighteenth floor."
+    ],
+    "senses": [
+      {
+        "pos": "number",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -205,6 +340,15 @@
       "She's nineteen and studies in Kyiv.",
       "Only nineteen tickets are left.",
       "The shirt costs nineteen dollars."
+    ],
+    "senses": [
+      {
+        "pos": "number",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -218,6 +362,15 @@
       "I'll call you back in twenty minutes.",
       "She can do twenty push-ups.",
       "My teacher has read this book twenty times."
+    ],
+    "senses": [
+      {
+        "pos": "number",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -231,6 +384,15 @@
       "We have a thirty-minute break.",
       "There are thirty students in each class.",
       "I'll give you thirty seconds."
+    ],
+    "senses": [
+      {
+        "pos": "number",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -244,6 +406,15 @@
       "Fifty people came to the party.",
       "This car is over fifty years old.",
       "I've told you fifty times!"
+    ],
+    "senses": [
+      {
+        "pos": "number",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -261,6 +432,15 @@
       "It costs a hundred euros!",
       "There were about a hundred people in line.",
       "The tree is hundreds of years old."
+    ],
+    "senses": [
+      {
+        "pos": "number",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -274,6 +454,15 @@
       "One day I'm going to visit Australia.",
       "We went home the day after the party.",
       "It rained all day, so we played board games."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -287,6 +476,15 @@
       "My mom works at night and sleeps during the day.",
       "We could hear strange noises at night.",
       "Good night! Sleep well."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -300,6 +498,15 @@
       "I don't like talking to anyone in the morning.",
       "I took a shower this morning, so my hair's still wet.",
       "See you tomorrow morning at eight!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -313,6 +520,15 @@
       "It gets cold in the evening, so bring a jacket.",
       "We spent the whole evening playing cards.",
       "I called her yesterday evening, but she was out."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -326,6 +542,15 @@
       "See you next week!",
       "It's only a week until my birthday!",
       "We stayed at my aunt's for two weeks."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -339,6 +564,15 @@
       "This year I want to learn to skate.",
       "It was the best year of my life.",
       "They go to the same place every year."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -352,6 +586,15 @@
       "We had a great time at the water park.",
       "It's time to go. Get your coat!",
       "I've seen that film four times."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -365,6 +608,16 @@
       "My birthday is on a Saturday this year.",
       "Are you having a party for your birthday?",
       "I share a birthday with my cousin."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "family",
+      "time"
     ]
   },
   {
@@ -386,6 +639,15 @@
       "I call my grandmother every Sunday.",
       "His grandmother is nearly ninety.",
       "We're staying with my grandmother this summer."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -406,6 +668,15 @@
       "My grandfather never goes out without his hat.",
       "Her grandfather built this house.",
       "I play chess with my grandfather."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -419,6 +690,15 @@
       "They named their son after his grandfather.",
       "The older son moved abroad, but the younger one stayed.",
       "Our neighbor's son plays the drums at night!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -432,6 +712,15 @@
       "Her daughter is a doctor in a big hospital.",
       "He taught his daughter to ride a bike.",
       "They have one daughter and two sons."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -445,6 +734,15 @@
       "An old man was feeding the birds in the park.",
       "There's a man at the door. Do you know him?",
       "The man next to me on the bus was snoring."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -458,6 +756,15 @@
       "Who's that woman talking to our teacher?",
       "The woman at the market gave us an extra apple.",
       "She was the first woman to fly across the ocean alone."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -471,6 +778,15 @@
       "We washed the dog in the garden.",
       "This T-shirt needs washing.",
       "Have you washed these apples?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -487,6 +803,15 @@
       "My phone number ends with a zero.",
       "It's ten degrees below zero outside.",
       "One hundred has two zeros, and ten has one zero."
+    ],
+    "senses": [
+      {
+        "pos": "number",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -500,6 +825,12 @@
       "Do you know where my book is?",
       "He knows how to fix bikes.",
       "How do you know my name?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -513,6 +844,15 @@
       "How do you say \"thank you\" in Japanese?",
       "She said she was sorry.",
       "The sign says it opens at ten."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -526,6 +866,20 @@
       "It takes ten minutes to walk to the station.",
       "My cousin's baby has just learned to walk.",
       "It's too far to walk. Let's take the bus."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      },
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "travel",
+      "freetime"
     ]
   },
   {
@@ -539,6 +893,15 @@
       "The cat can jump onto the table.",
       "My little sister loves to jump in puddles.",
       "Don't jump into the water here because it isn't deep."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -552,6 +915,15 @@
       "I learned to swim when I was six.",
       "Can you swim, or do you need help?",
       "The water was so cold that nobody wanted to swim."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -565,6 +937,16 @@
       "My grandparents still love to dance together.",
       "Come and dance with us!",
       "We danced all evening at my cousin's wedding."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "freetime",
+      "culture"
     ]
   },
   {
@@ -578,6 +960,15 @@
       "She was too shy to sing in front of the class.",
       "I can hear someone singing in the flat upstairs.",
       "My grandma used to sing to me when I was little."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -594,6 +985,12 @@
       "Who's going to start?",
       "She started crying, so I hugged her.",
       "I'm starting a new school in September."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -610,6 +1007,12 @@
       "I finished the whole puzzle in one evening.",
       "Who finished first?",
       "Finish your homework, and then you can play."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -623,6 +1026,15 @@
       "What are you doing tomorrow after school?",
       "Tomorrow is Saturday, so I can sleep late!",
       "Is it going to rain tomorrow?"
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -636,6 +1048,15 @@
       "Yesterday I found a wallet on the street.",
       "We only got back from our trip yesterday.",
       "I was ill yesterday, so I stayed in bed."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -649,6 +1070,15 @@
       "Do you know when the shop closes?",
       "I was asleep when you called.",
       "When are we going to eat?"
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -662,6 +1092,15 @@
       "You're too young to drive a car.",
       "Many young people like this music.",
       "A young dog is called a puppy."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -675,6 +1114,15 @@
       "We can watch a film after dinner.",
       "The dog ran after the ball.",
       "It's ten minutes after nine."
+    ],
+    "senses": [
+      {
+        "pos": "preposition",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   }
 ]

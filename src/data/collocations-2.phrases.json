@@ -10,6 +10,15 @@
       "Raise your hand if you want to ask a question.",
       "That's a good time to ask a question.",
       "May I ask a silly question?"
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -23,6 +32,15 @@
       "He always answers a question with another question!",
       "I didn't know how to answer the question.",
       "You get one point when you answer a question."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -40,6 +58,15 @@
       "Raise your hand if you like ice cream!",
       "You have to raise your hand in class.",
       "Who wants to play? Raise your hand!"
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -53,6 +80,11 @@
       "Don't pay attention to him, he's just joking.",
       "You have to pay attention when you cross the street.",
       "The dog never pays attention to me!"
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
     ]
   },
   {
@@ -69,6 +101,12 @@
       "He took a seat next to the window.",
       "You can take a seat anywhere you like.",
       "Take a seat, the doctor will see you soon."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -85,6 +123,15 @@
       "She takes notes in a pink notebook.",
       "Listen carefully and take notes.",
       "The detective took notes and asked more questions."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -101,6 +148,15 @@
       "I took a test in English today.",
       "You can't use your phone when you take a test.",
       "Nobody likes to take a test on Monday!"
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -114,6 +170,15 @@
       "You need ten points to pass the test.",
       "She didn't pass her driving test.",
       "I never thought I'd pass a test in math!"
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -127,6 +192,15 @@
       "It's not the end of the world if you fail a test.",
       "Did you really fail the test?",
       "I failed a test, but I can take it again."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -143,6 +217,15 @@
       "She always gets good grades.",
       "I want to get a good grade on this project.",
       "Mom was happy when I got a good grade."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -159,6 +242,15 @@
       "I'll study hard next week, I promise!",
       "My sister wants to be a doctor, so she studies hard.",
       "We studied hard all weekend."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -175,6 +267,12 @@
       "Do your best and don't worry.",
       "We lost, but we did our best.",
       "Always do your best, even when it's hard."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -188,6 +286,11 @@
       "If you make a mistake, just try again.",
       "Did I make a mistake here?",
       "You only made one mistake!"
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
     ]
   },
   {
@@ -201,6 +304,15 @@
       "Your English is much better. You've made progress!",
       "We can't make progress if nobody helps.",
       "How do you make progress so fast?"
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -214,6 +326,14 @@
       "Your story doesn't make any sense.",
       "It makes sense to take an umbrella.",
       "Read it again and see if it makes sense."
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -227,6 +347,11 @@
       "Can you make sure the cat is inside?",
       "Make sure nobody sees you!",
       "I just wanted to make sure you're okay."
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
     ]
   },
   {
@@ -240,6 +365,16 @@
       "She's reading a book about dragons.",
       "Dad reads a book to us every night.",
       "It's raining, so I'll stay home and read a book."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "culture",
+      "freetime"
     ]
   },
   {
@@ -253,6 +388,15 @@
       "Can your parents speak English?",
       "She speaks English really well.",
       "I want to speak English like you."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -266,6 +410,16 @@
       "What's the best way to learn a language?",
       "My grandma is learning a language at seventy!",
       "You can learn a language by watching cartoons."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "study",
+      "talking"
     ]
   },
   {
@@ -282,6 +436,12 @@
       "Crying won't solve the problem.",
       "She solved the problem in one minute.",
       "Can you help me solve a problem?"
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -295,6 +455,12 @@
       "Nobody could find a solution.",
       "We've found a solution!",
       "If you stay calm, you'll find a solution."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -308,6 +474,12 @@
       "Why do we have to follow the rules?",
       "He never follows the rules!",
       "It's a fair game if we all follow the rules."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -321,6 +493,12 @@
       "You can't break the rules just because you're losing.",
       "We're not going to break the rules, are we?",
       "She never breaks the rules."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -338,6 +516,12 @@
       "Follow the instructions on the box.",
       "My robot can follow instructions!",
       "Dad never follows instructions, and then we have extra pieces."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -354,6 +538,14 @@
       "Swimming in the rain is not a good idea.",
       "Whose good idea was this?",
       "Pizza for breakfast? Good idea!"
+    ],
+    "senses": [
+      {
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   }
 ]

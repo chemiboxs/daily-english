@@ -10,6 +10,19 @@
       "Can you scratch my back?",
       "Someone scratched our car in the parking lot.",
       "It's only a scratch. I'm fine."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -23,6 +36,12 @@
       "Rub the cream gently into your skin.",
       "The cat rubbed against my leg.",
       "She rubbed her neck, tired after the long drive."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -36,6 +55,15 @@
       "Add the chopped tomatoes to the pan.",
       "I'll chop the vegetables, and you boil the water.",
       "They chopped down the old tree."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -49,6 +77,16 @@
       "He was leaning against the wall.",
       "Lean your bike against the fence.",
       "Lean forward a little, please."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -62,6 +100,19 @@
       "They would rather starve than ask for help.",
       "The cat acts like she's starving.",
       "Without rain, the cattle will starve."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -75,6 +126,23 @@
       "The beach stretches for miles.",
       "Stop pulling! You'll stretch my sleeve.",
       "I got up to stretch my legs."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -88,6 +156,23 @@
       "She dumped everything out of her purse.",
       "It's illegal to dump trash here.",
       "He always dumps his work on me."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -101,6 +186,12 @@
       "I bet it'll rain tomorrow.",
       "She bet me that I couldn't stay silent for an hour.",
       "I bet they're already home."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -114,6 +205,19 @@
       "He swears he'll never be late again.",
       "I could swear I locked the door.",
       "My grandma never swears."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -127,6 +231,15 @@
       "He was chewing gum in class.",
       "The meat was hard to chew.",
       "She chews her pencil when she's thinking."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -140,6 +253,20 @@
       "I have an itch I can't reach.",
       "Does it itch or does it hurt?",
       "My eyes itch every spring."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "noun",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -153,6 +280,16 @@
       "They teased him because of his accent.",
       "Don't get upset. She's just teasing.",
       "He used to tease me at school."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "talking",
+      "family"
     ]
   },
   {
@@ -166,6 +303,24 @@
       "He flipped the switch, but nothing happened.",
       "The boat flipped over in the storm.",
       "Flip the card to see the answer."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -179,6 +334,15 @@
       "That hat goes well with your outfit.",
       "I need a new outfit for the interview.",
       "He bought the whole outfit online."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -192,6 +356,23 @@
       "Beat the egg whites until they are stiff.",
       "The door handle is stiff.",
       "I feel stiff after sitting all day."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      },
+      {
+        "pos": "adjective",
+        "level": "B2"
+      },
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -205,6 +386,15 @@
       "Don't stop your medication without asking.",
       "She's on medication for her heart.",
       "Keep all medication away from children."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -218,6 +408,15 @@
       "How is the wound today?",
       "Wash the wound with warm water.",
       "The wound left a tiny scar."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -231,6 +430,19 @@
       "The blow knocked him unconscious.",
       "If someone is unconscious, call an ambulance.",
       "She was still unconscious when help arrived."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      },
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -244,6 +456,15 @@
       "My siblings and I share a room.",
       "He gets along well with his siblings.",
       "Most siblings fight sometimes."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -257,6 +478,16 @@
       "The stain won't come off.",
       "I covered the stain with a rug.",
       "Cold water works best on this stain."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "clothes",
+      "home"
     ]
   },
   {
@@ -270,6 +501,16 @@
       "Close the lid, please.",
       "Be careful! The lid is hot.",
       "The coffee spilled because the lid was loose."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "food",
+      "home"
     ]
   },
   {
@@ -286,6 +527,15 @@
       "He lost all his belongings in the fire.",
       "Keep your belongings where you can see them.",
       "These are my personal belongings."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -302,6 +552,15 @@
       "They built a small pool in their backyard.",
       "A fox ran through our backyard.",
       "Our backyard gets a lot of sun."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -318,6 +577,15 @@
       "It's warm and cozy by the fireplace.",
       "She made the room look cozy with a few candles.",
       "Put on something cozy and relax."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -334,6 +602,15 @@
       "My backpack is soaked!",
       "He came in soaked and shivering.",
       "Don't sit there. The bench is soaked."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   }
 ]

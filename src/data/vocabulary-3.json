@@ -10,6 +10,15 @@
       "Pizza is my favorite food in the whole world.",
       "My dog eats its food very quickly.",
       "The food at this restaurant is delicious."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -23,6 +32,15 @@
       "My mom put an apple in my lunch box.",
       "Can you cut this apple in half for me, please?",
       "I took a bite of the apple and found a worm!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -36,6 +54,15 @@
       "I always eat a banana before football practice.",
       "Do you want a banana? They're really sweet.",
       "I had a banana and some yogurt for breakfast."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -49,6 +76,15 @@
       "I put cheese on a slice of bread for lunch.",
       "This bread is really hard. How old is it?",
       "Could you get a loaf of bread on your way home?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -62,6 +98,15 @@
       "I drink a glass of warm milk before bed.",
       "Would you like some milk in your tea?",
       "I spilled milk all over my homework."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -75,6 +120,16 @@
       "Fish live in water.",
       "The water in the lake is very cold.",
       "Plants need water and light to grow."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food",
+      "nature"
     ]
   },
   {
@@ -88,6 +143,15 @@
       "There were three blue eggs in the nest.",
       "We painted eggs at Easter and put them in a basket.",
       "You need two eggs to make these pancakes."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -101,6 +165,15 @@
       "This cheese smells awful, but it tastes amazing.",
       "We need to buy some cheese for the pizza.",
       "The mouse took the cheese and ran away."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -114,6 +187,15 @@
       "There were ten candles on my cake.",
       "I'm too full for cake.",
       "The dog ate half of the birthday cake!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -127,6 +209,15 @@
       "My grandma makes soup when I'm ill.",
       "There's a hair in my soup!",
       "I'm not very hungry. I'll just have some soup."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -140,6 +231,15 @@
       "I don't like tea without sugar.",
       "We sat in the kitchen drinking tea and playing cards.",
       "Your tea is getting cold!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -153,6 +253,15 @@
       "Mom poured some juice into my glass.",
       "There's some apple juice in the fridge if you're thirsty.",
       "We made our own juice from the oranges."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -166,6 +275,15 @@
       "The dog ate my ice cream when I put it down.",
       "I'd like two scoops of ice cream, please.",
       "There's always room for ice cream!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -179,6 +297,15 @@
       "You've got something on your face. No, the other side!",
       "I dried my face with a clean towel.",
       "I'll never forget his face when he opened the present."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -192,6 +319,15 @@
       "I was so tired that I couldn't keep my eyes open.",
       "There were tears in his eyes when he said goodbye.",
       "My eyes are red because I've been swimming."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -205,6 +341,15 @@
       "A rabbit has long ears.",
       "Can you wiggle your ears? My dad can!",
       "I got water in my ears when I was swimming."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -218,6 +363,15 @@
       "My dog has a wet black nose.",
       "The ball hit me on the nose.",
       "I have a cold and my nose is running."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -231,6 +385,15 @@
       "She covered her mouth when she laughed.",
       "My mouth was so dry that I couldn't speak.",
       "The dog was carrying a ball in its mouth."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -244,6 +407,16 @@
       "I need to brush my hair before we go out.",
       "My sister had her hair cut last week.",
       "She's had her hair cut really short, and it looks great."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "health",
+      "people"
     ]
   },
   {
@@ -257,6 +430,15 @@
       "The little girl was holding her mother's hand.",
       "He has a pen in his hand.",
       "She waved her hand and said goodbye."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -270,6 +452,15 @@
       "My leg hurts after the long walk.",
       "The cat sat down next to my leg.",
       "I hurt my leg when I fell off my bike."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -283,6 +474,15 @@
       "What's that on your head?",
       "Please keep your head up.",
       "I can stand on my head!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -296,6 +496,15 @@
       "The baby has only one tooth.",
       "He broke a tooth when he fell off his bike.",
       "One of my teeth is loose. Look, this tooth moves!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -309,6 +518,15 @@
       "The baby is crying because he's hungry.",
       "I was so hungry that I ate two bowls of soup.",
       "We gave some food to a hungry dog."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -322,6 +540,15 @@
       "Are you thirsty? Have some juice.",
       "I woke up thirsty in the night.",
       "We were hot, tired and thirsty."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -335,6 +562,20 @@
       "The soup is too hot. Blow on it.",
       "It was the hottest day of the year.",
       "There's no hot water for a shower."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      },
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature",
+      "food"
     ]
   },
   {
@@ -348,6 +589,15 @@
       "Eat your dinner before it gets cold.",
       "It was too cold to swim.",
       "I'd like a cold drink, please."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -361,6 +611,15 @@
       "My parents weren't very happy when they saw my room.",
       "The story has a happy ending, so don't worry.",
       "My dog is always happy to see me when I get home."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -374,6 +633,15 @@
       "He told us a sad story about a lost dog.",
       "I feel sad when my friends can't come to play.",
       "The little boy looked sad because he had lost his toy."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -387,6 +655,16 @@
       "The baby cries when she's tired.",
       "You look tired. Did you sleep well?",
       "My eyes are tired from reading."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "health",
+      "feelings"
     ]
   },
   {
@@ -400,6 +678,12 @@
       "My grandma gave me this ring.",
       "Don't give your password to anyone.",
       "I gave the dog a bath, and he hated it."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -413,6 +697,12 @@
       "Who took my pen?",
       "I'll take you to the station.",
       "Don't forget to take your keys!"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -429,6 +719,16 @@
       "That song always makes me cry.",
       "I'm making a sandwich. Do you want one?",
       "This noise is making me crazy!"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      },
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -442,6 +742,15 @@
       "I don't know what to buy her.",
       "Where did you buy those shoes?",
       "My uncle bought us all ice cream."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -455,6 +764,15 @@
       "I'd like to learn how to cook.",
       "The rice isn't cooked yet.",
       "My brother can only cook eggs."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -468,6 +786,12 @@
       "He helped me carry the shopping upstairs.",
       "Help! There's a spider in the bath!",
       "Do you want some help with those bags?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -484,6 +808,15 @@
       "May I speak to your mother, please?",
       "My aunt can speak three languages.",
       "I sometimes speak to my cousin on the phone."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -497,6 +830,16 @@
       "It's getting dark.",
       "Did you get my message?",
       "How do we get there?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      },
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -510,6 +853,12 @@
       "He's a very good swimmer.",
       "I don't feel very well.",
       "The questions weren't very difficult."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -523,6 +872,15 @@
       "I like dogs more than cats.",
       "One more time, please!",
       "We need more time to finish this."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -536,6 +894,12 @@
       "Some of my friends are coming over.",
       "Let's get some fresh air.",
       "Some people don't like chocolate!"
+    ],
+    "senses": [
+      {
+        "pos": "determiner",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -549,6 +913,15 @@
       "I don't have many friends in this town.",
       "How many people are coming to the party?",
       "How many apples do you need?"
+    ],
+    "senses": [
+      {
+        "pos": "determiner",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -562,6 +935,15 @@
       "You can open your eyes now!",
       "I used to hate olives, but now I love them.",
       "It's now or never!"
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -575,6 +957,15 @@
       "Today was the best day ever!",
       "It's my brother's birthday today.",
       "I've got a lot to do today."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -588,6 +979,12 @@
       "How did you do that?",
       "How much is this?",
       "How do you get to the beach from here?"
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -601,6 +998,12 @@
       "I'm looking for my glasses. Have you seen them?",
       "We stayed there for a week.",
       "I'm meeting my friend for lunch."
+    ],
+    "senses": [
+      {
+        "pos": "preposition",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -614,6 +1017,16 @@
       "We walked from the station to the hotel.",
       "School is from nine to three.",
       "I borrowed it from my sister."
+    ],
+    "senses": [
+      {
+        "pos": "preposition",
+        "level": "A1"
+      },
+      {
+        "pos": "preposition",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -627,6 +1040,15 @@
       "Dad always makes breakfast on Sundays.",
       "Breakfast is my favorite meal of the day.",
       "We had breakfast on the balcony."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -640,6 +1062,15 @@
       "Lunch is ready in the kitchen.",
       "We had a quick lunch and went back to the beach.",
       "See you after lunch!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -656,6 +1087,15 @@
       "Can my friend stay for dinner?",
       "I fell asleep right after dinner.",
       "It's your turn to make dinner."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   }
 ]

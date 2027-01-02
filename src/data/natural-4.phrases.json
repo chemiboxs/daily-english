@@ -1,0 +1,189 @@
+[
+  {
+    "id": "8058",
+    "ukrainian": "річ у тім (що)",
+    "english": "the thing is",
+    "phrases": [
+      "The thing is, I don't have enough money.",
+      "I'd love to come. The thing is, I'm working.",
+      "The thing is, nobody told me about it.",
+      "The thing is that we've already bought the tickets.",
+      "I like the apartment, but the thing is, it's too far away.",
+      "The thing is, she doesn't know yet."
+    ],
+    "tone": "conversational",
+    "plain": "the problem is",
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
+    ]
+  },
+  {
+    "id": "8059",
+    "ukrainian": "без образ, не ображайся",
+    "english": "no offense",
+    "phrases": [
+      "No offense, but that color doesn't suit you.",
+      "No offense, but I'd rather go alone.",
+      "No offense, but your plan won't work.",
+      "No offense, Tom, but you can't sing.",
+      "No offense, but I've heard better jokes.",
+      "No offense to your sister, but she's a terrible driver."
+    ],
+    "tone": "conversational",
+    "plain": "I don't want to be rude",
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking",
+      "feelings"
+    ]
+  },
+  {
+    "id": "8060",
+    "ukrainian": "бути обома руками за",
+    "english": "be all for",
+    "phrases": [
+      "I am all for working from home.",
+      "My parents are all for the idea.",
+      "She is all for trying new things.",
+      "We were all for leaving early.",
+      "I am all for saving money, but this is too cheap.",
+      "He is all for it, so let's start."
+    ],
+    "tone": "conversational",
+    "plain": "support it strongly",
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
+    ]
+  },
+  {
+    "id": "8061",
+    "ukrainian": "абсолютно байдуже (комусь)",
+    "english": "couldn't care less",
+    "phrases": [
+      "I couldn't care less what they think.",
+      "He couldn't care less about fashion.",
+      "She couldn't care less who wins.",
+      "They couldn't care less about the rules.",
+      "Honestly, I couldn't care less.",
+      "My cat couldn't care less about her new toy."
+    ],
+    "tone": "conversational",
+    "plain": "don't care at all",
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
+    ]
+  },
+  {
+    "id": "8062",
+    "ukrainian": "а якщо подумати (щойно спало на думку)",
+    "english": "come to think of it",
+    "phrases": [
+      "Come to think of it, I haven't seen him today.",
+      "Come to think of it, we've met before.",
+      "Come to think of it, that's not a bad idea.",
+      "She never called back, come to think of it.",
+      "Come to think of it, the door was already open.",
+      "I'm pretty hungry, come to think of it."
+    ],
+    "tone": "conversational",
+    "plain": "now that I think about it",
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
+    ]
+  },
+  {
+    "id": "8063",
+    "ukrainian": "що завгодно, що не назви",
+    "english": "you name it",
+    "phrases": [
+      "Pizza, pasta, salad, you name it, they have it.",
+      "She's tried yoga, tennis, swimming, you name it.",
+      "You name it, he can fix it.",
+      "Books, games, old records, you name it, I collect it.",
+      "We talked about work, kids, travel, you name it.",
+      "You name it, this store sells it."
+    ],
+    "tone": "conversational",
+    "plain": "everything you can think of",
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ]
+  },
+  {
+    "id": "8064",
+    "ukrainian": "де там, не пощастило",
+    "english": "no such luck",
+    "phrases": [
+      "I hoped for a day off, but no such luck.",
+      "\"Did you get the tickets?\" \"No such luck.\"",
+      "We wanted a table by the window. No such luck.",
+      "I thought the rain would stop, but no such luck.",
+      "\"Is the store still open?\" \"No such luck, it just closed.\"",
+      "She looked everywhere for her ring, but no such luck."
+    ],
+    "tone": "conversational",
+    "plain": "unfortunately, no",
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ]
+  },
+  {
+    "id": "8065",
+    "ukrainian": "якщо це має якесь значення",
+    "english": "for what it's worth",
+    "phrases": [
+      "For what it's worth, I think you were right.",
+      "For what it's worth, I liked your first idea more.",
+      "That's my advice, for what it's worth.",
+      "For what it's worth, she feels bad about it.",
+      "For what it's worth, nobody noticed the mistake.",
+      "I believe you, for what it's worth."
+    ],
+    "tone": "conversational",
+    "plain": "if it helps to know",
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
+    ]
+  }
+]

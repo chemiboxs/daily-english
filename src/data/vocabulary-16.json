@@ -10,6 +10,15 @@
       "I found a wallet and gave it to the police.",
       "He left his wallet at home, so I paid.",
       "She keeps a photo of us in her wallet."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -26,6 +35,16 @@
       "I can't find anything in this purse!",
       "Her purse matches her shoes.",
       "Mom has everything in her purse, even a hammer!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "clothes",
+      "money"
     ]
   },
   {
@@ -39,6 +58,15 @@
       "The coin rolled under the sofa.",
       "Let's toss a coin to decide.",
       "My pockets are full of coins."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -55,6 +83,15 @@
       "Two for the price of one!",
       "I liked it until I saw the price.",
       "Is that the full price?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -68,6 +105,16 @@
       "These goods are very cheap.",
       "The ship was carrying goods to Africa.",
       "You can buy sports goods here."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "money",
+      "work"
     ]
   },
   {
@@ -87,6 +134,15 @@
       "I threw it in the trash by mistake.",
       "Whose turn is it to take out the trash?",
       "We picked up two bags of trash in the park."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -100,6 +156,16 @@
       "My sister cut her own hair with scissors!",
       "I need some scissors to open this.",
       "Rock, paper, scissors!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "study",
+      "home"
     ]
   },
   {
@@ -113,6 +179,12 @@
       "We filled a hundred balloons with water!",
       "Her eyes filled with tears.",
       "Smoke filled the kitchen."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -126,6 +198,15 @@
       "The cat is asleep in my suitcase!",
       "I can't close this suitcase.",
       "Whose blue suitcase is that?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -139,6 +220,15 @@
       "You can't get on the plane without a passport.",
       "He left his passport at the hotel.",
       "I got a stamp in my passport."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -152,6 +242,16 @@
       "You can't ride here without a helmet.",
       "I put stickers all over my helmet.",
       "He hung his helmet on the bike."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "clothes",
+      "freetime"
     ]
   },
   {
@@ -168,6 +268,15 @@
       "Aladdin has a flying carpet.",
       "We were sitting on the carpet, playing cards.",
       "They hid the key under the carpet."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -181,6 +290,15 @@
       "These curtains don't keep the light out.",
       "Close the curtains. The sun's in my eyes.",
       "The curtain went up, and the show began."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -194,6 +312,15 @@
       "The drawer is stuck again.",
       "The cat likes sleeping in my sock drawer.",
       "Look in the drawer under the phone."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -207,6 +334,16 @@
       "Leave it in the oven for half an hour.",
       "I forgot about the cookies in the oven.",
       "Something in the oven smells great."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home",
+      "food"
     ]
   },
   {
@@ -224,6 +361,15 @@
       "The kitchen sink is full of dishes.",
       "The cat likes to sleep in the sink.",
       "The water won't go down the sink."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -243,6 +389,15 @@
       "I found two euros under the couch.",
       "There's room for three on the couch.",
       "Get off the couch and do something!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -256,6 +411,15 @@
       "There's a big lamp hanging from the ceiling.",
       "Water was coming through the ceiling.",
       "I stuck little stars on my ceiling."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -272,6 +436,15 @@
       "There's a stone in my sneaker.",
       "Leave your muddy sneakers outside.",
       "You can't run in those sneakers."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -285,6 +458,15 @@
       "The gate was locked, so we climbed over it.",
       "Somebody left the gate open.",
       "The dog ran to the gate."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -301,6 +483,15 @@
       "Hold the elevator, please!",
       "The dog's scared of the elevator.",
       "Press the button to call the elevator."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -314,6 +505,19 @@
       "Pick a card, any card!",
       "I got a Christmas card from my friend.",
       "I've lost my library card."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -327,6 +531,15 @@
       "My diary has a little lock on it.",
       "I need a new lock for my bike.",
       "I locked myself out of the house!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -340,6 +553,12 @@
       "You can use my pen if you want.",
       "We used an old box to make a robot.",
       "Who used all the hot water?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -353,6 +572,15 @@
       "Oops, I broke your favorite mug.",
       "There are five dirty mugs in your room!",
       "She held the warm mug in both hands."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -366,6 +594,15 @@
       "We need a longer ladder.",
       "There's a ladder up to my bed.",
       "Don't walk under the ladder. It's bad luck!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -379,6 +616,15 @@
       "This belt is too big for me.",
       "Can you make another hole in my belt?",
       "You have to take off your belt at the airport."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -392,6 +638,15 @@
       "Can you help me with my necklace?",
       "She never takes off that necklace.",
       "This was my grandma's favorite necklace."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -405,6 +660,20 @@
       "The bell rang, and we all ran outside.",
       "She lost her ring in the sea.",
       "I'll ring you tonight."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "clothes",
+      "talking"
     ]
   },
   {
@@ -418,6 +687,15 @@
       "My sister swallowed a button once.",
       "The button came off my coat.",
       "The snowman had buttons for eyes."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -431,6 +709,15 @@
       "He spends hours playing that game.",
       "How much did you spend?",
       "I like spending time with my cousins."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -444,6 +731,15 @@
       "They sell the best donuts in town.",
       "Sorry, we don't sell those anymore.",
       "She sells her paintings on the internet."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -457,6 +753,19 @@
       "Can I borrow your bike after you finish riding it?",
       "He often borrows things from his friends but always gives them back.",
       "I borrowed some money from my dad to buy a birthday present."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -476,6 +785,15 @@
       "The man is coming to fix the shower today.",
       "She's trying to fix the computer.",
       "It's too old to fix. We need a new one."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -489,6 +807,15 @@
       "Somebody was knocking on the window.",
       "There was a loud knock at the door.",
       "Knock, knock! Who's there?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -502,6 +829,12 @@
       "Let me check the time.",
       "The man checked our tickets.",
       "Check under your bed!"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -515,6 +848,12 @@
       "My backpack feels heavy after school.",
       "There was heavy rain all night.",
       "Don't put the heavy books on top of the eggs!"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -528,6 +867,20 @@
       "The moon was big and round last night.",
       "The baby has a cute round face.",
       "We need a round piece of paper for the clock."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      },
+      {
+        "pos": "adverb",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -541,6 +894,16 @@
       "Sorry to keep you waiting.",
       "Keep this door closed, please.",
       "He keeps asking me the same question."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -554,6 +917,16 @@
       "There isn't anything in the box.",
       "Our dog eats anything.",
       "Is there anything good on TV?"
+    ],
+    "senses": [
+      {
+        "pos": "pronoun",
+        "level": "A2"
+      },
+      {
+        "pos": "pronoun",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -567,6 +940,12 @@
       "Do you have any other questions?",
       "One twin is shy, and the other is loud.",
       "I like this one, but the other one's cheaper."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -580,6 +959,16 @@
       "Who owns this dog?",
       "I saw it with my own eyes!",
       "My uncle owns a small hotel."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -596,6 +985,20 @@
       "He's one of our best customers.",
       "Sorry, the bathroom is for customers only.",
       "There were no customers all morning."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "money",
+      "work"
     ]
   },
   {
@@ -609,6 +1012,15 @@
       "We got free ice cream at the party.",
       "Is there free wifi here?",
       "You can download the game for free."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -622,6 +1034,15 @@
       "I found some coins down the side of the armchair.",
       "She was sitting in an armchair by the fire with a book.",
       "The armchair was so soft that I didn't want to get up."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -635,6 +1056,15 @@
       "The cat got onto the roof and couldn't get down.",
       "The snow slid off the roof with a loud noise.",
       "You can see the sea from our roof."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   }
 ]

@@ -10,6 +10,16 @@
       "They worked all weekend to meet the deadline.",
       "If we don't meet the deadline, we lose the client.",
       "It's a tight schedule, but we met the deadline."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work",
+      "time"
     ]
   },
   {
@@ -23,6 +33,16 @@
       "It was a tight deadline, but we did it.",
       "She's good at handling tight deadlines.",
       "The client gave us a tight deadline."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work",
+      "time"
     ]
   },
   {
@@ -36,6 +56,15 @@
       "It's hard to eat well on a tight budget.",
       "Our wedding had a tight budget.",
       "The school has a very tight budget."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -49,6 +78,12 @@
       "I'm ready to face a new challenge.",
       "The team faces a difficult challenge.",
       "How do you face a challenge like this?"
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -62,6 +97,12 @@
       "It's hard to meet everyone's expectations.",
       "Sales didn't meet expectations.",
       "Did the course meet your expectations?"
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -75,6 +116,15 @@
       "He works for free to gain experience.",
       "It's a good way to gain experience.",
       "We gained experience by making mistakes."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -88,6 +138,15 @@
       "Who conducted the survey?",
       "The city conducted a survey about buses.",
       "Let's conduct a short survey first."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -101,6 +160,15 @@
       "He runs a business from home.",
       "I learned how to run a business.",
       "My parents ran a business for thirty years."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -114,6 +182,15 @@
       "How do they make ends meet?",
       "Students often struggle to make ends meet.",
       "He drives a taxi to make ends meet."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -127,6 +204,15 @@
       "Parenthood is a steep learning curve.",
       "There's a steep learning curve in any new job.",
       "Be ready for a steep learning curve."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -140,6 +226,12 @@
       "The course really broadened my horizons.",
       "New friends can broaden your horizons.",
       "It's time to broaden our horizons."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -153,6 +245,16 @@
       "We're giving a presentation on solar energy.",
       "Have you ever given a presentation in English?",
       "Who's giving the next presentation?"
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work",
+      "study"
     ]
   },
   {
@@ -166,6 +268,12 @@
       "She set an example for all of us.",
       "Good leaders set an example.",
       "The captain sets an example by training hard."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -179,6 +287,14 @@
       "Don't let people take advantage of you.",
       "Students can take advantage of free courses.",
       "I took advantage of the quiet to read."
+    ],
+    "senses": [
+      {
+        "level": "B2"
+      },
+      {
+        "level": "B2"
+      }
     ]
   },
   {
@@ -192,6 +308,15 @@
       "You only get one chance to make a first impression.",
       "The first impression was great.",
       "Don't trust your first impression."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -205,6 +330,15 @@
       "Lock the door for your peace of mind.",
       "The new alarm gives us peace of mind.",
       "She finally found peace of mind."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -221,6 +355,12 @@
       "Debt can become a vicious circle.",
       "We need to break the vicious circle.",
       "No job, no experience: it's a vicious circle."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -234,6 +374,12 @@
       "Speaking English is almost second nature to him.",
       "With practice, it'll be second nature.",
       "Saying thank you should be second nature."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -247,6 +393,15 @@
       "They have a poor track record on safety.",
       "We checked their track record first.",
       "With your track record, you'll get the job."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -260,6 +415,16 @@
       "They lost touch ten years ago.",
       "It's easy to lose touch with old friends.",
       "How did you two lose touch?"
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "family",
+      "talking"
     ]
   },
   {
@@ -273,6 +438,15 @@
       "He kept me company at the hospital.",
       "My podcasts keep me company in the car.",
       "Stay and keep me company!"
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -286,6 +460,15 @@
       "Somebody paid her a nice compliment.",
       "My boss paid me a compliment today.",
       "It costs nothing to pay someone a compliment."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -299,6 +482,12 @@
       "Pressure doesn't bring out the best in him.",
       "She brings out the best in everyone.",
       "Salt brings out the best in tomatoes."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -312,6 +501,15 @@
       "Why are you making such a fuss?",
       "My grandma makes a fuss if we're late.",
       "They left without making a fuss."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   }
 ]

@@ -14,6 +14,15 @@
       "Hello! How are you today?",
       "Please say hello to your parents from me.",
       "He said hello and sat down next to me."
+    ],
+    "senses": [
+      {
+        "pos": "interjection",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -27,6 +36,15 @@
       "Yes, of course you can.",
       "Yes, everything is ready.",
       "Yes! We won!"
+    ],
+    "senses": [
+      {
+        "pos": "interjection",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -40,6 +58,15 @@
       "Oh no! I left my bag on the bus!",
       "There's no school tomorrow!",
       "No, you can't have a snake."
+    ],
+    "senses": [
+      {
+        "pos": "interjection",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -53,6 +80,12 @@
       "Can I sit here, please?",
       "I think it'll rain today.",
       "Yesterday I went to the park with my friends."
+    ],
+    "senses": [
+      {
+        "pos": "pronoun",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -66,6 +99,12 @@
       "I'll help you with your homework.",
       "Can you open the window, please?",
       "Thank you for the lovely present."
+    ],
+    "senses": [
+      {
+        "pos": "pronoun",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -79,6 +118,12 @@
       "He has a new red bicycle.",
       "My dad fell asleep on the sofa because he was so tired.",
       "Does he know your phone number?"
+    ],
+    "senses": [
+      {
+        "pos": "pronoun",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -92,6 +137,12 @@
       "She has long brown hair.",
       "My mom is a doctor, so she sometimes works at night.",
       "Can she speak English?"
+    ],
+    "senses": [
+      {
+        "pos": "pronoun",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -105,6 +156,12 @@
       "We live in a small town near the sea.",
       "Yesterday we watched a funny film.",
       "My sister and I were hungry, so we made some sandwiches."
+    ],
+    "senses": [
+      {
+        "pos": "pronoun",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -118,6 +175,24 @@
       "How was your weekend?",
       "I love your jacket!",
       "It's your turn!"
+    ],
+    "senses": [
+      {
+        "pos": "determiner",
+        "level": "A1"
+      },
+      {
+        "pos": "determiner",
+        "level": "A1"
+      },
+      {
+        "pos": "determiner",
+        "level": "A1"
+      },
+      {
+        "pos": "determiner",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -131,6 +206,12 @@
       "She opened the door and went outside.",
       "We drank tea and talked for hours.",
       "It was cold and windy, so we went home."
+    ],
+    "senses": [
+      {
+        "pos": "conjunction",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -144,6 +225,15 @@
       "My baby cousin is one year old.",
       "Can I have one more apple, please?",
       "The lesson starts at one o'clock."
+    ],
+    "senses": [
+      {
+        "pos": "number",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -157,6 +247,15 @@
       "It's two o'clock. Shouldn't we have lunch?",
       "People have two eyes and two ears.",
       "My little sister is two years old."
+    ],
+    "senses": [
+      {
+        "pos": "number",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -170,6 +269,15 @@
       "My little cousin is three years old.",
       "There were three of us in the back of the car.",
       "I've been waiting for you for three hours!"
+    ],
+    "senses": [
+      {
+        "pos": "number",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -183,6 +291,15 @@
       "We need four people to play this game, so ask your sister.",
       "A table usually has four legs.",
       "I've been to the dentist four times this year!"
+    ],
+    "senses": [
+      {
+        "pos": "number",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -196,6 +313,15 @@
       "My cousin is five, and she starts school in September.",
       "High five! We finally won a game!",
       "We've lived in this house for five years now."
+    ],
+    "senses": [
+      {
+        "pos": "number",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -209,6 +335,15 @@
       "You need a six to win. Roll the dice!",
       "An insect has six legs, so a spider isn't an insect.",
       "We bought six eggs, but two of them were broken."
+    ],
+    "senses": [
+      {
+        "pos": "number",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -222,6 +357,15 @@
       "It was so hot that I drank seven glasses of water.",
       "There are seven colors in a rainbow. Can you name them?",
       "I read all seven books in three months."
+    ],
+    "senses": [
+      {
+        "pos": "number",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -235,6 +379,15 @@
       "A spider has eight legs, and I don't like any of them!",
       "We cut the pizza into eight slices and shared it.",
       "There were only eight people at my party, but it was great."
+    ],
+    "senses": [
+      {
+        "pos": "number",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -248,6 +401,15 @@
       "We were away for nine days, and it rained every day.",
       "My bus leaves at nine, so I can't stay long.",
       "There are nine players in my team, but we need eleven."
+    ],
+    "senses": [
+      {
+        "pos": "number",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -261,6 +423,15 @@
       "I've got ten pounds, but the book costs twelve.",
       "He got ten out of ten, and the teacher was really pleased.",
       "I've told you ten times to tidy your room!"
+    ],
+    "senses": [
+      {
+        "pos": "number",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -281,6 +452,15 @@
       "Call your mother and tell her you'll be late.",
       "My mother taught me how to make soup.",
       "It's my mother's birthday tomorrow, so we're baking a cake."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -297,6 +477,15 @@
       "Her father is from Italy, so she speaks Italian.",
       "My father tells the same joke every single time.",
       "I beat my father at chess for the first time!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -310,6 +499,15 @@
       "Do you have a brother or a sister, or are you an only child?",
       "My brother is three years older than me, but I'm taller.",
       "Her brother taught her how to ride a skateboard."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -323,6 +521,15 @@
       "Is that your sister? You look just like her.",
       "My sister was so angry that she didn't talk to me all day.",
       "I'm teaching my little sister to play chess."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -336,6 +543,16 @@
       "The baby smiled at me and grabbed my finger.",
       "My mom is holding the baby.",
       "The baby took her first steps yesterday."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "family",
+      "people"
     ]
   },
   {
@@ -349,6 +566,15 @@
       "The whole family came to watch me play.",
       "Everyone in my family has brown eyes except me.",
       "We took a big family photo at my grandma's birthday."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -362,6 +588,15 @@
       "My dad was a naughty boy when he was little.",
       "The boy ran so fast that nobody could catch him.",
       "A little boy got lost at the beach today."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -375,6 +610,15 @@
       "The girl in the story can talk to animals.",
       "A little girl was jumping in the puddles.",
       "The new girl doesn't know anybody, so let's say hello."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -388,6 +632,15 @@
       "Whose dog is that? It's running around on its own.",
       "Our dog always hides when it hears thunder.",
       "I walk the dog in the park every evening."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -401,6 +654,15 @@
       "The cat is trying to catch a mouse.",
       "The cat is asleep on my homework again!",
       "My little brother feeds the cat before he goes to school."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -414,6 +676,16 @@
       "We had fish and potatoes for dinner.",
       "My brother feeds his fish every morning before school.",
       "I like to watch the fish swim in the aquarium."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature",
+      "food"
     ]
   },
   {
@@ -427,6 +699,15 @@
       "The bird had a broken wing, so we took it to a vet.",
       "We put some food out for the birds in winter.",
       "A little bird is singing outside my window."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -440,6 +721,12 @@
       "My white T-shirt turned pink because I washed it with a red sock.",
       "She was wearing a red dress, so we found her easily.",
       "I like the red bike more than the blue one."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -453,6 +740,12 @@
       "Our team wears blue shirts.",
       "The baby has big blue eyes.",
       "Mix blue and yellow to make green."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -466,6 +759,12 @@
       "My sister dyed her hair green.",
       "The monster was green with three eyes.",
       "My little brother won't eat anything green."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -479,6 +778,12 @@
       "He got a yellow card in the first half.",
       "In New York, the taxis are yellow.",
       "A little yellow bird was sitting on the fence."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -492,6 +797,12 @@
       "The sky went black, and the storm began.",
       "He was dressed all in black, like a spy.",
       "I drink my tea black."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -505,6 +816,12 @@
       "She has a white flower in her hand.",
       "He went white when he saw the spider.",
       "Would you like white or brown bread?"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -518,6 +835,19 @@
       "I went to bed late, and now I'm tired.",
       "She goes to dance class on Tuesdays.",
       "Can we go home now? I'm bored."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      },
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -531,6 +861,15 @@
       "What do you want to eat for lunch?",
       "Rabbits like to eat carrots and grass.",
       "My little sister doesn't eat meat."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -544,6 +883,15 @@
       "You should drink more water when it's hot.",
       "Don't drink that milk! It smells funny.",
       "We drink warm tea when it's cold outside."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -557,6 +905,16 @@
       "I slept at my cousin's house on Friday night.",
       "Did you sleep well last night?",
       "Bears sleep for most of the winter."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "health",
+      "home"
     ]
   },
   {
@@ -570,6 +928,15 @@
       "My dog can run very fast.",
       "I run in the park with my dad every Sunday.",
       "We had to run home because it started to rain."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -583,6 +950,12 @@
       "She can see a beautiful rainbow after the rain.",
       "Have you seen my other shoe?",
       "We went to see my aunt in the hospital."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -596,6 +969,15 @@
       "My dad taught me how to play the guitar.",
       "We played hide and seek until it got dark.",
       "My brother plays the drums, and it's really loud."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -609,6 +991,16 @@
       "My brother loves spicy food, but I can't eat it.",
       "You'll love this film. It's so funny!",
       "I love you, Mom!"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "family",
+      "feelings"
     ]
   },
   {
@@ -625,6 +1017,12 @@
       "The box was so big that we couldn't get it through the door.",
       "We have a big match on Saturday.",
       "My big sister helps me with my homework."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -641,6 +1039,12 @@
       "It's a small town, so everybody knows everybody.",
       "There's just one small problem. I forgot the tickets.",
       "I was too small to go on the big ride."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -654,6 +1058,12 @@
       "My sister is very good at drawing animals.",
       "I've got some good news. We won the competition!",
       "Have a good time at the party, and don't come home late!"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -667,6 +1077,12 @@
       "Too much sugar is bad for your teeth.",
       "The film wasn't bad, but the book was much better.",
       "Going out without a coat was a bad idea."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   }
 ]

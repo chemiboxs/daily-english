@@ -10,6 +10,15 @@
       "I tried to use my knowledge of French.",
       "My grandpa has a lot of knowledge about plants.",
       "I don't have much knowledge of cars."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -23,6 +32,15 @@
       "I want to improve my football skills.",
       "Skating is a skill that you never forget.",
       "Which skills do you need for this job?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -36,6 +54,12 @@
       "It's hard to break a habit.",
       "Reading before bed is a nice habit.",
       "I eat when I'm bored. It's a habit."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -49,6 +73,15 @@
       "She has years of experience as a teacher.",
       "I know from experience that this doesn't work!",
       "Tell us about your worst experience on vacation."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -62,6 +95,12 @@
       "The results are on the school website.",
       "It was a great result for our team.",
       "I worked hard, but the result wasn't very good."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -75,6 +114,16 @@
       "My grandma has the patience of an angel.",
       "Have a little patience! We've only just started.",
       "It took time and patience, but we did it."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people",
+      "feelings"
     ]
   },
   {
@@ -88,6 +137,15 @@
       "It's your decision. I can't help you.",
       "Whose decision was that?",
       "I'm happy with my decision."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -101,6 +159,19 @@
       "The solution was easier than we thought.",
       "Running away isn't a solution.",
       "The solutions are at the back of the book."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -114,6 +185,15 @@
       "You'll never guess who I saw today!",
       "I didn't know the answer, so I guessed.",
       "Guess which hand it's in."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -127,6 +207,15 @@
       "Imagine my surprise when I saw her!",
       "You're just imagining things.",
       "Can you imagine living on the moon?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -140,6 +229,15 @@
       "She's hoping to get a dog for her birthday.",
       "I hope nobody saw me!",
       "Will he come? I hope so."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -153,6 +251,15 @@
       "They planned the trip for months.",
       "Things don't always go as planned.",
       "It's all planned, so don't worry."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -166,6 +273,16 @@
       "I noticed that the door was open.",
       "She walked past and didn't notice me.",
       "You won't even notice the difference."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -182,6 +299,16 @@
       "I've just realized that it's Sunday!",
       "I realize now that I should have listened to my parents.",
       "She realized that learning English could be fun when she started reading books."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -195,6 +322,12 @@
       "It's nothing compared to last year.",
       "If you compare the two photos, you'll see the difference.",
       "You can't compare cats and dogs."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -208,6 +341,12 @@
       "What do you want to achieve this year?",
       "He achieved his goal of running ten kilometers.",
       "We achieved it together."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -221,6 +360,12 @@
       "Who created this game?",
       "You can create your own character in this game.",
       "They created a beautiful garden on the roof."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -234,6 +379,16 @@
       "I only packed what was necessary.",
       "All this noise isn't necessary!",
       "A good night's sleep is necessary before a match."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      },
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -247,6 +402,15 @@
       "My little brother is curious about everything.",
       "She gave me a curious look.",
       "I was curious, so I opened the box."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -260,6 +424,16 @@
       "You'll feel more confident if you practice.",
       "He's confident, but he isn't always right!",
       "I'm more confident in English now."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people",
+      "feelings"
     ]
   },
   {
@@ -273,6 +447,15 @@
       "I'm proud that I didn't give up.",
       "She was too proud to ask for help.",
       "That was a proud moment for our school."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -290,6 +473,16 @@
       "Although he's small, he's very strong.",
       "I like her, although we don't agree on much.",
       "Although it was cold, the kids went swimming."
+    ],
+    "senses": [
+      {
+        "pos": "conjunction",
+        "level": "B1"
+      },
+      {
+        "pos": "conjunction",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -303,6 +496,15 @@
       "I'll be more careful in future.",
       "In the future, robots might do our homework!",
       "I've got big plans for the future."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -316,6 +518,15 @@
       "If I had a time machine, I'd visit the past.",
       "You can't change the past.",
       "In the past, there were wolves here."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -329,6 +540,15 @@
       "He's so busy with his plans that he forgets about the present.",
       "At present, we have twenty-five students in our class.",
       "My dog lives in the present, and he's always happy."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -342,6 +562,16 @@
       "Our project won first prize!",
       "I left my science project on the bus.",
       "Building the treehouse was a family project."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work",
+      "study"
     ]
   },
   {
@@ -355,6 +585,12 @@
       "Add milk to the shopping list.",
       "We forgot the list at home!",
       "There's a long list of rules."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -368,6 +604,12 @@
       "One part of the puzzle is missing.",
       "I got the main part in the school play!",
       "Which part of the city do you live in?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
     ]
   }
 ]

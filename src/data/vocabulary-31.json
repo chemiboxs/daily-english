@@ -10,6 +10,19 @@
       "The school is a friendly environment.",
       "She studies the environment.",
       "How can we help the environment?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -23,6 +36,15 @@
       "There is less pollution in the mountains.",
       "The city is fighting pollution.",
       "Noise pollution is a problem near the airport."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -36,6 +58,15 @@
       "Bananas need a hot climate.",
       "Scientists study the climate.",
       "We moved to a colder climate."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -49,6 +80,15 @@
       "The game was a global success.",
       "The global population is growing.",
       "They want global peace."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -62,6 +102,15 @@
       "People asked the government for help.",
       "The new government starts work in May.",
       "The government pays for schools."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -75,6 +124,15 @@
       "The president lives in a big white house.",
       "We chose Emma as president of our club.",
       "He met the president."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -88,6 +146,15 @@
       "Our class had an election.",
       "The election results are in.",
       "They talked about the election all evening."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -101,6 +168,19 @@
       "Let's vote on it.",
       "Every vote counts.",
       "She got the most votes."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -114,6 +194,15 @@
       "The law protects animals.",
       "They want to change this law.",
       "There is a law about noise at night."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -127,6 +216,15 @@
       "The website was illegal.",
       "Is it illegal to pick these flowers?",
       "They found illegal goods in the truck."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -140,6 +238,15 @@
       "He writes crime stories.",
       "Who saw the crime?",
       "It's not a crime to be late!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -153,6 +260,15 @@
       "The criminals got away in a red car.",
       "In the movie the criminal is very clever.",
       "A famous criminal once lived here."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -166,6 +282,15 @@
       "Volunteers help society.",
       "Society changes slowly.",
       "She wrote a book about life in a future society."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -179,6 +304,16 @@
       "The museum is about Japanese culture.",
       "You learn about a culture when you learn a language.",
       "In my culture we take off our shoes at the door."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "culture",
+      "society"
     ]
   },
   {
@@ -192,6 +327,16 @@
       "Every New Year we follow the same tradition.",
       "The tradition started in a small village.",
       "Which traditions do you have?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "culture",
+      "family"
     ]
   },
   {
@@ -205,6 +350,15 @@
       "The media loves this singer.",
       "He spends too much time on social media.",
       "The media wrote about our small town."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -218,6 +372,15 @@
       "He is nervous in front of an audience.",
       "Someone in the audience laughed.",
       "The band thanked the audience."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -231,6 +394,15 @@
       "The hotel has terrible reviews.",
       "His review was very funny.",
       "Can you leave a review?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -244,6 +416,15 @@
       "He gave a fake name.",
       "Is this painting real or fake?",
       "The flowers are fake, but they look nice."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -257,6 +438,16 @@
       "Fish is a good source of vitamins.",
       "This website isn't a good source.",
       "The lake is our only source of water."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society",
+      "study"
     ]
   },
   {
@@ -270,6 +461,16 @@
       "Journalists were waiting outside.",
       "The journalist wrote about the flood.",
       "He worked as a sports journalist."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society",
+      "work"
     ]
   },
   {
@@ -283,6 +484,16 @@
       "Half the population lives near the sea.",
       "The bear population is getting smaller.",
       "China has a huge population."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society",
+      "city"
     ]
   },
   {
@@ -296,6 +507,16 @@
       "He teaches about the economy.",
       "Small shops help the local economy.",
       "High prices hurt the economy."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society",
+      "money"
     ]
   },
   {
@@ -309,6 +530,20 @@
       "He works for a charity.",
       "All the money goes to charity.",
       "They gave their old clothes to charity."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society",
+      "money"
     ]
   },
   {
@@ -322,6 +557,16 @@
       "They donated money to the hospital.",
       "Would you like to donate?",
       "The baker donates bread every evening."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society",
+      "money"
     ]
   },
   {
@@ -335,6 +580,15 @@
       "This software is easy to use.",
       "The new software doesn't work.",
       "I use this software to edit photos."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -348,6 +602,19 @@
       "There is a lot of plastic in the sea.",
       "The toys are plastic.",
       "Put the plastic in the yellow bag."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -361,6 +628,16 @@
       "People helped each other after the disaster.",
       "My first pancake was a disaster.",
       "It was the worst disaster in a hundred years."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "nature",
+      "society"
     ]
   },
   {
@@ -374,6 +651,19 @@
       "The streets were flooded.",
       "We lost our car in the flood.",
       "The river floods every spring."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -387,6 +677,15 @@
       "The earthquake lasted ten seconds.",
       "Japan has a lot of earthquakes.",
       "The old tower fell in the earthquake."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -400,6 +699,15 @@
       "The citizens elected a new mayor.",
       "Good citizens help each other.",
       "Are you a citizen of this country?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -413,6 +721,19 @@
       "Don't judge people by their clothes.",
       "The judges gave her first prize.",
       "The judge asked for silence."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -426,6 +747,15 @@
       "They escaped from prison.",
       "The old prison is a museum now.",
       "She wrote a book in prison."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -439,6 +769,15 @@
       "The evidence is very clear.",
       "Where is your evidence?",
       "The footprints were good evidence."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -452,6 +791,15 @@
       "Were there any witnesses?",
       "I was a witness to the accident.",
       "The witness told the truth."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -465,6 +813,15 @@
       "You can't arrest me!",
       "She was arrested for stealing a car.",
       "The officer arrested the wrong man."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -478,6 +835,17 @@
       "How do I know it isn't a scam?",
       "The website was a scam.",
       "It's an old scam."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "society",
+      "money"
     ]
   },
   {
@@ -491,6 +859,16 @@
       "Short hair is a big trend this year.",
       "The new trend is to work from home.",
       "That trend is already over."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -504,6 +882,19 @@
       "The students protested for a week.",
       "The protest was peaceful.",
       "We heard about the protest on the news."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -517,6 +908,15 @@
       "He was homeless for a year.",
       "The city opened a home for homeless people.",
       "She helps homeless dogs."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -530,6 +930,15 @@
       "The school has free lessons for refugees.",
       "He works with refugees.",
       "Many refugees want to go home."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -543,6 +952,20 @@
       "Nobody commented on my photo.",
       "His comment was really funny.",
       "Do you have any comments?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "technology",
+      "talking"
     ]
   },
   {
@@ -556,6 +979,15 @@
       "He lost some followers after that video.",
       "My cat has more followers than me.",
       "One of her followers sent her flowers."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   }
 ]

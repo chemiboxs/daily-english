@@ -10,6 +10,15 @@
       "There's a mistake in the text.",
       "Send me a text when you're outside.",
       "I didn't understand the last part of the text."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -23,6 +32,15 @@
       "Write the date under your name.",
       "I forgot the date of the test.",
       "My sister's on a date!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -36,6 +54,15 @@
       "That's great news!",
       "No news is good news.",
       "My dad reads the news on his phone."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -52,6 +79,15 @@
       "The dog brings us the newspaper.",
       "I made a hat out of newspaper.",
       "Do people still buy newspapers?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -65,6 +101,15 @@
       "Your password is too short.",
       "You need to change your password.",
       "\"1234\" isn't a good password!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -78,6 +123,19 @@
       "Can you send me the file?",
       "The file is too big to send.",
       "What's this file called?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -91,6 +149,23 @@
       "There's no sign of the bus.",
       "We made a sign for our lemonade stand.",
       "This sign means that you can't park here."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "city"
     ]
   },
   {
@@ -104,6 +179,16 @@
       "He's always telling jokes.",
       "I don't get the joke.",
       "That joke is older than my grandpa!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "talking",
+      "freetime"
     ]
   },
   {
@@ -117,6 +202,15 @@
       "They met in secret.",
       "It's not a secret. Everybody knows!",
       "I'll tell you my secret if you tell me yours."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -130,6 +224,15 @@
       "I told him the truth, but he didn't believe me.",
       "Is that the truth, or are you joking?",
       "Sooner or later, she'll find out the truth."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -146,6 +249,19 @@
       "I can't study with the TV on.",
       "Did you study for this?",
       "She studied all night."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -159,6 +275,15 @@
       "The parrot repeats everything we say.",
       "They always repeat the same films at Christmas.",
       "Please don't repeat this to anyone."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -172,6 +297,15 @@
       "\"Be quiet,\" he whispered.",
       "You don't have to whisper. Nobody's asleep.",
       "They were whispering at the back of the class."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -185,6 +319,15 @@
       "It's hard to describe the taste.",
       "She described it so well that I could see it.",
       "How would you describe your best friend?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -198,6 +341,16 @@
       "Dad explained how the engine works.",
       "The teacher explained it twice, but I still didn't get it.",
       "She didn't explain why she left."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "talking",
+      "study"
     ]
   },
   {
@@ -211,6 +364,15 @@
       "My parents finally agreed to get a dog.",
       "Everyone agreed that it was a great trip.",
       "Do you agree or disagree?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -224,6 +386,16 @@
       "They argued about who should sit in front.",
       "You can't argue with that!",
       "We never argue for very long."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "opinions",
+      "family"
     ]
   },
   {
@@ -243,6 +415,15 @@
       "She never apologizes!",
       "There's no need to apologize.",
       "I apologized, but he's still angry."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -256,6 +437,16 @@
       "He said sorry, so I forgave him.",
       "It's hard to forgive someone who lies.",
       "Dogs always forgive you."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "feelings",
+      "family"
     ]
   },
   {
@@ -269,6 +460,15 @@
       "Dad promised to take us to the zoo.",
       "I can't promise, but I'll try.",
       "She promised to call, but she forgot."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -282,6 +482,19 @@
       "Thanks for the offer, but I'm fine.",
       "They offered him a place on the team.",
       "There's a special offer on ice cream today!"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -298,6 +511,15 @@
       "The exam wasn't as hard as I thought.",
       "You can't talk during the exam.",
       "I studied all weekend for this exam."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -311,6 +533,24 @@
       "He missed the goal by a meter.",
       "I missed the first ten minutes of the film.",
       "I miss my old school sometimes."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "feelings",
+      "travel"
     ]
   },
   {
@@ -324,6 +564,16 @@
       "I'll probably be late.",
       "It's probably nothing, but I'll check.",
       "You probably don't remember me."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      },
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -337,6 +587,16 @@
       "I thought it was a dog, but it was actually a fox.",
       "I thought it would be difficult, but it was actually easy.",
       "He doesn't actually live here."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      },
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -350,6 +610,12 @@
       "I've finally finished my project!",
       "After two hours, the bus finally came.",
       "She finally said yes."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -366,6 +632,12 @@
       "I suddenly felt really tired.",
       "Suddenly, I heard someone behind me.",
       "The dog suddenly jumped up and barked."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -379,6 +651,20 @@
       "It's quiet here for a while, and then the kids come home!",
       "My sister loves cats, while I prefer dogs.",
       "Can you hold this while I open the door?"
+    ],
+    "senses": [
+      {
+        "pos": "conjunction",
+        "level": "A2"
+      },
+      {
+        "pos": "conjunction",
+        "level": "B1"
+      },
+      {
+        "pos": "conjunction",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -392,6 +678,12 @@
       "My friends are really important to me.",
       "The most important thing is that you're safe.",
       "I've got something important to tell you."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -405,6 +697,12 @@
       "It's possible that I left it at school.",
       "If possible, I'd like a window seat.",
       "It isn't possible to do all this in one day."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -418,6 +716,12 @@
       "Have you ever broken a bone?",
       "That was the funniest thing I've ever seen.",
       "Do you ever feel shy?"
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -431,6 +735,15 @@
       "Don't use your phone during dinner.",
       "We went to the beach every day during the summer.",
       "It started to rain during the game."
+    ],
+    "senses": [
+      {
+        "pos": "preposition",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -447,6 +760,19 @@
       "Children must be with an adult.",
       "Even adults love this game.",
       "I'll do what I want when I'm an adult!"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -463,6 +789,16 @@
       "This book is for teenagers.",
       "My mom had blue hair when she was a teenager.",
       "Teenagers need a lot of sleep."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "people",
+      "family"
     ]
   },
   {
@@ -479,6 +815,16 @@
       "We have new neighbors from Italy.",
       "The neighbors can hear everything we say!",
       "I broke our neighbor's window with my ball."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home",
+      "people"
     ]
   },
   {
@@ -492,6 +838,12 @@
       "For more information, visit our website.",
       "Don't give your personal information to strangers.",
       "That's a useful piece of information."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -505,6 +857,15 @@
       "This dictionary is so heavy!",
       "I use an online dictionary.",
       "My grandpa reads the dictionary for fun!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -518,6 +879,15 @@
       "The tablet is charging. You can have it later.",
       "I like reading on my tablet in bed.",
       "No tablet before homework!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -531,6 +901,15 @@
       "He can type without looking at the keyboard.",
       "I need a new keyboard for my computer.",
       "Some of the letters on my keyboard don't work."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -544,6 +923,15 @@
       "You've been looking at that screen all day!",
       "Can you clean your screen? I can't see anything.",
       "The screen is really big in this cinema."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -557,6 +945,12 @@
       "Has the mail come yet?",
       "I don't know him very well yet.",
       "The film hasn't started yet."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -570,6 +964,15 @@
       "It depends on the context.",
       "Let me give you some context.",
       "Without the context, it sounds rude."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -583,6 +986,16 @@
       "A thousand people took part in the survey.",
       "I hate phone surveys.",
       "The results of the survey surprised us."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "society",
+      "study"
     ]
   }
 ]

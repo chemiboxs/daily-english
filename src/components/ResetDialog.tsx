@@ -3,6 +3,7 @@ import { Dictionary, dictionaries } from '../dictionaries';
 import { SECTIONS, SectionId, countLearned, countOf, getSection, getSectionLists } from '../sections';
 import { countStates } from '../progress/exercises';
 import { countLevels } from '../progress/grammar';
+import { WORD_TYPES_ID } from '../wordTypes';
 import { countTyped } from '../progress/typing';
 import { GRAMMAR } from '../grammar';
 import { TYPING_IDS, hasKeyboard } from '../typing';
@@ -47,7 +48,7 @@ const describeCleared = ({ name, extras, isAll }: ResetOption): string => {
 };
 
 const countExtra = (extra: Extra): number =>
-  extra === 'typing' ? countTyped(TYPING_IDS) : GRAMMAR.reduce((sum, { id }) => sum + countLevels(id), 0);
+  extra === 'typing' ? countTyped(TYPING_IDS) : [...GRAMMAR.map(({ id }) => id), WORD_TYPES_ID].reduce((sum, id) => sum + countLevels(id), 0);
 const describeExtra = (extra: Extra): string => `${countOf(countExtra(extra), extra === 'typing' ? 'text' : 'step')} done`;
 
 /** "12 learned, 3 learning, 4 known" */

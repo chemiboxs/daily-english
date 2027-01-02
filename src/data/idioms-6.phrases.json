@@ -14,6 +14,19 @@
       "On second thought, I like the blue one better.",
       "Let's walk. On second thought, it's freezing out there.",
       "On second thought, maybe you're right."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      },
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -31,6 +44,12 @@
       "That address rings a bell. Have we been there?",
       "\"Do you know Anna Smith?\" \"Yeah, that rings a bell.\"",
       "The title rang a bell, so I bought the book."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -48,6 +67,15 @@
       "She should learn to mind her own business.",
       "I wanted to help, but he told me to mind my own business.",
       "\"Who was that?\" \"Mind your own business.\""
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -69,6 +97,15 @@
       "The car broke down, and long story short, we walked home.",
       "Long story short, he said yes.",
       "Anyway, long story short, I have a cat now."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -83,6 +120,15 @@
       "Sorry, I jumped to conclusions.",
       "She saw the message and jumped to conclusions.",
       "I don't want to jump to conclusions, but I think he's lying."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -97,6 +143,12 @@
       "I'm not sure what time I'll finish, so let's play it by ear.",
       "We didn't book anything, we just played it by ear.",
       "\"Dinner on Friday?\" \"Can we play it by ear?\""
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -114,6 +166,11 @@
       "At the end of the day, we all want the same thing.",
       "At the end of the day, he's still my brother.",
       "It wasn't perfect, but at the end of the day, it worked."
+    ],
+    "senses": [
+      {
+        "level": "B2"
+      }
     ]
   },
   {
@@ -128,6 +185,12 @@
       "We need milk, eggs and, last but not least, chocolate.",
       "Last but not least, please turn off the lights when you leave.",
       "And last but not least, dessert!"
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -145,6 +208,15 @@
       "It took her ten minutes to get to the point.",
       "Just get to the point, I have to go.",
       "Let me get to the point: we need your help."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -162,6 +234,15 @@
       "He beat around the bush for ten minutes.",
       "She doesn't beat around the bush. I like that.",
       "Why are you beating around the bush? What happened?"
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -179,6 +260,15 @@
       "Jazz is not my cup of tea, to be honest.",
       "He's a nice guy, just not my cup of tea.",
       "I tried yoga once. Not my cup of tea."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -196,6 +286,16 @@
       "\"This place is expensive.\" \"You can say that again.\"",
       "\"We need a vacation.\" \"You can say that again!\"",
       "\"What a week!\" \"You can say that again.\""
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions",
+      "talking"
     ]
   },
   {
@@ -210,6 +310,16 @@
       "We broke up, but there are no hard feelings.",
       "You won, fair and square. No hard feelings.",
       "He said sorry, and I told him there were no hard feelings."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings",
+      "talking"
     ]
   },
   {
@@ -228,6 +338,15 @@
       "We're on the fence about moving.",
       "I was on the fence, but the price was too good.",
       "Are you coming, or are you still on the fence?"
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -242,6 +361,15 @@
       "Don't get me wrong, the food was good.",
       "Don't get me wrong, I'm happy for you.",
       "Don't get me wrong, I just need some time alone."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -259,6 +387,15 @@
       "My lips are sealed. You can trust me.",
       "\"So what did she say?\" \"Sorry, my lips are sealed.\"",
       "OK, my lips are sealed, but you should tell him soon."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   }
 ]

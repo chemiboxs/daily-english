@@ -15,6 +15,12 @@
     "wrongMeanings": [
       "A flag of a country.",
       "A sign that you may start."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -33,6 +39,15 @@
     "wrongMeanings": [
       "A person who isn't smart.",
       "A very hard question."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -51,6 +66,12 @@
     "wrongMeanings": [
       "A person who changes the rules of a game.",
       "A new player on a team."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -69,6 +90,15 @@
     "wrongMeanings": [
       "A person who breaks things.",
       "A very good offer."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -87,6 +117,12 @@
     "wrongMeanings": [
       "A song in the morning.",
       "A call from an old friend."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -105,6 +141,15 @@
     "wrongMeanings": [
       "A very big person.",
       "A pet that takes too much space."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -123,6 +168,15 @@
     "wrongMeanings": [
       "To take a shorter road.",
       "To make a round table."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -141,6 +195,15 @@
     "wrongMeanings": [
       "To play outside.",
       "To lose control."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -159,6 +222,12 @@
     "wrongMeanings": [
       "To cross a river quickly.",
       "To forget the past."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -177,6 +246,16 @@
     "wrongMeanings": [
       "To go around and around.",
       "To be in a hurry."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work",
+      "talking"
     ]
   },
   {
@@ -195,6 +274,15 @@
     "wrongMeanings": [
       "To forget and remember again.",
       "To have two good ideas."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -216,6 +304,15 @@
     "wrongMeanings": [
       "Take the medicine with food.",
       "Make it more interesting."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -234,6 +331,12 @@
     "wrongMeanings": [
       "The last words of a book.",
       "The lowest price."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -252,6 +355,15 @@
     "wrongMeanings": [
       "To win a game two times.",
       "To win without trying."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -270,6 +382,15 @@
     "wrongMeanings": [
       "High above the ground.",
       "Very easy to see."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -288,6 +409,12 @@
     "wrongMeanings": [
       "To get something for free.",
       "To say thank you too often."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -306,6 +433,15 @@
     "wrongMeanings": [
       "To study at a difficult school.",
       "To learn by heart."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -324,6 +460,15 @@
     "wrongMeanings": [
       "To read very slowly.",
       "To read only the titles."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -342,6 +487,12 @@
     "wrongMeanings": [
       "To fall into the water.",
       "To find something hard."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -360,6 +511,12 @@
     "wrongMeanings": [
       "The coldest place.",
       "The best part of something."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -378,6 +535,12 @@
     "wrongMeanings": [
       "Far from your house.",
       "On a chair that isn't soft."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -396,6 +559,15 @@
     "wrongMeanings": [
       "To read a sign on a door.",
       "To read out loud."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -414,6 +586,15 @@
     "wrongMeanings": [
       "You have to play a game.",
       "You have to go to a judge."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   }
 ]

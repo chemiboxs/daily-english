@@ -13,6 +13,11 @@
       "We're leaving at six, no matter what.",
       "Call me when you land, no matter what time it is.",
       "I'm on your side, no matter what."
+    ],
+    "senses": [
+      {
+        "level": "B2"
+      }
     ]
   },
   {
@@ -26,6 +31,14 @@
       "He's quiet. His sister, on the other hand, never stops talking.",
       "On the other hand, we could just stay home.",
       "It's risky, but on the other hand, what do we have to lose?"
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -39,6 +52,11 @@
       "My decision had nothing to do with him.",
       "That has nothing to do with my question.",
       "I want to have nothing to do with their fight."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
     ]
   },
   {
@@ -52,6 +70,11 @@
       "Who gave you my number in the first place?",
       "It was a bad idea in the first place.",
       "Why didn't you just ask me in the first place?"
+    ],
+    "senses": [
+      {
+        "level": "B2"
+      }
     ]
   },
   {
@@ -69,6 +92,15 @@
       "The trains aren't running on time, as usual.",
       "We met at the café, as usual.",
       "As usual, she was right."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -85,6 +117,14 @@
       "I'll look for the keys. In the meantime, can you call Dad?",
       "Your room will be ready at two. You can leave your bags here in the meantime.",
       "What should I do in the meantime?"
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -98,6 +138,16 @@
       "I know a few words here and there.",
       "He makes a little money here and there.",
       "There are small cafés here and there along the beach."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      },
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -114,6 +164,12 @@
       "The tickets were expensive, but totally worth it.",
       "Trust me, it's worth it.",
       "I waited two hours, and it was so worth it."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -127,6 +183,11 @@
       "The two phones are more or less the same.",
       "It takes an hour, more or less.",
       "I more or less understand the rules now."
+    ],
+    "senses": [
+      {
+        "level": "B2"
+      }
     ]
   },
   {
@@ -144,6 +205,15 @@
       "Once in a while, I go for a run before work.",
       "You should call your mom once in a while.",
       "It's nice to do nothing once in a while."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -157,6 +227,12 @@
       "You'd be better off asking someone else.",
       "They're better off now than they were last year.",
       "Honestly, she's better off in her new job."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -170,6 +246,12 @@
       "Believe it or not, they're best friends now.",
       "Believe it or not, I used to be shy.",
       "She said yes, believe it or not."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -187,6 +269,14 @@
       "I'd wait a little if I were you.",
       "If I were you, I'd say sorry.",
       "I wouldn't eat that if I were you."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -203,6 +293,15 @@
       "\"Is she coming?\" \"As far as I know, yes.\"",
       "As far as I know, nobody lives there.",
       "That's all he said, as far as I know."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -219,6 +318,15 @@
       "You can use my laptop for the time being.",
       "He's working from home for the time being.",
       "We're not buying a car for the time being."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -238,6 +346,12 @@
       "You should listen to me, not the other way around.",
       "Put it in the other way around.",
       "Does she work for him, or is it the other way around?"
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -251,6 +365,12 @@
       "We solved the problem once and for all.",
       "Can we decide this once and for all?",
       "She left him once and for all."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -268,6 +388,12 @@
       "As a matter of fact, I was just about to call you.",
       "He's not my boss. As a matter of fact, I'm his.",
       "As a matter of fact, it was my idea."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   }
 ]

@@ -10,6 +10,15 @@
       "I got sunburnt on my neck.",
       "The cat likes it when you scratch her neck.",
       "Put the scarf around your neck."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -23,6 +32,15 @@
       "She fell asleep on my shoulder on the bus.",
       "My shoulder hurts from carrying this bag.",
       "He looked over my shoulder at my answers."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -36,6 +54,15 @@
       "My grandpa has a bad knee, so he walks slowly.",
       "The water only came up to my knees.",
       "I can't bend my knee. It hurts."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -49,6 +76,15 @@
       "There's a hole in the elbow of my sweater.",
       "She leaned on her elbow and looked out of the window.",
       "He put his elbow on the table and fell asleep."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -66,6 +102,15 @@
       "I can't sleep on my stomach.",
       "Never go swimming on a full stomach.",
       "I couldn't eat because my stomach hurt."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -79,6 +124,15 @@
       "One of my feet is bigger than the other.",
       "He kicked the ball with his left foot.",
       "I dropped a book on my foot."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -92,6 +146,15 @@
       "The baby was holding my finger.",
       "She closed the door on my finger, and it really hurt!",
       "I kept my fingers crossed for you."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -105,6 +168,15 @@
       "My shoes are too tight around my toes.",
       "A crab bit my toe!",
       "She painted her toes pink."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -118,6 +190,15 @@
       "My skin gets dry in winter.",
       "Don't slip on the banana skin!",
       "This cream is good for your skin."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -131,6 +212,15 @@
       "The nurse took some blood from my arm.",
       "Mosquitoes drink blood.",
       "It isn't blood. It's ketchup!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -144,6 +234,15 @@
       "She drew a little heart next to his name.",
       "You broke my heart!",
       "The doctor listened to my heart."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -157,6 +256,15 @@
       "An octopus has nine brains!",
       "Sleep is good for your brain.",
       "It's a game that makes your brain work."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -170,6 +278,15 @@
       "The clown painted his lips red.",
       "He put his finger to his lips and said, \"Be quiet.\"",
       "She bit her lips because she was nervous."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -183,6 +300,15 @@
       "He drew a face with big eyes and funny eyebrows.",
       "Your eyebrows are above your eyes.",
       "My grandfather's eyebrows are completely white."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -196,6 +322,16 @@
       "You've got soup in your beard!",
       "Santa's beard came off!",
       "The man with the beard is our neighbor."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "people",
+      "health"
     ]
   },
   {
@@ -209,6 +345,15 @@
       "I brush my teeth twice a day, even when I'm tired.",
       "It was so cold that my teeth started to chatter.",
       "Sharks have hundreds of sharp teeth."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -222,6 +367,15 @@
       "The vet said our dog is perfectly healthy.",
       "Is popcorn healthy?",
       "Swimming is a great way to stay healthy."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -235,6 +389,23 @@
       "I didn't mean to hurt you.",
       "He hurt his back playing tennis.",
       "Did you hurt yourself?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -248,6 +419,15 @@
       "Mom's lying down because she has a headache.",
       "I got a headache from the sun.",
       "Drink some water if you have a headache."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -261,6 +441,15 @@
       "Keep medicine away from small children.",
       "Did the medicine help?",
       "I don't need any medicine. I feel fine."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -274,6 +463,15 @@
       "He had to stop playing because of his health.",
       "You should look after your health.",
       "Laughing is good for your health!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -287,6 +485,12 @@
       "I can't sleep with all this noise.",
       "The noise was coming from the roof.",
       "Don't make any noise. He's asleep."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -300,6 +504,16 @@
       "He left his glasses on the table.",
       "I sat on my glasses and broke them.",
       "I can't read this without my glasses."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "clothes",
+      "health"
     ]
   },
   {
@@ -313,6 +527,16 @@
       "My toothbrush plays music.",
       "The green toothbrush is mine.",
       "He cleaned his sneakers with an old toothbrush."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home",
+      "health"
     ]
   },
   {
@@ -326,6 +550,16 @@
       "Who left the top off the toothpaste?",
       "Don't use so much toothpaste!",
       "Buy some toothpaste on your way home."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "home",
+      "health"
     ]
   },
   {
@@ -339,6 +573,16 @@
       "The nurse put some gel on my arm.",
       "We're out of shower gel.",
       "Is this gel or toothpaste?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -352,6 +596,15 @@
       "I need a smaller brush for the eyes.",
       "I dropped my brush in the paint!",
       "Clean your boots with this brush."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -365,6 +618,20 @@
       "Try harder!",
       "It's hard to say goodbye.",
       "We worked hard all day."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      },
+      {
+        "pos": "adjective",
+        "level": "A2"
+      },
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -378,6 +645,16 @@
       "Grandpa is resting, so please be quiet.",
       "Rest your leg and don't run for a week.",
       "We walked all day and only rested twice."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "freetime",
+      "health"
     ]
   },
   {
@@ -391,6 +668,16 @@
       "You need to get more exercise.",
       "This exercise is good for your back.",
       "Walking the dog is good exercise."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "health",
+      "study"
     ]
   },
   {
@@ -404,6 +691,15 @@
       "My tooth fell out at school!",
       "The snow was falling all night.",
       "The picture fell off the wall."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -417,6 +713,12 @@
       "Something touched my leg in the water!",
       "He's so tall that he can touch the ceiling.",
       "Who touched my computer?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -434,6 +736,19 @@
       "These walls are so thin that I can hear everything.",
       "She has long, thin fingers.",
       "Cut the bread into thin slices."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      },
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -447,6 +762,19 @@
       "That's the ugliest fish I've ever seen!",
       "I think that new building is ugly.",
       "Our dog is a bit ugly, but we love him."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      },
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -460,6 +788,15 @@
       "They found the man alive after three days.",
       "My great-grandma is still alive. She's ninety!",
       "Drinking water kept them alive."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -473,6 +810,16 @@
       "You shouldn't eat so fast.",
       "Should I wear a coat?",
       "You should try it. It's fun!"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -486,6 +833,19 @@
       "It's been raining since this morning.",
       "I've loved dinosaurs since I was three.",
       "Nothing has changed since then."
+    ],
+    "senses": [
+      {
+        "pos": "preposition",
+        "level": "A2"
+      },
+      {
+        "pos": "conjunction",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -499,6 +859,15 @@
       "My grandparents met fifty years ago.",
       "Dinosaurs lived millions of years ago.",
       "How long ago did it happen?"
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -512,6 +881,19 @@
       "Nobody was hurt in the accident.",
       "I called my teacher \"Mom\" by accident!",
       "He had an accident on his bike."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -525,6 +907,15 @@
       "My brother was born when I was three.",
       "My parents were born in the same city.",
       "He was born with a full head of hair."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -538,6 +929,15 @@
       "Don't worry, the dog doesn't die in this film.",
       "The dinosaurs died out millions of years ago.",
       "I nearly died laughing!"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -551,6 +951,16 @@
       "You have a high temperature, so stay in bed.",
       "The temperature of the water is just right.",
       "Fish can feel small changes in temperature."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature",
+      "health"
     ]
   },
   {
@@ -564,6 +974,12 @@
       "Be careful with my phone!",
       "Be careful what you say to her.",
       "She's a very careful driver."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -577,6 +993,16 @@
       "My dentist gives me a sticker every time.",
       "The dentist told me to eat less candy.",
       "Are you scared of the dentist?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "health",
+      "work"
     ]
   }
 ]

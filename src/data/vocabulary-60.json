@@ -10,6 +10,15 @@
       "People were waiting outside all night.",
       "I don't like it when people shout.",
       "The people next door have a parrot."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -23,6 +32,19 @@
       "How much is it per person?",
       "There's room for one more person.",
       "She's a different person on the football field."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      },
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -39,6 +61,16 @@
       "The children were playing in the snow.",
       "Even a child could answer that question!",
       "My mom hated carrots when she was a child."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "family",
+      "people"
     ]
   },
   {
@@ -52,6 +84,15 @@
       "His parents let him stay up late.",
       "My parents met at school.",
       "Her parents have a small café."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -65,6 +106,15 @@
       "My uncle has a motorbike.",
       "Is that your dad or your uncle?",
       "My uncle is only ten years older than me."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -81,6 +131,15 @@
       "Say thank you to your aunt!",
       "My aunt taught me to knit.",
       "Is she your aunt or your sister?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -94,6 +153,19 @@
       "I've never met my cousins in Canada.",
       "My cousin and I are the same age.",
       "She isn't my sister. She's my cousin."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      },
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -107,6 +179,16 @@
       "She's studying to be a doctor.",
       "I'm not scared of the doctor any more.",
       "Is there a doctor here? Somebody needs help!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "health",
+      "work"
     ]
   },
   {
@@ -120,6 +202,16 @@
       "I told the nurse where it hurt.",
       "The nurse said I could go home.",
       "The school nurse put some ice on my knee."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "health",
+      "work"
     ]
   },
   {
@@ -136,6 +228,12 @@
       "I think someone is following us.",
       "Someone left their phone here.",
       "I need to talk to someone."
+    ],
+    "senses": [
+      {
+        "pos": "pronoun",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -152,6 +250,12 @@
       "There's enough pizza for everyone.",
       "Everyone was looking at me.",
       "Not everyone can whistle."
+    ],
+    "senses": [
+      {
+        "pos": "pronoun",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -165,6 +269,15 @@
       "The human body has more than 200 bones.",
       "Her body was covered in red spots.",
       "It's a costume with a lion's body."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -178,6 +291,15 @@
       "He has a tattoo on his arm.",
       "Lift both arms above your head.",
       "A mosquito bit me on the arm."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -191,6 +313,15 @@
       "She's tall for her age.",
       "You have to be this tall to go on the ride.",
       "A tall man sat down right in front of me."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -211,6 +342,15 @@
       "Half the class is sick this week.",
       "She called in sick this morning.",
       "You can't go swimming if you're sick."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -230,6 +370,15 @@
       "I was so angry that I couldn't speak.",
       "The neighbors got angry about the noise.",
       "It isn't worth getting angry about."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -247,6 +396,15 @@
       "What are you afraid of?",
       "I'm afraid we're too late.",
       "The child was afraid of the loud noise."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -260,6 +418,16 @@
       "She told me a funny story about her cat.",
       "My little brother looks funny in that big hat.",
       "I don't think your joke is funny."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "feelings",
+      "people"
     ]
   },
   {
@@ -273,6 +441,15 @@
       "Everyone laughed except the teacher.",
       "I couldn't stop laughing.",
       "What are you laughing about?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -289,6 +466,16 @@
       "I sat next to a famous singer on the plane!",
       "It's the most famous painting in the world.",
       "Would you like to be famous?"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "culture",
+      "people"
     ]
   },
   {
@@ -306,6 +493,15 @@
       "My sister talks in her sleep.",
       "We need to talk about your room.",
       "I was talking to the dog, not to you!"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   }
 ]

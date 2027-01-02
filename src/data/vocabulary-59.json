@@ -10,6 +10,15 @@
       "Don't feed the animals.",
       "Is that an animal or a plant?",
       "We heard an animal outside our tent."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -23,6 +32,15 @@
       "Is that a snake or just a piece of rope?",
       "The man at the zoo let me hold a snake.",
       "My cousin has a pet snake that eats mice."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -39,6 +57,15 @@
       "A fly has six legs and two wings.",
       "The fly kept landing on my nose.",
       "Close the window, or a fly will get into the kitchen."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -52,6 +79,15 @@
       "You have to get up really early on a farm.",
       "The kids fed the lambs at the farm.",
       "We buy our milk from a farm near here."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -65,6 +101,16 @@
       "The farmer was looking for a lost sheep.",
       "We buy eggs from a farmer near here.",
       "The farmer's dog is very friendly."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "work",
+      "nature"
     ]
   },
   {
@@ -78,6 +124,19 @@
       "We grow tomatoes on our balcony.",
       "Money doesn't grow on trees!",
       "I've grown out of these shoes already."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      },
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -91,6 +150,15 @@
       "My dad and I planted this tree when I was five.",
       "The tree behind our school is more than a hundred years old.",
       "The ball got stuck in a tree, so we shook it."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -104,6 +172,15 @@
       "We gave our teacher a flower on the last day of school.",
       "Don't pick that flower! It's my grandma's favorite.",
       "There was only one flower left on the plant."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -117,6 +194,15 @@
       "We sat by the river and ate our sandwiches.",
       "What's the longest river in the world?",
       "The bridge goes across the river near the town."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -130,6 +216,15 @@
       "I'd love to live near the sea.",
       "There's a lot of plastic in the sea, and it hurts the animals.",
       "I ran straight into the sea with my T-shirt on!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -143,6 +238,15 @@
       "We could see the whole town from the top of the mountain.",
       "They got lost on the mountain in the fog.",
       "We're going to the mountains to ski."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -156,6 +260,16 @@
       "What would you take to a desert island?",
       "We walked around the whole island in one day.",
       "I'd like to have my own island one day!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature",
+      "travel"
     ]
   },
   {
@@ -169,6 +283,16 @@
       "The beach is only five minutes away.",
       "Dogs aren't allowed on this beach.",
       "We played on the beach until dark."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature",
+      "freetime"
     ]
   },
   {
@@ -182,6 +306,16 @@
       "The ice is too thin to walk on.",
       "My hands are like ice!",
       "There was ice on the inside of the window!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature",
+      "food"
     ]
   },
   {
@@ -195,6 +329,15 @@
       "My teacher put a gold star next to my name.",
       "She drew a yellow star at the top of the page.",
       "He wants to be a football star, so he trains every day."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -208,6 +351,15 @@
       "The boat leaves at nine, so don't be late.",
       "The boat turned over, but everyone was fine.",
       "My grandpa has a small fishing boat."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -221,6 +373,15 @@
       "English is spoken in many parts of the world.",
       "What's the smallest country in the world?",
       "It's a small world!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -234,6 +395,19 @@
       "The evenings are cool in September.",
       "My aunt has a cool job.",
       "Keep the milk in a cool place."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      },
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -247,6 +421,16 @@
       "There was a strong smell of paint in the room.",
       "Ants are very strong for their size.",
       "The wind was so strong that it broke the tree."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "people",
+      "health"
     ]
   }
 ]

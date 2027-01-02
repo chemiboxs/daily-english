@@ -10,6 +10,15 @@
       "We live on one income.",
       "My income changes every month.",
       "A second job would give me extra income."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -23,6 +32,15 @@
       "I got a payment from a client.",
       "When is the next payment?",
       "You can make the payment online."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -36,6 +54,15 @@
       "His references were excellent.",
       "She wrote me a reference for the job.",
       "You need a reference from your last landlord."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -52,6 +79,20 @@
       "His license runs out in June.",
       "I left my license at home.",
       "The café lost its license."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      },
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "travel",
+      "society"
     ]
   },
   {
@@ -65,6 +106,15 @@
       "Is my data safe?",
       "I've used all my mobile data.",
       "The data shows a clear trend."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -78,6 +128,15 @@
       "The hardware is fine, the software isn't.",
       "They sell computer hardware.",
       "Old hardware can't run this game."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -91,6 +150,19 @@
       "This video has great content.",
       "The contents of the box were broken.",
       "Some content isn't suitable for children."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -104,6 +176,15 @@
       "Who has to approve the plan?",
       "They approved the budget yesterday.",
       "The city approved the new park."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -117,6 +198,19 @@
       "The new bridge enables us to get there faster.",
       "Please enable cookies on this site.",
       "This button enables dark mode."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -130,6 +224,12 @@
       "My subscription renews every month.",
       "You can renew it online.",
       "I forgot to renew our insurance."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -143,6 +243,15 @@
       "He supervised my research.",
       "I supervise the night shift.",
       "The teacher was supervising the exam."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -156,6 +265,15 @@
       "Students interact with each other online.",
       "She interacts well with children.",
       "Visitors can interact with the robots."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -172,6 +290,16 @@
       "The lab analyzed the water.",
       "Stop analyzing everything I say!",
       "The program analyzes your writing."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "opinions",
+      "study"
     ]
   },
   {
@@ -185,6 +313,12 @@
       "Everyone was on time, with one exception.",
       "This verb is an exception.",
       "Can you make an exception this time?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -198,6 +332,19 @@
       "The movie releases on Friday.",
       "He was released from prison.",
       "We're waiting for the next release."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -211,6 +358,16 @@
       "He leads the festival committee.",
       "The committee said no to the plan.",
       "They formed a committee to solve the problem."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "society",
+      "work"
     ]
   },
   {
@@ -224,6 +381,15 @@
       "A new poll shows people are worried.",
       "I made a poll to choose a date.",
       "According to the poll, most people agree."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -237,6 +403,23 @@
       "Contact the local authorities.",
       "He doesn't respect authority.",
       "Only the director has the authority to sign."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B2"
+      },
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -250,6 +433,12 @@
       "Expensive cars are a status symbol.",
       "I need a status update.",
       "Her job gives her high status."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -263,6 +452,15 @@
       "Please report any incident.",
       "Nobody was hurt in the incident.",
       "It was just a small incident."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -276,6 +474,15 @@
       "The law protects equality.",
       "She writes about equality between men and women.",
       "True equality takes time."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   }
 ]

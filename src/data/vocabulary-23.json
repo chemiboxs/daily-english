@@ -10,6 +10,20 @@
       "The police still haven't solved the crime.",
       "Problem solved!",
       "My dad can solve a Rubik's cube in two minutes."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "opinions",
+      "study"
     ]
   },
   {
@@ -23,6 +37,16 @@
       "Our town is developing fast.",
       "The story develops slowly, but it's worth it.",
       "He developed a love of cooking when he was nine."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -36,6 +60,15 @@
       "She refused to tell me the secret.",
       "My computer refuses to start!",
       "He refused to say sorry."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -49,6 +82,12 @@
       "It depends what you like.",
       "It all depends on you!",
       "You can always depend on your friends."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -62,6 +101,15 @@
       "My grandma is ninety, but she loves her independence.",
       "Teenagers want more independence.",
       "We don't have school on Independence Day."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -75,6 +123,15 @@
       "Ukraine became independent in 1991.",
       "He wants to live alone and be independent.",
       "My parents want me to be more independent."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -88,6 +145,19 @@
       "Consider the weather before you pack.",
       "He never considers other people.",
       "I consider her my best friend."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -101,6 +171,15 @@
       "You have to be patient when you're fishing.",
       "The dog was patient and waited for his dinner.",
       "Thank you for being so patient."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -114,6 +193,15 @@
       "It was a difficult choice, but I took the blue one.",
       "It's your choice, not mine.",
       "There's too much choice in this shop!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -127,6 +215,19 @@
       "Dad has supported the same team all his life.",
       "We all went to support her at the competition.",
       "I'll support you, whatever you decide."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -140,6 +241,15 @@
       "We can't rely on the bus to be on time.",
       "She's a friend that you can rely on.",
       "The team relies on its goalkeeper."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -153,6 +263,19 @@
       "Don't try to deny it. I saw you!",
       "They denied everything.",
       "He denied that he was scared."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -166,6 +289,19 @@
       "Don't mention it to Dad. It's a surprise.",
       "I forgot to mention that I don't eat fish.",
       "Thank you! Don't mention it."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -182,6 +318,16 @@
       "How can I convince you?",
       "He tried to convince us that he saw a ghost.",
       "I'm not convinced that it's a good idea."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "opinions",
+      "talking"
     ]
   },
   {
@@ -195,6 +341,16 @@
       "She has private English lessons.",
       "I'd like a private room, please.",
       "My diary is private."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      },
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -208,6 +364,19 @@
       "It's cheaper to go by public transport.",
       "Don't sing in public, Dad!",
       "It's a public beach, so anyone can come."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      },
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -221,6 +390,19 @@
       "My little brother often complains when he has to go to bed early.",
       "The students complained because the classroom was too hot.",
       "I can't complain. Everything's great!"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -234,6 +416,20 @@
       "The teacher asked the new boy to introduce himself.",
       "My cousin introduced me to this game.",
       "Our teacher introduced a new game to help us learn English."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "talking",
+      "family"
     ]
   },
   {
@@ -247,6 +443,20 @@
       "My coach encourages me to keep practicing when something is difficult.",
       "Don't laugh! It'll only encourage him.",
       "My friends encouraged me to enter the competition."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "talking",
+      "feelings"
     ]
   },
   {
@@ -267,6 +477,15 @@
       "One of my dad's colleagues has a parrot in the office!",
       "My mom's colleague is picking her up today.",
       "He gets on well with his colleagues."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -280,6 +499,16 @@
       "Sorry, there are no rooms available.",
       "The doctor isn't available today.",
       "Tickets are available at the door."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      },
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -293,6 +522,16 @@
       "We ran under a tree to escape the rain.",
       "There's no escape! I'll find you!",
       "The cat tried to escape from the vet."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -306,6 +545,15 @@
       "I always forget the irregular verbs.",
       "Find all the verbs in the text.",
       "Is \"sleep\" a verb or a noun?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -319,6 +567,15 @@
       "\"Love\" can be a noun or a verb.",
       "Can you find the noun in this sentence?",
       "Can you think of a noun that starts with Z?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -332,6 +589,24 @@
       "Write an introduction for your project.",
       "After a quick introduction, we started the game.",
       "He needs no introduction!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "B2"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "study",
+      "talking"
     ]
   },
   {
@@ -345,6 +620,16 @@
       "Every chapter has a funny title.",
       "The book has thirty short chapters.",
       "Read chapter two for Monday."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "culture",
+      "study"
     ]
   },
   {
@@ -358,6 +643,19 @@
       "One thing is certain: we're late!",
       "I only like certain kinds of cheese.",
       "The shop is only open on certain days."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      },
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -374,6 +672,15 @@
       "We had the opportunity to meet a real astronaut.",
       "You'll get another opportunity.",
       "Our dog never misses an opportunity to steal food!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -387,6 +694,19 @@
       "Their relationship isn't very good at the moment.",
       "It takes time to build a good relationship.",
       "I've got a special relationship with my grandma."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -400,6 +720,16 @@
       "I've been in the same situation.",
       "Stay calm in any situation.",
       "The situation got worse when it started to rain."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -416,6 +746,16 @@
       "The trouble is, I don't have any money.",
       "Sorry to give you so much trouble.",
       "My little brother is always getting into trouble."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -429,6 +769,15 @@
       "One big advantage is that it's free.",
       "We took advantage of the sun and went out.",
       "There are advantages to being the youngest!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -442,6 +791,16 @@
       "I challenge you to a race!",
       "That was a real challenge, but we did it.",
       "The hardest challenge was the last one."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -455,6 +814,19 @@
       "We looked at some water samples in science.",
       "I got a free sample of this shampoo.",
       "The teacher showed us a sample test."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -468,6 +840,15 @@
       "Check the pressure in your bike tires.",
       "My grandpa has high blood pressure.",
       "My parents never put pressure on me."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -483,6 +864,20 @@
       "We made robots from plastic waste.",
       "Let's not waste any more time.",
       "Stop wasting paper!"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -496,6 +891,19 @@
       "They went in the opposite direction.",
       "There's a park opposite our school.",
       "She's quiet, and her sister is the opposite."
+    ],
+    "senses": [
+      {
+        "pos": "preposition",
+        "level": "A2"
+      },
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "city"
     ]
   }
 ]

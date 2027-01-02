@@ -1,0 +1,213 @@
+[
+  {
+    "id": "8033",
+    "ukrainian": "досить непоганий, доволі добрий",
+    "english": "pretty good",
+    "phrases": [
+      "The food was pretty good.",
+      "Your English is pretty good!",
+      "That's a pretty good idea.",
+      "I feel pretty good today.",
+      "She's a pretty good cook.",
+      "\"How was the movie?\" \"Pretty good!\""
+    ],
+    "tone": "conversational",
+    "plain": "quite good",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ]
+  },
+  {
+    "id": "8034",
+    "ukrainian": "як шкода (про невдачу)",
+    "english": "what a shame",
+    "alternatives": [
+      "what a pity"
+    ],
+    "phrases": [
+      "What a shame you can't come!",
+      "\"The concert is canceled.\" \"What a shame!\"",
+      "What a shame, it's raining again.",
+      "You lost your phone? What a shame!",
+      "What a shame that the café closed.",
+      "It broke already? What a shame."
+    ],
+    "tone": "conversational",
+    "plain": "that's too bad",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings",
+      "talking"
+    ]
+  },
+  {
+    "id": "8035",
+    "ukrainian": "одразу знайти спільну мову",
+    "english": "hit it off",
+    "phrases": [
+      "We hit it off right away.",
+      "Tom and Emma hit it off at the party.",
+      "I hope you two hit it off.",
+      "My parents and my boss hit it off.",
+      "Did you hit it off with her?",
+      "They didn't hit it off at first."
+    ],
+    "tone": "conversational",
+    "plain": "like each other right away",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "family"
+    ]
+  },
+  {
+    "id": "8036",
+    "ukrainian": "ніколи не знаєш напевно",
+    "english": "you never know",
+    "phrases": [
+      "Take an umbrella. You never know.",
+      "You never know, we might win!",
+      "Ask her again. You never know.",
+      "You never know what he'll say.",
+      "You never know who you'll meet.",
+      "Keep the box. You never know when you'll need it."
+    ],
+    "tone": "conversational",
+    "plain": "anything can happen",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ]
+  },
+  {
+    "id": "8037",
+    "ukrainian": "не зовсім, не те щоб",
+    "english": "not exactly",
+    "alternatives": [
+      "not really"
+    ],
+    "phrases": [
+      "\"Is he your boss?\" \"Not exactly.\"",
+      "It's not exactly cheap.",
+      "That's not exactly what I said.",
+      "I'm not exactly a morning person.",
+      "\"So you quit?\" \"Not exactly. I'm taking a break.\"",
+      "The hotel was not exactly clean."
+    ],
+    "tone": "conversational",
+    "plain": "not really",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ]
+  },
+  {
+    "id": "8038",
+    "ukrainian": "купа, безліч (розмовно)",
+    "english": "tons of",
+    "alternatives": [
+      "loads of"
+    ],
+    "phrases": [
+      "We have tons of time.",
+      "She has tons of friends.",
+      "I got tons of emails today.",
+      "There were tons of people at the beach.",
+      "He knows tons of jokes.",
+      "You'll have tons of fun there."
+    ],
+    "tone": "conversational",
+    "plain": "a lot of",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
+    ]
+  },
+  {
+    "id": "8039",
+    "ukrainian": "розслабитися, охолонути (розмовно)",
+    "english": "chill out",
+    "phrases": [
+      "Chill out, it's only a game.",
+      "I just want to chill out tonight.",
+      "We can chill out by the pool.",
+      "Chill out! Nobody is angry with you.",
+      "Let's chill out and listen to music.",
+      "She needs to chill out a little."
+    ],
+    "tone": "conversational",
+    "plain": "relax",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
+    ]
+  },
+  {
+    "id": "8040",
+    "ukrainian": "не відмовився б від, не завадило б",
+    "english": "could use",
+    "phrases": [
+      "I could use some coffee.",
+      "You look tired. You could use a break.",
+      "We could use your help.",
+      "This room could use some light.",
+      "I could use a good night's sleep.",
+      "The team could use another player."
+    ],
+    "tone": "conversational",
+    "plain": "want, need",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ]
+  },
+  {
+    "id": "8041",
+    "ukrainian": "заскочити ненадовго (розмовно)",
+    "english": "swing by",
+    "phrases": [
+      "Can you swing by my office?",
+      "I'll swing by after work.",
+      "Let's swing by the store first.",
+      "Swing by anytime!",
+      "We can swing by and pick you up.",
+      "Could you swing by the bank for me?"
+    ],
+    "tone": "conversational",
+    "plain": "visit for a short time",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ]
+  }
+]

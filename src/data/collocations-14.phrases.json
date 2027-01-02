@@ -10,6 +10,18 @@
       "The doctor will follow up in two weeks.",
       "She always follows up on customer complaints.",
       "Call them first, then follow up with an email."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      },
+      {
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "work",
+      "talking"
     ]
   },
   {
@@ -23,6 +35,14 @@
       "You can't just dispose of chemicals in the river.",
       "He disposed of all the evidence.",
       "The company disposes of old phones for free."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -36,6 +56,11 @@
       "I felt deprived of a real vacation.",
       "They were deprived of contact with their family.",
       "A brain deprived of oxygen is quickly damaged."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
     ]
   },
   {
@@ -49,6 +74,14 @@
       "Employees are entitled to twenty days of vacation.",
       "She's entitled to know the truth.",
       "He felt entitled to special treatment."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -62,6 +95,14 @@
       "The accident was attributed to human error.",
       "These words are attributed to an unknown poet.",
       "The rise in prices is attributed to the drought."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      },
+      {
+        "level": "C1"
+      }
     ]
   },
   {
@@ -80,6 +121,11 @@
       "The law seeks to reduce traffic.",
       "They seek to attract more tourists.",
       "The program seeks to help young artists."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
     ]
   },
   {
@@ -98,6 +144,11 @@
       "She may feel compelled to resign.",
       "Why do you feel compelled to explain everything?",
       "I feel compelled to say something before we vote."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
     ]
   },
   {
@@ -111,6 +162,11 @@
       "I'm inclined to wait another week.",
       "Are you inclined to accept the offer?",
       "I'm inclined to think he forgot."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
     ]
   },
   {
@@ -127,6 +183,11 @@
       "We're up against a tight deadline.",
       "Small stores are up against huge online companies.",
       "He's up against some serious problems."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
     ]
   },
   {
@@ -140,6 +201,14 @@
       "I have in mind a small house by the sea.",
       "How much money did you have in mind?",
       "Is this the color you have in mind?"
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -156,6 +225,11 @@
       "She's in a position to know the facts.",
       "Nobody is in a position to judge him.",
       "They weren't in a position to refuse."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
     ]
   },
   {
@@ -169,6 +243,11 @@
       "It was her third loss at the hands of the champion.",
       "The forest disappeared at the hands of careless owners.",
       "She forgave all she had suffered at the hands of her family."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
     ]
   },
   {
@@ -186,6 +265,17 @@
       "He's completely dedicated to his work.",
       "The whole page is dedicated to letters from readers.",
       "One room is dedicated to music."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      },
+      {
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -199,6 +289,11 @@
       "Her behavior is consistent with her beliefs.",
       "The damage is consistent with a fire.",
       "The new logo is consistent with our style."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
     ]
   },
   {
@@ -215,6 +310,11 @@
       "She's set to become the next mayor.",
       "The talks are set to continue on Monday.",
       "The weather is set to improve."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
     ]
   },
   {
@@ -232,6 +332,18 @@
       "He lives on coffee and sandwiches.",
       "They live on a small pension.",
       "You can't live on pizza alone."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      },
+      {
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "money",
+      "food"
     ]
   },
   {
@@ -249,6 +361,14 @@
       "She called on the company to apologize.",
       "Doctors call on parents to limit screen time.",
       "I call on you all to support this plan."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -265,6 +385,11 @@
       "The project is in the hands of experts.",
       "The school is in the hands of a new principal.",
       "Don't leave it in the hands of beginners."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
     ]
   }
 ]

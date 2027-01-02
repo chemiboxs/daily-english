@@ -13,6 +13,15 @@
       "Everyone in my class caught a cold.",
       "Can a dog catch a cold?",
       "I don't want to catch a cold before my birthday."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -26,6 +35,15 @@
       "She had a headache and went home.",
       "If you have a headache, drink some water.",
       "I always have a headache after the bus trip."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -42,6 +60,15 @@
       "When you have a fever, you have to rest.",
       "He had a fever all night.",
       "Your head is hot. You must have a fever."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -55,6 +82,19 @@
       "He ate too much candy and felt sick.",
       "If you feel sick, tell the teacher.",
       "She didn't feel sick yesterday."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      },
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -72,6 +112,15 @@
       "If it still hurts tomorrow, we'll see a doctor.",
       "He saw a doctor and feels better now.",
       "My cat needs to see a doctor."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -89,6 +138,15 @@
       "I hate to take medicine, it tastes awful!",
       "Take the medicine twice a day.",
       "The dog won't take his medicine."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -102,6 +160,17 @@
       "He got better after a few days.",
       "Things will get better, you'll see.",
       "Stay in bed until you get better."
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      },
+      {
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -115,6 +184,12 @@
       "Things can't get worse, can they?",
       "If it gets worse, call the doctor.",
       "My handwriting gets worse when I'm in a hurry."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -128,6 +203,15 @@
       "He got hurt in the football game.",
       "Luckily, nobody got hurt.",
       "I don't want you to get hurt."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -146,6 +230,15 @@
       "Did you get some rest?",
       "Let's stop here and get some rest.",
       "The doctor told me to get some rest."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -164,6 +257,16 @@
       "Our fat cat needs to get some exercise.",
       "Walk to school and get some exercise.",
       "Dad runs in the park to get some exercise."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health",
+      "freetime"
     ]
   },
   {
@@ -177,6 +280,15 @@
       "You don't need to lose weight!",
       "She lost weight when she was sick.",
       "It isn't easy to lose weight."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -194,6 +306,15 @@
       "Grandma swims to stay healthy.",
       "If you want to stay healthy, wash your hands.",
       "We ride bikes to stay healthy."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -207,6 +328,15 @@
       "She took a deep breath and opened the letter.",
       "Before you get angry, take a deep breath.",
       "Take a deep breath. Can you smell the cookies?"
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -220,6 +350,15 @@
       "Hold your breath, it smells terrible in here!",
       "Everybody held their breath when he jumped.",
       "You can't hold your breath forever."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -238,6 +377,15 @@
       "She stayed calm and called for help.",
       "Try to stay calm.",
       "How can you stay calm at a time like this?"
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -254,6 +402,15 @@
       "Why did you get angry with me?",
       "Don't get angry, it was an accident.",
       "My brother gets angry when he loses."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -267,6 +424,15 @@
       "The cat gets scared when it hears thunder.",
       "I never get scared... well, almost never.",
       "The little boy got scared of the clown."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -280,6 +446,15 @@
       "Do you ever get bored at home?",
       "We got bored and went outside.",
       "I never get bored with this game."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -296,6 +471,15 @@
       "She felt nervous before the concert.",
       "I always feel nervous at the dentist's.",
       "You don't have to feel nervous."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -309,6 +493,15 @@
       "Do you feel guilty now?",
       "I ate the last cookie, and I don't feel guilty!",
       "She felt guilty and told the truth."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -325,6 +518,15 @@
       "It's okay, you just had a bad dream.",
       "She had a bad dream about a giant bee.",
       "I hope I don't have a bad dream tonight."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -338,6 +540,15 @@
       "She had a bad day, so be nice to her.",
       "When I have a bad day, I hug my dog.",
       "Sorry I shouted. I had a bad day."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -355,6 +566,14 @@
       "Who takes care of the plants?",
       "She took care of me when I was sick.",
       "If you want a dog, you have to take care of it."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -368,6 +587,11 @@
       "Did you get used to the cold?",
       "I got used to getting up early.",
       "The cat has to get used to the new house."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
     ]
   }
 ]

@@ -10,6 +10,12 @@
       "You can borrow it, provided you bring it back.",
       "We'll be on time, provided there's no traffic.",
       "Provided it doesn't rain, we'll eat outside."
+    ],
+    "senses": [
+      {
+        "pos": "conjunction",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -23,6 +29,15 @@
       "They've been friends for decades.",
       "This style was popular a decade ago.",
       "The building is six decades old."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -36,6 +51,12 @@
       "This café is a former bank.",
       "She met a former student on the bus.",
       "Our former neighbors live in Rome now."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -49,6 +70,16 @@
       "My immediate family came to the party.",
       "The company needs immediate changes.",
       "His reaction was immediate."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      },
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -62,6 +93,12 @@
       "Don't use a permanent marker on the board!",
       "He's looking for a permanent home.",
       "The damage isn't permanent."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -75,6 +112,12 @@
       "The map isn't up-to-date.",
       "She keeps me up-to-date with the news.",
       "This is the most up-to-date version."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -88,6 +131,16 @@
       "From now on, no phones at the table.",
       "You're in charge from now on.",
       "I'll do it myself from now on."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -101,6 +154,16 @@
       "She called me the other day.",
       "I tried that café the other day.",
       "The other day, a strange thing happened."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -114,6 +177,16 @@
       "My job feels like a dead end.",
       "We came to a dead end.",
       "The talks reached a dead end."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "city"
     ]
   }
 ]

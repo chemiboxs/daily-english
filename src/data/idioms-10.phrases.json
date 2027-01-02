@@ -15,6 +15,15 @@
     "wrongMeanings": [
       "I can understand birds.",
       "I got a message on my phone."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -33,6 +42,16 @@
     "wrongMeanings": [
       "The first dish is the best one.",
       "You have to serve yourself."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      },
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -51,6 +70,15 @@
     "wrongMeanings": [
       "In the center of a big city.",
       "In a place that doesn't exist."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "city"
     ]
   },
   {
@@ -69,6 +97,12 @@
     "wrongMeanings": [
       "You need a partner for dance lessons.",
       "Two people work faster than one."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -87,6 +121,12 @@
     "wrongMeanings": [
       "It has nothing to do with space.",
       "It's too hard for most people."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -108,6 +148,12 @@
     "wrongMeanings": [
       "Please knock before you come in.",
       "Check that the table is strong."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -126,6 +172,15 @@
     "wrongMeanings": [
       "You are very good at guessing.",
       "We both gave the right answer."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -144,6 +199,15 @@
     "wrongMeanings": [
       "It's easy to get here by car.",
       "You may come and leave when you like."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -162,6 +226,12 @@
     "wrongMeanings": [
       "Never repair things by yourself.",
       "Broken things must be thrown away."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -180,6 +250,12 @@
     "wrongMeanings": [
       "You can't fly higher than the sky.",
       "There are strict rules for everything."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -198,6 +274,12 @@
     "wrongMeanings": [
       "The bus will be here again soon.",
       "If you walk around, you'll get lost."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -216,6 +298,19 @@
     "wrongMeanings": [
       "You can't see all of Rome in one day.",
       "Old buildings are better than new ones."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      },
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -234,6 +329,15 @@
     "wrongMeanings": [
       "The news on TV is always bad.",
       "Nobody wants to tell you the truth."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -252,6 +356,12 @@
     "wrongMeanings": [
       "You should water your garden more.",
       "Summer is the best time of the year."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -270,6 +380,12 @@
     "wrongMeanings": [
       "Something bad happened to a pet.",
       "Cats are smarter than people."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -288,6 +404,16 @@
     "wrongMeanings": [
       "Don't buy too many eggs.",
       "Farmers must check their animals every day."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      },
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -306,6 +432,15 @@
     "wrongMeanings": [
       "It's a good place to go fishing.",
       "You should eat more fish."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -324,6 +459,20 @@
     "wrongMeanings": [
       "Small and green.",
       "Always angry with each other."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      },
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "people",
+      "family"
     ]
   },
   {
@@ -345,6 +494,15 @@
     "wrongMeanings": [
       "Be sad because there is nothing to drink.",
       "Make a mess in the kitchen."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -363,6 +521,12 @@
     "wrongMeanings": [
       "You can't see well without glasses.",
       "Someone is acting crazy."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -381,6 +545,12 @@
     "wrongMeanings": [
       "Take the shortest way to the other side.",
       "Stop before every bridge."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -399,6 +569,12 @@
     "wrongMeanings": [
       "You need eight hours of sleep.",
       "Don't forget to set your alarm."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -417,6 +593,15 @@
     "wrongMeanings": [
       "Someone will tell you what time it is.",
       "You need a better watch."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -435,6 +620,19 @@
     "wrongMeanings": [
       "Every father likes his son.",
       "Sons should listen to their fathers."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      },
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "family"
     ]
   }
 ]

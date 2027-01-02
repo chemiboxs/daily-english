@@ -10,6 +10,16 @@
       "How many people applied?",
       "He is applying for a summer job.",
       "Apply before Friday, or it will be too late."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work",
+      "study"
     ]
   },
   {
@@ -23,6 +33,19 @@
       "She wore a blue suit to the interview.",
       "I read an interview with my favorite singer.",
       "The interview went really well!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -36,6 +59,16 @@
       "They offered me a higher salary.",
       "I like the job, but the salary is low.",
       "We get our salary at the end of the month."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work",
+      "money"
     ]
   },
   {
@@ -49,6 +82,16 @@
       "Don't miss the deadline!",
       "Can you give me a new deadline?",
       "The deadline is too soon."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work",
+      "time"
     ]
   },
   {
@@ -62,6 +105,15 @@
       "New employees get a free lunch.",
       "The store is looking for two employees.",
       "He was the first employee here."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -75,6 +127,15 @@
       "The hospital is the biggest employer in our town.",
       "She asked her employer for a day off.",
       "His last employer said nice things about him."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -88,6 +149,15 @@
       "Soccer was his whole career.",
       "It was the best game of her career.",
       "You can change your career at any age."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -101,6 +171,15 @@
       "This door is for staff only.",
       "The staff wear green shirts.",
       "We need more staff in summer."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -114,6 +193,15 @@
       "Being a parent is a full-time job!",
       "They are looking for a full-time cook.",
       "After school she wants to work full-time."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -127,6 +215,15 @@
       "We need a part-time driver.",
       "My grandma still works part-time.",
       "Is the job full-time or part-time?"
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -140,6 +237,15 @@
       "His contract ends in May.",
       "We don't have a contract yet.",
       "The player got a new contract."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -153,6 +259,15 @@
       "The café is hiring people for the summer.",
       "Why should we hire you?",
       "He hired his best friend."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -166,6 +281,15 @@
       "A promotion means more money and more work.",
       "I asked my boss for a promotion.",
       "After her promotion she got her own office."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -179,6 +303,16 @@
       "He showed me his swimming certificate.",
       "I lost my certificate.",
       "Everyone who finished got a certificate."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "study",
+      "work"
     ]
   },
   {
@@ -192,6 +326,15 @@
       "My brother graduates in June.",
       "I graduated from a small college.",
       "We cried when our son graduated."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -205,6 +348,15 @@
       "Our plan succeeded!",
       "He succeeded in fixing the old radio.",
       "You can't always succeed the first time."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -218,6 +370,19 @@
       "We gave a report about sharks.",
       "Did you report the accident?",
       "The weather report says it will snow."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -231,6 +396,16 @@
       "The presentation has ten pictures.",
       "Can you help me with my presentation?",
       "After the presentation we asked questions."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work",
+      "study"
     ]
   },
   {
@@ -244,6 +419,15 @@
       "I feel responsible for my little sister.",
       "He is old and responsible enough to stay home alone.",
       "Dogs need responsible owners."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -257,6 +441,16 @@
       "He doesn't like responsibility.",
       "Parents have a lot of responsibility.",
       "The garden is your responsibility now."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people",
+      "work"
     ]
   },
   {
@@ -270,6 +464,19 @@
       "She is good at organizing things.",
       "Our school organizes a race every spring.",
       "He organized his books by color."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -283,6 +490,16 @@
       "We are behind schedule.",
       "She has a busy schedule.",
       "Let me check my schedule."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time",
+      "work"
     ]
   },
   {
@@ -296,6 +513,15 @@
       "Can you take my shift on Sunday?",
       "We work in three shifts.",
       "The early shift ends at two."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -309,6 +535,15 @@
       "The game teaches children teamwork.",
       "That was great teamwork!",
       "You can't build a house without teamwork."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -322,6 +557,15 @@
       "Our department has six people.",
       "He is the head of the department.",
       "The fire department came quickly."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -335,6 +579,12 @@
       "Exercise increases your energy.",
       "The rain increased during the night.",
       "We increased the speed."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -348,6 +598,12 @@
       "The medicine reduces pain.",
       "A bike helps you reduce costs.",
       "The driver reduced his speed."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -361,6 +617,15 @@
       "That hotel is over our budget.",
       "A budget helps you save money.",
       "What is your budget for a new phone?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -374,6 +639,15 @@
       "She couldn't afford the ticket.",
       "They can't afford to eat out every week.",
       "One day I will be able to afford a boat."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -387,6 +661,15 @@
       "The loan is for five years.",
       "She got a loan from her parents.",
       "We bought the house with a loan."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -400,6 +683,16 @@
       "Our taxes pay for schools and roads.",
       "How much tax do you pay?",
       "He doesn't understand his tax form."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "money",
+      "society"
     ]
   },
   {
@@ -413,6 +706,19 @@
       "What grade are you in?",
       "He was worried about his grades.",
       "The teacher gave me a low grade."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -426,6 +732,16 @@
       "New research shows that naps are good for you.",
       "He is doing research for his book.",
       "Their research helps sick people."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "study",
+      "technology"
     ]
   },
   {
@@ -439,6 +755,20 @@
       "The volunteers cleaned the beach.",
       "He volunteered to cook dinner.",
       "Many volunteers helped after the storm."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society",
+      "work"
     ]
   },
   {
@@ -452,6 +782,15 @@
       "It's hard to be unemployed.",
       "My brother is unemployed at the moment.",
       "The center has free courses for unemployed people."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -465,6 +804,15 @@
       "After he retired, he learned to paint.",
       "The old player is retiring this summer.",
       "They retired and moved to the sea."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -478,6 +826,15 @@
       "The lecture was really interesting.",
       "We have two lectures on Monday.",
       "I missed the first lecture."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -494,6 +851,15 @@
       "She put her summer job on her resume.",
       "Can you look at my resume?",
       "His resume is really impressive."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -507,6 +873,15 @@
       "I don't want to work overtime again.",
       "He gets extra money for overtime.",
       "No overtime today. Let's go home!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -520,6 +895,17 @@
       "What did you do on your day off?",
       "I have two days off this week.",
       "On my day off I sleep until ten."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work",
+      "freetime"
     ]
   },
   {
@@ -533,6 +919,21 @@
       "How long is your commute?",
       "I hate my morning commute.",
       "He moved to have a shorter commute."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      },
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "work",
+      "travel"
     ]
   },
   {
@@ -546,6 +947,17 @@
       "His internship turned into a real job.",
       "I learned a lot during my internship.",
       "The internship lasts three months."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work",
+      "study"
     ]
   }
 ]

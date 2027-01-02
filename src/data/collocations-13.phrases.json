@@ -13,6 +13,11 @@
       "The plan was rejected on the grounds that it cost too much.",
       "I object on the grounds that nobody asked us.",
       "They closed the road on the grounds that it was unsafe."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
     ]
   },
   {
@@ -29,6 +34,11 @@
       "We saved time at the expense of quality.",
       "She helps everyone at the expense of her own work.",
       "They cut costs at the expense of safety."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
     ]
   },
   {
@@ -42,6 +52,11 @@
       "For the sake of clarity, I'll say it again.",
       "She gave up the job for the sake of her family.",
       "We moved to the coast for the sake of my son's health."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
     ]
   },
   {
@@ -55,6 +70,14 @@
       "He explained the rules for the benefit of the new players.",
       "The land is used for the benefit of the whole village.",
       "I'll translate for the benefit of our guests."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      },
+      {
+        "level": "C1"
+      }
     ]
   },
   {
@@ -71,6 +94,11 @@
       "He escaped by means of a rope.",
       "The data was collected by means of a survey.",
       "The temperature is controlled by means of a small dial."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
     ]
   },
   {
@@ -84,6 +112,11 @@
       "In the absence of any other ideas, we voted for mine.",
       "She ran the company in the absence of her boss.",
       "In the absence of a map, we asked for directions."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
     ]
   },
   {
@@ -100,6 +133,11 @@
       "You'll get your money back in the event of a cancellation.",
       "In the event of a power outage, don't open the fridge.",
       "In the event of an emergency, put on a life jacket."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
     ]
   },
   {
@@ -113,6 +151,11 @@
       "The plan went ahead in the face of strong opposition.",
       "We must stand together in the face of this threat.",
       "She kept smiling in the face of bad news."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
     ]
   },
   {
@@ -130,6 +173,11 @@
       "Prices rose in the wake of the crisis.",
       "In the wake of his speech, many people wrote to him.",
       "New jobs appeared in the wake of the reform."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
     ]
   },
   {
@@ -147,6 +195,11 @@
       "The country was in the midst of a crisis.",
       "We're in the midst of planning a wedding.",
       "They met in the midst of a snowstorm."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
     ]
   },
   {
@@ -167,6 +220,11 @@
       "The rules were reviewed in light of the accident.",
       "In light of what you've told me, I agree.",
       "The budget must be changed in light of these numbers."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
     ]
   },
   {
@@ -183,6 +241,11 @@
       "The plan changed several times in the course of the year.",
       "He visited six cities in the course of a week.",
       "They found the letter in the course of the repairs."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
     ]
   },
   {
@@ -196,6 +259,11 @@
       "The box was opened in the presence of two witnesses.",
       "She never complains in the presence of guests.",
       "Nobody argues in the presence of the director."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
     ]
   },
   {
@@ -212,6 +280,11 @@
       "Pay should rise in line with prices.",
       "That idea isn't in line with our goals.",
       "The decision is in line with company policy."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
     ]
   },
   {
@@ -228,6 +301,14 @@
       "The money was divided in accordance with the agreement.",
       "Use the machine in accordance with the instructions.",
       "In accordance with tradition, the youngest speaks first."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -246,6 +327,11 @@
       "Use the map in conjunction with the guide.",
       "The city worked in conjunction with local schools.",
       "The app is used in conjunction with a smartwatch."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
     ]
   },
   {
@@ -265,6 +351,11 @@
       "She asked a question with regard to payment.",
       "With regard to your second point, I disagree.",
       "The law is unclear with regard to online sales."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
     ]
   },
   {
@@ -278,6 +369,11 @@
       "I noticed some doubt on the part of my boss.",
       "It was a brave decision on the part of the mayor.",
       "Any delay on the part of the client costs money."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
     ]
   },
   {
@@ -291,6 +387,11 @@
       "Two people were arrested in connection with the fire.",
       "I need some details in connection with your trip.",
       "He was mentioned in connection with a big deal."
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
     ]
   }
 ]

@@ -10,6 +10,19 @@
       "He cares for his sick mother.",
       "The cat needs special care.",
       "I care about you a lot."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -23,6 +36,12 @@
       "None of these keys fit the door.",
       "I looked for mistakes and found none.",
       "None of us knew the answer."
+    ],
+    "senses": [
+      {
+        "pos": "pronoun",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -40,6 +59,15 @@
       "There are no stupid questions.",
       "We had a stupid argument about the dishes.",
       "It was stupid of me to forget my passport."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -57,6 +85,12 @@
       "The house was completely empty.",
       "You're completely right.",
       "She changed her hair completely."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -70,6 +104,19 @@
       "I was wondering if you could help me.",
       "It's a wonder nobody got hurt.",
       "I wonder what she's thinking about."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -83,6 +130,19 @@
       "Our team is ahead by two points.",
       "You need to plan ahead.",
       "Go on ahead. I'll catch up with you."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "B1"
+      },
+      {
+        "pos": "adverb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -96,6 +156,12 @@
       "There's absolutely nothing to do here.",
       "\"Can I count on you?\" \"Absolutely!\"",
       "It's absolutely freezing outside."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -109,6 +175,15 @@
       "My hair is a mess today.",
       "Clean up your mess before you go.",
       "The kitchen was a complete mess after the party."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -122,6 +197,12 @@
       "She was totally surprised.",
       "It's totally normal to be nervous.",
       "The trip was totally worth it."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -135,6 +216,19 @@
       "We can't stay here forever.",
       "They promised to be friends forever.",
       "This battery seems to last forever."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "B1"
+      },
+      {
+        "pos": "adverb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -148,6 +242,15 @@
       "The photo proves that he was there.",
       "Nobody could prove who did it.",
       "He proved everyone wrong."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -161,6 +264,15 @@
       "Reading gives me a lot of pleasure.",
       "It's always a pleasure to see you.",
       "She smiled with pleasure."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -174,6 +286,15 @@
       "Their marriage lasted fifty years.",
       "She kept her last name after marriage.",
       "What's the secret of a good marriage?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -187,6 +308,12 @@
       "I'm seriously thinking about moving.",
       "Nobody was seriously hurt.",
       "Seriously, you should see a doctor."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -200,6 +327,20 @@
       "They tricked him into paying twice.",
       "The trick is to add a little salt.",
       "I believed her, but she tricked me."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -213,6 +354,12 @@
       "Drink plenty of water.",
       "There are plenty of seats in the back.",
       "Ten minutes is plenty."
+    ],
+    "senses": [
+      {
+        "pos": "pronoun",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -229,6 +376,12 @@
       "This is obviously a mistake.",
       "They obviously didn't read the instructions.",
       "Obviously, we need more money."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -242,6 +395,19 @@
       "He still owes money to the bank.",
       "I owe you a coffee.",
       "We owe our success to the whole team."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   }
 ]

@@ -13,6 +13,16 @@
       "Finishing the race is an achievement.",
       "We celebrated the team's achievement.",
       "For a beginner, it's a real achievement."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work",
+      "study"
     ]
   },
   {
@@ -26,6 +36,20 @@
       "The agreement ends in May.",
       "They broke the agreement.",
       "She nodded in agreement."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "opinions",
+      "work"
     ]
   },
   {
@@ -42,6 +66,16 @@
       "You need more confidence.",
       "I spoke with confidence.",
       "The course gave me confidence in my English."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people",
+      "feelings"
     ]
   },
   {
@@ -55,6 +89,15 @@
       "Music can express any emotion.",
       "It's OK to talk about your emotions.",
       "I felt so many emotions at once."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -68,6 +111,15 @@
       "My parents paid for my education.",
       "Good education starts early.",
       "You can continue your education online."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -81,6 +133,15 @@
       "You need only five ingredients.",
       "One ingredient is missing.",
       "Fresh ingredients make a big difference."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -97,6 +158,12 @@
       "He gave us clear instructions.",
       "I lost the instructions for the washing machine.",
       "Listen carefully to the instructions."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -110,6 +177,16 @@
       "We should limit screen time.",
       "You can take as many as you like, there's no limit.",
       "Limit your answer to a hundred words."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -123,6 +200,15 @@
       "Flowers are perfect for any occasion.",
       "This dress is for a special occasion.",
       "She bought a cake for the occasion."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -136,6 +222,19 @@
       "This tool has only one purpose.",
       "They used the money for a different purpose.",
       "Everybody needs a purpose in life."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -149,6 +248,15 @@
       "Each region has its own traditions.",
       "It's the hottest region in the country.",
       "They come from the same region."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -162,6 +270,15 @@
       "Do you talk about religion with friends?",
       "Every religion has its own holidays.",
       "Religion and politics are difficult topics."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -175,6 +292,16 @@
       "The trip was a nice break from routine.",
       "What's your evening routine?",
       "Our routine changed after the baby was born."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "home",
+      "time"
     ]
   },
   {
@@ -188,6 +315,15 @@
       "Is this your signature?",
       "We collected a thousand signatures.",
       "The letter came without a signature."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -201,6 +337,15 @@
       "My only talent is sleeping anywhere.",
       "The school looks for young talent.",
       "Don't waste your talent."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -214,6 +359,15 @@
       "The region has a lot of heavy industry.",
       "He left the music industry.",
       "It's the most important industry in the country."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -227,6 +381,12 @@
       "People come here for various reasons.",
       "There are various ways to do it.",
       "She has lived in various countries."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -240,6 +400,12 @@
       "He's late again. That's typical!",
       "It's a typical mistake.",
       "They live in a typical small town."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -253,6 +419,15 @@
       "She got an urgent message from work.",
       "He left because of something urgent.",
       "We have an urgent problem."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -266,6 +441,15 @@
       "Your time is valuable.",
       "The ring is old but not valuable.",
       "It was a valuable experience."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -279,6 +463,12 @@
       "The street looked familiar.",
       "Does this name sound familiar?",
       "I woke up to a familiar smell."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -292,6 +482,19 @@
       "The lake looks so peaceful.",
       "I need a peaceful place to read.",
       "The baby looks peaceful when she sleeps."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      },
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -305,6 +508,12 @@
       "The news was completely unexpected.",
       "We had some unexpected problems.",
       "An unexpected call changed everything."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -318,6 +527,12 @@
       "It's unlikely that he'll come.",
       "She's unlikely to change her mind.",
       "A delay is very unlikely."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -331,6 +546,12 @@
       "The film is worth watching.",
       "Was it worth the money?",
       "It's worth a try."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -344,6 +565,15 @@
       "It was a ridiculous idea.",
       "This is ridiculous! We've been waiting for two hours!",
       "He told us a ridiculous story."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -357,6 +587,15 @@
       "Kids can be cruel sometimes.",
       "It's cruel to leave a dog in a hot car.",
       "Life can be cruel."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -370,6 +609,12 @@
       "I'd like just a tiny piece of cake.",
       "We stayed in a tiny village.",
       "The writing was tiny."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
     ]
   }
 ]

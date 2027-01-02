@@ -10,6 +10,12 @@
       "The law brought about a big improvement.",
       "One phone call brought about the end of it.",
       "Small steps can bring about big results."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -23,6 +29,14 @@
       "That accounts for the strange smell.",
       "Women account for most of our readers.",
       "Bad weather accounts for some of it."
+    ],
+    "senses": [
+      {
+        "level": "B2"
+      },
+      {
+        "level": "B2"
+      }
     ]
   },
   {
@@ -36,6 +50,12 @@
       "Most fights stem from small things.",
       "The mistake stems from an old rule.",
       "Where does your interest in birds stem from?"
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -49,6 +69,17 @@
       "I won't take up much of your time.",
       "He wants to take up the guitar.",
       "Work takes up my whole day."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      },
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -62,6 +93,16 @@
       "Let's set aside our differences.",
       "I've set aside Sunday for the family.",
       "Set the dough aside for an hour."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "money",
+      "time"
     ]
   },
   {
@@ -75,6 +116,14 @@
       "Please pass this on to your parents.",
       "He passed on some good advice.",
       "Don't pass on rumors."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -88,6 +137,12 @@
       "I handed over my phone at the door.",
       "They refused to hand over the documents.",
       "Please hand it over now."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -101,6 +156,16 @@
       "He couldn't get the idea across.",
       "Pictures help to get ideas across.",
       "I hope I got it across."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking",
+      "opinions"
     ]
   },
   {
@@ -114,6 +179,15 @@
       "She finally got around to cleaning the garage.",
       "We haven't gotten around to painting the fence.",
       "I hope to get around to it this weekend."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -127,6 +201,15 @@
       "He goes along with everything they say.",
       "They went along with our idea.",
       "Just go along with it for now."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -140,6 +223,12 @@
       "I spent Sunday catching up on work.",
       "He has to catch up on two weeks of school.",
       "We caught up on old times."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -153,6 +242,14 @@
       "Somebody has to fill Tom in.",
       "Let me fill you in on the news.",
       "He filled me in after the meeting."
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -166,6 +263,19 @@
       "She stepped up and took the lead.",
       "It's time to step up.",
       "The police have stepped up security."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      },
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -179,6 +289,16 @@
       "It took him a year to bounce back.",
       "Sales bounced back in spring.",
       "You always bounce back!"
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings",
+      "health"
     ]
   },
   {
@@ -192,6 +312,15 @@
       "Old friends sometimes drift apart.",
       "The sisters drifted apart over the years.",
       "We drifted apart when she moved."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -205,6 +334,15 @@
       "I hope it doesn't drag on.",
       "The film drags on a bit in the middle.",
       "The case dragged on for years."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -218,6 +356,12 @@
       "The fire is dying down.",
       "The rumors will die down.",
       "When the storm died down, we went out."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -231,6 +375,19 @@
       "The flu broke out at our school.",
       "Panic broke out in the hall.",
       "The monkey broke out of its cage."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      },
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -244,6 +401,16 @@
       "The party was winding down.",
       "She needs an hour to wind down.",
       "Music helps me wind down."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "freetime",
+      "feelings"
     ]
   },
   {
@@ -260,6 +427,15 @@
       "We need to weigh up the costs.",
       "He weighed it up and said no.",
       "Weigh up both offers before you decide."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -273,6 +449,12 @@
       "Give us a week to iron things out.",
       "The app is new, and we're ironing out the bugs.",
       "Let's iron out the last details."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -286,6 +468,16 @@
       "He built up a big collection of records.",
       "Traffic is building up on the highway.",
       "We built up the business slowly."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      },
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -299,6 +491,12 @@
       "When I look back on it, I was lucky.",
       "He doesn't like to look back on his childhood.",
       "We looked back on a great year."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -312,6 +510,15 @@
       "The company played down the news.",
       "They played down their part in it.",
       "He always plays down his injuries."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -325,6 +532,20 @@
       "Shut down the computer before you leave.",
       "The whole city shut down because of the snow.",
       "The website shut down last month."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      },
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work",
+      "technology"
     ]
   }
 ]

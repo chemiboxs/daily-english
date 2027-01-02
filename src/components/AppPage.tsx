@@ -15,11 +15,14 @@ import { LevelQuestion } from './LevelQuestion';
 import { MixScreen } from './MixScreen';
 import { PracticePage } from './PracticePage';
 import { ReviewScreen } from './ReviewScreen';
+import { SearchScreen } from './SearchScreen';
 import { SectionScreen } from './SectionScreen';
+import { TopicWords } from './TopicWords';
 import { TrickyKeysApp } from './TrickyKeysApp';
 import { TypingApp } from './TypingApp';
 import { NoKeyboard, TypingScreen } from './TypingScreen';
 import { WeeklySummary } from './WeeklySummary';
+import { WordTypesApp } from './WordTypesApp';
 
 /** The screen for the page in the address. */
 export const AppPage: React.FC<{ app: AppState }> = ({ app }) => {
@@ -27,7 +30,7 @@ export const AppPage: React.FC<{ app: AppState }> = ({ app }) => {
     dictionary, next, nextLabel, metIds, practice, review, mix, settings, exercise, setExercise, exerciseProgress, typing,
     level, chosenLevel, shownLevel, setLevel, lastList, firstList, page, isReviewing, isMixing, isTyping, section, topic,
     topicId, foundId, found, resets, isCounted, practiceBack, openPage, goUp, goHome, leaveReview, practiceChosen, followLevel,
-    openNext, openSection, openList, openTopic, openTypingText, openTypingKeys,
+    openNext, openSection, openList, openFound, openTopic, wordTopic, openWordTopic, savedSearch, openTypingText, openTypingKeys,
   } = app;
 
   return isMixing ? (
@@ -78,6 +81,32 @@ export const AppPage: React.FC<{ app: AppState }> = ({ app }) => {
       }}
       onClose={() => goUp('grammar')}
     />
+  ) : page === 'word-types' ? (
+    <WordTypesApp key={resets} onClose={() => goUp('grammar')} />
+  ) : page === 'topic-words' && wordTopic ? (
+    <TopicWords
+      key={`${wordTopic.id} ${resets}`}
+      id={wordTopic.id}
+      level={shownLevel}
+      chosenLevel={level}
+      onLevel={setLevel}
+      onOpenList={openFound}
+      onPractice={practiceChosen}
+      onChange={practice.refresh}
+    />
+  ) : page === 'topics' ? (
+    <SearchScreen
+      key={resets}
+      saved={savedSearch}
+      level={shownLevel}
+      chosenLevel={level}
+      onLevel={setLevel}
+      current={wordTopic?.id}
+      onChange={practice.refresh}
+      onOpenList={openFound}
+      onOpenTopic={openTopic}
+      onOpenWordTopic={openWordTopic}
+    />
   ) : isTyping && !hasKeyboard() ? (
     <NoKeyboard />
   ) : page === 'typing-keys' ? (
@@ -105,6 +134,7 @@ export const AppPage: React.FC<{ app: AppState }> = ({ app }) => {
         dropFinishedMixed();
         openPage('grammar-mixed');
       }}
+      onOpenWordTypes={() => openPage('word-types')}
     />
   ) : page === 'typing' ? (
     <TypingScreen currentId={typing.id ?? undefined} onOpen={openTypingText} onPracticeKeys={openTypingKeys} />

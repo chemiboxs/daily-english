@@ -19,6 +19,12 @@
       "For her, math is a piece of cake.",
       "It looks hard, but it's a piece of cake.",
       "Swimming? Piece of cake!"
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -37,6 +43,15 @@
       "Her funny hat broke the ice.",
       "A smile is a good way to break the ice.",
       "Let's play something to break the ice."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -55,6 +70,16 @@
       "My friends told me to break a leg before the show.",
       "Break a leg! You'll be great.",
       "Actors don't say \"good luck,\" they say \"break a leg.\""
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "culture",
+      "talking"
     ]
   },
   {
@@ -73,6 +98,15 @@
       "He looks a little under the weather.",
       "I felt under the weather after the trip.",
       "You sound under the weather. Go to bed!"
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -94,6 +128,15 @@
       "She always sleeps like a log.",
       "The baby can sleep like a log anywhere.",
       "You'll sleep like a log after all that swimming."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -116,6 +159,12 @@
       "Give Grandpa a hand in the garden.",
       "Do you want me to give you a hand?",
       "They always give us a hand."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -138,6 +187,15 @@
       "When Grandpa tells stories, the kids are all ears.",
       "You have an idea? I'm all ears.",
       "She was all ears when I said \"ice cream.\""
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -160,6 +218,12 @@
       "I'm keeping an eye on you!",
       "She kept an eye on the clock.",
       "Who's going to keep an eye on the dog?"
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -182,6 +246,12 @@
       "We're all crossing our fingers for you.",
       "The test is tomorrow, so cross your fingers.",
       "Cross your fingers that it doesn't rain."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -200,6 +270,15 @@
       "Grandpa loves to pull our legs.",
       "He said he met a pirate, but he was pulling my leg.",
       "Don't believe him, he's pulling your leg."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -222,6 +301,15 @@
       "Hold your horses, I'm coming!",
       "Hold your horses. Let me finish.",
       "\"Let's go!\" \"Hold your horses, where are your shoes?\""
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -240,6 +328,12 @@
       "My brother will share his candy when pigs fly.",
       "Dad will dance when pigs fly.",
       "\"Do you think he'll be on time?\" \"When pigs fly!\""
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -261,6 +355,15 @@
       "He can't keep a secret, he'll spill the beans.",
       "I promise I won't spill the beans.",
       "My sister spilled the beans about my gift."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -282,6 +385,15 @@
       "I see my cousins once in a blue moon.",
       "Once in a blue moon, Dad lets us stay up.",
       "She gets angry once in a blue moon."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -303,6 +415,15 @@
       "Pizza at the airport costs an arm and a leg.",
       "Does it cost an arm and a leg?",
       "A good bike doesn't have to cost an arm and a leg."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -325,6 +446,12 @@
       "Out of the blue, he asked me to dance.",
       "She left out of the blue.",
       "An old friend wrote to me out of the blue."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -346,6 +473,15 @@
       "I know this word, it's on the tip of my tongue.",
       "What's that song called? It's on the tip of my tongue.",
       "It was on the tip of my tongue, but I forgot it."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -368,6 +504,12 @@
       "I gave it a shot, and it worked!",
       "Let me give it a shot.",
       "It looks hard, but let's give it a shot."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
     ]
   },
   {
@@ -386,6 +528,15 @@
       "It's easy to lose track of time here.",
       "Don't lose track of time, dinner is at six.",
       "She loses track of time when she reads."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -404,6 +555,15 @@
       "They called it a day and went home.",
       "Can we call it a day? My hands hurt.",
       "One more page, and then we'll call it a day."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -426,6 +586,16 @@
       "The early bird catches the worm.",
       "Grandpa is an early bird and wakes everyone up.",
       "Are you an early bird or a night owl?"
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "people",
+      "time"
     ]
   },
   {
@@ -447,6 +617,16 @@
       "She's a night owl and reads until two.",
       "Every night owl hates Monday mornings.",
       "Dad was a night owl when he was young."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "people",
+      "time"
     ]
   },
   {
@@ -468,6 +648,15 @@
       "I was a couch potato all weekend.",
       "Our cat is a couch potato.",
       "You'll turn into a couch potato if you don't go outside."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -486,6 +675,16 @@
       "She has a sweet tooth, so I baked her a cake.",
       "If you have a sweet tooth, you'll love this place.",
       "He always had a sweet tooth."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "food",
+      "people"
     ]
   },
   {
@@ -504,6 +703,15 @@
       "It's normal to have butterflies in your stomach.",
       "He had butterflies in his stomach when he saw her.",
       "I always have butterflies in my stomach on a plane."
+    ],
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   }
 ]

@@ -10,6 +10,15 @@
       "Good luck, and I wish you every success!",
       "Our cake wasn't a success. We forgot the sugar.",
       "The show was a success, so they did it again."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -23,6 +32,15 @@
       "They run a successful little café.",
       "What makes a team successful?",
       "The operation was successful, and our dog is fine."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -39,6 +57,19 @@
       "Are you the manager here?",
       "My aunt is the manager of a hotel.",
       "The manager said sorry for the mistake."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -55,6 +86,19 @@
       "A film company used our street!",
       "The company sent us a new one for free.",
       "My aunt started a small cleaning company."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -68,6 +112,15 @@
       "The meeting was long and boring.",
       "Can we talk after the meeting?",
       "Dad is in a meeting right now."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -81,6 +134,15 @@
       "It's a small family business.",
       "She is in London on business.",
       "They sell bikes, and business is growing."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -94,6 +156,15 @@
       "The factory closed last year.",
       "Three hundred people work in this factory.",
       "We visited a toy factory."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -107,6 +178,20 @@
       "The training was hard but useful.",
       "She missed training because she was sick.",
       "We get free training at work."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "work",
+      "study"
     ]
   },
   {
@@ -120,6 +205,16 @@
       "You've earned a rest!",
       "My sister earns money by babysitting.",
       "You earn a point for every right answer."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "money",
+      "work"
     ]
   },
   {
@@ -133,6 +228,15 @@
       "I need to get some cash from the machine.",
       "There is no cash in my wallet.",
       "Cash or card?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -146,6 +250,15 @@
       "He looks so different in uniform.",
       "I got paint on my new uniform.",
       "Our uniform is blue and gray."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -159,6 +272,19 @@
       "It's thirty degrees outside!",
       "He got his degree in Paris.",
       "The water is only ten degrees."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -172,6 +298,23 @@
       "We pass the park on the way to school.",
       "We passed a beautiful village on the way home.",
       "Time passes so quickly in the holidays."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -185,6 +328,19 @@
       "Don't worry if you fail the first time.",
       "Our plan failed because of the rain.",
       "She never fails to make me laugh."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -198,6 +354,20 @@
       "It's spelled with two Ts.",
       "Please spell your last name.",
       "My name is hard to spell."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "study",
+      "talking"
     ]
   },
   {
@@ -211,6 +381,16 @@
       "It was the biggest ship in history.",
       "We have history on Mondays.",
       "I can't find that page in my history."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "study",
+      "culture"
     ]
   },
   {
@@ -224,6 +404,19 @@
       "She is good with technology.",
       "We use a lot of technology at school.",
       "This technology saves energy."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -240,6 +433,19 @@
       "I'm nervous about the dance competition.",
       "It isn't a competition!",
       "We won a trip in a competition."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -253,6 +459,20 @@
       "That was the best goal of the day.",
       "Her goal is to become a pilot.",
       "We need one more goal to win."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "opinions",
+      "freetime"
     ]
   },
   {
@@ -266,6 +486,15 @@
       "That's a point for our team.",
       "She scored the last point.",
       "Every right answer gives you a point."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -279,6 +508,12 @@
       "We're in the final round.",
       "I cried in the final part of the movie.",
       "The answer is no, and that's final!"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -292,6 +527,16 @@
       "I copied the recipe from Grandma's old book.",
       "He got caught copying in the test.",
       "Can I copy your notes?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "technology",
+      "study"
     ]
   },
   {
@@ -305,6 +550,12 @@
       "My brother never shares his snacks.",
       "Can you share the photos with me?",
       "Thanks for sharing your umbrella with me."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -321,6 +572,12 @@
       "We received a strange package this morning.",
       "He received a medal for saving the boy.",
       "You'll receive an email with your ticket."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -334,6 +591,12 @@
       "Include a photo with your email.",
       "The ticket includes a drink.",
       "My hobbies include cooking and chess."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   }
 ]

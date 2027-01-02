@@ -10,6 +10,16 @@
       "You look like your mother.",
       "My cat sleeps like a baby.",
       "We like to play in the park."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      },
+      {
+        "pos": "preposition",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -27,6 +37,12 @@
       "Okay, I'll call you later.",
       "The food was okay, but not great.",
       "Don't worry. Everything is okay."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -40,6 +56,16 @@
       "Sure, you can sit here.",
       "She's sure that her answer is right.",
       "Sure, I can help you."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      },
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -53,6 +79,12 @@
       "Put the keys back in their place.",
       "Paris is a beautiful place.",
       "What is your favorite place in the city?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -66,6 +98,16 @@
       "Who was at the party?",
       "I need a dress for the party.",
       "It was a great party!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "freetime",
+      "family"
     ]
   },
   {
@@ -79,6 +121,15 @@
       "One moment. I'm looking for my glasses.",
       "She was quiet for a moment.",
       "It was the best moment of the day."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -92,6 +143,19 @@
       "The class starts at nine.",
       "She's the tallest girl in the class.",
       "Don't be late for class!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      },
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -105,6 +169,12 @@
       "Thank you for the wonderful present!",
       "That's wonderful news!",
       "Your mother is a wonderful cook."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -118,6 +188,23 @@
       "Welcome to Rome!",
       "\"Thank you!\" \"You're welcome!\"",
       "The sign on the door says \"Welcome\"."
+    ],
+    "senses": [
+      {
+        "pos": "interjection",
+        "level": "A1"
+      },
+      {
+        "pos": "adjective",
+        "level": "A2"
+      },
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -131,6 +218,15 @@
       "He left without saying goodbye.",
       "I don't like to say goodbye.",
       "Goodbye, and thank you for everything!"
+    ],
+    "senses": [
+      {
+        "pos": "interjection",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -144,6 +240,12 @@
       "I don't know the difference between these two words.",
       "There's no difference. They're the same.",
       "The age difference is only two years."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -157,6 +259,12 @@
       "I'm terrible at math.",
       "That's a terrible idea!",
       "He has a terrible headache."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -170,6 +278,16 @@
       "Who is your partner for this game?",
       "He came to the party with his partner.",
       "My dance partner is very good."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "work",
+      "family"
     ]
   },
   {
@@ -183,6 +301,15 @@
       "This book was five dollars.",
       "How much is a dollar in euros?",
       "I found a dollar in my pocket."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -196,6 +323,12 @@
       "The teacher says a word, and we show the action.",
       "Her quick action saved the cat.",
       "The firefighters are ready for action."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -209,6 +342,20 @@
       "This museum is full of art.",
       "My favorite subject is art.",
       "Cooking is an art."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      },
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "culture",
+      "study"
     ]
   },
   {
@@ -222,6 +369,12 @@
       "What type of phone do you have?",
       "This type of bread is very soft.",
       "This is a new type of phone."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -235,6 +388,15 @@
       "Don't read it. It's personal!",
       "Write your personal information here.",
       "She left her job for personal reasons."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -248,6 +410,12 @@
       "Oh, I see.",
       "Oh, hi! I didn't see you there.",
       "Oh, I'm so sorry!"
+    ],
+    "senses": [
+      {
+        "pos": "interjection",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -264,6 +432,16 @@
       "This letter is for Mr. Smith.",
       "Mr. Brown lives next door.",
       "Is Mr. Wilson in his office?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "talking",
+      "people"
     ]
   },
   {
@@ -280,6 +458,16 @@
       "Mrs. Smith works in the library.",
       "Our neighbor, Mrs. Wilson, is very kind.",
       "Is Mrs. Brown at home?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "talking",
+      "people"
     ]
   },
   {
@@ -296,6 +484,16 @@
       "I don't watch TV very often.",
       "She fell asleep in front of the TV.",
       "I saw him on TV last night."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "culture",
+      "technology"
     ]
   }
 ]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "8042",
+    "ukrainian": "радше б, волів би",
+    "english": "would rather",
+    "phrases": [
+      "I would rather stay home tonight.",
+      "She would rather walk than drive.",
+      "We would rather wait for you.",
+      "I would rather not talk about it.",
+      "They would rather live near the sea.",
+      "He would rather have tea."
+    ],
+    "tone": "neutral",
+    "plain": "would prefer to",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
+    ]
+  },
+  {
+    "id": "8043",
+    "ukrainian": "от-от (щось зробити), саме збиратися",
+    "english": "be about to",
+    "phrases": [
+      "The movie is about to start.",
+      "I was about to call you.",
+      "We are about to have dinner.",
+      "Hurry up, the train is about to leave!",
+      "She was about to say something.",
+      "I am about to go to bed."
+    ],
+    "tone": "neutral",
+    "plain": "be going to, very soon",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ]
+  },
+  {
+    "id": "8044",
+    "ukrainian": "мати щось зробити (за планом чи правилом)",
+    "english": "be supposed to",
+    "phrases": [
+      "We are supposed to meet at six.",
+      "You are not supposed to park here.",
+      "It is supposed to rain tomorrow.",
+      "I was supposed to call my mom.",
+      "What am I supposed to do now?",
+      "They were supposed to be here an hour ago."
+    ],
+    "tone": "neutral",
+    "plain": "should",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ]
+  },
+  {
+    "id": "8045",
+    "ukrainian": "який міцно спить",
+    "english": "fast asleep",
+    "phrases": [
+      "The baby is fast asleep.",
+      "By ten, everyone was fast asleep.",
+      "He was fast asleep on the sofa.",
+      "I found the dog fast asleep in my bed.",
+      "The kids are fast asleep in the car.",
+      "She was fast asleep when I came home."
+    ],
+    "tone": "neutral",
+    "plain": "sleeping deeply",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
+    ]
+  },
+  {
+    "id": "8046",
+    "ukrainian": "зовсім не сонний",
+    "english": "wide awake",
+    "phrases": [
+      "It's midnight, and I'm wide awake.",
+      "The kids were wide awake at five.",
+      "After the coffee, I was wide awake.",
+      "She lay there, wide awake.",
+      "Why are you still wide awake?",
+      "The loud noise left us wide awake."
+    ],
+    "tone": "neutral",
+    "plain": "not sleepy at all",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
+    ]
+  },
+  {
+    "id": "8047",
+    "ukrainian": "терпіти не могти",
+    "english": "can't stand",
+    "phrases": [
+      "I can't stand this noise.",
+      "She can't stand cold weather.",
+      "We can't stand waiting in line.",
+      "My brother can't stand onions.",
+      "I can't stand it when people are late.",
+      "They can't stand each other."
+    ],
+    "tone": "neutral",
+    "plain": "really don't like",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
+    ]
+  },
+  {
+    "id": "8048",
+    "ukrainian": "більше не (перед дієсловом)",
+    "english": "no longer",
+    "phrases": [
+      "He no longer works here.",
+      "The store is no longer open.",
+      "I no longer eat meat.",
+      "We no longer live in London.",
+      "This phone no longer works.",
+      "She is no longer angry."
+    ],
+    "tone": "neutral",
+    "plain": "not anymore",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ]
+  },
+  {
+    "id": "8049",
+    "ukrainian": "мати схильність (щось робити)",
+    "english": "tend to",
+    "phrases": [
+      "I tend to wake up early.",
+      "Kids tend to learn fast.",
+      "He tends to forget names.",
+      "Prices tend to go up in summer.",
+      "We tend to eat out on Fridays.",
+      "She tends to worry too much."
+    ],
+    "tone": "neutral",
+    "plain": "usually",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ]
+  }
+]

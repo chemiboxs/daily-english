@@ -10,6 +10,19 @@
       "My appointment is with Dr. Brown.",
       "Can I change my appointment?",
       "The appointment only took ten minutes."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -23,6 +36,15 @@
       "Take this prescription to the pharmacy.",
       "Can I get it without a prescription?",
       "The prescription is for ten days."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -36,6 +58,15 @@
       "She has all the symptoms of a cold.",
       "Tell the doctor about every symptom.",
       "The symptoms went away after a week."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -49,6 +80,15 @@
       "The pill helped my headache.",
       "The dog doesn't want to eat his pill.",
       "How many pills are left?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -62,6 +102,15 @@
       "After the treatment she felt better.",
       "Is the treatment painful?",
       "The treatment is free for children."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -75,6 +124,15 @@
       "The operation took three hours.",
       "I was scared before the operation.",
       "After the operation he stayed in bed."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -88,6 +146,19 @@
       "The emergency exit is over there.",
       "What number do you call in an emergency?",
       "We keep some water for emergencies."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -101,6 +172,15 @@
       "We heard an ambulance.",
       "Cars must stop for an ambulance.",
       "She drives an ambulance."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -114,6 +194,15 @@
       "Luckily, there were no injuries.",
       "His injury took months to heal.",
       "A helmet protects you from head injuries."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -127,6 +216,15 @@
       "This medicine is for an infection.",
       "The infection is almost gone.",
       "He got an infection after the trip."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -140,6 +238,16 @@
       "He found out about his allergy last year.",
       "My allergy makes me sneeze.",
       "Tell the cook about your allergy."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -153,6 +261,15 @@
       "The flu makes you very tired.",
       "Half the class has the flu.",
       "Is it a cold or the flu?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -166,6 +283,19 @@
       "Why are you coughing?",
       "Her cough sounds terrible.",
       "The smoke made us cough."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -179,6 +309,15 @@
       "The cat sneezed and ran away.",
       "Cover your nose when you sneeze.",
       "He always sneezes in spring."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -195,6 +334,15 @@
       "She went home with a stomachache.",
       "Green apples can give you a stomachache.",
       "This tea helps with a stomachache."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -208,6 +356,15 @@
       "It's painful to walk.",
       "That was a painful lesson.",
       "The treatment is short but painful."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -221,6 +378,16 @@
       "After the operation he needed painkillers.",
       "One painkiller is enough.",
       "Keep the painkillers away from children."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -234,6 +401,15 @@
       "We need a clean bandage.",
       "The bandage is too tight.",
       "She took off the bandage."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -253,6 +429,16 @@
       "The pharmacy is next to the bank.",
       "She works at a pharmacy.",
       "Take this to the pharmacy."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health",
+      "city"
     ]
   },
   {
@@ -266,6 +452,20 @@
       "The cat needs a special diet.",
       "I'm not on a diet. Give me some cake!",
       "His diet is mostly pasta."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health",
+      "food"
     ]
   },
   {
@@ -279,6 +479,16 @@
       "Our insurance covers the hospital.",
       "Travel insurance is a good idea.",
       "The insurance costs fifty dollars a month."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health",
+      "money"
     ]
   },
   {
@@ -292,6 +502,15 @@
       "She breathed in the fresh air.",
       "It's hard to breathe up here.",
       "He was breathing fast after the race."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -305,6 +524,15 @@
       "It stopped bleeding after a minute.",
       "His knee bled, but he kept running.",
       "Small cuts don't bleed for long."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -318,6 +546,15 @@
       "He fell off his bike and got some bruises.",
       "The bruise doesn't hurt any more.",
       "She has a bruise under her eye."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -331,6 +568,15 @@
       "Honey is good for a sore throat.",
       "My back is still sore.",
       "Your eyes look red and sore."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -344,6 +590,15 @@
       "Is it still swollen?",
       "His face was swollen after the bee sting.",
       "Put some ice on your swollen knee."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -357,6 +612,15 @@
       "Are you dizzy? Drink some water.",
       "I get dizzy when I look down.",
       "He was dizzy after the operation."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -370,6 +634,15 @@
       "Don't be stressed. We have time.",
       "My mom is stressed at work.",
       "When I'm stressed, I eat chocolate."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -383,6 +656,15 @@
       "Can we get in with a wheelchair?",
       "The wheelchair is by the door.",
       "The museum has free wheelchairs."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -396,6 +678,16 @@
       "He came home exhausted and went to bed.",
       "The exhausted dog fell asleep.",
       "You must be exhausted!"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "feelings",
+      "health"
     ]
   },
   {
@@ -409,6 +701,16 @@
       "Do I need more vitamins?",
       "The doctor told me to take vitamins.",
       "This vitamin is good for your skin."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "health",
+      "food"
     ]
   },
   {
@@ -422,6 +724,15 @@
       "You use a lot of muscles when you swim.",
       "Warm up your muscles before you run.",
       "I pulled a muscle in my leg."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -435,6 +746,15 @@
       "Does the vaccine hurt?",
       "Scientists are working on a new vaccine.",
       "Our dog needs a vaccine."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -448,6 +768,15 @@
       "She has a heart disease.",
       "Dirty water can cause diseases.",
       "Is the disease dangerous?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -461,6 +790,15 @@
       "Don't share your cup, or you will share your germs!",
       "Hot water kills most germs.",
       "The kitchen sponge is full of germs."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -474,6 +812,16 @@
       "She gave him first aid.",
       "Everyone should take a first aid course.",
       "First aid can save a life."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -487,6 +835,16 @@
       "It's just a runny nose, nothing serious.",
       "She gets a runny nose every spring.",
       "Do you have a tissue? I've got a runny nose."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -500,6 +858,16 @@
       "She felt sick, but she didn't throw up.",
       "Boats make me throw up.",
       "The dog ate grass and threw up."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -513,6 +881,16 @@
       "When did the rash start?",
       "The rash is almost gone.",
       "She gets a rash when she eats strawberries."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -529,6 +907,16 @@
       "The checkup took ten minutes.",
       "The dog needs a checkup.",
       "Everything was fine at my checkup."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -542,6 +930,16 @@
       "A headache is a common side effect.",
       "The side effects went away in a day.",
       "Ask your doctor about side effects."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -555,6 +953,17 @@
       "We talked about mental health at school.",
       "Too much bad news hurts your mental health.",
       "Take care of your mental health."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health",
+      "feelings"
     ]
   },
   {
@@ -568,6 +977,21 @@
       "New parents often feel overwhelmed.",
       "I had so many emails that I felt overwhelmed.",
       "When I'm overwhelmed, I go for a walk."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1",
+        "estimated": true
+      },
+      {
+        "pos": "adjective",
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   }
 ]

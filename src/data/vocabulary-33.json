@@ -10,6 +10,16 @@
       "I'm terrible at negotiating.",
       "My kids negotiate about bedtime every night.",
       "The price is fixed. We don't negotiate."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "work",
+      "talking"
     ]
   },
   {
@@ -23,6 +33,16 @@
       "I need honest feedback.",
       "We got a lot of feedback from customers.",
       "She doesn't take feedback well."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "work",
+      "talking"
     ]
   },
   {
@@ -36,6 +56,17 @@
       "I need someone to brainstorm with.",
       "We always brainstorm before a new project.",
       "She likes to brainstorm on paper."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work",
+      "opinions"
     ]
   },
   {
@@ -49,6 +80,12 @@
       "It's too early to know the outcome.",
       "The outcome depends on you.",
       "There are two possible outcomes."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -62,6 +99,15 @@
       "Safety is the top priority.",
       "You need to get your priorities straight.",
       "That's not a priority right now."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -75,6 +121,16 @@
       "She asked for a smaller workload.",
       "The workload gets heavier in December.",
       "I can't handle this workload alone."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -88,6 +144,20 @@
       "Our strength is good service.",
       "He was surprised by his own strength.",
       "Know your strengths and use them."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people",
+      "work"
     ]
   },
   {
@@ -101,6 +171,16 @@
       "The plan has one weakness.",
       "I have a weakness for old cars.",
       "She turned her weakness into a strength."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "people",
+      "work"
     ]
   },
   {
@@ -114,6 +194,15 @@
       "Take some initiative!",
       "The initiative came from the students.",
       "Nobody took the initiative, so I did."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -127,6 +216,16 @@
       "There's no profit in it.",
       "Profits are down.",
       "He cares only about profit."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "money",
+      "work"
     ]
   },
   {
@@ -140,6 +239,16 @@
       "He paid off his mortgage at forty.",
       "The bank refused to give us a mortgage.",
       "Do you rent, or do you have a mortgage?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "money",
+      "home"
     ]
   },
   {
@@ -153,6 +262,15 @@
       "They got into debt because of the wedding.",
       "I hate being in debt.",
       "The company is deep in debt."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -166,6 +284,15 @@
       "Do you have any savings?",
       "His savings are almost gone.",
       "I keep my savings in the bank."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -179,6 +306,17 @@
       "The store is almost bankrupt.",
       "This wedding will leave me bankrupt!",
       "Many small companies went bankrupt that year."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "money",
+      "work"
     ]
   },
   {
@@ -192,6 +330,15 @@
       "I write down every expense.",
       "A car is a big expense.",
       "We didn't plan for this expense."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -205,6 +352,16 @@
       "Low interest rates make it easier to buy a home.",
       "The bank changed the interest rate.",
       "We're waiting for interest rates to fall."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -218,6 +375,16 @@
       "It's an overpriced tourist place.",
       "That apartment is overpriced for this area.",
       "I refuse to buy overpriced coffee."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -231,6 +398,15 @@
       "We need to be more efficient with our time.",
       "It's more efficient to do it in groups.",
       "The heating isn't very efficient."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -244,6 +420,15 @@
       "I want something more challenging.",
       "That's a challenging question.",
       "Raising twins is challenging."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -257,6 +442,20 @@
       "The role is physically demanding.",
       "We have some demanding customers.",
       "He's more demanding with himself than with others."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      },
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "work",
+      "people"
     ]
   },
   {
@@ -270,6 +469,17 @@
       "Helping people is so rewarding.",
       "Growing your own food is really rewarding.",
       "It's the most rewarding thing I've ever done."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work",
+      "feelings"
     ]
   },
   {
@@ -283,6 +493,15 @@
       "It's a long, tedious process.",
       "The first part of the book is tedious.",
       "Can a computer do the tedious part?"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -296,6 +515,12 @@
       "We need a more flexible plan.",
       "Yoga makes you more flexible.",
       "My boss is pretty flexible about working from home."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -309,6 +534,21 @@
       "We hired a freelance photographer.",
       "Freelance life isn't always easy.",
       "Do you prefer freelance or full-time?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2",
+        "estimated": true
+      },
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -322,6 +562,17 @@
       "He drives a taxi as a side hustle.",
       "Everyone at work has a side hustle.",
       "I need a side hustle to pay for this trip."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work",
+      "money"
     ]
   },
   {
@@ -335,6 +586,16 @@
       "I'd love to start my own startup.",
       "Most startups fail in the first years.",
       "The startup makes an app for dog owners."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -348,6 +609,16 @@
       "How's the work-life balance at your company?",
       "She left to have a better work-life balance.",
       "Kids taught me about work-life balance."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -361,6 +632,16 @@
       "We're interviewing candidates all day.",
       "Which candidate are you voting for?",
       "He was the only candidate with experience."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "work",
+      "society"
     ]
   },
   {
@@ -374,6 +655,16 @@
       "One perk of working from home is no commute.",
       "The best perk is the free gym.",
       "I came for the perks and stayed for the people."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -387,6 +678,17 @@
       "She quit because she was underpaid.",
       "Teachers are often underpaid here.",
       "Don't stay in a job where you're underpaid."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work",
+      "money"
     ]
   },
   {
@@ -400,6 +702,15 @@
       "Did you finish the paperwork for the visa?",
       "We need to fill out some paperwork first.",
       "I'm drowning in paperwork."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -413,6 +724,17 @@
       "Sorry, I have to reschedule again.",
       "They rescheduled the game because of the rain.",
       "Let's reschedule for next week."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work",
+      "time"
     ]
   },
   {
@@ -426,6 +748,17 @@
       "She's recovering from burnout.",
       "The first sign of burnout was that I stopped caring.",
       "Long hours lead to burnout."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work",
+      "health"
     ]
   }
 ]

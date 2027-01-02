@@ -10,6 +10,19 @@
       "You need a flat place for the tent.",
       "They've bought a new flat.",
       "There's no lift in our block of flats."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -23,6 +36,12 @@
       "He always appears when dinner's ready!",
       "A rabbit appeared out of the hat.",
       "Red spots appeared all over my arm."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -36,6 +55,12 @@
       "Where did he go? He just disappeared!",
       "The cookies disappeared in five minutes.",
       "The ship disappeared into the fog."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -49,6 +74,12 @@
       "The mother bear was protecting her babies.",
       "I bought a case to protect my phone.",
       "We need to protect the forests."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -62,6 +93,19 @@
       "My parents trust me to take care of our dog when they're away.",
       "Never trust a fox!",
       "It takes time to win someone's trust."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -75,6 +119,12 @@
       "They only accept cash here.",
       "I accept that I was wrong.",
       "She was accepted into the school choir."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -88,6 +138,16 @@
       "The driver braked hard to avoid the dog.",
       "Avoid the red berries. They're poisonous.",
       "You can't avoid the dentist forever!"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -101,6 +161,16 @@
       "We lay on the grass and talked.",
       "Don't lie in the sun too long.",
       "I could lie here all day."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      },
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -114,6 +184,19 @@
       "They fought over the last cookie.",
       "I hate fighting with my friends.",
       "The knight fought a dragon."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -127,6 +210,12 @@
       "The hero kills the dragon at the end.",
       "These shoes are killing me!",
       "Some plants can kill you if you eat them."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -140,6 +229,19 @@
       "Do you mean this one?",
       "That means we've won!",
       "I know what you mean."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      },
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -153,6 +255,16 @@
       "We have to act now!",
       "It was a very brave act.",
       "Act normal! She's coming."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -166,6 +278,16 @@
       "There's no sound on my computer.",
       "I love the sound of the sea.",
       "The baby didn't make a sound."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -179,6 +301,19 @@
       "Don't click on that link!",
       "You have to click twice.",
       "Oops, I clicked the wrong button."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -192,6 +327,15 @@
       "Did you download the photos?",
       "Don't download anything without asking me.",
       "I downloaded some movies for the flight."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -205,6 +349,15 @@
       "Our school recycles old batteries.",
       "This bag is made from recycled plastic.",
       "Do you recycle at home?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -218,6 +371,23 @@
       "What was the highlight of your day?",
       "We watched the highlights of the match.",
       "The best parts are highlighted in yellow."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -235,6 +405,12 @@
       "We searched for the cat all evening.",
       "Search under the bed. It might be there.",
       "I'm still searching for the right words."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -248,6 +424,15 @@
       "The view from up here is amazing.",
       "That's amazing! How did you do it?",
       "She told us an amazing story."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -261,6 +446,19 @@
       "My great-grandpa has false teeth.",
       "The story on the internet was false.",
       "The correct answer is \"false\"."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      },
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -274,6 +472,19 @@
       "My brother is crazy about football.",
       "We've had a crazy day.",
       "The dog goes crazy when he sees a ball."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      },
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -287,6 +498,15 @@
       "She married a rich old man.",
       "They're rich, but they live in a small house.",
       "You don't have to be rich to travel."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -303,6 +523,15 @@
       "I get upset when people shout at me.",
       "He was too upset to talk.",
       "My sister is still upset with me."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -316,6 +545,15 @@
       "I'm too embarrassed to sing in front of people.",
       "She felt embarrassed when everyone looked at her.",
       "My dad's dancing makes me embarrassed!"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -329,6 +567,15 @@
       "I'm annoyed that they didn't invite us.",
       "She sounded annoyed on the phone.",
       "The cat looks annoyed!"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -342,6 +589,15 @@
       "He looked disappointed when he opened his present.",
       "We were disappointed with the hotel.",
       "My coach was disappointed in us."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -355,6 +611,15 @@
       "We're learning about the war in history.",
       "Everyone wants the war to end.",
       "Many families had to move during the war."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -368,6 +633,16 @@
       "The dog was the hero of the day.",
       "I don't like the hero of this film.",
       "She came home a hero."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "people",
+      "culture"
     ]
   },
   {
@@ -381,6 +656,15 @@
       "Come on, jump! Don't be a coward!",
       "He felt like a coward because he ran away.",
       "Only a coward hits someone smaller."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -394,6 +678,16 @@
       "We celebrated our victory with pizza.",
       "They needed one more point for victory.",
       "It was an easy victory for our team."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "freetime",
+      "society"
     ]
   },
   {
@@ -407,6 +701,15 @@
       "My bike gives me a lot of freedom.",
       "My parents give me a lot of freedom.",
       "They finally won their freedom."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -420,6 +723,19 @@
       "This medicine will help with the pain.",
       "My brother can be a real pain!",
       "I felt a sharp pain in my foot."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -433,6 +749,19 @@
       "It disappeared like magic.",
       "She has a magic mirror that can talk.",
       "The magic only works until midnight."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -446,6 +775,20 @@
       "My dad wants to get in shape.",
       "We cut the cookies into different shapes.",
       "The pool has a funny shape."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -459,6 +802,19 @@
       "It's cheap, and another plus is that it's near the beach.",
       "You need to be ten plus to go on this ride.",
       "I'm tired, plus I've got homework to do."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      },
+      {
+        "pos": "preposition",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -476,6 +832,13 @@
       "I like fruit: apples, pears, grapes, etc.",
       "Write your name, age, address, etc.",
       "We saw lions, tigers, bears, etc. at the zoo."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "B1",
+        "estimated": true
+      }
     ]
   }
 ]

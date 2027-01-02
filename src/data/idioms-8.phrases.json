@@ -14,7 +14,13 @@
       "She's not gonna like this.",
       "Are you gonna eat that?"
     ],
-    "meaning": "“Going to”, said quickly. Good for friends and messages, not for a work email."
+    "meaning": "“Going to”, said quickly. Good for friends and messages, not for a work email.",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ]
   },
   {
     "id": "6402",
@@ -31,7 +37,13 @@
       "What do you wanna eat?",
       "You don't wanna know."
     ],
-    "meaning": "“Want to”, said quickly. Not with he or she: “she wants to”. Good for friends, not for a work email."
+    "meaning": "“Want to”, said quickly. Not with he or she: “she wants to”. Good for friends, not for a work email.",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ]
   },
   {
     "id": "6403",
@@ -48,7 +60,13 @@
       "You gotta be kidding!",
       "I gotta get up at five tomorrow."
     ],
-    "meaning": "“Have to”, said quickly. Good for friends and messages, not for a work email."
+    "meaning": "“Have to”, said quickly. Good for friends and messages, not for a work email.",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ]
   },
   {
     "id": "6404",
@@ -65,7 +83,13 @@
       "That was kinda weird.",
       "She looks kinda sad today."
     ],
-    "meaning": "“Kind of”, said quickly: a little. Good for friends, not for a work email."
+    "meaning": "“Kind of”, said quickly: a little. Good for friends, not for a work email.",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ]
   },
   {
     "id": "6405",
@@ -82,7 +106,13 @@
       "I dunno why she left.",
       "I dunno, it looks fine to me."
     ],
-    "meaning": "“Don't know”, said quickly. Only for friends: it can sound rude."
+    "meaning": "“Don't know”, said quickly. Only for friends: it can sound rude.",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ]
   },
   {
     "id": "6406",
@@ -99,7 +129,13 @@
       "Wait, lemme finish!",
       "Lemme ask my mom."
     ],
-    "meaning": "“Let me”, said quickly. Only for friends and messages."
+    "meaning": "“Let me”, said quickly. Only for friends and messages.",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ]
   },
   {
     "id": "6407",
@@ -116,7 +152,13 @@
       "Come on, gimme a chance.",
       "Gimme five!"
     ],
-    "meaning": "“Give me”, said quickly. Only for family and close friends: it can sound rude."
+    "meaning": "“Give me”, said quickly. Only for family and close friends: it can sound rude.",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ]
   },
   {
     "id": "6408",
@@ -130,7 +172,18 @@
       "Yeah, why not?",
       "Do you like it? Yeah!"
     ],
-    "meaning": "It is a relaxed “yes”. Friends say it all the time."
+    "meaning": "It is a relaxed “yes”. Friends say it all the time.",
+    "senses": [
+      {
+        "level": "B1"
+      },
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "talking"
+    ]
   },
   {
     "id": "6409",
@@ -144,7 +197,16 @@
       "Are you ready? Nope!",
       "Nope, that's not mine."
     ],
-    "meaning": "It is a relaxed “no”."
+    "meaning": "It is a relaxed “no”.",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
+    ]
   },
   {
     "id": "6410",
@@ -161,7 +223,16 @@
       "We tried a bunch of times.",
       "A bunch of us are going to the beach."
     ],
-    "meaning": "It means “a lot of”."
+    "meaning": "It means “a lot of”.",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
+    ]
   },
   {
     "id": "6411",
@@ -175,7 +246,15 @@
       "She literally ran out of the room.",
       "I literally can't move."
     ],
-    "meaning": "People use it to make a sentence stronger."
+    "meaning": "People use it to make a sentence stronger.",
+    "senses": [
+      {
+        "level": "B2"
+      },
+      {
+        "level": "B2"
+      }
+    ]
   },
   {
     "id": "6412",
@@ -189,7 +268,18 @@
       "Anyway, back to work.",
       "I don't need it anyway."
     ],
-    "meaning": "It changes the topic or ends a conversation."
+    "meaning": "It changes the topic or ends a conversation.",
+    "senses": [
+      {
+        "level": "A2"
+      },
+      {
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "talking"
+    ]
   },
   {
     "id": "6413",
@@ -203,7 +293,18 @@
       "I guess I was wrong.",
       "It's OK, I guess."
     ],
-    "meaning": "You think so, but you aren't completely sure or happy about it."
+    "meaning": "You think so, but you aren't completely sure or happy about it.",
+    "senses": [
+      {
+        "level": "A1"
+      },
+      {
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "opinions"
+    ]
   },
   {
     "id": "6414",
@@ -217,7 +318,15 @@
       "It's far. I mean, two hours by car.",
       "Look at her. I mean the girl in red."
     ],
-    "meaning": "You correct yourself or explain more."
+    "meaning": "You correct yourself or explain more.",
+    "senses": [
+      {
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "talking"
+    ]
   },
   {
     "id": "6415",
@@ -231,6 +340,15 @@
       "Do you guys live here?",
       "Thank you guys so much!"
     ],
-    "meaning": "It is for a group of friends: men, women or both."
+    "meaning": "It is for a group of friends: men, women or both.",
+    "senses": [
+      {
+        "level": "B1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
+    ]
   }
 ]

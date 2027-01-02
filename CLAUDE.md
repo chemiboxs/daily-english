@@ -3,7 +3,7 @@
 Daily Lingo: an English trainer for Ukrainian speakers of any age. Read [README.md](README.md) first.
 
 - **Words and sentences:** follow [CONTENT-NOTES.md](CONTENT-NOTES.md). Examples must sound natural and real.
-  A new word or expression needs a review in `scripts/content/reviewed.json`, or the build stops.
+  A new word or expression needs a review in `scripts/content/reviewed.json` and a level (`npm run levels -- --update`), or the build stops.
 - **Every change of English text in `src/data` needs new recordings:** `npm run voices`, then `npm run voices -- --check`. It uses the best settings, checks every
   recording and repeats bad ones by itself. No questions to the user are needed.
 - **Recordings for some levels or tiles only:** `--level a1,c1`, `--tile words`, `--without shadowing`, see "Only some levels or tiles" in VOICE-RECORDINGS.md.

@@ -10,6 +10,15 @@
       "The greedy dog ate two dinners.",
       "It's greedy to take three pieces.",
       "She isn't greedy, she's just hungry."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -23,6 +32,12 @@
       "Why are you being so nasty?",
       "This medicine tastes nasty.",
       "He left a nasty comment."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -36,6 +51,15 @@
       "He's always eager to help.",
       "We were eager to get home.",
       "The new student seems eager."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -49,6 +73,15 @@
       "The music was fast and lively.",
       "Our puppy is so lively!",
       "The market is lively in the morning."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -62,6 +95,12 @@
       "He gave the kitchen a thorough clean.",
       "Her report is long and thorough.",
       "The police made a thorough search."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -75,6 +114,16 @@
       "Find your passion.",
       "Her passion for books started early.",
       "He turned his passion into a job."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "feelings",
+      "freetime"
     ]
   },
   {
@@ -88,6 +137,15 @@
       "Yoga helps with tension in the neck.",
       "The tension grew before the exam.",
       "The movie is full of tension."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -101,6 +159,12 @@
       "I pretended not to see him.",
       "She's only pretending to be angry.",
       "Don't pretend you like it."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
     ]
   },
   {
@@ -114,6 +178,12 @@
       "Don't you dare open that box!",
       "I dare you to jump.",
       "He wouldn't dare lie to her."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -127,6 +197,15 @@
       "The film was inspired by a true story.",
       "Great music always inspires me.",
       "He wants to inspire young players."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -140,6 +219,20 @@
       "I never cheat at games.",
       "She was caught cheating in the exam.",
       "Don't play with him, he cheats."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "study",
+      "society"
     ]
   },
   {
@@ -153,6 +246,15 @@
       "We appreciate your patience.",
       "He never appreciates what I do.",
       "I'd appreciate a quick answer."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -166,6 +268,20 @@
       "She dropped a hint about her birthday.",
       "I need a hint for number five.",
       "Is that a hint?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      },
+      {
+        "pos": "verb",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -179,6 +295,19 @@
       "He never wants to compromise.",
       "They finally reached a compromise.",
       "Marriage is about compromise."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -192,6 +321,15 @@
       "She faced prejudice at work.",
       "Travel helps people lose their prejudices.",
       "The book is about pride and prejudice."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -205,6 +343,16 @@
       "Sport teaches you discipline.",
       "She trains with great discipline.",
       "Saving money needs discipline."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "people",
+      "study"
     ]
   },
   {
@@ -218,6 +366,15 @@
       "The police reported no violence.",
       "I don't like games with violence.",
       "We are against all violence."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -231,6 +388,19 @@
       "Please adopt, don't buy.",
       "The school adopted a new rule.",
       "He was adopted by a loving family."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -244,6 +414,15 @@
       "He calls his stepfather Dad.",
       "My stepfather has two sons.",
       "She lives with her mother and stepfather."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -257,6 +436,16 @@
       "They paid with separate checks.",
       "Separate the white clothes from the dark ones.",
       "That's a separate question."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      },
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -270,6 +459,16 @@
       "How long did it take you to become fluent?",
       "You don't have to be fluent to travel.",
       "They need someone fluent in German."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "talking",
+      "study"
     ]
   },
   {
@@ -283,6 +482,15 @@
       "Eight teams are in the tournament.",
       "She lost the first game of the tournament.",
       "It's the biggest tennis tournament of the year."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -296,6 +504,15 @@
       "He loves riddles and puzzles.",
       "The riddle was too hard for us.",
       "Grandpa told us a riddle."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   }
 ]

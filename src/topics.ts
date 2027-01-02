@@ -255,6 +255,21 @@ export const STAGES: Stage[] = [
     },
   },
   {
+    name: 'Natural English',
+    mode: 'phrases',
+    label: 'natural',
+    // One tone for each list, so that the filter of the section shows whole lists
+    level: { 1: 'B1', 2: 'B1', 3: 'B1', 4: 'B2', 5: 'B2', 6: 'B2' },
+    topics: {
+      1: 'Chatting with friends',
+      2: 'Every day, but better',
+      3: 'Polite messages and notices',
+      4: 'Honest opinions',
+      5: 'Say it precisely',
+      6: 'Emails, rules, meetings',
+    },
+  },
+  {
     name: 'Time and place',
     mode: 'prepositions',
     label: 'prepositions',
@@ -333,6 +348,24 @@ export const STAGES: Stage[] = [
       38: 'Toad and the car',
       39: 'Alone in the forest',
       40: 'Badger’s house',
+    },
+  },
+  {
+    name: 'The Time Machine',
+    mode: 'shadowing',
+    label: 'shadowing',
+    level: 'A2',
+    topics: {
+      41: 'The little machine',
+      42: 'He is back',
+      43: 'The first trip',
+      44: 'Faster and faster',
+      45: 'The White Sphinx',
+      46: 'The little people',
+      47: 'The machine is gone',
+      48: 'Weena',
+      49: 'Eyes in the dark',
+      50: 'Two white flowers',
     },
   },
   {

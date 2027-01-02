@@ -1,0 +1,209 @@
+[
+  {
+    "id": "8066",
+    "ukrainian": "дуже малоймовірний",
+    "english": "highly unlikely",
+    "alternatives": [
+      "very unlikely"
+    ],
+    "phrases": [
+      "It's highly unlikely that he'll agree.",
+      "Snow in May is highly unlikely.",
+      "A quick answer is highly unlikely.",
+      "It seems highly unlikely, but not impossible.",
+      "They're highly unlikely to change the date.",
+      "It's highly unlikely that anyone saw us."
+    ],
+    "tone": "neutral",
+    "plain": "very unlikely",
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ]
+  },
+  {
+    "id": "8067",
+    "ukrainian": "пронизливо холодний",
+    "english": "bitterly cold",
+    "phrases": [
+      "It was a bitterly cold morning.",
+      "The wind is bitterly cold today.",
+      "January was bitterly cold this year.",
+      "It gets bitterly cold in the mountains at night.",
+      "We waited outside in the bitterly cold wind.",
+      "The house was bitterly cold without heating."
+    ],
+    "tone": "neutral",
+    "plain": "very cold",
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "nature"
+    ]
+  },
+  {
+    "id": "8068",
+    "ukrainian": "цілком зрозумілий",
+    "english": "perfectly clear",
+    "alternatives": [
+      "completely clear"
+    ],
+    "phrases": [
+      "The instructions are perfectly clear.",
+      "She made it perfectly clear that she was leaving.",
+      "Let me make this perfectly clear.",
+      "His answer was perfectly clear.",
+      "It's perfectly clear who did it.",
+      "The rules are perfectly clear to everyone."
+    ],
+    "tone": "neutral",
+    "plain": "very clear",
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ]
+  },
+  {
+    "id": "8069",
+    "ukrainian": "який цілком усвідомлює",
+    "english": "fully aware",
+    "phrases": [
+      "I'm fully aware of the risks.",
+      "She is fully aware of the problem.",
+      "We were fully aware that it would be hard.",
+      "He's fully aware of how much it costs.",
+      "Are you fully aware of what you signed?",
+      "They seemed fully aware of our plans."
+    ],
+    "tone": "neutral",
+    "plain": "know very well",
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ]
+  },
+  {
+    "id": "8070",
+    "ukrainian": "неодмінно (щось зробити чи статися)",
+    "english": "be bound to",
+    "phrases": [
+      "It is bound to rain on our picnic.",
+      "Somebody is bound to notice.",
+      "You are bound to make a few mistakes.",
+      "The secret was bound to come out.",
+      "They are bound to be late in this traffic.",
+      "With so much practice, she was bound to win."
+    ],
+    "tone": "neutral",
+    "plain": "will almost certainly",
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ]
+  },
+  {
+    "id": "8071",
+    "ukrainian": "м'яко кажучи",
+    "english": "to say the least",
+    "alternatives": [
+      "to put it mildly"
+    ],
+    "phrases": [
+      "The trip was tiring, to say the least.",
+      "He was surprised, to say the least.",
+      "The news was unexpected, to say the least.",
+      "Her reaction was strange, to say the least.",
+      "The service was slow, to say the least.",
+      "It was, to say the least, an unusual interview."
+    ],
+    "tone": "neutral",
+    "plain": "it was even more than that",
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ]
+  },
+  {
+    "id": "8072",
+    "ukrainian": "на межі, за крок від",
+    "english": "on the verge of",
+    "alternatives": [
+      "on the brink of"
+    ],
+    "phrases": [
+      "She was on the verge of tears.",
+      "The company is on the verge of closing.",
+      "We're on the verge of a big change.",
+      "He was on the verge of giving up.",
+      "Scientists are on the verge of a discovery.",
+      "I was on the verge of falling asleep."
+    ],
+    "tone": "neutral",
+    "plain": "very close to",
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ]
+  },
+  {
+    "id": "8073",
+    "ukrainian": "мати шанси на успіх",
+    "english": "stand a chance",
+    "alternatives": [
+      "have a chance"
+    ],
+    "phrases": [
+      "Do you think we stand a chance?",
+      "You stand a chance if you apply early.",
+      "We didn't stand a chance against them.",
+      "A small store doesn't stand a chance against big chains.",
+      "Without your help, I wouldn't stand a chance.",
+      "They still stand a chance of winning."
+    ],
+    "tone": "neutral",
+    "plain": "can possibly succeed",
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ]
+  },
+  {
+    "id": "8074",
+    "ukrainian": "дуже рідкісний, якого майже не трапляється",
+    "english": "few and far between",
+    "phrases": [
+      "Good jobs here are few and far between.",
+      "Buses are few and far between at night.",
+      "Gas stations are few and far between on this road.",
+      "Her visits became few and far between.",
+      "Honest answers were few and far between.",
+      "Sunny days are few and far between in November."
+    ],
+    "tone": "neutral",
+    "plain": "rare",
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ]
+  }
+]

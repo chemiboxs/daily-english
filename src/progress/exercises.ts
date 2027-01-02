@@ -101,7 +101,7 @@ export const countStates = (dictionary: Dictionary) => {
   return { learned, known, learning, fresh: dictionary.ids.length - learned - known - learning };
 };
 
-type EntryState = 'new' | 'learning' | 'learned' | 'known';
+export type EntryState = 'new' | 'learning' | 'learned' | 'known';
 
 /** The state of one entry, see countStates. */
 export const getEntryState = (dictionary: Dictionary, id: string): EntryState => {

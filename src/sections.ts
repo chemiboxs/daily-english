@@ -21,6 +21,7 @@ export const SECTIONS = [
   { id: 'phrases', title: 'Phrases', noun: 'phrase', modes: ['talk', 'phrases'] },
   { id: 'phrasal', title: 'Phrasal Verbs', noun: 'phrasal verb', modes: ['phrases'], group: 'Phrasal Verbs' },
   { id: 'idioms', title: 'Idioms', noun: 'idiom', modes: ['phrases'], group: 'Idioms' },
+  { id: 'natural', title: 'Natural English', noun: 'expression', modes: ['phrases'], group: 'Natural English' },
   { id: 'verbs', title: 'Irregular Verbs', noun: 'verb', modes: ['irregular'] },
   { id: 'prepositions', title: 'Prepositions', noun: 'group', modes: ['prepositions'] },
   { id: 'mixups', title: 'Word Traps', noun: 'group', modes: ['mixups'] },

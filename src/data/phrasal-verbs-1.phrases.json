@@ -10,6 +10,15 @@
       "Don't wake up the baby.",
       "I woke up because of the noise.",
       "She never wakes up before ten on Sundays."
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home",
+      "health"
     ]
   },
   {
@@ -23,6 +32,14 @@
       "He got up and opened the window.",
       "I never get up early on Sundays.",
       "Grandma gets up before the sun."
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -40,6 +57,11 @@
       "He sat down on my hat!",
       "There's nowhere to sit down.",
       "Everybody sit down, the show is starting!"
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
     ]
   },
   {
@@ -53,6 +75,11 @@
       "I can't stand up, my legs are asleep.",
       "Stand up when your name is called.",
       "The baby can stand up now!"
+    ],
+    "senses": [
+      {
+        "level": "A1"
+      }
     ]
   },
   {
@@ -66,6 +93,14 @@
       "Don't lie down on the wet grass.",
       "If you feel sick, go and lie down.",
       "Can I lie down for five minutes?"
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -79,6 +114,14 @@
       "Put your socks on!",
       "She put on her glasses and read the letter.",
       "Help your brother put on his boots."
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -92,6 +135,14 @@
       "I can't take off this ring!",
       "Can I take off my sweater? I'm hot.",
       "She took off her glasses."
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -105,6 +156,15 @@
       "Where can I try this on?",
       "Try on the red one, it's nicer.",
       "I tried on Dad's shoes, and they were huge."
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "clothes",
+      "money"
     ]
   },
   {
@@ -121,6 +181,15 @@
       "Turn it on!",
       "He turned on the music and danced.",
       "It's hot. Can we turn on the fan?"
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home",
+      "technology"
     ]
   },
   {
@@ -137,6 +206,15 @@
       "Don't turn it off, I'm watching!",
       "She forgot to turn off the water.",
       "Turn off the TV, dinner's ready."
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "home",
+      "technology"
     ]
   },
   {
@@ -150,6 +228,15 @@
       "He turned up the volume.",
       "Don't turn up the radio, the baby is sleeping.",
       "Turn up the sound a little."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "culture",
+      "technology"
     ]
   },
   {
@@ -163,6 +250,15 @@
       "She turned down the volume.",
       "Turn down the radio, I'm on the phone.",
       "If you don't turn it down, I'll take it away."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "culture",
+      "technology"
     ]
   },
   {
@@ -176,6 +272,11 @@
       "Pick it up!",
       "Don't pick up the cat like that.",
       "I picked up some shells on the beach."
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
     ]
   },
   {
@@ -189,6 +290,11 @@
       "You can put the box down here.",
       "Put down that stick!",
       "I can't put this book down."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
     ]
   },
   {
@@ -202,6 +308,14 @@
       "He never puts anything away.",
       "Let's put away the dishes.",
       "She put away her books and went out."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -218,6 +332,14 @@
       "We throw away too much food.",
       "Mom threw away my drawing by mistake.",
       "Throw it away, it smells!"
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -231,6 +353,16 @@
       "Take that gum out of your mouth!",
       "She took out a big box.",
       "Can you take out the dog?"
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      },
+      {
+        "level": "A2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -247,6 +379,14 @@
       "I'll help you clean up.",
       "We cleaned up the beach.",
       "You made it, so you clean it up!"
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -260,6 +400,14 @@
       "We went out for ice cream.",
       "It's too cold to go out.",
       "She goes out with her friends on Fridays."
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -273,6 +421,15 @@
       "A bird came in through the window.",
       "Knock before you come in.",
       "He came in without knocking."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -291,6 +448,11 @@
       "Come back here!",
       "She came back with a pizza.",
       "I'll come back in five minutes."
+    ],
+    "senses": [
+      {
+        "level": "A2"
+      }
     ]
   },
   {
@@ -307,6 +469,16 @@
       "I stayed up to watch the game.",
       "Kids can't stay up on school nights.",
       "Let's stay up and tell stories!"
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "home",
+      "time"
     ]
   },
   {
@@ -320,6 +492,16 @@
       "It's expensive to eat out every day.",
       "We ate out on my birthday.",
       "Do you want to eat out or cook?"
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "food",
+      "freetime"
     ]
   },
   {
@@ -336,6 +518,15 @@
       "Can you hurry up, please?",
       "Hurry up! The ice cream is melting!",
       "Tell him to hurry up."
+    ],
+    "senses": [
+      {
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -349,6 +540,14 @@
       "Can we slow down a little?",
       "Slow down and chew your food!",
       "He never slows down."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   }
 ]

@@ -10,6 +10,15 @@
       "I got a real basketball for my birthday.",
       "My sister is the best basketball player in her school.",
       "Can we play basketball instead of football today?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -23,6 +32,15 @@
       "Our volleyball team won every game this year.",
       "They were playing volleyball on the beach all day.",
       "My arms were red after volleyball."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -36,6 +54,15 @@
       "We played a game of chess after dinner.",
       "We play chess online.",
       "A game of chess can last for hours."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -49,6 +76,20 @@
       "We make a great team.",
       "The best team didn't win.",
       "Nobody picked me for their team."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "freetime",
+      "work"
     ]
   },
   {
@@ -62,6 +103,15 @@
       "You can't always win.",
       "She won a trip to Paris!",
       "I let my little sister win."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -75,6 +125,12 @@
       "I lose something every day.",
       "She lost her voice after the concert.",
       "I hate losing!"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -88,6 +144,15 @@
       "The race starts at ten.",
       "We watched a car race on TV.",
       "He came last in the race, but he finished."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -104,6 +169,19 @@
       "There are prizes for everyone.",
       "I've never won a prize before.",
       "The prize was a huge box of chocolates."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -120,6 +198,20 @@
       "The coach leaves at eight, so don't be late.",
       "We went to Prague by coach.",
       "I was sick on the coach."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "freetime",
+      "travel"
     ]
   },
   {
@@ -133,6 +225,15 @@
       "The first rule is: no phones at the table.",
       "He broke the rules, so he's out.",
       "There aren't many rules at our house."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -146,6 +247,15 @@
       "The school party is in the gym.",
       "I left my sneakers in the gym.",
       "It was so hot in the gym today."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -162,6 +272,17 @@
       "I know this carol by heart.",
       "The children sang a Christmas carol.",
       "Grandma taught me an old carol."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "culture",
+      "freetime"
     ]
   },
   {
@@ -175,6 +296,16 @@
       "I'm singing in the school concert.",
       "It was my first ever concert.",
       "They canceled the concert because of the rain."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "culture",
+      "freetime"
     ]
   },
   {
@@ -188,6 +319,15 @@
       "This cartoon is about a talking dog.",
       "Cartoons aren't just for kids!",
       "I watch cartoons in English."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -204,6 +344,15 @@
       "Please turn off your phones in the theater.",
       "I'd rather go to the theater than the cinema.",
       "The lights in the theater went down."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -217,6 +366,15 @@
       "Whales can dive for more than an hour.",
       "She dived into the lake to get my ring.",
       "We went diving and saw a turtle."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -230,6 +388,15 @@
       "My grandma still has her old doll.",
       "That doll in the horror film was so scary!",
       "We made little dolls out of socks."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -243,6 +410,15 @@
       "I gave my robot a funny name.",
       "In the film, the robot wants to be human.",
       "This robot cleans the floor while we're at school."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "technology"
     ]
   },
   {
@@ -256,6 +432,15 @@
       "There's a balloon stuck in that tree.",
       "The cat's scared of the balloons.",
       "We threw water balloons at each other."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -269,6 +454,16 @@
       "We always meet at the playground after lunch.",
       "It rained all morning, so the playground was empty.",
       "There's a new slide in the playground."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "city",
+      "freetime"
     ]
   },
   {
@@ -285,6 +480,15 @@
       "She made all her gifts by hand this year.",
       "Can I open my gift now?",
       "This watch was a gift from my grandpa."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -298,6 +502,15 @@
       "Don't touch the candle. It's hot!",
       "You forgot to blow out the candle.",
       "There are three candles on the cake."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "home"
     ]
   },
   {
@@ -311,6 +524,12 @@
       "A tree fell and hit our car.",
       "She hit the ball really hard.",
       "Oh no, I hit the wrong key!"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -324,6 +543,12 @@
       "Do you want to join our game?",
       "She joined the class in the middle of the year.",
       "More than a thousand people have joined our club."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -340,6 +565,15 @@
       "Dad collects me from school at four.",
       "The teacher collected our phones.",
       "We're collecting money for the animal shelter."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -353,6 +587,12 @@
       "I was ill last week, but I'm much better now.",
       "You'll feel better if you get some sleep.",
       "I like this song better than the other one."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -366,6 +606,12 @@
       "These shoes are a perfect fit.",
       "Your English doesn't have to be perfect.",
       "I've found the perfect present for her."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -379,6 +625,12 @@
       "Football is popular all over the world.",
       "He's popular because he's funny and kind.",
       "What's the most popular name in your country?"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -392,6 +644,15 @@
       "It's too good to be true.",
       "A true friend is always there for you.",
       "I hope your dream comes true."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -408,6 +669,19 @@
       "You did an awesome job!",
       "The view from the top was awesome.",
       "Your sister's awesome!"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      },
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -421,6 +695,15 @@
       "The train has just left!",
       "She just told me the good news.",
       "I've just washed the floor, so don't walk on it."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -437,6 +720,12 @@
       "Maybe it's better if we wait.",
       "Maybe next time!",
       "It costs maybe ten or fifteen euros."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -450,6 +739,19 @@
       "Can I try it just once?",
       "Once upon a time, there was a little bear.",
       "My dad once met the president."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      },
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -463,6 +765,15 @@
       "We've already played this game twice.",
       "It's twice as big as mine.",
       "He called me twice last night."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -476,6 +787,15 @@
       "She invited the whole class to her party.",
       "Thanks for inviting us!",
       "We've been invited to a wedding."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -489,6 +809,15 @@
       "We've started a secret club!",
       "My brother plays for a football club.",
       "They danced at the club all night."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "freetime"
     ]
   },
   {
@@ -502,6 +831,15 @@
       "Our class is performing a play.",
       "Robots can perform simple tasks.",
       "He performed really well today."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   }
 ]

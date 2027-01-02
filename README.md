@@ -14,6 +14,7 @@ Node 22.12 or newer.
 | `npm run dev` | Starts the app at <http://localhost:3000> |
 | `npm run build` | Checks the types, the word lists, repeats and reviews of new entries, and builds the app into `dist/` |
 | `npm run deploy` | Builds the app and publishes it in the repository `daily-lingo/daily-lingo.github.io` |
+| `npm run levels` | Compares the levels of words and phrases [with their sources](CONTENT-NOTES.md#levels-and-priority) |
 | `npm run voices` | Records new and changed texts for the voices Heart and Emma, checks them and repeats bad ones |
 | `npm run voices -- --check` | Counts the recordings that are missing or old; `--show` saves the missing texts as a list |
 | `npm run voices -- --level a1,c1 --without shadowing` | Records only [some levels or tiles](VOICE-RECORDINGS.md#only-some-levels-or-tiles) |
@@ -27,18 +28,21 @@ Node 22.12 or newer.
 | --- | --- |
 | `src/data/` | Word lists, one JSON file per list |
 | `src/topics.ts` | Names, groups and levels of the lists |
+| `src/wordTopics.ts`, `src/topicWords.ts` | What words and phrases are about (Topics), and the entries of each topic |
 | `src/levels.ts`, `src/progress/level.ts` | The levels, from Start to C1, and how much of each is done |
 | `src/sections.ts` | The cards of the home screen |
 | `src/modes.ts` | What is different for each kind of list: reviews, search, summary |
 | `src/hooks/useApp.ts`, `src/components/AppPage.tsx`, `src/appHeader.ts` | What is open and what leads where, the screen for it, and its title |
 | `src/glossary.json` | Meanings shown when a word in a sentence is tapped |
 | `src/data/grammar/`, `src/grammar.ts` | Grammar: one JSON file for each topic, their order and exercises |
+| `src/wordTypes.ts` | Word types (noun, verb…): the texts and exercises of this page of Grammar |
 | `src/typing.ts` | Typing: the keyboard, speed and accuracy |
 | `src/progress/` | Learned and known words, reviews, exercises, summary, progress file |
 | `src/index.css` | Color themes |
 | `src/wordTimes.json` | When each word of a Shadowing text begins, written by `npm run voices` |
 | `public/voices/` | Recordings of the voices Heart and Emma |
-| `scripts/content/reviewed.json`, `src/utils/contentCheck.ts` | Reviews of new words and expressions, and the check for repeats |
+| `scripts/content/reviewed.json`, `src/utils/contentCheck.ts` | Reviews of new words and expressions, and the check for levels and repeats |
+| `scripts/content/levels.mjs`, `src/senses.ts` | Looks up the level of every meaning in published lists (not in Git), and what the app shows of it |
 | `scripts/voices/` | The recorder and its checks. `approved.json`: recordings that a person has chosen |
 
 ## Good to know
@@ -47,7 +51,7 @@ Node 22.12 or newer.
   panel first (`src/hooks/useBackToClose.ts`). "Continue" opens the exercise used last in that list.
 - One look means one thing: a tile is a section, a row is a list or a word, a border can be tapped, a soft card (`read-card`) is only to
   read, and a bar is progress ("done" = learned or known). The steps of a group are text.
-- A list has one level (`src/topics.ts`), a grammar topic too (`src/grammar.ts`); single words have none. The home screen shows the sections of the chosen level.
+- A list has one level (`src/topics.ts`), a grammar topic too (`src/grammar.ts`); every meaning of a word or phrase has its own too (`senses`), which is only shown on its card. The home screen shows the sections of the chosen level.
   A section shows only the lists of this level too, with the same switch above them. Nothing is locked, and the chosen level tapped again is unselected: then everything is shown. After a list or topic of another level, "Back" shows that level, but the chosen one stays. "Continue", Daily mix, reviews and search are the same at every level. The A2 texts of Shadowing are shown at B1 too, but count at A2; B2 has its own. C1 is smaller on purpose, and its words and phrases come from published C1 lists ([sources](CONTENT-NOTES.md#sources-of-c1)).
 - A new learner is asked for the level once, in English and Ukrainian. Who began before there were levels gets the level of the last list. "Start" is below A1: the alphabet and the first words.
 - The summary shows how much of each level is done (`src/progress/level.ts`). One exercise is, for example, "Write" in one list, "Sort" in one topic or one text of Shadowing. It counts
@@ -68,6 +72,13 @@ Node 22.12 or newer.
 - The alphabet has "New" and "Listen". A letter is learned when it was heard and picked, and it does not come back for review. It can be typed too.
   Which letters are offered together: `CONFUSED` in `src/listening.ts`.
 - Irregular verbs have "Choose" before "Write": the past and the third form are tapped (`src/verbChoice.ts`). Verbs like "put, put, put" are left out.
+- Natural English has expressions with a tone and a simpler way to say the same. They are practiced like other phrases; the filter shows the lists of one tone.
+- Search is one page (`src/components/SearchScreen.tsx`), and the button in the header is the only way to it. A switch shows one of two lists. "Words and phrases" has filters (`src/searchFilters.ts`): level, section, word type, topic and progress.
+  One of the chosen values of each filter must fit, and every choice shows how many entries it leaves. The level and the word type are those of one meaning (`senses`), and only the entries of "Words" have a word type. Without a filter the list has everything, also words that only stand in sentences. Typing then also finds topics, lists, Grammar and sentences.
+  "Topics" has all topics with their progress. After a result was followed, "Back" leads to the same search, and from there to the page where it was opened.
+- A topic collects the words and phrases of all sections by what they are about (`topics` of an entry). The level is the one of their list, and progress stays in the lists:
+  a topic only shows it. "Practice" asks up to ten that were chosen or learned, like "Practice again", and marks nothing as learned. "Back" from a list opened there leads to the topic.
+- Word types is a page at the top of Grammar at every level, and a word type on a card leads to it. Its sentences must already stand in `src/data`, so it needs no recordings.
 - Grammar explains rules, from articles to "If I had known". The topics and their levels are in `src/grammar.ts`. Each topic has a tab with the explanation and four or five of the exercises (Sort, Choose, Change,
   Find, Fix it, Story), each with an easy, a medium and a hard step. A topic has only the exercises that fit it: articles have Find (which word is missing?)
   instead of Change and Fix it. All steps are open. A task that was wrong comes up again in the same round, and the end of a step repeats the rules that were
@@ -95,7 +106,7 @@ Node 22.12 or newer.
   were right today, one more round can be taken, which brings no word closer to leaving.
 - A wrong answer gets a short reason where there is one (`src/mistakes.ts`). It never says the answer.
 - "Practice these again" in the summary drops an entry after a right answer at once; a corrected mistake is not enough.
-- A search result opens its list at the found word: a new word is the first card of "New", any other is shown in the word list. Back returns to the list before.
+- A search result opens its list at the found word: a new word is the first card of "New", any other is shown in the word list.
 - Every exercise has its own progress (`src/progress/exercises.ts`), shown as a bar under its name. Words that are known are left out.
 - Below the levels, the summary shows the same numbers for today, this week and last week (`src/progress/history.ts`). Every exercise counts, but not
   Alphabet, Grammar and Typing: they are extras, only their time is mentioned, and they are not in "Continue", Daily mix or reviews. The summary is not part of the progress file, and "Reset progress" does not

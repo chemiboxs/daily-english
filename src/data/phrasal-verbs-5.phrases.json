@@ -10,6 +10,15 @@
       "I'm not going to put up with his lies.",
       "We put up with the cold for a week.",
       "Why do you put up with it?"
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -23,6 +32,14 @@
       "I can't believe they got away with it.",
       "My brother always gets away with being late.",
       "Do you think you can get away with that?"
+    ],
+    "senses": [
+      {
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -36,6 +53,14 @@
       "He came across as rude, but he was nervous.",
       "Where did you come across this recipe?",
       "If you come across my keys, let me know."
+    ],
+    "senses": [
+      {
+        "level": "B2"
+      },
+      {
+        "level": "B2"
+      }
     ]
   },
   {
@@ -49,6 +74,12 @@
       "I want to back out, but I already said yes.",
       "She backed out of the trip.",
       "Nobody is backing out, right?"
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -62,6 +93,15 @@
       "The trip fell through because of money.",
       "I hope it doesn't fall through again.",
       "The sale of the house fell through."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -75,6 +115,12 @@
       "He's trying to live up to his famous father.",
       "Did it live up to your expectations?",
       "Nothing lives up to grandma's cooking."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -88,6 +134,16 @@
       "They looked down on us because we were poor.",
       "He never looks down on beginners.",
       "Why do you look down on fast food?"
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "people",
+      "feelings"
     ]
   },
   {
@@ -101,6 +157,16 @@
       "He looks up to his coach.",
       "She's someone to look up to.",
       "My little cousin looks up to me."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "people",
+      "feelings"
     ]
   },
   {
@@ -114,6 +180,15 @@
       "Nobody stood up for him.",
       "We have to stand up for our rights.",
       "He always stands up for the new kids."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -127,6 +202,12 @@
       "Success comes down to hard work and luck.",
       "What does it come down to?",
       "It comes down to what you want."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -140,6 +221,12 @@
       "It's easy to start and hard to follow through.",
       "Will they follow through this time?",
       "I didn't follow through with my diet."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -153,6 +240,15 @@
       "The police narrowed down the list of suspects.",
       "We need to narrow down our options.",
       "She narrowed her choice down to three schools."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -166,6 +262,15 @@
       "Let me sum up what we decided.",
       "One word sums up my day: chaos.",
       "She summed up the whole book in a minute."
+    ],
+    "senses": [
+      {
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "talking",
+      "study"
     ]
   },
   {
@@ -179,6 +284,15 @@
       "The police ruled out an accident.",
       "I've ruled out the most expensive ones.",
       "Rain hasn't been ruled out for Sunday."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -192,6 +306,12 @@
       "How do I opt out?",
       "Many people opted out.",
       "Click here if you want to opt out."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -205,6 +325,15 @@
       "She was laid off after ten years.",
       "I'm afraid they'll lay me off.",
       "They promised not to lay anyone off."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -218,6 +347,19 @@
       "You'll have to speak up, it's loud in here.",
       "She's not afraid to speak up.",
       "I should have spoken up earlier."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      },
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -231,6 +373,16 @@
       "He's stepping down after twenty years.",
       "Why did the coach step down?",
       "I'm ready to step down and let someone else lead."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work",
+      "society"
     ]
   },
   {
@@ -244,6 +396,16 @@
       "He finally caught on that we were joking.",
       "I hope this idea catches on.",
       "Don't worry, you'll catch on."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      },
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -257,6 +419,12 @@
       "They pulled off a great party in two days.",
       "It's a hard trick to pull off.",
       "If anyone can pull it off, you can."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -270,6 +438,12 @@
       "The view makes up for the long climb.",
       "I slept all day to make up for last night.",
       "Good food made up for the bad weather."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -283,6 +457,15 @@
       "She worked all weekend so she wouldn't fall behind.",
       "If you fall behind, ask for help.",
       "Our team is falling behind."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -296,6 +479,15 @@
       "I held back because the kids were there.",
       "Fear is holding him back.",
       "He tried to hold back a laugh."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -309,6 +501,16 @@
       "I talked my dad into getting a dog.",
       "How did you get talked into this?",
       "You can't talk me into going on that ride."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking",
+      "opinions"
     ]
   },
   {
@@ -322,6 +524,16 @@
       "Nobody could talk him out of it.",
       "My mom talked me out of buying a motorcycle.",
       "Don't try to talk me out of it."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking",
+      "opinions"
     ]
   }
 ]

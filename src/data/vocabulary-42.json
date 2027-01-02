@@ -10,6 +10,16 @@
       "Let's discuss your proposal tomorrow.",
       "She sent the client a proposal.",
       "It's an interesting proposal."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "work",
+      "opinions"
     ]
   },
   {
@@ -23,6 +33,15 @@
       "The main requirement is good English.",
       "There are strict safety requirements.",
       "A license is a legal requirement."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -36,6 +55,16 @@
       "You need a qualification to do this job.",
       "My qualifications aren't valid abroad.",
       "Kindness is the best qualification for a nurse."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "work",
+      "study"
     ]
   },
   {
@@ -49,6 +78,15 @@
       "That's outside my expertise.",
       "They hired him for his technical expertise.",
       "Thanks for sharing your expertise."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -62,6 +100,16 @@
       "This assignment took me hours.",
       "Did you read the assignment?",
       "He turned in his assignment late."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "study",
+      "work"
     ]
   },
   {
@@ -75,6 +123,16 @@
       "I couldn't study there without a scholarship.",
       "They offer scholarships to poor students.",
       "Her scholarship pays for books too."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "study",
+      "money"
     ]
   },
   {
@@ -88,6 +146,15 @@
       "She runs seminars for teachers.",
       "The seminar is free but you must sign up.",
       "There were twelve of us in the seminar."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -104,6 +171,15 @@
       "How many students are enrolled?",
       "It's too late to enroll now.",
       "He enrolled his son in a swimming class."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -117,6 +193,15 @@
       "The final draft looks great.",
       "Can you read my draft?",
       "The email is still in my drafts."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -130,6 +215,16 @@
       "She proofreads books for a living.",
       "Ask a friend to proofread it.",
       "He forgot to proofread the menu."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -143,6 +238,15 @@
       "They collaborated on the design.",
       "Artists from five countries collaborated.",
       "The app makes it easy to collaborate."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -156,6 +260,12 @@
       "Would you like to contribute an idea?",
       "He didn't contribute much.",
       "Volunteers contribute their time."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -169,6 +279,15 @@
       "Let's coordinate so we don't bring the same dish.",
       "He coordinates three teams.",
       "It's hard to coordinate so many people."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -182,6 +301,16 @@
       "He finds it hard to delegate.",
       "I delegated the phone calls.",
       "Learn to delegate small jobs."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -195,6 +324,19 @@
       "We need to establish some rules.",
       "She established herself as a writer.",
       "We established good contact with the school."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -208,6 +350,19 @@
       "The rocket launch was delayed.",
       "She launched her own brand.",
       "The product launch went well."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -221,6 +376,15 @@
       "He resigned from his job.",
       "Nobody asked her to resign.",
       "The minister resigned after the scandal."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -234,6 +398,15 @@
       "The club recruited ten new members.",
       "She was recruited by a big company.",
       "How do you recruit volunteers?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -247,6 +420,15 @@
       "Breaks make you more productive.",
       "She's the most productive person I know.",
       "Let's do something productive."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -260,6 +442,16 @@
       "He's not the most punctual person.",
       "A punctual start would be nice for once.",
       "Being punctual shows respect."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "people",
+      "time"
     ]
   },
   {
@@ -273,6 +465,12 @@
       "The procedure takes ten minutes.",
       "We changed our hiring procedure.",
       "That's the standard procedure."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
     ]
   },
   {
@@ -286,6 +484,19 @@
       "There's no guarantee that it will work.",
       "Money doesn't guarantee happiness.",
       "The guarantee has run out."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "B2"
+      },
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -299,6 +510,15 @@
       "Consumers are spending less.",
       "It's a popular consumer magazine.",
       "Young consumers care about the planet."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -312,6 +532,20 @@
       "There isn't much demand for it.",
       "She demanded to see the manager.",
       "Supply can't keep up with demand."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      },
+      {
+        "pos": "verb",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "money",
+      "work"
     ]
   }
 ]

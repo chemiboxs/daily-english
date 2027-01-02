@@ -10,6 +10,12 @@
       "The judge took the unprecedented step of stopping the trial.",
       "The team's success was unprecedented.",
       "These are unprecedented times."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -28,6 +34,12 @@
       "Reading aloud fosters a love of books.",
       "The program fosters cooperation between cities.",
       "How do you foster creativity in a team?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -41,6 +53,19 @@
       "Their concerns are perfectly legitimate.",
       "She's the legitimate owner of the house.",
       "We need a legitimate excuse to leave early."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      },
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -54,6 +79,16 @@
       "Nobody was held accountable.",
       "The police should be accountable to the public.",
       "I'm accountable for every dollar we spend."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "society",
+      "work"
     ]
   },
   {
@@ -67,6 +102,12 @@
       "Sharing the work lightens the burden.",
       "Debt is a heavy burden.",
       "The burden of proof lies with you."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -80,6 +121,15 @@
       "Driving is a privilege that you can lose.",
       "He grew up in a world of privilege.",
       "I had the privilege of meeting her once."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -93,6 +143,15 @@
       "Is there any compensation for lost luggage?",
       "They fought for compensation for ten years.",
       "The free upgrade was compensation for the noise."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -106,6 +165,15 @@
       "We're happy to comply with your request.",
       "The app doesn't comply with the new law.",
       "They were given a month to comply."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -122,6 +190,15 @@
       "Old photos deteriorate in the light.",
       "We can't let the situation deteriorate further.",
       "Without practice, your English will deteriorate."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -135,6 +212,12 @@
       "The strike will disrupt train services.",
       "I don't want to disrupt your plans.",
       "New technology can disrupt a whole industry."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -151,6 +234,12 @@
       "Only eligible employees will get the bonus.",
       "You become eligible after a year of work.",
       "We checked whether he was eligible for a grant."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -164,6 +253,19 @@
       "The board will endorse the proposal tomorrow.",
       "Most doctors endorse this advice.",
       "We don't endorse the views of our guests."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      },
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -177,6 +279,15 @@
       "It's hard to enforce a ban on phones.",
       "The city will enforce the new speed limit.",
       "Without money, they can't enforce the contract."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -193,6 +304,16 @@
       "The planet can't sustain such growth.",
       "A good story can sustain your interest for hours.",
       "The building sustained serious damage."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      },
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -209,6 +330,12 @@
       "Hot weather caused a surge in ice cream sales.",
       "The surge in prices hit everyone.",
       "A surge of pride filled her."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -222,6 +349,20 @@
       "Mainstream media ignored the story.",
       "He prefers small films to mainstream ones.",
       "Online learning is now part of the mainstream."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      },
+      {
+        "pos": "noun",
+        "level": "C1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -240,6 +381,15 @@
       "There's a mandatory waiting period of ten days.",
       "Is it mandatory to fill in both forms?",
       "They introduced mandatory health checks."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -256,6 +406,12 @@
       "Don't minimize the seriousness of the problem.",
       "The new design helps to minimize noise.",
       "They did everything to minimize the delay."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -269,6 +425,15 @@
       "An independent group will oversee the election.",
       "I oversee the work but don't do it myself.",
       "They need someone to oversee the budget."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -282,6 +447,19 @@
       "Salespeople have to be persistent.",
       "Persistent rain ruined the harvest.",
       "He was so persistent that I finally agreed."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      },
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -295,6 +473,16 @@
       "They work for a prestigious law firm.",
       "The job is prestigious but poorly paid.",
       "The prize is less prestigious than it used to be."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "work",
+      "study"
     ]
   },
   {
@@ -308,6 +496,19 @@
       "The reform was popular with teachers.",
       "They want to reform the voting rules.",
       "Real reform takes years."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      },
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -321,6 +522,15 @@
       "The best remedy for stress is sleep.",
       "We must find a remedy before it's too late.",
       "A walk is a good remedy for a bad mood."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -334,6 +544,16 @@
       "Water will revive these flowers.",
       "The film revived interest in the book.",
       "It's too late to revive the plan."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      },
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -347,6 +567,12 @@
       "She strives to be fair to everyone.",
       "Athletes strive to beat their own records.",
       "Don't strive for perfection: just begin."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -363,6 +589,20 @@
       "They gave the surplus food to a shelter.",
       "The budget ended the year with a small surplus.",
       "Surplus heat is used to warm the pool."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      },
+      {
+        "pos": "adjective",
+        "level": "C1",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -376,6 +616,12 @@
       "She tackled the job with enthusiasm.",
       "It's too big a task to tackle alone.",
       "The new law tackles online fraud."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -392,6 +638,16 @@
       "The fish is almost transparent.",
       "The bank has made its fees more transparent.",
       "The voting was open and transparent."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      },
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -409,6 +665,12 @@
       "They couldn't find a viable alternative.",
       "The plan is clever but not financially viable.",
       "We need a viable solution by Monday."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -426,6 +688,15 @@
       "They worked in adverse conditions.",
       "There was an adverse reaction to the plan.",
       "Too much screen time can have adverse consequences."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -442,6 +713,20 @@
       "He was fired for a breach of the rules.",
       "It was a serious breach of security.",
       "Any breach of the agreement will end the deal."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      },
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "society",
+      "work"
     ]
   },
   {
@@ -455,6 +740,12 @@
       "The company has ceased to exist.",
       "They agreed to cease all work on the bridge.",
       "The rain didn't cease for three days."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -471,6 +762,15 @@
       "We hope for a long and fruitful collaboration.",
       "The song is their first collaboration.",
       "The tool makes online collaboration easier."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -484,6 +784,16 @@
       "She's competent in three languages.",
       "The work was competent but not brilliant.",
       "Is he competent enough to lead a team?"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "work",
+      "people"
     ]
   },
   {
@@ -500,6 +810,19 @@
       "The electric model costs more than its gas counterpart.",
       "City schools are often larger than their counterparts in small towns.",
       "I work closely with my counterpart in Paris."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      },
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -513,6 +836,15 @@
       "The team has to devise a solution by Friday.",
       "He devised a game to help children count.",
       "Who devised this strange schedule?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -529,6 +861,16 @@
       "Our chances diminish every day.",
       "Interest in the show has diminished.",
       "I don't want to diminish your success."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      },
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -542,6 +884,15 @@
       "Nobody dares to abolish this tradition.",
       "The city abolished parking fees on Sundays.",
       "The king tried to abolish the old laws."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -558,6 +909,16 @@
       "They lost because of inadequate preparation.",
       "His answer was inadequate.",
       "Many schools still have inadequate equipment."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "C1"
+      },
+      {
+        "pos": "adjective",
+        "level": "C1"
+      }
     ]
   },
   {
@@ -571,6 +932,15 @@
       "We don't want to create a precedent.",
       "This case could set a precedent for others.",
       "It was a victory without precedent."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "C1"
+      }
+    ],
+    "topics": [
+      "society"
     ]
   }
 ]

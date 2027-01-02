@@ -10,6 +10,15 @@
       "My cousin wore a long white dress at her wedding.",
       "I spilled juice on my new dress.",
       "She never wears a dress. She prefers jeans."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -23,6 +32,15 @@
       "I gave her my jacket because she was cold.",
       "There's something in my jacket pocket.",
       "He forgot his jacket at school yesterday."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -36,6 +54,19 @@
       "The magician pulled a rabbit out of his hat.",
       "Grandpa always wears a hat, even in the house.",
       "I've lost my hat again."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      },
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -52,6 +83,15 @@
       "My shoes are full of water.",
       "Can you help me tie my shoes?",
       "I need new shoes for the wedding."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -65,6 +105,15 @@
       "The dog ran off with my sock.",
       "He's wearing one blue sock and one green one.",
       "My socks have colorful pictures on them."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -78,6 +127,15 @@
       "I found some money in my old jeans.",
       "My jeans are still wet, so I'll wear shorts.",
       "She bought a pair of jeans at the shop."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -97,6 +155,15 @@
       "I left my sweater at your house yesterday.",
       "She was wearing her dad's old sweater.",
       "I pulled my sweater over my head and got stuck!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -113,6 +180,15 @@
       "There's a hole in my favorite T-shirt.",
       "He wears a T-shirt even in winter.",
       "This T-shirt is too small for me now, so you can have it."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -129,6 +205,15 @@
       "He put on his pants before leaving home.",
       "There was a ten in the pocket of my old pants!",
       "He fell in the mud and got his pants dirty."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -142,6 +227,15 @@
       "He was wearing a shirt with pineapples on it.",
       "I need a clean shirt for the concert.",
       "One of my shirt buttons came off."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -155,6 +249,15 @@
       "My sister made this skirt herself.",
       "I like the skirt, but it's too long.",
       "She was wearing a green skirt and red boots."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -168,6 +271,15 @@
       "Whose coat is this?",
       "This coat is too small for me now.",
       "I took off my coat because I was too hot."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -181,6 +293,15 @@
       "We used Dad's scarf for the snowman.",
       "He had a scarf around his face, so I didn't recognize him.",
       "This scarf is so soft!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -194,6 +315,15 @@
       "You can't use your phone with gloves on.",
       "These gloves are wet from the snow.",
       "My grandma made me these gloves."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -207,6 +337,15 @@
       "One boot was by the door, but where was the other?",
       "I need some new boots for the winter.",
       "The dog has eaten one of my boots!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -220,6 +359,15 @@
       "She's wearing her sister's old clothes.",
       "Take some warm clothes with you.",
       "There are clothes all over your bed."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -233,6 +381,15 @@
       "She wore different socks by mistake.",
       "We have to wear a uniform at school.",
       "Do you wear glasses?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -246,6 +403,12 @@
       "Just try it! You might like it.",
       "Try again. You were really close!",
       "I'm trying to sleep. Please be quiet."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -259,6 +422,12 @@
       "Put it on the table.",
       "I can't remember where I put it.",
       "He put his arm around his little brother."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -276,6 +445,15 @@
       "That's the most beautiful horse I've ever seen.",
       "It's a small town, but it's really beautiful.",
       "Your drawing is beautiful. Can I keep it?"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -289,6 +467,16 @@
       "That's nice of you!",
       "It's nice and warm in here.",
       "What a nice surprise!"
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      },
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -302,6 +490,15 @@
       "The sand was warm under our feet.",
       "The cat found a warm place by the window.",
       "It gets warmer in April."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -315,6 +512,12 @@
       "Careful! The floor's wet.",
       "It was a cold, wet day.",
       "The wet dog jumped onto my bed."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -328,6 +531,12 @@
       "It's been a very dry summer.",
       "Come in and get dry.",
       "Put on some dry clothes, or you'll get cold."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -341,6 +550,16 @@
       "The two boxes are the same size.",
       "I saw a spider the size of my hand!",
       "Try a smaller size."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "clothes",
+      "time"
     ]
   },
   {
@@ -354,6 +573,15 @@
       "Take your hands out of your pockets.",
       "These pants don't have any pockets!",
       "I found an old sweet in my coat pocket."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -367,6 +595,16 @@
       "I forgot my umbrella and got completely wet.",
       "We shared one small umbrella, and we both got wet.",
       "Whose umbrella is this? Somebody left it by the door."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature",
+      "clothes"
     ]
   },
   {
@@ -380,6 +618,15 @@
       "I don't like going out in this weather.",
       "If the weather's good, we'll have a picnic.",
       "We can't fly in such bad weather."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -393,6 +640,15 @@
       "You can still get sunburnt on a cloudy day.",
       "If it's cloudy tomorrow, we won't go to the beach.",
       "It was cloudy in the morning but sunny in the afternoon."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -406,6 +662,15 @@
       "Look at this photo of our street on a snowy night.",
       "My boots were wet after our walk through the snowy forest.",
       "We're hoping for a snowy winter this year."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -419,6 +684,19 @@
       "Is it windy outside?",
       "Windy days are great for flying kites.",
       "It's always windy on this hill."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      },
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -432,6 +710,12 @@
       "Can you bring me my glasses?",
       "The dog brought me a dead mouse!",
       "Everyone should bring something to eat."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -445,6 +729,15 @@
       "I forgot to pack my shorts.",
       "These shorts have no pockets.",
       "He was wearing shorts in the snow!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -458,6 +751,15 @@
       "My father always drinks coffee in the morning.",
       "It always rains when we go camping.",
       "He always wins when we play cards."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -471,6 +773,15 @@
       "My cat never comes when I call her.",
       "I'll never eat that again! It was horrible.",
       "My brother never wakes up on time."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -484,6 +795,15 @@
       "We sometimes have breakfast for dinner!",
       "It sometimes snows here in April.",
       "Sometimes my brother is really annoying."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -497,6 +817,15 @@
       "It doesn't often snow here.",
       "I often forget where I put things.",
       "She's often late for school."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -513,6 +842,15 @@
       "He's usually very quiet.",
       "We usually go to my grandma's on Sundays.",
       "It doesn't usually take this long."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -526,6 +864,16 @@
       "You need good shoes for this walk.",
       "You don't need to shout. I can hear you!",
       "We need to leave now, or we'll miss the train."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      },
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -539,6 +887,12 @@
       "Please wait until I finish.",
       "Wait here. I'll be right back.",
       "What are we waiting for? Let's go!"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -552,6 +906,12 @@
       "Have you heard the news?",
       "I heard you talking in your sleep.",
       "Can you hear the sea?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -565,6 +925,15 @@
       "I asked my parents for a dog, but they said no.",
       "She asked if she could join us.",
       "Why do you ask?"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -581,6 +950,20 @@
       "Why didn't you answer my message?",
       "Don't tell me the answer. I want to guess!",
       "She got every answer right except one."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      },
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "talking",
+      "study"
     ]
   },
   {
@@ -598,6 +981,12 @@
       "My brother wants one too!",
       "Me too!",
       "It was cold, and it was raining too."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -611,6 +1000,16 @@
       "We all laughed.",
       "Is that all?",
       "All the lights were off."
+    ],
+    "senses": [
+      {
+        "pos": "determiner",
+        "level": "A1"
+      },
+      {
+        "pos": "determiner",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -624,6 +1023,15 @@
       "The bathroom is the second door on the right.",
       "You've got your right shoe on the wrong foot!",
       "Our house is on the right, just after the bridge."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -637,6 +1045,15 @@
       "In Britain, people drive on the left.",
       "There's a small shop on your left.",
       "My left ear hurts."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -650,6 +1067,16 @@
       "Pour the milk into a bowl.",
       "Come into the kitchen. It's warmer.",
       "The bird flew into our window."
+    ],
+    "senses": [
+      {
+        "pos": "preposition",
+        "level": "A1"
+      },
+      {
+        "pos": "preposition",
+        "level": "A1"
+      }
     ]
   },
   {
@@ -663,6 +1090,15 @@
       "It's too early to go to bed!",
       "My grandma always wakes up early.",
       "You're early! I'm not ready yet."
+    ],
+    "senses": [
+      {
+        "pos": "adverb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -676,6 +1112,16 @@
       "My cat likes to watch the birds through the window.",
       "My parents watch the news after dinner.",
       "Watch me, I can ride a bike!"
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "culture",
+      "freetime"
     ]
   }
 ]

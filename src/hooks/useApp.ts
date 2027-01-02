@@ -1,6 +1,7 @@
-import { useEffect, useState, useSyncExternalStore } from 'react';
+import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import type { OpenWindow } from '../components/AppDialogs';
 import type { ResetOption } from '../components/ResetDialog';
+import { NEW_SEARCH } from '../components/SearchScreen';
 import { Dictionary, findEntryId, findList } from '../dictionaries';
 import { findTopic, getTopicLevel } from '../grammar';
 import { compareLevels } from '../levels';
@@ -22,6 +23,7 @@ import { useReview } from '../progress/useReview';
 import { SECTIONS, getLevelLists, getNoun, getSection } from '../sections';
 import { Exercise, hasMeet, loadListExercise, saveListExercise, useExercise, useSettings } from '../settings';
 import { isStorageWorking, onStorageWorking, readStorage, writeStorage } from '../utils/storage';
+import { WordTopicId, findWordTopic } from '../wordTopics';
 import { useDictionaries } from './useDictionaries';
 import { useLevel } from './useLevel';
 import { Page, usePage } from './usePage';
@@ -30,6 +32,7 @@ import { useTypingChoice } from './useTypingChoice';
 
 const NO_IDS: string[] = [];
 const TOPIC_KEY = 'topic';
+const WORD_TOPIC_KEY = 'wordTopic';
 
 const isClearingSummary = () => new URLSearchParams(window.location.search).has('clear-summary');
 
@@ -42,15 +45,19 @@ export const useApp = () => {
   const practice = usePractice(dictionary?.name ?? '', dictionary?.ids ?? NO_IDS, writeIds);
   const review = useReview();
   const { page: address, open: openPage, goUp, keepShown } = usePage((returned, shown, from) => {
+    if (returned === 'practice') {
+      setListFrom(from);
+      setOpenedLevel(findList(shown)?.level);
+    }
+    if (returned === 'topic-words') setWordTopicId(shown);
     if (returned === 'practice' && shown !== dictionary?.name) {
       const list = findList(shown);
       if (!list) return;
       selectList(list);
-      setOpenedLevel(list.level);
     }
-    if (returned === 'topic' && shown !== topicId) {
-      showTopic(shown);
-      setIsFromMixed(from === 'grammar-mixed');
+    if (returned === 'topic') {
+      setTopicFrom(from);
+      if (shown !== topicId) showTopic(shown);
     }
   });
   const mix = useMix(address === 'mix');
@@ -74,8 +81,16 @@ export const useApp = () => {
   const typing = useTypingChoice();
 
   const [topicId, setTopicId] = useState(() => readStorage(TOPIC_KEY));
-  /** The topic was opened from mixed practice, so "Back" leads there. */
-  const [isFromMixed, setIsFromMixed] = useState(() => window.history.state?.from === 'grammar-mixed');
+  /** Where the topic was opened: "Back" leads to mixed practice and to the search. */
+  const [topicFrom, setTopicFrom] = useState<Page | undefined>(() => window.history.state?.from);
+
+  /** What words are about, see wordTopics.ts. `topic` is one of Grammar. */
+  const [wordTopicId, setWordTopicId] = useState(() => readStorage(WORD_TOPIC_KEY));
+  const wordTopic = findWordTopic(wordTopicId);
+  /** Where the list was opened: "Back" leads to the search and to the words of a topic. */
+  const [listFrom, setListFrom] = useState<Page | undefined>(() => window.history.state?.from);
+  /** Kept while the results of the search are followed. */
+  const savedSearch = useRef(NEW_SEARCH);
 
   useState(() => dictionary && getStartedIds(dictionary).length > 0 && keepLastList(dictionary.name));
   const lastList = findList(loadLastList());
@@ -100,7 +115,7 @@ export const useApp = () => {
   }, []);
   const hasNoTyping = (address === 'typing-text' && !typing.item) || (address === 'typing-keys' && !typing.keys);
   const topic = findTopic(topicId);
-  const page: Page = isGone ? 'home' : hasNoTyping ? 'typing' : (address === 'topic' && !topic) || (address === 'grammar-mixed' && !canMixGrammar()) ? 'grammar' : address;
+  const page: Page = isGone ? 'home' : hasNoTyping ? 'typing' : (address === 'topic' && !topic) || (address === 'grammar-mixed' && !canMixGrammar()) ? 'grammar' : address === 'topic-words' && !wordTopic ? 'topics' : address;
   const isTypingOpen = page === 'typing-text' || page === 'typing-keys';
   const isTyping = page === 'typing' || isTypingOpen;
   const isMixing = page === 'mix';
@@ -120,7 +135,7 @@ export const useApp = () => {
   /** A round of "Practice again" leads back to its list or to the summary. */
   const leaveReview = () => {
     const from = window.history.state?.from;
-    if (review.kind !== 'chosen' || (from !== 'practice' && from !== 'summary')) return goHome();
+    if (review.kind !== 'chosen' || (from !== 'practice' && from !== 'summary' && from !== 'topic-words')) return goHome();
     review.close();
     goUp(from);
   };
@@ -156,6 +171,7 @@ export const useApp = () => {
   const openList = (target: Dictionary) => {
     selectList(target);
     setOpenedLevel(target.level);
+    if (page !== 'practice') setListFrom(page);
     review.close();
     mix.close();
     close();
@@ -190,17 +206,30 @@ export const useApp = () => {
   };
   const openTopic = (id: string) => {
     showTopic(id);
-    setIsFromMixed(page === 'grammar-mixed' || (page === 'topic' && isFromMixed));
+    if (page !== 'topic') setTopicFrom(page);
     review.close();
     mix.close();
     close();
     openPage('topic', id);
   };
 
+  const openSearch = () => {
+    savedSearch.current = NEW_SEARCH;
+    setOpenedLevel(undefined);
+    openPage('topics');
+  };
+  /** To the page where the search was opened. */
+  const leaveSearch = () => goUp(window.history.state?.from ?? 'home');
+  const openWordTopic = (id: WordTopicId) => {
+    setWordTopicId(id);
+    writeStorage(WORD_TOPIC_KEY, id);
+    openPage('topic-words', id);
+  };
+
   // Time counts while something is practiced or its word list is open, not in the settings
   const isCounted = (open === null || open === 'list') && !backup && !isClearing;
   const getTimedList = () => {
-    if (page === 'topic' || page === 'grammar-mixed') return GRAMMAR_TIME;
+    if (page === 'topic' || page === 'grammar-mixed' || page === 'word-types') return GRAMMAR_TIME;
     if (isTypingOpen) return TYPING;
     return (isReviewing && review.current) || (isMixing && mix.current) ? REVIEW : undefined;
   };
@@ -208,7 +237,7 @@ export const useApp = () => {
   useTimedList(isCounted ? getTimedList() : undefined);
   const shownList = page === 'practice' ? dictionary?.name : undefined;
   useEffect(() => setShownList(shownList), [shownList]);
-  const shownItem = shownList ?? (page === 'topic' ? topic?.id : undefined);
+  const shownItem = shownList ?? (page === 'topic' ? topic?.id : page === 'topic-words' ? wordTopic?.id : undefined);
   useEffect(() => {
     if (shownItem !== undefined) keepShown(shownItem);
     // The function is a new one each time
@@ -245,7 +274,13 @@ export const useApp = () => {
     setNotice(`${name} ${!isAll && name.endsWith('s') ? 'were' : 'was'} reset.`);
     close();
   };
-  const practiceBack = dictionary && { label: getSection(dictionary).title, onClick: () => goUp(getSection(dictionary).id) };
+  /** From a word card back to the card, otherwise to Grammar. */
+  const leaveWordTypes = () => {
+    const from = window.history.state?.from;
+    goUp(from === 'practice' || from === 'review' || from === 'mix' ? from : 'grammar');
+  };
+  const toSearch = { label: 'the search', onClick: () => goUp('topics') };
+  const practiceBack = listFrom === 'topics' ? toSearch : listFrom === 'topic-words' && wordTopic ? { label: wordTopic.name, onClick: () => goUp('topic-words') } : dictionary && { label: getSection(dictionary).title, onClick: () => goUp(getSection(dictionary).id) };
 
   return {
     mode,
@@ -274,7 +309,10 @@ export const useApp = () => {
     section,
     topic,
     topicId,
-    isFromMixed,
+    topicFrom,
+    wordTopic,
+    savedSearch,
+    toSearch,
     wordsTitle,
     foundId,
     found,
@@ -295,6 +333,7 @@ export const useApp = () => {
     goUp,
     goHome,
     leaveReview,
+    leaveWordTypes,
     practiceChosen,
     followLevel,
     openNext,
@@ -302,6 +341,9 @@ export const useApp = () => {
     openList,
     openFound,
     openTopic,
+    openWordTopic,
+    openSearch,
+    leaveSearch,
     openTypingText,
     openTypingKeys,
     restore,

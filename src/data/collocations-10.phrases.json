@@ -10,6 +10,15 @@
       "They took my age into account.",
       "All opinions will be taken into account.",
       "Take the weather into account too."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -23,6 +32,15 @@
       "Did you draw a conclusion from the test?",
       "We can't draw a conclusion from one case.",
       "Look at the facts and draw a conclusion."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -36,6 +54,15 @@
       "She came to the conclusion that both were right.",
       "They all came to the same conclusion.",
       "He came to the conclusion after a long walk."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -49,6 +76,15 @@
       "The news raises a lot of questions.",
       "Can I raise one more question?",
       "Nobody raised the question of time."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "talking"
     ]
   },
   {
@@ -62,6 +98,15 @@
       "The event helped raise awareness.",
       "She travels to raise awareness of climate change.",
       "Posters alone don't raise awareness."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "society"
     ]
   },
   {
@@ -75,6 +120,12 @@
       "Did it have an impact on your work?",
       "Prices have an impact on what we eat.",
       "The storm had an impact on the flights."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -88,6 +139,12 @@
       "Old bridges can pose a threat.",
       "The fire no longer poses a threat.",
       "Hackers pose a serious threat to banks."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -101,6 +158,12 @@
       "Food plays a big role in our culture.",
       "The weather played no role.",
       "Diet can play a role in this illness."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -114,6 +177,12 @@
       "If nobody pays, we'll take action.",
       "The school took action against bullying.",
       "Stop talking and take action!"
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -127,6 +196,15 @@
       "I strongly agree that we need more parks.",
       "We strongly agree on this point.",
       "Both teachers strongly agree."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -140,6 +218,15 @@
       "Would you recommend it? Yes, I highly recommend it.",
       "My dentist highly recommends this toothbrush.",
       "It's a great course. I highly recommend it!"
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -153,6 +240,12 @@
       "Everyone should have access to education.",
       "I don't have access to my email.",
       "Guests have access to the kitchen."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -166,6 +259,14 @@
       "Common sense tells me to wait.",
       "It's common sense to wear a helmet.",
       "A little common sense would help."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -179,6 +280,16 @@
       "Is there strong evidence for that?",
       "The study gives strong evidence.",
       "Without strong evidence, nobody will believe it."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions",
+      "society"
     ]
   },
   {
@@ -192,6 +303,15 @@
       "In my experience, cheap shoes don't last.",
       "In my experience, people are kind.",
       "It rarely works, in my experience."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -205,6 +325,16 @@
       "He expressed a strong opinion.",
       "Students learn to express their opinions.",
       "Nobody dared to express an opinion."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions",
+      "talking"
     ]
   },
   {
@@ -218,6 +348,12 @@
       "The book strikes a balance between fun and facts.",
       "Try to strike a balance between saving and spending.",
       "It took years to strike the right balance."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -231,6 +367,12 @@
       "Her red coat drew attention to her.",
       "May I draw your attention to page five?",
       "They used music to draw attention to their cause."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -244,6 +386,12 @@
       "They're putting pressure on us to sign.",
       "He puts too much pressure on himself.",
       "Deadlines put a lot of pressure on the team."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -257,6 +405,15 @@
       "The article makes a strong case for reading.",
       "They made a strong case for a new library.",
       "Can you make a strong case for it?"
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -270,6 +427,15 @@
       "“He's the best singer.” “That's a matter of opinion.”",
       "Beauty is a matter of opinion.",
       "It's not a fact, it's a matter of opinion."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -283,6 +449,12 @@
       "It's true to some extent.",
       "To some extent, money helps.",
       "The plan worked to some extent."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   }
 ]

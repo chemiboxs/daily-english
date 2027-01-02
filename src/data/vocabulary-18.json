@@ -10,6 +10,15 @@
       "Jack got some magic beans for his cow.",
       "Would you like rice and beans?",
       "We opened a can of beans."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -23,6 +32,15 @@
       "Cut the cabbage into thin pieces.",
       "This cabbage is as big as my head!",
       "My grandma puts cabbage in everything."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -36,6 +54,19 @@
       "The three houses form a triangle.",
       "The dog has a white triangle on its chest.",
       "Can you find the biggest triangle in the picture?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      },
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -49,6 +80,15 @@
       "Add some salt and pepper.",
       "No pepper on mine, please.",
       "The pepper is next to the salt."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -62,6 +102,15 @@
       "How much flour do I need?",
       "There was flour everywhere after we made pizza.",
       "Oh no, that's sugar, not flour!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -75,6 +124,15 @@
       "Do you want oil on your salad?",
       "We've run out of oil.",
       "This pizza has too much oil on it."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -88,6 +146,15 @@
       "We have raspberry bushes behind the house.",
       "Would you like some raspberries with your yogurt?",
       "The raspberries will be ripe in July."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -101,6 +168,16 @@
       "Add some blueberries to your cereal.",
       "The blueberries turned my teeth blue!",
       "We froze some blueberries for the winter."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -114,6 +191,16 @@
       "I don't like mushrooms because they feel strange.",
       "My grandpa knows which mushrooms are safe to eat.",
       "Look at this mushroom! It's bigger than my hand."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "food",
+      "nature"
     ]
   },
   {
@@ -127,6 +214,15 @@
       "I'll have the noodles with chicken.",
       "He got noodles all over his shirt.",
       "These noodles are too spicy for me."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -143,6 +239,15 @@
       "We had strawberries and cream for dessert.",
       "No dessert until you finish your dinner!",
       "My brother always eats my dessert."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -156,6 +261,19 @@
       "I always have a snack when I get home.",
       "Don't eat too many snacks before dinner.",
       "There's a snack bar next to the pool."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -169,6 +287,19 @@
       "I dropped a dish, and it broke.",
       "It's a very spicy dish.",
       "We ordered three dishes and shared them."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -182,6 +313,15 @@
       "The eagle's nest is on top of that rock.",
       "That eagle's wings are huge!",
       "We watched an eagle flying over the mountains."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -195,6 +335,15 @@
       "There's an owl living in that tree.",
       "The owl flew right over our heads.",
       "I'm a night owl. I never sleep before midnight!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -208,6 +357,19 @@
       "He was dressed as a monster for Halloween.",
       "Do you believe in sea monsters?",
       "The kids ran away from the monster, laughing."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      },
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "culture"
     ]
   },
   {
@@ -221,6 +383,15 @@
       "That donkey is so noisy!",
       "Shrek's best friend is a donkey.",
       "We gave the donkey a carrot."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -234,6 +405,15 @@
       "The kangaroo stood up and looked at us.",
       "That kangaroo is taller than my dad!",
       "In Australia, there are more kangaroos than people."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -247,6 +427,15 @@
       "A peacock has beautiful long feathers.",
       "People used to write with feathers.",
       "She was wearing a hat with a feather."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -260,6 +449,15 @@
       "We watched them build their nest.",
       "The nest is empty. They've all flown away.",
       "There's a wasps' nest under our roof!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -273,6 +471,19 @@
       "We're walking in circles!",
       "Cut the paper into a circle.",
       "They danced in a big circle."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -286,6 +497,15 @@
       "The cat jumped out of the bush and scared me.",
       "I tore my shirt on a rose bush.",
       "These berries grow on small bushes."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -299,6 +519,15 @@
       "Pull it out by the root, or it'll grow back.",
       "Some trees have very long roots.",
       "We sat between the roots of a huge old tree."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -312,6 +541,19 @@
       "There are 64 squares on a chess board.",
       "We met in the main square.",
       "I ate just one square of chocolate."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -325,6 +567,15 @@
       "First you see the lightning, then you hear the thunder.",
       "The thunder woke the baby.",
       "I love the sound of thunder at night."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -338,6 +589,15 @@
       "We learned about nature on our school trip.",
       "I'd rather be in nature than in a city.",
       "It's just nature. Lions have to eat too."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -351,6 +611,19 @@
       "We waited an hour before they served us.",
       "It serves you right!",
       "This café serves the best hot chocolate."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -364,6 +637,19 @@
       "I can't cook, but I can boil water.",
       "Boil the potatoes until they're soft.",
       "Don't let the milk boil over."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -377,6 +663,19 @@
       "She was prepared for anything.",
       "Prepare for a surprise!",
       "They're preparing the room for our guests."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -390,6 +689,15 @@
       "My brother delivers newspapers on his bike.",
       "Can you deliver it before Friday?",
       "The package was delivered while we were out."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -403,6 +711,16 @@
       "The house burned down in the night.",
       "I burned the toast again.",
       "The fire was still burning in the morning."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      },
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -416,6 +734,12 @@
       "The dog shook itself, and we all got wet.",
       "The whole house shook when the truck went past.",
       "They shook hands after the match."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -432,6 +756,12 @@
       "Lift your feet. I'm cleaning the floor.",
       "It took four people to lift the piano.",
       "She lifted the lid and looked inside."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -448,6 +778,12 @@
       "Your bag is similar to mine.",
       "Wolves and dogs are similar, but not the same.",
       "Something similar happened to me once."
+    ],
+    "senses": [
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
     ]
   },
   {
@@ -461,6 +797,16 @@
       "I'd love to go to space one day.",
       "Nobody can hear you scream in space.",
       "We watched a film about life in space."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature",
+      "technology"
     ]
   },
   {
@@ -474,6 +820,16 @@
       "Is there life on other planets?",
       "Saturn is the planet with the rings.",
       "That's not a star. It's a planet!"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature",
+      "technology"
     ]
   },
   {
@@ -487,6 +843,20 @@
       "What would you say to an alien?",
       "The aliens landed in the middle of a field.",
       "In the film, a boy hides an alien in his house."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A1"
+      },
+      {
+        "pos": "noun",
+        "level": "A1"
+      }
+    ],
+    "topics": [
+      "nature",
+      "culture"
     ]
   },
   {
@@ -500,6 +870,19 @@
       "He has a gold tooth.",
       "This old coin is made of gold.",
       "I'll have the gold one, please."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -513,6 +896,19 @@
       "She has a little silver bell.",
       "We only use the silver spoons at Christmas.",
       "The fish looked silver in the water."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "adjective",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "clothes"
     ]
   },
   {
@@ -526,6 +922,23 @@
       "We went for a walk in the wood.",
       "There's an old house in the wood.",
       "Is this table real wood?"
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -539,6 +952,15 @@
       "Half of the class was ill.",
       "The film starts at half past six.",
       "I've already finished half of the book."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -552,6 +974,19 @@
       "A quarter of my class has a dog.",
       "I waited for a quarter of an hour.",
       "There's only a quarter of the pizza left."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      },
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "time"
     ]
   },
   {
@@ -565,6 +1000,16 @@
       "That's not what I ordered.",
       "I'd like to order a birthday cake.",
       "We always order too much food."
+    ],
+    "senses": [
+      {
+        "pos": "verb",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "food",
+      "money"
     ]
   },
   {
@@ -578,6 +1023,15 @@
       "All the lights went out during the storm.",
       "The dog hides under the bed when there's a storm.",
       "They were at sea when the storm started."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -591,6 +1045,15 @@
       "We made a pear cake yesterday.",
       "The pear was so juicy that I needed a napkin.",
       "Pears go brown very quickly."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -604,6 +1067,15 @@
       "I planted a peach stone, and a tree grew!",
       "Would you like a peach? They're really sweet.",
       "We ate peaches straight from the tree."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "food"
     ]
   },
   {
@@ -617,6 +1089,15 @@
       "There are some big orange fish in the pond.",
       "You can hear frogs in the pond at night.",
       "The ball landed in the middle of the pond."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "A2"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   },
   {
@@ -630,6 +1111,15 @@
       "The car got stuck in the mud.",
       "My little sister was making cakes out of mud.",
       "We slid down the hill in the mud."
+    ],
+    "senses": [
+      {
+        "pos": "noun",
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "nature"
     ]
   }
 ]

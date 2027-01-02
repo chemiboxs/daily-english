@@ -10,6 +10,15 @@
       "He only did it to show off.",
       "They showed off their medals.",
       "I'm not trying to show off."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "people"
     ]
   },
   {
@@ -23,6 +32,15 @@
       "Nobody picks on her now.",
       "It's not fair to pick on people.",
       "He got picked on at school."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "family"
     ]
   },
   {
@@ -36,6 +54,14 @@
       "His parents finally gave in.",
       "He won't give in to pressure.",
       "We argued until she gave in."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -49,6 +75,12 @@
       "Their marriage fell apart.",
       "Without her, the team falls apart.",
       "I fell apart when I heard the news."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -62,6 +94,20 @@
       "She fell for his smile.",
       "Many people fall for this scam.",
       "Did you really fall for that?"
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      },
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "family",
+      "feelings"
     ]
   },
   {
@@ -75,6 +121,16 @@
       "She was ten when her mother passed away.",
       "I'm sorry to hear he passed away.",
       "My great-grandmother passed away at ninety-nine."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health",
+      "family"
     ]
   },
   {
@@ -88,6 +144,14 @@
       "We pulled over to look at the map.",
       "She pulled over to answer the phone.",
       "He was tired, so he pulled over."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "travel"
     ]
   },
   {
@@ -101,6 +165,12 @@
       "It took a week to track her down.",
       "We're trying to track down the owner.",
       "She tracked down her old friend online."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -114,6 +184,15 @@
       "The excitement wore off quickly.",
       "Has the medicine worn off yet?",
       "The smell wore off after a day."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -127,6 +206,15 @@
       "Grandpa often dozes off after lunch.",
       "Don't doze off in class!",
       "She dozed off with a book in her hands."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "health"
     ]
   },
   {
@@ -140,6 +228,15 @@
       "She never chickens out.",
       "Are you chickening out?",
       "I was going to ask, but I chickened out."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -153,6 +250,15 @@
       "Let's not get carried away.",
       "He got carried away and talked for an hour.",
       "It's easy to get carried away."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -166,6 +272,12 @@
       "His words finally sank in.",
       "We won! It still hasn't sunk in.",
       "I need time for this to sink in."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -179,6 +291,15 @@
       "I need time to think it through.",
       "You haven't thought it through.",
       "Let's think through all the options."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "opinions"
     ]
   },
   {
@@ -192,6 +313,11 @@
       "She stuck to her decision.",
       "Stick to the main road.",
       "He never sticks to his promises."
+    ],
+    "senses": [
+      {
+        "level": "B2"
+      }
     ]
   },
   {
@@ -205,6 +331,12 @@
       "We settled for a cheaper hotel.",
       "Why settle for a boring job?",
       "He never settles for second best."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -218,6 +350,15 @@
       "They're just getting by.",
       "She got by with help from friends.",
       "You can get by in English here."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "money"
     ]
   },
   {
@@ -231,6 +372,14 @@
       "We all go through this.",
       "Nobody should go through that alone.",
       "They've gone through a divorce."
+    ],
+    "senses": [
+      {
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "feelings"
     ]
   },
   {
@@ -244,6 +393,14 @@
       "A new manager is taking over.",
       "He took over as coach.",
       "Robots won't take over the world."
+    ],
+    "senses": [
+      {
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -257,6 +414,19 @@
       "I can't take on any more clients.",
       "He's ready to take on the challenge.",
       "They took on extra staff for the summer."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      },
+      {
+        "level": "B2",
+        "estimated": true
+      }
+    ],
+    "topics": [
+      "work"
     ]
   },
   {
@@ -270,6 +440,16 @@
       "Have you sorted everything out?",
       "Let's sort out the bill later.",
       "He's sorting out his old clothes."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      },
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -283,6 +463,15 @@
       "We carried out a survey.",
       "Doctors carried out more tests.",
       "Who will carry out the work?"
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "work",
+      "study"
     ]
   },
   {
@@ -296,6 +485,17 @@
       "Two players have dropped out.",
       "Why did you drop out?",
       "I almost dropped out last year."
+    ],
+    "senses": [
+      {
+        "level": "B2"
+      },
+      {
+        "level": "B2"
+      }
+    ],
+    "topics": [
+      "study"
     ]
   },
   {
@@ -309,6 +509,12 @@
       "She backed off when I said no.",
       "Just back off and let me think.",
       "He won't back off."
+    ],
+    "senses": [
+      {
+        "level": "B2",
+        "estimated": true
+      }
     ]
   },
   {
@@ -322,6 +528,15 @@
       "They tried to break in.",
       "He forgot his key and had to break in.",
       "A bear broke in and ate our food."
+    ],
+    "senses": [
+      {
+        "level": "B1"
+      }
+    ],
+    "topics": [
+      "society",
+      "home"
     ]
   }
 ]
